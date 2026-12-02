@@ -1,0 +1,6 @@
+V4.1 — Dashboard TEST
+1. Sao lưu thư mục đang chạy. ZIP gốc có config.js trống: KHÔNG ghi đè config.js đã cấu hình trên máy.
+2. Chép 4 file index.html, membership.js, admin-dashboard.js, admin-dashboard.css vào thư mục Vocabulary-Beta hiện tại. Không cần deploy Worker hoặc sửa D1.
+3. Mở Live Server, Ctrl+F5, đăng nhập admin, mở Quản trị viên. DEMO mặc định có 10 người, 7 Free / 2 Standard / 1 VIP. Thử đổi gói, duyệt, khóa, thưởng xu, lọc và quỹ thưởng. Demo chỉ trong bộ nhớ, tải lại trang sẽ reset.
+4. LIVE dùng API cũ, hiển thị tối đa 100 người và 100 yêu cầu; thống kê chỉ tính mẫu trả về. Duyệt và khóa LIVE thay đổi dữ liệu D1 thật, không thu tiền. Xu chỉ DEMO. Không có video, referral hoặc quy đổi tiền thật. Không thay đổi AI_LIVE=false.
+5. Doanh thu dự kiến = số gói hiện hành x giá tháng, không phải tiền đã thu. Quỹ thưởng giả lập trước chi phí.

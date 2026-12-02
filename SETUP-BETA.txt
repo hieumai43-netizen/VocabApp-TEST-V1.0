@@ -1,0 +1,7 @@
+Vocabulary Beta — chưa triển khai thật
+1. Tạo Firebase project riêng, Authentication > Email/password > Enable. Add web app, chép apiKey, authDomain, projectId vào config.js. Tạo tài khoản admin trong Authentication > Users, sao chép UID.
+2. Tạo Cloudflare Worker mới, dán worker.mjs. Tạo D1 database mới, chạy schema.sql trong Console, binding tên DB. Variables: FIREBASE_API_KEY (cùng apiKey Firebase), ADMIN_UID (UID admin). Không đặt AI_LIVE=true khi test miễn phí. Không cần Gemini key trong test.
+3. Deploy Worker, điền URL vào config.js. Đưa các file web lên GitHub Pages riêng. Không ghi secret Gemini vào GitHub. Worker cũ vẫn công khai nếu không tắt riêng.
+4. Đăng nhập admin và người test ở hai trình duyệt. Người test đăng ký Free, yêu cầu Standard/VIP; admin vào Tài khoản > Quản trị > Làm mới > Duyệt. Người test bấm Cập nhật quyền. Thử ảnh 5 lần Standard, lần 6 phải bị từ chối. VIP 20 lần. Lượt tính theo ngày UTC+7 và tính cả yêu cầu thất bại sau khi cấp lượt. Thử khóa/mở khóa và từ chối yêu cầu.
+5. TEST trả truyện mẫu cố định, không gửi ảnh đến Gemini. Dữ liệu truyện cá nhân lưu local theo UID, không đồng bộ; tiến độ giáo trình và ý tưởng cũ vẫn lưu theo thiết bị. Chưa có xu, referral, video, thanh toán thật, thông báo push. Admin phải làm mới để xem yêu cầu. Chưa kiểm thử Firebase/D1 thật. Chỉ kiểm tra cú pháp JS.
+6. Khi muốn test Gemini thật, cần cấu hình GEMINI_API_KEY và AI_LIVE=true, kiểm tra quota/billing trước. Không bảo đảm miễn phí nếu bật billing. Không dùng cho production trước khi kiểm thử bảo mật, tải, giới hạn đăng ký và chi phí.

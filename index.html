@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Học từ vựng</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="stories.css" />
+  <link rel="manifest" href="manifest.json" />
+<style>[hidden]{display:none!important}.memberPanel{max-width:700px;margin:20px auto;padding:20px;background:white;color:#16324f;border-radius:16px;box-shadow:0 3px 18px #0002}.memberPanel input,.memberPanel button{display:block;margin:8px 0;padding:12px;border:1px solid #ccd9e8;border-radius:9px;width:100%;box-sizing:border-box}.memberPanel button{background:#e1edff;color:#123b77;cursor:pointer}</style><link rel="stylesheet" href="admin-dashboard.css"></head>
+<body>
+<section id="member" class="memberPanel">Đang tải tài khoản…</section>
+<div class="app" hidden>
+  <header>
+    <button id="memberButton" class="icon">👤</button>
+    <h2 id="appTitle">📖 Học từ vựng</h2>
+    <button class="icon">🔍</button>
+  </header>
+
+  <div class="modeSwitch">
+    <div class="moduleGroup curriculum"><span>📚 GIÁO TRÌNH</span><div class="moduleTabs"><button id="modeStudy" class="active">📖 Học</button><button id="modeListen">🎧 Nghe</button></div></div>
+    <div class="moduleGroup expansion"><span>📖 HỌC QUA TRUYỆN</span><div class="moduleTabs"><button id="modeStory">📖 Truyện</button><button id="modeIdeas">💡 Ý tưởng</button></div></div>
+  </div>
+
+  <div class="filters">
+    <select id="categorySelect"></select>
+    <select id="langSelect">
+      <option value="ja">Nhật - Việt</option>
+      <option value="en">Anh - Việt</option>
+      <option value="cn">Trung - Việt</option>
+      <option value="ko">Hàn - Việt</option>
+    </select>
+    <button class="setting">⚙️</button>
+  </div>
+
+  <main id="studyMode">
+    <div class="progressText">
+      <span>Tiến độ hôm nay</span>
+      <span id="todayProgress">0 / 0 từ</span>
+    </div>
+    <div class="progressBar"><div id="progressFill"></div></div>
+
+    <section class="card">
+      <div class="topRow">
+        <span class="star">★</span>
+        <span id="counter" class="counter">1 / 85</span>
+        <span id="status" class="status">Chưa nhớ</span>
+      </div>
+
+      <div id="mainWord" class="mainWord">...</div>
+      <div id="mainRead" class="mainRead">...</div>
+      <button id="speakMain" class="smallSpeak">🔊</button>
+
+      <div class="wordTable">
+        <div><b class="tag vi">VI</b><span id="vn"></span></div>
+        <div><b class="tag ja">JA</b><span id="ja"></span><small id="kana"></small><button onclick="speak('ja')">🔊</button></div>
+        <div><b class="tag en">EN</b><span id="en"></span><small id="ipa"></small><button onclick="speak('en')">🔊</button></div>
+        <div><b class="tag cn">CN</b><span id="cn"></span><small id="pinyin"></small><button onclick="speak('cn')">🔊</button></div>
+        <div><b class="tag ko">KO</b><span id="ko"></span><small id="koRead"></small><button onclick="speak('ko')">🔊</button></div>
+      </div>
+
+      <div class="exampleBox">
+        <h3>💬 Ví dụ</h3>
+        <p><b class="tag vi">VI</b><span id="exVi"></span></p>
+        <p><b class="tag ja">JA</b><span id="exJa"></span><button onclick="speakExample('ja')">🔊</button></p>
+        <p><b class="tag en">EN</b><span id="exEn"></span><button onclick="speakExample('en')">🔊</button></p>
+        <p><b class="tag cn">CN</b><span id="exCn"></span><button onclick="speakExample('cn')">🔊</button></p>
+        <p><b class="tag ko">KO</b><span id="exKo"></span><button onclick="speakExample('ko')">🔊</button></p>
+      </div>
+
+      <div class="buttons">
+        <button id="prevBtn">← Quay lại</button>
+        <button id="nextBtn">Tiếp theo →</button>
+      </div>
+    </section>
+  </main>
+
+  <main id="listenMode" class="hidden">
+    <div class="listenTop">
+      <span id="listenPlanTitle">🔊 Chế độ nghe tự động</span>
+      <label class="switch"><input type="checkbox" id="autoToggle"><span></span></label>
+    </div>
+
+    <section class="listenCard">
+      <span id="listenCounter" class="counter">1 / 5</span>
+      <div id="listenWord" class="listenWord">...</div>
+      <div id="listenRead" class="listenRead">...</div>
+      <button id="bigPlay" class="bigPlay">🔊</button>
+      <p id="playingText">Đang chờ...</p>
+
+      <div class="listenExample">
+        <b id="listenLangTag" class="tag ja">JA</b>
+        <span id="listenExampleText"></span>
+      </div>
+
+      <div class="audioProgress">
+        <span id="audioText">Từ 1 / 85</span>
+        <input type="range" id="audioRange" min="0" max="100" value="0">
+      </div>
+
+      <div class="audioControls">
+        <button id="back15">↶<br><small>15s</small></button>
+        <button id="pauseBtn" class="pause">▶</button>
+        <button id="next15">↷<br><small>15s</small></button>
+      </div>
+
+      <div class="listenMenu">
+        <button id="repeatBtn">Ⅱ<br><small>Tạm dừng</small></button>
+        <button id="slowBtn">⏪<br><small>Tua chậm</small></button>
+        <button id="loopBtn">⟳<br><small>Lặp từ</small></button>
+        <button id="fastBtn">⏩<br><small>Tua nhanh</small></button>
+      </div>
+    </section>
+  </main>
+
+  <main id="storyMode" class="hidden"></main>
+  <main id="ideasMode" class="hidden"></main>
+  <nav>
+    <button>⌂<br>Trang chủ</button>
+    <button>☷<br>Danh mục</button>
+    <button class="centerBtn" id="bottomModeBtn">🎧</button>
+    <button>▥<br>Thống kê</button>
+    <button>⚙<br>Cài đặt</button>
+  </nav>
+</div>
+<script src="data.js"></script>
+<script src="script.js"></script>
+<script src="stories.js"></script>
+<script src="config.js"></script><script type="module" src="membership.js"></script></body>
+</html>
