@@ -6,6 +6,7 @@
   <title>Học từ vựng</title>
   <link rel="stylesheet" href="style.css" />
   <link rel="stylesheet" href="stories.css" />
+  <link rel="stylesheet" href="videos.css" />
   <link rel="manifest" href="manifest.json" />
 <style>[hidden]{display:none!important}.memberPanel{max-width:700px;margin:20px auto;padding:20px;background:white;color:#16324f;border-radius:16px;box-shadow:0 3px 18px #0002}.memberPanel input,.memberPanel button{display:block;margin:8px 0;padding:12px;border:1px solid #ccd9e8;border-radius:9px;width:100%;box-sizing:border-box}.memberPanel button{background:#e1edff;color:#123b77;cursor:pointer}</style><link rel="stylesheet" href="admin-dashboard.css"></head>
 <body>
@@ -19,7 +20,7 @@
 
   <div class="modeSwitch">
     <div class="moduleGroup curriculum"><span>📚 GIÁO TRÌNH</span><div class="moduleTabs"><button id="modeStudy" class="active">📖 Học</button><button id="modeListen">🎧 Nghe</button></div></div>
-    <div class="moduleGroup expansion"><span>📖 HỌC QUA TRUYỆN</span><div class="moduleTabs"><button id="modeStory">📖 Truyện</button><button id="modeIdeas">💡 Ý tưởng</button></div></div>
+    <div class="moduleGroup expansion"><span>✨ HỌC MỞ RỘNG</span><div class="moduleTabs"><button id="modeStory">📖 Truyện</button><button id="modeVideo">🎬 Video</button><button id="modeIdeas">💡 Ý tưởng</button></div></div>
   </div>
 
   <div class="filters">
@@ -114,6 +115,7 @@
   </main>
 
   <main id="storyMode" class="hidden"></main>
+  <main id="videoMode" class="hidden"></main>
   <main id="ideasMode" class="hidden"></main>
   <nav>
     <button>⌂<br>Trang chủ</button>
@@ -126,5 +128,6 @@
 <script src="data.js"></script>
 <script src="script.js"></script>
 <script src="stories.js"></script>
+<script src="videos.js"></script>
 <script src="config.js"></script><script type="module" src="membership.js"></script></body>
 </html>
