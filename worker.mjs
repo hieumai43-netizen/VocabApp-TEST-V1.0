@@ -1,9 +1,22 @@
+const enc=new TextEncoder();
+const b64=v=>btoa(String.fromCharCode(...new Uint8Array(v))).replace(/=/g,'').replace(/\+/g,'-').replace(/\//g,'_');
+let oauthCache;
+async function accessToken(env){
+ const s=JSON.parse(env.FCM_SERVICE_ACCOUNT); if(oauthCache?.email===s.client_email&&oauthCache.until>Date.now())return oauthCache.token;
+ const now=Math.floor(Date.now()/1000), jwt=b64(enc.encode(JSON.stringify({alg:'RS256',typ:'JWT'})))+'.'+b64(enc.encode(JSON.stringify({iss:s.client_email,scope:'https://www.googleapis.com/auth/firebase.messaging',aud:'https://oauth2.googleapis.com/token',iat:now,exp:now+3600})));
+ const key=await crypto.subtle.importKey('pkcs8',Uint8Array.from(atob(s.private_key.replace(/-----[^-]+-----|\s/g,'')),c=>c.charCodeAt(0)),{name:'RSASSA-PKCS1-v1_5',hash:'SHA-256'},false,['sign']);
+ const assertion=jwt+'.'+b64(await crypto.subtle.sign('RSASSA-PKCS1-v1_5',key,enc.encode(jwt)));
+ const r=await fetch('https://oauth2.googleapis.com/token',{method:'POST',body:new URLSearchParams({grant_type:'urn:ietf:params:oauth:grant-type:jwt-bearer',assertion})});const j=await r.json();if(!r.ok||!j.access_token)throw Error('FCM OAuth failed');oauthCache={email:s.client_email,token:j.access_token,until:Date.now()+Math.max(0,(j.expires_in-120)*1000)};return j.access_token;
+}
+const eventTitles={register:'Khách hàng mới đăng ký',login:'Khách hàng đăng nhập',upgrade:'Yêu cầu nâng cấp',test:'Thông báo kiểm thử'};
+async function sendPush(env,kind,onlyToken){if(!env.FCM_SERVICE_ACCOUNT)return {sent:0,failed:0,configured:false};const rows=(await env.DB.prepare('SELECT token,prefs FROM admin_push LIMIT 100').all()).results.filter(x=>(!onlyToken||x.token===onlyToken)&&(kind==='test'||JSON.parse(x.prefs)[kind]));if(!rows.length)return {sent:0,failed:0,configured:true};const s=JSON.parse(env.FCM_SERVICE_ACCOUNT), bearer=await accessToken(env);let sent=0,failed=0;await Promise.all(rows.map(async x=>{try{const r=await fetch('https://fcm.googleapis.com/v1/projects/'+encodeURIComponent(s.project_id)+'/messages:send',{method:'POST',headers:{Authorization:'Bearer '+bearer,'Content-Type':'application/json'},body:JSON.stringify({message:{token:x.token,data:{title:eventTitles[kind],body:'Mở Vocabulary để xem chi tiết.',kind},webpush:{headers:{TTL:'300'}}}})});if(r.ok)sent++;else{failed++;const j=await r.json();if(j.error?.details?.some(d=>d.errorCode==='UNREGISTERED'))await env.DB.prepare('DELETE FROM admin_push WHERE token=?').bind(x.token).run();}}catch{failed++;}}));return {sent,failed,configured:true};}
+async function recordEvent(env,ctx,key,kind,uid,now){try{const r=await env.DB.prepare('INSERT OR IGNORE INTO admin_events(event_key,kind,uid,created) VALUES(?,?,?,?)').bind(key,kind,uid,now).run();if(r.meta.changes)ctx.waitUntil(sendPush(env,kind).catch(()=>console.warn('FCM delivery failed')));}catch{console.warn('Event log unavailable');}}
 const headers={'Access-Control-Allow-Origin':'*','Access-Control-Allow-Methods':'GET,POST,OPTIONS','Access-Control-Allow-Headers':'Content-Type, Authorization','Content-Type':'application/json'};
 const json=(x,status=200)=>new Response(JSON.stringify(x),{status,headers});
-export default {async fetch(req,env){
+export default {async fetch(req,env,ctx){
  const path=new URL(req.url).pathname;
  if(req.method==='OPTIONS')return new Response(null,{status:204,headers});
- if(path==='/health')return json({ok:true,version:'vocab-commercial-5.0',keyConfigured:!!env.GEMINI_API_KEY});
+ if(path==='/health')return json({ok:true,version:'vocab-commercial-5.2',keyConfigured:!!env.GEMINI_API_KEY,pushConfigured:!!env.FCM_SERVICE_ACCOUNT});
  if(!env.DB||!env.FIREBASE_API_KEY||!env.ADMIN_UID)return json({error:'Thiếu cấu hình Beta'},503);
  try {
  const token=req.headers.get('Authorization')?.replace(/^Bearer /,'');
@@ -11,17 +24,20 @@ export default {async fetch(req,env){
  const auth=await fetch('https://identitytoolkit.googleapis.com/v1/accounts:lookup?key='+encodeURIComponent(env.FIREBASE_API_KEY),{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({idToken:token})});
  const account=(await auth.json()).users?.[0];if(!auth.ok||!account||account.disabled)return json({error:'Phiên đăng nhập không hợp lệ'},401);
  const uid=account.localId, admin=uid===env.ADMIN_UID, now=Date.now(), db=env.DB;
- await db.prepare('INSERT OR IGNORE INTO users(uid,email,created) VALUES(?,?,?)').bind(uid,account.email||'',now).run();
+ const inserted=await db.prepare('INSERT OR IGNORE INTO users(uid,email,created) VALUES(?,?,?)').bind(uid,account.email||'',now).run();
  const user=await db.prepare('SELECT * FROM users WHERE uid=?').bind(uid).first();
  if(user.locked&&!admin)return json({error:'Tài khoản bị khóa'},403);
+ if(!admin&&path==='/me'){{let at;try{at=JSON.parse(atob(token.split('.')[1].replace(/-/g,'+').replace(/_/g,'/'))).auth_time;}catch{}if(inserted.meta.changes){await recordEvent(env,ctx,'register:'+uid,'register',uid,now);if(Number.isInteger(at))try{await db.prepare('INSERT OR IGNORE INTO admin_events(event_key,kind,uid,created) VALUES(?,?,?,?)').bind('login:'+uid+':'+at,'login',uid,now).run();}catch{}}else if(Number.isInteger(at)&&at*1000>=now-86400000)await recordEvent(env,ctx,'login:'+uid+':'+at,'login',uid,now);}}
  const plan=user.expires>now?user.plan:'free', day=new Date(now+7*3600000).toISOString().slice(0,10), limit=plan==='vip'?20:plan==='standard'?5:0;
  if(path==='/me')return json({ok:true,plan,admin,approved:admin||user.approved===1,expires:user.expires,limit,used:(await db.prepare('SELECT n FROM usage WHERE uid=? AND day=?').bind(uid,day).first())?.n||0,request:await db.prepare('SELECT plan,status FROM requests WHERE uid=? ORDER BY id DESC LIMIT 1').bind(uid).first()});
  if(!admin&&user.approved!==1)return json({error:'Tài khoản đang chờ xét duyệt'},403);
- if(path==='/upgrade'&&req.method==='POST'){const {plan:p}=await req.json();if(!['standard','vip'].includes(p))return json({error:'Gói không hợp lệ'},400);await db.prepare('INSERT OR IGNORE INTO requests(uid,plan,created) VALUES(?,?,?)').bind(uid,p,now).run();return json({ok:true});}
+ if(path==='/upgrade'&&req.method==='POST'){const {plan:p}=await req.json();if(!['standard','vip'].includes(p))return json({error:'Gói không hợp lệ'},400);const rr=await db.prepare('INSERT OR IGNORE INTO requests(uid,plan,created) VALUES(?,?,?)').bind(uid,p,now).run();if(rr.meta.changes)await recordEvent(env,ctx,'upgrade:'+rr.meta.last_row_id,'upgrade',uid,now);return json({ok:true});}
  if(path.startsWith('/admin/')){if(!admin)return json({error:'Không có quyền'},403);
+ if(path==='/admin/events')return json({ok:true,events:(await db.prepare('SELECT e.kind,e.created,u.email FROM admin_events e LEFT JOIN users u USING(uid) ORDER BY e.id DESC LIMIT 100').all()).results,pushConfigured:!!env.FCM_SERVICE_ACCOUNT});
  if(path==='/admin/list')return json({ok:true,users:(await db.prepare('SELECT * FROM users ORDER BY created DESC LIMIT 100').all()).results,requests:(await db.prepare("SELECT requests.*,users.email FROM requests JOIN users USING(uid) WHERE status='pending' ORDER BY id LIMIT 100").all()).results});
  if(req.method!=='POST')return json({error:'Method'},405);
  const b=await req.json();
+ if(['/admin/push/save','/admin/push/remove','/admin/push/test'].includes(path)){if(typeof b.token!=='string'||b.token.length<20||b.token.length>4096)return json({error:'Token không hợp lệ'},400);if(path.endsWith('/save')){const prefs=Object.fromEntries(['register','login','upgrade'].map(k=>[k,b.prefs?.[k]===true]));await db.prepare('INSERT INTO admin_push(token,prefs,updated) VALUES(?,?,?) ON CONFLICT(token) DO UPDATE SET prefs=excluded.prefs,updated=excluded.updated').bind(b.token,JSON.stringify(prefs),now).run();return json({ok:true});}if(path.endsWith('/remove')){await db.prepare('DELETE FROM admin_push WHERE token=?').bind(b.token).run();return json({ok:true});}if(!await db.prepare('SELECT token FROM admin_push WHERE token=?').bind(b.token).first())return json({error:'Chưa đăng ký thiết bị'},400);return json({ok:true,...await sendPush(env,'test',b.token)});}
  if(path==='/admin/decision'){const r=await db.prepare("SELECT * FROM requests WHERE id=? AND status='pending'").bind(b.id).first();if(!r)return json({error:'Yêu cầu đã xử lý'},409);if(b.approve===true){await db.batch([db.prepare("UPDATE users SET plan=?,expires=? WHERE uid=? AND EXISTS(SELECT 1 FROM requests WHERE id=? AND status='pending')").bind(r.plan,now+30*86400000,r.uid,r.id),db.prepare("UPDATE requests SET status='approved' WHERE id=? AND status='pending'").bind(r.id)]);}else await db.prepare("UPDATE requests SET status='rejected' WHERE id=? AND status='pending'").bind(r.id).run();return json({ok:true});}
  if(path==='/admin/approve'&&b.uid!==uid){await db.prepare('UPDATE users SET approved=? WHERE uid=?').bind(b.approved===true?1:0,b.uid).run();return json({ok:true});}
  if(path==='/admin/lock'&&b.uid!==uid){await db.prepare('UPDATE users SET locked=? WHERE uid=?').bind(b.locked?1:0,b.uid).run();return json({ok:true});}
