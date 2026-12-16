@@ -3,7 +3,7 @@ const json=(x,status=200)=>new Response(JSON.stringify(x),{status,headers});
 export default {async fetch(req,env){
  const path=new URL(req.url).pathname;
  if(req.method==='OPTIONS')return new Response(null,{status:204,headers});
- if(path==='/health')return json({ok:true,version:'vocab-story-3.3-gemini',keyConfigured:!!env.GEMINI_API_KEY});
+ if(path==='/health')return json({ok:true,version:'vocab-commercial-5.0',keyConfigured:!!env.GEMINI_API_KEY});
  if(!env.DB||!env.FIREBASE_API_KEY||!env.ADMIN_UID)return json({error:'Thiếu cấu hình Beta'},503);
  try {
  const token=req.headers.get('Authorization')?.replace(/^Bearer /,'');
@@ -13,15 +13,17 @@ export default {async fetch(req,env){
  const uid=account.localId, admin=uid===env.ADMIN_UID, now=Date.now(), db=env.DB;
  await db.prepare('INSERT OR IGNORE INTO users(uid,email,created) VALUES(?,?,?)').bind(uid,account.email||'',now).run();
  const user=await db.prepare('SELECT * FROM users WHERE uid=?').bind(uid).first();
- if(user.locked)return json({error:'Tài khoản bị khóa'},403);
+ if(user.locked&&!admin)return json({error:'Tài khoản bị khóa'},403);
  const plan=user.expires>now?user.plan:'free', day=new Date(now+7*3600000).toISOString().slice(0,10), limit=plan==='vip'?20:plan==='standard'?5:0;
- if(path==='/me')return json({ok:true,plan,admin,expires:user.expires,limit,used:(await db.prepare('SELECT n FROM usage WHERE uid=? AND day=?').bind(uid,day).first())?.n||0,request:await db.prepare('SELECT plan,status FROM requests WHERE uid=? ORDER BY id DESC LIMIT 1').bind(uid).first()});
+ if(path==='/me')return json({ok:true,plan,admin,approved:admin||user.approved===1,expires:user.expires,limit,used:(await db.prepare('SELECT n FROM usage WHERE uid=? AND day=?').bind(uid,day).first())?.n||0,request:await db.prepare('SELECT plan,status FROM requests WHERE uid=? ORDER BY id DESC LIMIT 1').bind(uid).first()});
+ if(!admin&&user.approved!==1)return json({error:'Tài khoản đang chờ xét duyệt'},403);
  if(path==='/upgrade'&&req.method==='POST'){const {plan:p}=await req.json();if(!['standard','vip'].includes(p))return json({error:'Gói không hợp lệ'},400);await db.prepare('INSERT OR IGNORE INTO requests(uid,plan,created) VALUES(?,?,?)').bind(uid,p,now).run();return json({ok:true});}
  if(path.startsWith('/admin/')){if(!admin)return json({error:'Không có quyền'},403);
  if(path==='/admin/list')return json({ok:true,users:(await db.prepare('SELECT * FROM users ORDER BY created DESC LIMIT 100').all()).results,requests:(await db.prepare("SELECT requests.*,users.email FROM requests JOIN users USING(uid) WHERE status='pending' ORDER BY id LIMIT 100").all()).results});
  if(req.method!=='POST')return json({error:'Method'},405);
  const b=await req.json();
  if(path==='/admin/decision'){const r=await db.prepare("SELECT * FROM requests WHERE id=? AND status='pending'").bind(b.id).first();if(!r)return json({error:'Yêu cầu đã xử lý'},409);if(b.approve===true){await db.batch([db.prepare("UPDATE users SET plan=?,expires=? WHERE uid=? AND EXISTS(SELECT 1 FROM requests WHERE id=? AND status='pending')").bind(r.plan,now+30*86400000,r.uid,r.id),db.prepare("UPDATE requests SET status='approved' WHERE id=? AND status='pending'").bind(r.id)]);}else await db.prepare("UPDATE requests SET status='rejected' WHERE id=? AND status='pending'").bind(r.id).run();return json({ok:true});}
+ if(path==='/admin/approve'&&b.uid!==uid){await db.prepare('UPDATE users SET approved=? WHERE uid=?').bind(b.approved===true?1:0,b.uid).run();return json({ok:true});}
  if(path==='/admin/lock'&&b.uid!==uid){await db.prepare('UPDATE users SET locked=? WHERE uid=?').bind(b.locked?1:0,b.uid).run();return json({ok:true});}
  return json({error:'Not found'},404);}
  if(path!='/story'||req.method!=='POST')return json({error:'Not found'},404);

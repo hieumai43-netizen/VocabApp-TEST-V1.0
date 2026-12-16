@@ -107,7 +107,7 @@ function normalizeText(value) {
 
 function getSavedState() {
   try {
-    return JSON.parse(localStorage.getItem(appStateKey)) || {};
+    return JSON.parse(localStorage.getItem(appStateKey+'_'+(window.vocabMember?.uid||'guest'))) || {};
   } catch (e) {
     return {};
   }
@@ -118,7 +118,7 @@ function saveAppState() {
     const categorySelect = $("categorySelect");
     const langSelect = $("langSelect");
 
-    localStorage.setItem(appStateKey, JSON.stringify({
+    localStorage.setItem(appStateKey+'_'+(window.vocabMember?.uid||'guest'), JSON.stringify({
       index: currentIndex,
       mode: currentMode,
       listenPlan: currentListenPlan,
@@ -148,7 +148,7 @@ function restoreCategoryAfterSetup() {
 
 function getLearnedByLang() {
   try {
-    return JSON.parse(localStorage.getItem(learnedByLangKey)) || {};
+    return JSON.parse(localStorage.getItem(learnedByLangKey+'_'+(window.vocabMember?.uid||'guest'))) || {};
   } catch (e) {
     return {};
   }
@@ -162,7 +162,7 @@ function saveLearnedByLang(lang, wordId) {
 
   if (!learned[lang].includes(wordId)) {
     learned[lang].push(wordId);
-    localStorage.setItem(learnedByLangKey, JSON.stringify(learned));
+    localStorage.setItem(learnedByLangKey+'_'+(window.vocabMember?.uid||'guest'), JSON.stringify(learned));
   }
 }
 
@@ -320,7 +320,7 @@ function getLevelId(w, lang) {
 
 function getTodayLearned() {
   try {
-    return JSON.parse(localStorage.getItem(todayKey)) || [];
+    return JSON.parse(localStorage.getItem(todayKey+'_'+(window.vocabMember?.uid||'guest'))) || [];
   } catch (e) {
     return [];
   }
@@ -335,7 +335,7 @@ function saveTodayLearned() {
 
   if (!learned.includes(wordId)) {
     learned.push(wordId);
-    localStorage.setItem(todayKey, JSON.stringify(learned));
+    localStorage.setItem(todayKey+'_'+(window.vocabMember?.uid||'guest'), JSON.stringify(learned));
   }
 
   saveLearnedByLang(getSelectedLang(), wordId);
@@ -479,6 +479,7 @@ function showEmpty() {
 }
 
 function showWord() {
+  window.updateCommercialStar?.();
   if (!words.length) {
     showEmpty();
     return;

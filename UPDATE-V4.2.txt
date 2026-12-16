@@ -1,0 +1,6 @@
+V4.2 Video Learning
+1. Mở preview-video.html bằng Live Server để thử giao diện không cần đăng nhập. Không đưa file preview này lên bản public.
+2. Bản chính index.html giữ đăng nhập như V4.1. config.js trong ZIP gốc đang trống: dùng config.js đang chạy của bạn.
+3. Tab Video: nhập link Facebook, Xem, chọn ngôn ngữ, ghi chú, lưu trên trình duyệt theo tài khoản. Không đồng bộ D1.
+4. Trình phát nhúng phụ thuộc Facebook, chưa xác minh Reel mẫu phát được. Nút mở video gốc là phương án dự phòng.
+5. Không thay Worker, schema SQL, dữ liệu từ vựng hoặc quản trị. Không tự động dịch lời bài hát.

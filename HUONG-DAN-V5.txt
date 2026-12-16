@@ -1,0 +1,9 @@
+VOCABULARY V5.0 — COMMERCIAL BETA
+1. Sao lưu thư mục cũ và D1. Giải nén vào thư mục mới. Copy config.js từ bản đang chạy (ZIP gốc có config trống).
+2. D1 hiện có: chạy migration-v5.sql đúng một lần trong D1 Console. Không xóa bảng. Mọi tài khoản cũ (trừ ADMIN_UID) sẽ cần duyệt lại. D1 mới: dùng schema.sql thay vì migration.
+3. Deploy worker.mjs lên Worker hiện tại, giữ nguyên DB binding, FIREBASE_API_KEY, ADMIN_UID, GEMINI_API_KEY và các biến môi trường. AI_LIVE=true mới gọi Gemini thật (có thể phát sinh phí); nếu không, trả truyện mẫu kiểm thử như bản cũ. /health phải báo vocab-commercial-5.0.
+4. Mở index.html bằng Live Server trong VSCode. Để test điện thoại, deploy frontend lên HTTPS như trước; không dùng localhost của máy tính trên điện thoại.
+5. ADMIN đăng nhập > biểu tượng tài khoản > Quản trị viên. Dashboard mặc định LIVE. CUSTOMER đăng ký email khác, phải chờ. ADMIN làm mới, chọn Duyệt tài khoản. CUSTOMER tự kiểm tra quyền mỗi 10 giây. Thử nâng cấp, duyệt 30 ngày, khóa và thu hồi quyền.
+6. Gói nâng cấp chỉ là yêu cầu xét duyệt, không thu tiền. Không có tích hợp thanh toán thật. AI Studio chỉ có ảnh sang song ngữ; video giữ chức năng link Facebook và ghi chú cũ, không tạo video AI. Khám phá là lối vào nội dung hiện có, chưa có kho chủ đề mới.
+7. Kho cá nhân: bấm sao trên thẻ từ, tạo bộ sưu tập với Standard/VIP, chọn thư mục khi lưu từ. Cá nhân: đổi màu, tối/sáng, chọn và đổi thứ tự menu. Dữ liệu local theo UID; dữ liệu tiến độ/ý tưởng cũ dùng chung không tự chuyển sang UID để tránh lộ dữ liệu giữa tài khoản. Truyện/video cũ theo UID vẫn giữ nếu cùng origin. Không có sao lưu đám mây/offline đầy đủ.
+8. Chưa kiểm thử Firebase/Worker thật do thiếu config và quyền triển khai. Không phát hành App Store/Google Play trước khi kiểm thử bảo mật, thanh toán và quyền riêng tư.
