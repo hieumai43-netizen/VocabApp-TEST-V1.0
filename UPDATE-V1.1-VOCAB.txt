@@ -1,0 +1,10 @@
+V1.1 – Giải thích từ vựng
+4 file thay đổi: stories.js, stories.css, membership.js, worker.mjs.
+Giữ config.js, Firebase, D1 và các biến Worker hiện tại. Không cần migration SQL.
+1. Sao lưu bản cũ. Copy 3 file frontend vào dự án hiện tại.
+2. Cloudflare Worker: thay code bằng worker.mjs, Deploy. Giữ nguyên bindings/secrets.
+3. VSCode Live Server: tải lại trang. Truyện Chú chim non có từ vựng mẫu miễn phí.
+4. Standard/VIP: thêm ảnh, tạo truyện, lưu, nhấn Giải thích từ vựng. Dùng 1 lượt AI chung với lượt tạo truyện. AI_LIVE=true để phân tích thật; nếu không chỉ trả dữ liệu TEST.
+5. Chuyển 4 cặp ngôn ngữ, quay lại Đọc & Nghe, mở lại truyện để kiểm tra cache localStorage theo tài khoản và nội dung. Xóa dữ liệu trình duyệt sẽ mất cache.
+6. Kiểm tra lại phát âm, tốc độ, cỡ chữ, đăng nhập và thông báo admin.
+Đã kiểm tra cú pháp JS; chưa chạy với Firebase/Gemini/D1 thực tế. Lượt AI thất bại sau khi trừ quota vẫn tính lượt như cơ chế cũ.

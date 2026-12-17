@@ -1,0 +1,148 @@
+{
+  "title": "Chú chim non",
+  "category": "Ngụ ngôn",
+  "rows": [
+    {
+      "vi": "Chim non đang bay về phía nam để tránh rét thì bị đông cứng và rơi xuống một cánh đồng.",
+      "cn": "一只小鸟为了避寒往南飞，却冻僵了，掉进了田里。",
+      "cnRead": "yì zhī|xiǎo niǎo|wèi le|bì hán|wǎng nán fēi|què|dòng jiāng le|diào jìn le|tián lǐ",
+      "cnParts": "一只|小鸟|为了|避寒|往南飞，|却|冻僵了，|掉进了|田里。",
+      "ja": "小鳥は寒さを避けて南へ飛んでいましたが、凍えて畑に落ちました。",
+      "jaRead": "ことりは さむさを さけて みなみへ とんでいましたが、こごえて はたけに おちました。",
+      "en": "A little bird was flying south to escape the cold, but it froze and fell into a field.",
+      "ko": "작은 새가 추위를 피해 남쪽으로 날아가다가 얼어서 들판에 떨어졌습니다."
+    },
+    {
+      "vi": "Một con bò cái đi tới và thải phân lên người nó.",
+      "cn": "一头母牛走过来，在小鸟身上拉了一泡牛粪。",
+      "cnRead": "yì tóu|mǔ niú|zǒu guò lái|zài|xiǎo niǎo|shēn shang|lā le|yì pào|niú fèn",
+      "cnParts": "一头|母牛|走过来，|在|小鸟|身上|拉了|一泡|牛粪。",
+      "ja": "雌牛がやって来て、小鳥の上にふんを落としました。",
+      "jaRead": "めうしが やってきて、ことりの うえに ふんを おとしました。",
+      "en": "A cow came by and dropped some dung on the little bird.",
+      "ko": "암소 한 마리가 다가와 작은 새 위에 똥을 쌌습니다."
+    },
+    {
+      "vi": "Không ngờ, phân bò ấm làm cơ thể chim non dần ấm lên và nó tỉnh lại.",
+      "cn": "没想到，暖和的牛粪让小鸟的身体渐渐暖和起来，它也苏醒了。",
+      "cnRead": "méi xiǎng dào|nuǎn huo de|niú fèn|ràng|xiǎo niǎo de|shēn tǐ|jiàn jiàn|nuǎn huo qǐ lái|tā yě|sū xǐng le",
+      "cnParts": "没想到，|暖和的|牛粪|让|小鸟的|身体|渐渐|暖和起来，|它也|苏醒了。",
+      "ja": "なんと、温かい牛のふんで小鳥の体は次第に温まり、目を覚ましました。",
+      "jaRead": "なんと、あたたかい うしの ふんで ことりの からだは しだいに あたたまり、めを さましました。",
+      "en": "Surprisingly, the warm dung gradually warmed the bird, and it woke up.",
+      "ko": "뜻밖에도 따뜻한 소똥 덕분에 새의 몸이 점점 따뜻해져 깨어났습니다."
+    }
+  ],
+  "words": {
+    "cn": [
+      [
+        "小鸟",
+        "xiǎoniǎo",
+        "Chim non"
+      ],
+      [
+        "避寒",
+        "bìhán",
+        "Tránh rét"
+      ],
+      [
+        "冻僵",
+        "dòngjiāng",
+        "Đông cứng"
+      ],
+      [
+        "牛粪",
+        "niúfèn",
+        "Phân bò"
+      ],
+      [
+        "苏醒",
+        "sūxǐng",
+        "Tỉnh lại"
+      ]
+    ],
+    "ja": [
+      [
+        "小鳥",
+        "ことり",
+        "Chim non"
+      ],
+      [
+        "寒さ",
+        "さむさ",
+        "Cái lạnh"
+      ],
+      [
+        "凍える",
+        "こごえる",
+        "Đông cứng"
+      ],
+      [
+        "ふん",
+        "ふん",
+        "Phân"
+      ],
+      [
+        "目を覚ます",
+        "めをさます",
+        "Tỉnh lại"
+      ]
+    ],
+    "en": [
+      [
+        "little bird",
+        "/ˈlɪtl bɜːrd/",
+        "Chim non"
+      ],
+      [
+        "escape the cold",
+        "/ɪˈskeɪp ðə koʊld/",
+        "Tránh rét"
+      ],
+      [
+        "freeze",
+        "/friːz/",
+        "Đông cứng"
+      ],
+      [
+        "dung",
+        "/dʌŋ/",
+        "Phân"
+      ],
+      [
+        "wake up",
+        "/weɪk ʌp/",
+        "Tỉnh lại"
+      ]
+    ],
+    "ko": [
+      [
+        "작은 새",
+        "jageun sae",
+        "Chim non"
+      ],
+      [
+        "추위",
+        "chuwi",
+        "Cái lạnh"
+      ],
+      [
+        "얼다",
+        "eolda",
+        "Đông cứng"
+      ],
+      [
+        "똥",
+        "ttong",
+        "Phân"
+      ],
+      [
+        "깨어나다",
+        "kkaeeonada",
+        "Tỉnh lại"
+      ]
+    ]
+  },
+  "id": "bird-v1",
+  "image": "sample-content/bird.svg"
+}

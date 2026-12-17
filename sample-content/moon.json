@@ -1,0 +1,125 @@
+{
+  "id": "moon",
+  "title": "Trăng xa nhà",
+  "kind": "music",
+  "media": "sample-content/moon.mp4",
+  "cues": [
+    {
+      "start": 0,
+      "end": 8,
+      "vi": "Đêm xa nhà, ánh trăng vẫn sáng.",
+      "ja": "遠い故郷、月はまだ明るい。",
+      "cn": "远离故乡，月光依然明亮。",
+      "en": "Far from home, the moon still shines.",
+      "ko": "고향을 떠나도 달은 여전히 밝다."
+    },
+    {
+      "start": 8,
+      "end": 16,
+      "vi": "Gió đêm mang theo nỗi nhớ.",
+      "ja": "夜風が恋しさを運ぶ。",
+      "cn": "夜风带来思念。",
+      "en": "The night wind carries longing.",
+      "ko": "밤바람이 그리움을 싣고 온다."
+    },
+    {
+      "start": 16,
+      "end": 24,
+      "vi": "Ngày mai tôi lại bước đi.",
+      "ja": "明日もまた歩き出す。",
+      "cn": "明天我再次出发。",
+      "en": "Tomorrow I will walk again.",
+      "ko": "내일도 다시 걸어간다."
+    }
+  ],
+  "words": {
+    "cn": [
+      [
+        "故乡",
+        "gùxiāng",
+        "Quê hương"
+      ],
+      [
+        "月光",
+        "yuèguāng",
+        "Trăng"
+      ],
+      [
+        "思念",
+        "sīniàn",
+        "Nỗi nhớ"
+      ],
+      [
+        "明天",
+        "míngtiān",
+        "Ngày mai"
+      ]
+    ],
+    "ja": [
+      [
+        "故郷",
+        "ふるさと",
+        "Quê hương"
+      ],
+      [
+        "月",
+        "つき",
+        "Trăng"
+      ],
+      [
+        "恋しさ",
+        "こいしさ",
+        "Nỗi nhớ"
+      ],
+      [
+        "明日",
+        "あした",
+        "Ngày mai"
+      ]
+    ],
+    "en": [
+      [
+        "home",
+        "/hoʊm/",
+        "Quê hương"
+      ],
+      [
+        "moon",
+        "/muːn/",
+        "Trăng"
+      ],
+      [
+        "longing",
+        "/ˈlɔːŋɪŋ/",
+        "Nỗi nhớ"
+      ],
+      [
+        "tomorrow",
+        "/təˈmɑːroʊ/",
+        "Ngày mai"
+      ]
+    ],
+    "ko": [
+      [
+        "고향",
+        "gohyang",
+        "Quê hương"
+      ],
+      [
+        "달",
+        "dal",
+        "Trăng"
+      ],
+      [
+        "그리움",
+        "geurium",
+        "Nỗi nhớ"
+      ],
+      [
+        "내일",
+        "naeil",
+        "Ngày mai"
+      ]
+    ]
+  }
+}

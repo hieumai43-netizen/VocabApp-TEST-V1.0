@@ -1,0 +1,3 @@
+V1.2 – Thu vien mau
+Mo bang Live Server. Tab Truyen: Chu chim non co anh SVG va tu vung. Tab Video: 2 clip mau, phu de theo thoi gian, 5 ngon ngu. Nhac nen goc khong co giong hat; review 36 giay khong thuyet minh. Day la prototype, khong phai media thuong mai hoan chinh.
+Them noi dung: copy JSON mau trong sample-content, dat ID duy nhat, them ten file vao catalog.json, upload media tuong ung. Khong doi ID cu. Reload trang de nhan catalog moi. Khong can sua JS neu schema khong doi. Khong xoa localStorage, khong doi origin (domain/port) khi test neu muon giu du lieu. Khong doi Worker/Firebase/D1. Cac chuc nang AI va link Facebook cu giu nguyen. Kiem tra quyen su dung media truoc khi phat hanh.

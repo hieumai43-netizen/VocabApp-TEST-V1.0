@@ -1,0 +1,125 @@
+{
+  "id": "three-kingdoms",
+  "title": "Tam Quốc – Bài học dùng người",
+  "kind": "review",
+  "media": "sample-content/three-kingdoms.mp4",
+  "cues": [
+    {
+      "start": 0,
+      "end": 12,
+      "vi": "Tam Quốc Diễn Nghĩa kể về thời đại chia ba.",
+      "ja": "三国志演義は三国に分かれた時代を描く。",
+      "cn": "三国演义讲述三国鼎立的时代。",
+      "en": "Romance of the Three Kingdoms depicts an age of division.",
+      "ko": "삼국지연의는 세 나라로 나뉜 시대를 그린다."
+    },
+    {
+      "start": 12,
+      "end": 24,
+      "vi": "Lưu Bị coi trọng việc tập hợp nhân tài.",
+      "ja": "劉備は人材を集めることを重視した。",
+      "cn": "刘备重视招揽人才。",
+      "en": "Liu Bei valued gathering talented people.",
+      "ko": "유비는 인재를 모으는 일을 중시했다."
+    },
+    {
+      "start": 24,
+      "end": 36,
+      "vi": "Bài học: chọn người phù hợp và xây dựng lòng tin.",
+      "ja": "教訓は適材適所と信頼の構築だ。",
+      "cn": "启示是知人善任，建立信任。",
+      "en": "The lesson is to match people to roles and build trust.",
+      "ko": "교훈은 적재적소에 사람을 배치하고 신뢰를 쌓는 것이다."
+    }
+  ],
+  "words": {
+    "cn": [
+      [
+        "时代",
+        "shídài",
+        "Thời đại"
+      ],
+      [
+        "人才",
+        "réncái",
+        "Nhân tài"
+      ],
+      [
+        "重视",
+        "zhòngshì",
+        "Coi trọng"
+      ],
+      [
+        "信任",
+        "xìnrèn",
+        "Lòng tin"
+      ]
+    ],
+    "ja": [
+      [
+        "時代",
+        "じだい",
+        "Thời đại"
+      ],
+      [
+        "人材",
+        "じんざい",
+        "Nhân tài"
+      ],
+      [
+        "重視",
+        "じゅうし",
+        "Coi trọng"
+      ],
+      [
+        "信頼",
+        "しんらい",
+        "Lòng tin"
+      ]
+    ],
+    "en": [
+      [
+        "age",
+        "/eɪdʒ/",
+        "Thời đại"
+      ],
+      [
+        "talented people",
+        "/ˈtæləntɪd ˈpiːpəl/",
+        "Nhân tài"
+      ],
+      [
+        "value",
+        "/ˈvæljuː/",
+        "Coi trọng"
+      ],
+      [
+        "trust",
+        "/trʌst/",
+        "Lòng tin"
+      ]
+    ],
+    "ko": [
+      [
+        "시대",
+        "sidae",
+        "Thời đại"
+      ],
+      [
+        "인재",
+        "injae",
+        "Nhân tài"
+      ],
+      [
+        "중시하다",
+        "jungsihada",
+        "Coi trọng"
+      ],
+      [
+        "신뢰",
+        "silloe",
+        "Lòng tin"
+      ]
+    ]
+  }
+}

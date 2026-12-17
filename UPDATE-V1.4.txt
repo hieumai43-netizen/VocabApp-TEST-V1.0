@@ -1,0 +1,3 @@
+V1.4 — thư viện và màn hình học riêng; lọc Tất cả/Có sẵn/Của tôi; video giữ tỷ lệ, giới hạn chiều cao; giữ nguyên khóa lưu cũ.
+Video cá nhân hiện là link Facebook và ghi chú cũ, không phải video offline; mặc định link cũ chưa phân loại nằm ở Bài hát. Chưa triển khai tạo video AI, IndexedDB, quản trị nội dung hoặc phụ đề AI cho link cá nhân. Không đổi Worker/Firebase/D1.
+Test bằng Live Server cùng origin cũ; sao lưu trước. Kiểm tra truyện, video mẫu, lọc, quay lại, link cá nhân và dữ liệu cũ. Chỉ kiểm tra cú pháp, chưa test trình duyệt.

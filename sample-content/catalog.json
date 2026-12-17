@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "stories": [
+    "bird.json"
+  ],
+  "videos": [
+    "moon.json",
+    "three-kingdoms.json"
+  ]
+}
