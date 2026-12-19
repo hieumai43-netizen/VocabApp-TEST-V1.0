@@ -652,6 +652,7 @@ function showListenChoices() {
 }
 
 function switchToStudy() {
+  $("appTitle").textContent = "📖 Học từ vựng";
   window.closeExtraModule?.();
   currentMode = "study";
   stopAutoListen();
@@ -668,6 +669,7 @@ function switchToStudy() {
 }
 
 function switchToListen(plan) {
+  $("appTitle").textContent = "🎧 Luyện nghe";
   window.closeExtraModule?.();
   currentMode = "listen";
   if (plan) currentListenPlan = plan;

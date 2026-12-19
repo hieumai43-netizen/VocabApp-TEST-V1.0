@@ -1,0 +1,281 @@
+{
+  "id": "free-10",
+  "number": 10,
+  "title": "Nhịp sống qua âm nhạc",
+  "titles": {
+    "vi": "Nhịp sống qua âm nhạc",
+    "ja": "音楽と日常の風景",
+    "en": "Everyday life through music",
+    "cn": "音乐中的日常生活",
+    "ko": "음악으로 만나는 일상"
+  },
+  "category": "Video âm nhạc",
+  "cover": 10,
+  "words": {
+    "ja": [
+      [
+        "動画",
+        "どうが",
+        "video",
+        "Nội dung hình ảnh động kèm hoặc không kèm âm thanh."
+      ],
+      [
+        "音楽",
+        "おんがく",
+        "âm nhạc",
+        "Nghệ thuật tổ chức âm thanh."
+      ],
+      [
+        "街",
+        "まち",
+        "thành phố",
+        "Khu vực đô thị đông người."
+      ],
+      [
+        "駅",
+        "えき",
+        "nhà ga",
+        "Nơi hành khách lên xuống tàu."
+      ],
+      [
+        "歩く",
+        "あるく",
+        "đi bộ",
+        "Di chuyển bằng chân."
+      ],
+      [
+        "人混み",
+        "ひとごみ",
+        "đám đông",
+        "Nhiều người tụ tập trong một khu vực."
+      ],
+      [
+        "旅行",
+        "りょこう",
+        "chuyến đi",
+        "Việc di chuyển đến một nơi khác."
+      ],
+      [
+        "風景",
+        "ふうけい",
+        "khung cảnh",
+        "Cảnh vật nhìn thấy ở một nơi."
+      ],
+      [
+        "映像",
+        "えいぞう",
+        "hình ảnh",
+        "Hình thể ghi lại bằng máy quay hoặc ảnh."
+      ],
+      [
+        "感じる",
+        "かんじる",
+        "cảm nhận",
+        "Điều ta hiểu hoặc cảm thấy khi trải nghiệm."
+      ]
+    ],
+    "en": [
+      [
+        "video",
+        "/ˈvɪdiəʊ/",
+        "video",
+        "Nội dung hình ảnh động kèm hoặc không kèm âm thanh."
+      ],
+      [
+        "music",
+        "/ˈmjuːzɪk/",
+        "âm nhạc",
+        "Nghệ thuật tổ chức âm thanh."
+      ],
+      [
+        "city",
+        "/ˈsɪti/",
+        "thành phố",
+        "Khu vực đô thị đông người."
+      ],
+      [
+        "station",
+        "/ˈsteɪʃən/",
+        "nhà ga",
+        "Nơi hành khách lên xuống tàu."
+      ],
+      [
+        "walk",
+        "/wɔːk/",
+        "đi bộ",
+        "Di chuyển bằng chân."
+      ],
+      [
+        "crowd",
+        "/kraʊd/",
+        "đám đông",
+        "Nhiều người tụ tập trong một khu vực."
+      ],
+      [
+        "trip",
+        "/trɪp/",
+        "chuyến đi",
+        "Việc di chuyển đến một nơi khác."
+      ],
+      [
+        "scene",
+        "/siːn/",
+        "khung cảnh",
+        "Cảnh vật nhìn thấy ở một nơi."
+      ],
+      [
+        "footage",
+        "/ˈfʊtɪdʒ/",
+        "hình ảnh",
+        "Hình thể ghi lại bằng máy quay hoặc ảnh."
+      ],
+      [
+        "feel",
+        "/fiːl/",
+        "cảm nhận",
+        "Điều ta hiểu hoặc cảm thấy khi trải nghiệm."
+      ]
+    ],
+    "cn": [
+      [
+        "视频",
+        "shìpín",
+        "video",
+        "Nội dung hình ảnh động kèm hoặc không kèm âm thanh."
+      ],
+      [
+        "音乐",
+        "yīnyuè",
+        "âm nhạc",
+        "Nghệ thuật tổ chức âm thanh."
+      ],
+      [
+        "城市",
+        "chéngshì",
+        "thành phố",
+        "Khu vực đô thị đông người."
+      ],
+      [
+        "车站",
+        "chēzhàn",
+        "nhà ga",
+        "Nơi hành khách lên xuống tàu."
+      ],
+      [
+        "步行",
+        "bùxíng",
+        "đi bộ",
+        "Di chuyển bằng chân."
+      ],
+      [
+        "人群",
+        "rénqún",
+        "đám đông",
+        "Nhiều người tụ tập trong một khu vực."
+      ],
+      [
+        "旅行",
+        "lǚxíng",
+        "chuyến đi",
+        "Việc di chuyển đến một nơi khác."
+      ],
+      [
+        "景色",
+        "jǐngsè",
+        "khung cảnh",
+        "Cảnh vật nhìn thấy ở một nơi."
+      ],
+      [
+        "画面",
+        "huàmiàn",
+        "hình ảnh",
+        "Hình thể ghi lại bằng máy quay hoặc ảnh."
+      ],
+      [
+        "感受",
+        "gǎnshòu",
+        "cảm nhận",
+        "Điều ta hiểu hoặc cảm thấy khi trải nghiệm."
+      ]
+    ],
+    "ko": [
+      [
+        "영상",
+        "yeongsang",
+        "video",
+        "Nội dung hình ảnh động kèm hoặc không kèm âm thanh."
+      ],
+      [
+        "음악",
+        "eumak",
+        "âm nhạc",
+        "Nghệ thuật tổ chức âm thanh."
+      ],
+      [
+        "도시",
+        "dosi",
+        "thành phố",
+        "Khu vực đô thị đông người."
+      ],
+      [
+        "역",
+        "yeok",
+        "nhà ga",
+        "Nơi hành khách lên xuống tàu."
+      ],
+      [
+        "걷다",
+        "geotda",
+        "đi bộ",
+        "Di chuyển bằng chân."
+      ],
+      [
+        "인파",
+        "inpa",
+        "đám đông",
+        "Nhiều người tụ tập trong một khu vực."
+      ],
+      [
+        "여행",
+        "yeohaeng",
+        "chuyến đi",
+        "Việc di chuyển đến một nơi khác."
+      ],
+      [
+        "풍경",
+        "punggyeong",
+        "khung cảnh",
+        "Cảnh vật nhìn thấy ở một nơi."
+      ],
+      [
+        "화면",
+        "hwamyeon",
+        "hình ảnh",
+        "Hình thể ghi lại bằng máy quay hoặc ảnh."
+      ],
+      [
+        "느끼다",
+        "neukkida",
+        "cảm nhận",
+        "Điều ta hiểu hoặc cảm thấy khi trải nghiệm."
+      ]
+    ]
+  },
+  "kind": "music",
+  "media": "free-content/10.mp4",
+  "mediaType": "video",
+  "duration": "3:39",
+  "language": "vi",
+  "cues": [],
+  "vocabNote": "Từ vựng theo chủ đề học, không phải lời bài hát.",
+  "note": "Từ vựng theo chủ đề bài hát. Nhập phụ đề LRC, SRT, VTT hoặc JSON có mốc thời gian để học song ngữ theo nhạc.",
+  "rows": [
+    {
+      "vi": "Xem video âm nhạc kết hợp khung cảnh đời thường; học các từ về thành phố, hành trình và cảm nhận.",
+      "ja": "日常の風景と音楽を楽しみながら、街や旅、感覚に関する語彙を学ぼう。",
+      "en": "Watch a music video with everyday scenes and explore words about cities, travel and impressions.",
+      "cn": "观看结合日常景色的音乐视频，学习城市、旅行与感受相关的词汇。",
+      "ko": "일상 풍경과 음악을 함께 감상하며 도시, 여행, 감상에 관한 어휘를 익혀 보자."
+    }
+  ]
+}

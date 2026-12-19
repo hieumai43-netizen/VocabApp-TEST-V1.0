@@ -1,0 +1,662 @@
+{
+  "id": "free-11",
+  "number": 11,
+  "title": "Tam Quốc Diễn Nghĩa",
+  "titles": {
+    "vi": "Tam Quốc Diễn Nghĩa",
+    "ja": "三国志演義",
+    "en": "Romance of the Three Kingdoms",
+    "cn": "三国演义",
+    "ko": "삼국지연의"
+  },
+  "category": "Lịch sử · Văn học",
+  "cover": 11,
+  "words": {
+    "ja": [
+      [
+        "三国",
+        "さんごく",
+        "Tam Quốc",
+        "Thời kỳ và bối cảnh của câu chuyện về ba thế lực lớn."
+      ],
+      [
+        "演義",
+        "えんぎ",
+        "diễn nghĩa",
+        "Tác phẩm văn học kể lại và diễn giải chuyện lịch sử."
+      ],
+      [
+        "登場人物",
+        "とうじょうじんぶつ",
+        "nhân vật",
+        "Người xuất hiện trong tác phẩm."
+      ],
+      [
+        "転換点",
+        "てんかんてん",
+        "bước ngoặt",
+        "Sự kiện làm thay đổi hướng phát triển."
+      ],
+      [
+        "先見性",
+        "せんけんせい",
+        "tầm nhìn",
+        "Khả năng nhìn xa, định hướng tương lai."
+      ],
+      [
+        "忠義",
+        "ちゅうぎ",
+        "lòng trung nghĩa",
+        "Sự trung thành và coi trọng đạo nghĩa."
+      ],
+      [
+        "人材の活用",
+        "じんざいのかつよう",
+        "dùng người",
+        "Bố trí nhân tài phù hợp với công việc."
+      ],
+      [
+        "策略",
+        "さくりゃく",
+        "mưu lược",
+        "Kế sách và khả năng tính toán chiến lược."
+      ],
+      [
+        "同盟",
+        "どうめい",
+        "liên minh",
+        "Sự hợp tác giữa nhiều bên để đạt mục tiêu chung."
+      ],
+      [
+        "決断",
+        "けつだん",
+        "quyết định",
+        "Lựa chọn sau khi cân nhắc."
+      ],
+      [
+        "軍師",
+        "ぐんし",
+        "quân sư",
+        "Người tư vấn kế sách cho người lãnh đạo."
+      ],
+      [
+        "英雄",
+        "えいゆう",
+        "anh hùng",
+        "Người được ca ngợi vì hành động nổi bật."
+      ],
+      [
+        "時代",
+        "じだい",
+        "thời đại",
+        "Giai đoạn lịch sử có những đặc điểm riêng."
+      ],
+      [
+        "考える",
+        "かんがえる",
+        "suy ngẫm",
+        "Suy nghĩ kỹ để rút ra ý nghĩa, bài học."
+      ],
+      [
+        "歴史",
+        "れきし",
+        "lịch sử",
+        "Những sự kiện và quá trình của quá khứ."
+      ]
+    ],
+    "en": [
+      [
+        "Three Kingdoms",
+        "/θriː ˈkɪŋdəmz/",
+        "Tam Quốc",
+        "Thời kỳ và bối cảnh của câu chuyện về ba thế lực lớn."
+      ],
+      [
+        "historical romance",
+        "/hɪˈstɒrɪkəl rəʊˈmæns/",
+        "diễn nghĩa",
+        "Tác phẩm văn học kể lại và diễn giải chuyện lịch sử."
+      ],
+      [
+        "character",
+        "/ˈkærəktə/",
+        "nhân vật",
+        "Người xuất hiện trong tác phẩm."
+      ],
+      [
+        "turning point",
+        "/ˈtɜːnɪŋ pɔɪnt/",
+        "bước ngoặt",
+        "Sự kiện làm thay đổi hướng phát triển."
+      ],
+      [
+        "vision",
+        "/ˈvɪʒən/",
+        "tầm nhìn",
+        "Khả năng nhìn xa, định hướng tương lai."
+      ],
+      [
+        "loyalty",
+        "/ˈlɔɪəlti/",
+        "lòng trung nghĩa",
+        "Sự trung thành và coi trọng đạo nghĩa."
+      ],
+      [
+        "leadership",
+        "/ˈliːdəʃɪp/",
+        "dùng người",
+        "Bố trí nhân tài phù hợp với công việc."
+      ],
+      [
+        "strategy",
+        "/ˈstrætədʒi/",
+        "mưu lược",
+        "Kế sách và khả năng tính toán chiến lược."
+      ],
+      [
+        "alliance",
+        "/əˈlaɪəns/",
+        "liên minh",
+        "Sự hợp tác giữa nhiều bên để đạt mục tiêu chung."
+      ],
+      [
+        "decision",
+        "/dɪˈsɪʒən/",
+        "quyết định",
+        "Lựa chọn sau khi cân nhắc."
+      ],
+      [
+        "strategist",
+        "/ˈstrætədʒɪst/",
+        "quân sư",
+        "Người tư vấn kế sách cho người lãnh đạo."
+      ],
+      [
+        "hero",
+        "/ˈhɪərəʊ/",
+        "anh hùng",
+        "Người được ca ngợi vì hành động nổi bật."
+      ],
+      [
+        "era",
+        "/ˈɪərə/",
+        "thời đại",
+        "Giai đoạn lịch sử có những đặc điểm riêng."
+      ],
+      [
+        "reflect",
+        "/rɪˈflekt/",
+        "suy ngẫm",
+        "Suy nghĩ kỹ để rút ra ý nghĩa, bài học."
+      ],
+      [
+        "history",
+        "/ˈhɪstəri/",
+        "lịch sử",
+        "Những sự kiện và quá trình của quá khứ."
+      ]
+    ],
+    "cn": [
+      [
+        "三国",
+        "sānguó",
+        "Tam Quốc",
+        "Thời kỳ và bối cảnh của câu chuyện về ba thế lực lớn."
+      ],
+      [
+        "演义",
+        "yǎnyì",
+        "diễn nghĩa",
+        "Tác phẩm văn học kể lại và diễn giải chuyện lịch sử."
+      ],
+      [
+        "人物",
+        "rénwù",
+        "nhân vật",
+        "Người xuất hiện trong tác phẩm."
+      ],
+      [
+        "转折点",
+        "zhuǎnzhédiǎn",
+        "bước ngoặt",
+        "Sự kiện làm thay đổi hướng phát triển."
+      ],
+      [
+        "远见",
+        "yuǎnjiàn",
+        "tầm nhìn",
+        "Khả năng nhìn xa, định hướng tương lai."
+      ],
+      [
+        "忠义",
+        "zhōngyì",
+        "lòng trung nghĩa",
+        "Sự trung thành và coi trọng đạo nghĩa."
+      ],
+      [
+        "用人之道",
+        "yòngrén zhī dào",
+        "dùng người",
+        "Bố trí nhân tài phù hợp với công việc."
+      ],
+      [
+        "谋略",
+        "móulüè",
+        "mưu lược",
+        "Kế sách và khả năng tính toán chiến lược."
+      ],
+      [
+        "联盟",
+        "liánméng",
+        "liên minh",
+        "Sự hợp tác giữa nhiều bên để đạt mục tiêu chung."
+      ],
+      [
+        "决定",
+        "juédìng",
+        "quyết định",
+        "Lựa chọn sau khi cân nhắc."
+      ],
+      [
+        "军师",
+        "jūnshī",
+        "quân sư",
+        "Người tư vấn kế sách cho người lãnh đạo."
+      ],
+      [
+        "英雄",
+        "yīngxióng",
+        "anh hùng",
+        "Người được ca ngợi vì hành động nổi bật."
+      ],
+      [
+        "时代",
+        "shídài",
+        "thời đại",
+        "Giai đoạn lịch sử có những đặc điểm riêng."
+      ],
+      [
+        "思考",
+        "sīkǎo",
+        "suy ngẫm",
+        "Suy nghĩ kỹ để rút ra ý nghĩa, bài học."
+      ],
+      [
+        "历史",
+        "lìshǐ",
+        "lịch sử",
+        "Những sự kiện và quá trình của quá khứ."
+      ]
+    ],
+    "ko": [
+      [
+        "삼국",
+        "samguk",
+        "Tam Quốc",
+        "Thời kỳ và bối cảnh của câu chuyện về ba thế lực lớn."
+      ],
+      [
+        "연의",
+        "yeonui",
+        "diễn nghĩa",
+        "Tác phẩm văn học kể lại và diễn giải chuyện lịch sử."
+      ],
+      [
+        "인물",
+        "inmul",
+        "nhân vật",
+        "Người xuất hiện trong tác phẩm."
+      ],
+      [
+        "전환점",
+        "jeonhwanjeom",
+        "bước ngoặt",
+        "Sự kiện làm thay đổi hướng phát triển."
+      ],
+      [
+        "통찰력",
+        "tongchallyeok",
+        "tầm nhìn",
+        "Khả năng nhìn xa, định hướng tương lai."
+      ],
+      [
+        "충의",
+        "chungui",
+        "lòng trung nghĩa",
+        "Sự trung thành và coi trọng đạo nghĩa."
+      ],
+      [
+        "인재 활용",
+        "injae hwaryong",
+        "dùng người",
+        "Bố trí nhân tài phù hợp với công việc."
+      ],
+      [
+        "책략",
+        "chaengnyak",
+        "mưu lược",
+        "Kế sách và khả năng tính toán chiến lược."
+      ],
+      [
+        "동맹",
+        "dongmaeng",
+        "liên minh",
+        "Sự hợp tác giữa nhiều bên để đạt mục tiêu chung."
+      ],
+      [
+        "결정",
+        "gyeoljeong",
+        "quyết định",
+        "Lựa chọn sau khi cân nhắc."
+      ],
+      [
+        "책사",
+        "chaeksa",
+        "quân sư",
+        "Người tư vấn kế sách cho người lãnh đạo."
+      ],
+      [
+        "영웅",
+        "yeongung",
+        "anh hùng",
+        "Người được ca ngợi vì hành động nổi bật."
+      ],
+      [
+        "시대",
+        "sidae",
+        "thời đại",
+        "Giai đoạn lịch sử có những đặc điểm riêng."
+      ],
+      [
+        "생각하다",
+        "saenggakhada",
+        "suy ngẫm",
+        "Suy nghĩ kỹ để rút ra ý nghĩa, bài học."
+      ],
+      [
+        "역사",
+        "yeoksa",
+        "lịch sử",
+        "Những sự kiện và quá trình của quá khứ."
+      ]
+    ]
+  },
+  "kind": "review",
+  "media": "free-content/11.mp4",
+  "mediaType": "video",
+  "duration": "5:00",
+  "language": "vi",
+  "cues": [
+    {
+      "start": 0,
+      "end": 12.75,
+      "vi": "Lời thề vườn đào",
+      "ja": "桃園の誓い",
+      "en": "Oath of the Peach Garden",
+      "cn": "桃园之誓",
+      "ko": "도원결의"
+    },
+    {
+      "start": 12.75,
+      "end": 21.875,
+      "vi": "Loạn Khăn Vàng",
+      "ja": "黄巾の乱",
+      "en": "Yellow Turban Rebellion",
+      "cn": "黄巾之乱",
+      "ko": "황건적의 난"
+    },
+    {
+      "start": 21.875,
+      "end": 32.25,
+      "vi": "Ba người xa lạ",
+      "ja": "三人の見知らぬ者",
+      "en": "Three strangers",
+      "cn": "三个陌生人",
+      "ko": "세 명의 낯선 사람"
+    },
+    {
+      "start": 32.25,
+      "end": 44,
+      "vi": "Vườn đào kết nghĩa",
+      "ja": "桃園で義兄弟となる",
+      "en": "Brotherhood in the Peach Garden",
+      "cn": "桃园结义",
+      "ko": "복숭아밭에서 의형제를 맺다"
+    },
+    {
+      "start": 44,
+      "end": 54.25,
+      "vi": "Đổng Trác lộng quyền",
+      "ja": "董卓の専横",
+      "en": "Dong Zhuo abuses power",
+      "cn": "董卓专权",
+      "ko": "동탁의 전횡"
+    },
+    {
+      "start": 54.25,
+      "end": 63.5,
+      "vi": "Tào Tháo và Lưu Bị",
+      "ja": "曹操と劉備",
+      "en": "Cao Cao and Liu Bei",
+      "cn": "曹操与刘备",
+      "ko": "조조와 유비"
+    },
+    {
+      "start": 63.5,
+      "end": 74.25,
+      "vi": "Luận anh hùng",
+      "ja": "英雄を語る",
+      "en": "Discussing heroes",
+      "cn": "煮酒论英雄",
+      "ko": "영웅을 논하다"
+    },
+    {
+      "start": 74.25,
+      "end": 84.375,
+      "vi": "Hai ngả đường",
+      "ja": "二つの道",
+      "en": "Two different paths",
+      "cn": "两条不同的道路",
+      "ko": "서로 다른 두 갈래 길"
+    },
+    {
+      "start": 84.375,
+      "end": 94.25,
+      "vi": "Trận Quan Độ",
+      "ja": "官渡の戦い",
+      "en": "Battle of Guandu",
+      "cn": "官渡之战",
+      "ko": "관도 대전"
+    },
+    {
+      "start": 94.25,
+      "end": 103.75,
+      "vi": "Ba lần đến lều tranh",
+      "ja": "三顧の礼",
+      "en": "Three visits to the thatched cottage",
+      "cn": "三顾茅庐",
+      "ko": "삼고초려"
+    },
+    {
+      "start": 103.75,
+      "end": 114.875,
+      "vi": "Ngọa Long",
+      "ja": "臥龍",
+      "en": "The Sleeping Dragon",
+      "cn": "卧龙",
+      "ko": "와룡"
+    },
+    {
+      "start": 114.875,
+      "end": 125.125,
+      "vi": "Kế Long Trung",
+      "ja": "隆中対",
+      "en": "The Longzhong Plan",
+      "cn": "隆中对",
+      "ko": "융중 대책"
+    },
+    {
+      "start": 125.125,
+      "end": 134.75,
+      "vi": "Chạy về phương Nam",
+      "ja": "南へ逃れる",
+      "en": "Fleeing south",
+      "cn": "南下避难",
+      "ko": "남쪽으로 피신하다"
+    },
+    {
+      "start": 134.75,
+      "end": 144.875,
+      "vi": "Trường Bản",
+      "ja": "長坂",
+      "en": "Changban",
+      "cn": "长坂",
+      "ko": "장판"
+    },
+    {
+      "start": 144.875,
+      "end": 155.5,
+      "vi": "Liên minh Tôn – Lưu",
+      "ja": "孫権と劉備の同盟",
+      "en": "The Sun–Liu alliance",
+      "cn": "孙刘联盟",
+      "ko": "손권과 유비의 동맹"
+    },
+    {
+      "start": 155.5,
+      "end": 165.5,
+      "vi": "Kế trá hàng",
+      "ja": "偽りの降伏",
+      "en": "The feigned surrender",
+      "cn": "诈降之计",
+      "ko": "거짓 항복의 계책"
+    },
+    {
+      "start": 165.5,
+      "end": 175.875,
+      "vi": "Đại chiến Xích Bích",
+      "ja": "赤壁の戦い",
+      "en": "Battle of Red Cliffs",
+      "cn": "赤壁之战",
+      "ko": "적벽대전"
+    },
+    {
+      "start": 175.875,
+      "end": 187.125,
+      "vi": "Đường Hoa Dung",
+      "ja": "華容道",
+      "en": "Huarong Road",
+      "cn": "华容道",
+      "ko": "화용도"
+    },
+    {
+      "start": 187.125,
+      "end": 197.5,
+      "vi": "Kinh Châu",
+      "ja": "荊州",
+      "en": "Jingzhou",
+      "cn": "荆州",
+      "ko": "형주"
+    },
+    {
+      "start": 197.5,
+      "end": 207.875,
+      "vi": "Mất Kinh Châu",
+      "ja": "荊州を失う",
+      "en": "The loss of Jingzhou",
+      "cn": "失去荆州",
+      "ko": "형주를 잃다"
+    },
+    {
+      "start": 207.875,
+      "end": 218.125,
+      "vi": "Ngụy và Thục",
+      "ja": "魏と蜀",
+      "en": "Wei and Shu",
+      "cn": "魏与蜀",
+      "ko": "위와 촉"
+    },
+    {
+      "start": 218.125,
+      "end": 227.875,
+      "vi": "Lời thề năm cũ",
+      "ja": "かつての誓い",
+      "en": "The oath of years past",
+      "cn": "昔日的誓言",
+      "ko": "지난날의 맹세"
+    },
+    {
+      "start": 227.875,
+      "end": 240.25,
+      "vi": "Lửa Di Lăng",
+      "ja": "夷陵の炎",
+      "en": "The fires of Yiling",
+      "cn": "夷陵之火",
+      "ko": "이릉의 불길"
+    },
+    {
+      "start": 240.25,
+      "end": 251.875,
+      "vi": "Thành Bạch Đế",
+      "ja": "白帝城",
+      "en": "Baidicheng",
+      "cn": "白帝城",
+      "ko": "백제성"
+    },
+    {
+      "start": 251.875,
+      "end": 263.125,
+      "vi": "Bắc phạt",
+      "ja": "北伐",
+      "en": "Northern expeditions",
+      "cn": "北伐",
+      "ko": "북벌"
+    },
+    {
+      "start": 263.125,
+      "end": 273.75,
+      "vi": "Gò Ngũ Trượng",
+      "ja": "五丈原",
+      "en": "Wuzhang Plains",
+      "cn": "五丈原",
+      "ko": "오장원"
+    },
+    {
+      "start": 273.75,
+      "end": 284.375,
+      "vi": "Nhà Tấn",
+      "ja": "晋王朝",
+      "en": "Jin dynasty",
+      "cn": "晋朝",
+      "ko": "진나라"
+    },
+    {
+      "start": 284.375,
+      "end": 300,
+      "vi": "Thiên hạ hợp nhất",
+      "ja": "天下統一",
+      "en": "The realm reunified",
+      "cn": "天下统一",
+      "ko": "천하통일"
+    }
+  ],
+  "vocabNote": "Từ vựng về chủ đề và nội dung giới thiệu của video.",
+  "note": "Phụ đề song ngữ bám theo từng phân đoạn hình ảnh; không phải bản chép nguyên văn lời thuyết minh.",
+  "rows": [
+    {
+      "vi": "Khám phá câu chuyện Tam Quốc qua các nhân vật và những bước ngoặt lớn.",
+      "ja": "三国の物語を、登場人物と大きな転換点を通して知ろう。",
+      "en": "Explore the story of the Three Kingdoms through its characters and major turning points.",
+      "cn": "通过人物和重要转折，了解三国故事。",
+      "ko": "인물과 주요 전환점을 통해 삼국지 이야기를 살펴보자."
+    },
+    {
+      "vi": "Suy ngẫm về tầm nhìn, lòng trung nghĩa và cách dùng người.",
+      "ja": "先見性、忠義、人材の活用について考えよう。",
+      "en": "Reflect on vision, loyalty and leadership.",
+      "cn": "思考远见、忠义与用人之道。",
+      "ko": "통찰력, 충의와 인재 활용에 대해 생각해 보자."
+    }
+  ],
+  "captionKind": "scene"
+}

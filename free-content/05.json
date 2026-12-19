@@ -1,0 +1,495 @@
+{
+  "id": "free-05",
+  "number": 5,
+  "title": "Sự tích cây vú sữa",
+  "titles": {
+    "vi": "Sự tích cây vú sữa",
+    "ja": "ミルクフルーツの木の伝説",
+    "en": "The legend of the milk fruit tree",
+    "cn": "牛奶果树的传说",
+    "ko": "우유과일나무의 전설"
+  },
+  "category": "Gia đình",
+  "cover": 5,
+  "words": {
+    "ja": [
+      [
+        "伝説",
+        "でんせつ",
+        "truyền thuyết",
+        "Câu chuyện dân gian lưu truyền qua nhiều đời."
+      ],
+      [
+        "少年",
+        "しょうねん",
+        "cậu bé",
+        "Đứa trẻ là con trai."
+      ],
+      [
+        "母",
+        "はは",
+        "mẹ",
+        "Người sinh thành và nuôi dưỡng."
+      ],
+      [
+        "甘やかす",
+        "あまやかす",
+        "nuông chiều",
+        "Cho trẻ quá nhiều điều trẻ muốn."
+      ],
+      [
+        "いたずら",
+        "いたずら",
+        "nghịch ngợm",
+        "Hành động quậy phá, không nghe lời."
+      ],
+      [
+        "叱る",
+        "しかる",
+        "mắng",
+        "Nói nghiêm khắc khi ai đó làm sai."
+      ],
+      [
+        "すねる",
+        "すねる",
+        "giận dỗi",
+        "Buồn và giận vì không được như ý."
+      ],
+      [
+        "家を飛び出す",
+        "いえをとびだす",
+        "bỏ nhà đi",
+        "Rời nhà vì bất mãn hoặc giận dữ."
+      ],
+      [
+        "さまよう",
+        "さまよう",
+        "lang thang",
+        "Đi đây đó không có nơi ở cố định."
+      ],
+      [
+        "空腹",
+        "くうふく",
+        "đói bụng",
+        "Cảm giác cần ăn."
+      ],
+      [
+        "母が恋しい",
+        "ははがこいしい",
+        "nhớ mẹ",
+        "Mong được gặp lại mẹ."
+      ],
+      [
+        "亡くなる",
+        "なくなる",
+        "qua đời",
+        "Cách nói nhẹ nhàng về việc chết."
+      ],
+      [
+        "声がかれる",
+        "こえがかれる",
+        "khản giọng",
+        "Giọng bị khàn do nói hoặc gọi nhiều."
+      ],
+      [
+        "抱きしめる",
+        "だきしめる",
+        "ôm",
+        "Dùng hai tay giữ sát vào người."
+      ],
+      [
+        "花が咲き実がなる",
+        "はながさきみがなる",
+        "trổ hoa kết trái",
+        "Cây nở hoa rồi sinh ra quả."
+      ],
+      [
+        "甘い",
+        "あまい",
+        "ngọt",
+        "Vị giống đường hoặc sữa ngọt."
+      ],
+      [
+        "泣き出す",
+        "なきだす",
+        "òa khóc",
+        "Đột nhiên khóc lớn khi xúc động."
+      ],
+      [
+        "種",
+        "たね",
+        "hạt giống",
+        "Phần dùng để gieo trồng cây mới."
+      ]
+    ],
+    "en": [
+      [
+        "legend",
+        "/ˈledʒənd/",
+        "truyền thuyết",
+        "Câu chuyện dân gian lưu truyền qua nhiều đời."
+      ],
+      [
+        "boy",
+        "/bɔɪ/",
+        "cậu bé",
+        "Đứa trẻ là con trai."
+      ],
+      [
+        "mother",
+        "/ˈmʌðə/",
+        "mẹ",
+        "Người sinh thành và nuôi dưỡng."
+      ],
+      [
+        "spoil",
+        "/spɔɪl/",
+        "nuông chiều",
+        "Cho trẻ quá nhiều điều trẻ muốn."
+      ],
+      [
+        "mischievous",
+        "/ˈmɪstʃɪvəs/",
+        "nghịch ngợm",
+        "Hành động quậy phá, không nghe lời."
+      ],
+      [
+        "scold",
+        "/skəʊld/",
+        "mắng",
+        "Nói nghiêm khắc khi ai đó làm sai."
+      ],
+      [
+        "in a fit of anger",
+        "/ɪn ə fɪt əv ˈæŋɡə/",
+        "giận dỗi",
+        "Buồn và giận vì không được như ý."
+      ],
+      [
+        "run away from home",
+        "/rʌn əˈweɪ frəm həʊm/",
+        "bỏ nhà đi",
+        "Rời nhà vì bất mãn hoặc giận dữ."
+      ],
+      [
+        "wander",
+        "/ˈwɒndə/",
+        "lang thang",
+        "Đi đây đó không có nơi ở cố định."
+      ],
+      [
+        "hungry",
+        "/ˈhʌŋɡri/",
+        "đói bụng",
+        "Cảm giác cần ăn."
+      ],
+      [
+        "miss one's mother",
+        "/mɪs wʌnz ˈmʌðə/",
+        "nhớ mẹ",
+        "Mong được gặp lại mẹ."
+      ],
+      [
+        "pass away",
+        "/pɑːs əˈweɪ/",
+        "qua đời",
+        "Cách nói nhẹ nhàng về việc chết."
+      ],
+      [
+        "hoarse",
+        "/hɔːs/",
+        "khản giọng",
+        "Giọng bị khàn do nói hoặc gọi nhiều."
+      ],
+      [
+        "embrace",
+        "/ɪmˈbreɪs/",
+        "ôm",
+        "Dùng hai tay giữ sát vào người."
+      ],
+      [
+        "bloom and bear fruit",
+        "/bluːm ənd beə fruːt/",
+        "trổ hoa kết trái",
+        "Cây nở hoa rồi sinh ra quả."
+      ],
+      [
+        "sweet",
+        "/swiːt/",
+        "ngọt",
+        "Vị giống đường hoặc sữa ngọt."
+      ],
+      [
+        "burst into tears",
+        "/bɜːst ˈɪntuː tɪəz/",
+        "òa khóc",
+        "Đột nhiên khóc lớn khi xúc động."
+      ],
+      [
+        "seed",
+        "/siːd/",
+        "hạt giống",
+        "Phần dùng để gieo trồng cây mới."
+      ]
+    ],
+    "cn": [
+      [
+        "传说",
+        "chuánshuō",
+        "truyền thuyết",
+        "Câu chuyện dân gian lưu truyền qua nhiều đời."
+      ],
+      [
+        "小男孩",
+        "xiǎo nánhái",
+        "cậu bé",
+        "Đứa trẻ là con trai."
+      ],
+      [
+        "母亲",
+        "mǔqīn",
+        "mẹ",
+        "Người sinh thành và nuôi dưỡng."
+      ],
+      [
+        "宠爱",
+        "chǒng'ài",
+        "nuông chiều",
+        "Cho trẻ quá nhiều điều trẻ muốn."
+      ],
+      [
+        "顽皮",
+        "wánpí",
+        "nghịch ngợm",
+        "Hành động quậy phá, không nghe lời."
+      ],
+      [
+        "责骂",
+        "zémà",
+        "mắng",
+        "Nói nghiêm khắc khi ai đó làm sai."
+      ],
+      [
+        "赌气",
+        "dǔqì",
+        "giận dỗi",
+        "Buồn và giận vì không được như ý."
+      ],
+      [
+        "离家出走",
+        "líjiā chūzǒu",
+        "bỏ nhà đi",
+        "Rời nhà vì bất mãn hoặc giận dữ."
+      ],
+      [
+        "流浪",
+        "liúlàng",
+        "lang thang",
+        "Đi đây đó không có nơi ở cố định."
+      ],
+      [
+        "饿",
+        "è",
+        "đói bụng",
+        "Cảm giác cần ăn."
+      ],
+      [
+        "想念母亲",
+        "xiǎngniàn mǔqīn",
+        "nhớ mẹ",
+        "Mong được gặp lại mẹ."
+      ],
+      [
+        "去世",
+        "qùshì",
+        "qua đời",
+        "Cách nói nhẹ nhàng về việc chết."
+      ],
+      [
+        "声音沙哑",
+        "shēngyīn shāyǎ",
+        "khản giọng",
+        "Giọng bị khàn do nói hoặc gọi nhiều."
+      ],
+      [
+        "抱着",
+        "bàozhe",
+        "ôm",
+        "Dùng hai tay giữ sát vào người."
+      ],
+      [
+        "开花结果",
+        "kāihuā jiéguǒ",
+        "trổ hoa kết trái",
+        "Cây nở hoa rồi sinh ra quả."
+      ],
+      [
+        "香甜",
+        "xiāngtián",
+        "ngọt",
+        "Vị giống đường hoặc sữa ngọt."
+      ],
+      [
+        "放声大哭",
+        "fàngshēng dàkū",
+        "òa khóc",
+        "Đột nhiên khóc lớn khi xúc động."
+      ],
+      [
+        "种子",
+        "zhǒngzi",
+        "hạt giống",
+        "Phần dùng để gieo trồng cây mới."
+      ]
+    ],
+    "ko": [
+      [
+        "전설",
+        "jeonseol",
+        "truyền thuyết",
+        "Câu chuyện dân gian lưu truyền qua nhiều đời."
+      ],
+      [
+        "소년",
+        "sonyeon",
+        "cậu bé",
+        "Đứa trẻ là con trai."
+      ],
+      [
+        "어머니",
+        "eomeoni",
+        "mẹ",
+        "Người sinh thành và nuôi dưỡng."
+      ],
+      [
+        "응석을 받아주다",
+        "eungseogeul badajuda",
+        "nuông chiều",
+        "Cho trẻ quá nhiều điều trẻ muốn."
+      ],
+      [
+        "장난꾸러기",
+        "jangnankkureogi",
+        "nghịch ngợm",
+        "Hành động quậy phá, không nghe lời."
+      ],
+      [
+        "꾸중하다",
+        "kkujunghada",
+        "mắng",
+        "Nói nghiêm khắc khi ai đó làm sai."
+      ],
+      [
+        "화가 나다",
+        "hwaga nada",
+        "giận dỗi",
+        "Buồn và giận vì không được như ý."
+      ],
+      [
+        "집을 나가다",
+        "jibeul nagada",
+        "bỏ nhà đi",
+        "Rời nhà vì bất mãn hoặc giận dữ."
+      ],
+      [
+        "떠돌다",
+        "tteodolda",
+        "lang thang",
+        "Đi đây đó không có nơi ở cố định."
+      ],
+      [
+        "배가 고프다",
+        "baega gopeuda",
+        "đói bụng",
+        "Cảm giác cần ăn."
+      ],
+      [
+        "어머니가 그립다",
+        "eomeoniga geuripda",
+        "nhớ mẹ",
+        "Mong được gặp lại mẹ."
+      ],
+      [
+        "세상을 떠나다",
+        "sesangeul tteonada",
+        "qua đời",
+        "Cách nói nhẹ nhàng về việc chết."
+      ],
+      [
+        "목이 쉬다",
+        "mogi swida",
+        "khản giọng",
+        "Giọng bị khàn do nói hoặc gọi nhiều."
+      ],
+      [
+        "끌어안다",
+        "kkeureoanda",
+        "ôm",
+        "Dùng hai tay giữ sát vào người."
+      ],
+      [
+        "꽃이 피고 열매가 맺히다",
+        "kkochi pigo yeolmaega maechida",
+        "trổ hoa kết trái",
+        "Cây nở hoa rồi sinh ra quả."
+      ],
+      [
+        "달콤하다",
+        "dalkomhada",
+        "ngọt",
+        "Vị giống đường hoặc sữa ngọt."
+      ],
+      [
+        "울음을 터뜨리다",
+        "ureumeul teotteurida",
+        "òa khóc",
+        "Đột nhiên khóc lớn khi xúc động."
+      ],
+      [
+        "씨앗",
+        "ssiat",
+        "hạt giống",
+        "Phần dùng để gieo trồng cây mới."
+      ]
+    ]
+  },
+  "rows": [
+    {
+      "vi": "Sự tích cây vú sữa bắt đầu với hình ảnh cậu bé do được mẹ nuông chiều nên dần trở nên nghịch ngợm. Trong một lần bị mẹ mắng cậu đã giận dỗi bỏ nhà đi.",
+      "ja": "ミルクフルーツの木の伝説は、母親に甘やかされて次第にいたずらっ子になった少年の話から始まる。ある日、母に叱られ、すねて家を飛び出した。",
+      "en": "The legend of the milk fruit tree begins with a boy who grew mischievous because his mother spoiled him. One day, after she scolded him, he ran away from home in a fit of anger.",
+      "cn": "牛奶果树的传说开始于一个被母亲宠爱、渐渐变得顽皮的小男孩。有一次，他挨了母亲的责骂，便赌气离家出走。",
+      "ko": "우유과일나무의 전설은 어머니의 사랑을 듬뿍 받아 점점 장난꾸러기가 된 소년의 이야기로 시작한다. 어느 날 어머니에게 꾸중을 듣자 그는 화가 나서 집을 나갔다."
+    },
+    {
+      "vi": "Lang thang bên ngoài vừa mệt vừa đói cậu lại tìm về nhà vì nhớ mẹ. Nhưng khi ấy mẹ đã vì đau buồn nên sinh bệnh rồi qua đời.",
+      "ja": "外をさまよい、疲れと空腹に苦しんだ少年は、母が恋しくなり家に帰った。しかし、その頃には母は悲しみのあまり病気になり、亡くなっていた。",
+      "en": "Tired and hungry after wandering outside, he missed his mother and returned home. But by then, grief had made her ill and she had passed away.",
+      "cn": "在外流浪的他又累又饿，因为想念母亲而回到家中。可是那时母亲已经因悲伤而生病，最终去世了。",
+      "ko": "밖을 떠돌며 지치고 배가 고팠던 소년은 어머니가 그리워 집으로 돌아갔다. 하지만 그때 어머니는 이미 슬픔으로 병을 얻어 세상을 떠난 뒤였다."
+    },
+    {
+      "vi": "Cậu không gặp được mẹ dù có gọi đến khản giọng. Khi ấy cái cây mà cậu bé ôm bỗng trổ hoa, kết trái với bề ngoài căng mịn, óng ánh.",
+      "ja": "声がかれるまで呼んでも母には会えなかった。そのとき少年が抱きしめていた木に突然花が咲き、つややかで張りのある実がなった。",
+      "en": "He called until his voice was hoarse, but his mother was nowhere to be found. Suddenly, the tree he was embracing bloomed and bore fruit with smooth, glossy skin.",
+      "cn": "即使喊到声音沙哑，他也找不到母亲。这时，他抱着的那棵树突然开花结果，果实饱满光滑、闪着光泽。",
+      "ko": "목이 쉬도록 불러도 어머니를 만날 수 없었다. 그때 소년이 끌어안고 있던 나무에 갑자기 꽃이 피고 매끄럽고 윤기 나는 열매가 맺혔다."
+    },
+    {
+      "vi": "Cậu lần lượt nếm thử hai quả, đến quả thứ ba thì cậu cảm nhận được dòng sữa trắng ngọt như sữa mẹ. Cậu bé òa khóc khi biết mình không còn mẹ.",
+      "ja": "二つの実を順に味わい、三つ目の実を食べたとき、母乳のように甘い白い汁が流れ出た。少年は母がもういないことを悟り、泣き出した。",
+      "en": "He tasted two fruits, one after the other. When he tried the third, he found sweet white juice like his mother’s milk. Realizing she was gone, the boy burst into tears.",
+      "cn": "他先后尝了两个果实，尝到第三个时，感受到像母乳一样香甜的白色汁液。意识到再也没有母亲了，小男孩放声大哭。",
+      "ko": "소년은 두 개의 열매를 차례로 맛보고 세 번째 열매에서 어머니의 젖처럼 달콤한 하얀 즙을 느꼈다. 어머니가 더 이상 곁에 없다는 사실을 깨닫고 울음을 터뜨렸다."
+    },
+    {
+      "vi": "Sau này cậu mang hạt giống của cây cho mọi người gieo trồng và được đặt tên là cây Vú sữa.",
+      "ja": "その後、少年は木の種を人々に配って育ててもらい、その木はミルクフルーツと呼ばれるようになった。",
+      "en": "Later, he shared the tree’s seeds with others to grow. It came to be known as the milk fruit tree.",
+      "cn": "后来，他把树的种子送给大家种植，这种树便被称为牛奶果树。",
+      "ko": "이후 소년은 나무의 씨앗을 사람들에게 나누어 주었고 그 나무는 우유과일나무라고 불리게 되었다."
+    }
+  ],
+  "sourceImage": "free-content/05.webp",
+  "vocabNote": "Từ và cụm từ theo nội dung truyện; một số được đưa về dạng từ điển."
+}

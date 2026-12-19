@@ -1,0 +1,463 @@
+{
+  "id": "free-07",
+  "number": 7,
+  "title": "我与这生活相拥",
+  "titles": {
+    "vi": "我与这生活相拥",
+    "ja": "我与这生活相拥",
+    "en": "我与这生活相拥",
+    "cn": "我与这生活相拥",
+    "ko": "我与这生活相拥"
+  },
+  "category": "Tiếng Trung",
+  "cover": 7,
+  "words": {
+    "ja": [
+      [
+        "生活",
+        "せいかつ",
+        "cuộc sống",
+        "Đời sống thường ngày, xuất hiện trong tên bài hát."
+      ],
+      [
+        "抱きしめる",
+        "だきしめる",
+        "ôm lấy",
+        "Chấp nhận, đón nhận một người hoặc cuộc sống; nghĩa ẩn dụ."
+      ],
+      [
+        "希望",
+        "きぼう",
+        "hy vọng",
+        "Niềm tin vào điều tốt trong tương lai."
+      ],
+      [
+        "原動力",
+        "げんどうりょく",
+        "động lực",
+        "Sức thúc đẩy làm việc hoặc cố gắng."
+      ],
+      [
+        "穏やか",
+        "おだやか",
+        "bình yên",
+        "Trạng thái an ổn trong lòng."
+      ],
+      [
+        "努力する",
+        "どりょくする",
+        "cố gắng",
+        "Bỏ công sức để đạt mục tiêu."
+      ],
+      [
+        "受け入れる",
+        "うけいれる",
+        "chấp nhận",
+        "Đón nhận thực tế, không phủ nhận điều đã xảy ra."
+      ],
+      [
+        "旅",
+        "たび",
+        "hành trình",
+        "Chuyến đi hoặc quá trình sống dài."
+      ],
+      [
+        "明日",
+        "あした",
+        "ngày mai",
+        "Ngày tiếp theo; có thể tượng trưng cho tương lai."
+      ],
+      [
+        "喜び",
+        "よろこび",
+        "niềm vui",
+        "Cảm xúc tích cực, vui vẻ."
+      ]
+    ],
+    "en": [
+      [
+        "life",
+        "/laɪf/",
+        "cuộc sống",
+        "Đời sống thường ngày, xuất hiện trong tên bài hát."
+      ],
+      [
+        "embrace",
+        "/ɪmˈbreɪs/",
+        "ôm lấy",
+        "Chấp nhận, đón nhận một người hoặc cuộc sống; nghĩa ẩn dụ."
+      ],
+      [
+        "hope",
+        "/həʊp/",
+        "hy vọng",
+        "Niềm tin vào điều tốt trong tương lai."
+      ],
+      [
+        "motivation",
+        "/ˌməʊtɪˈveɪʃən/",
+        "động lực",
+        "Sức thúc đẩy làm việc hoặc cố gắng."
+      ],
+      [
+        "peaceful",
+        "/ˈpiːsfəl/",
+        "bình yên",
+        "Trạng thái an ổn trong lòng."
+      ],
+      [
+        "make an effort",
+        "/meɪk ən ˈefət/",
+        "cố gắng",
+        "Bỏ công sức để đạt mục tiêu."
+      ],
+      [
+        "accept",
+        "/əkˈsept/",
+        "chấp nhận",
+        "Đón nhận thực tế, không phủ nhận điều đã xảy ra."
+      ],
+      [
+        "journey",
+        "/ˈdʒɜːni/",
+        "hành trình",
+        "Chuyến đi hoặc quá trình sống dài."
+      ],
+      [
+        "tomorrow",
+        "/təˈmɒrəʊ/",
+        "ngày mai",
+        "Ngày tiếp theo; có thể tượng trưng cho tương lai."
+      ],
+      [
+        "joy",
+        "/dʒɔɪ/",
+        "niềm vui",
+        "Cảm xúc tích cực, vui vẻ."
+      ]
+    ],
+    "cn": [
+      [
+        "生活",
+        "shēnghuó",
+        "cuộc sống",
+        "Đời sống thường ngày, xuất hiện trong tên bài hát."
+      ],
+      [
+        "相拥",
+        "xiāngyōng",
+        "ôm lấy",
+        "Chấp nhận, đón nhận một người hoặc cuộc sống; nghĩa ẩn dụ."
+      ],
+      [
+        "希望",
+        "xīwàng",
+        "hy vọng",
+        "Niềm tin vào điều tốt trong tương lai."
+      ],
+      [
+        "动力",
+        "dònglì",
+        "động lực",
+        "Sức thúc đẩy làm việc hoặc cố gắng."
+      ],
+      [
+        "平静",
+        "píngjìng",
+        "bình yên",
+        "Trạng thái an ổn trong lòng."
+      ],
+      [
+        "努力",
+        "nǔlì",
+        "cố gắng",
+        "Bỏ công sức để đạt mục tiêu."
+      ],
+      [
+        "接受",
+        "jiēshòu",
+        "chấp nhận",
+        "Đón nhận thực tế, không phủ nhận điều đã xảy ra."
+      ],
+      [
+        "旅程",
+        "lǚchéng",
+        "hành trình",
+        "Chuyến đi hoặc quá trình sống dài."
+      ],
+      [
+        "明天",
+        "míngtiān",
+        "ngày mai",
+        "Ngày tiếp theo; có thể tượng trưng cho tương lai."
+      ],
+      [
+        "快乐",
+        "kuàilè",
+        "niềm vui",
+        "Cảm xúc tích cực, vui vẻ."
+      ]
+    ],
+    "ko": [
+      [
+        "생활",
+        "saenghwal",
+        "cuộc sống",
+        "Đời sống thường ngày, xuất hiện trong tên bài hát."
+      ],
+      [
+        "끌어안다",
+        "kkeureoanda",
+        "ôm lấy",
+        "Chấp nhận, đón nhận một người hoặc cuộc sống; nghĩa ẩn dụ."
+      ],
+      [
+        "희망",
+        "huimang",
+        "hy vọng",
+        "Niềm tin vào điều tốt trong tương lai."
+      ],
+      [
+        "동기",
+        "donggi",
+        "động lực",
+        "Sức thúc đẩy làm việc hoặc cố gắng."
+      ],
+      [
+        "평온",
+        "pyeongon",
+        "bình yên",
+        "Trạng thái an ổn trong lòng."
+      ],
+      [
+        "노력하다",
+        "noryeokhada",
+        "cố gắng",
+        "Bỏ công sức để đạt mục tiêu."
+      ],
+      [
+        "받아들이다",
+        "badadeurida",
+        "chấp nhận",
+        "Đón nhận thực tế, không phủ nhận điều đã xảy ra."
+      ],
+      [
+        "여정",
+        "yeojeong",
+        "hành trình",
+        "Chuyến đi hoặc quá trình sống dài."
+      ],
+      [
+        "내일",
+        "naeil",
+        "ngày mai",
+        "Ngày tiếp theo; có thể tượng trưng cho tương lai."
+      ],
+      [
+        "기쁨",
+        "gippeum",
+        "niềm vui",
+        "Cảm xúc tích cực, vui vẻ."
+      ]
+    ]
+  },
+  "kind": "music",
+  "media": "free-content/07.mp3",
+  "mediaType": "audio",
+  "duration": "3:39",
+  "language": "cn",
+  "cues": [
+    {
+      "start": 33.15,
+      "end": 40.2,
+      "cn": "借一场晚风吹散眉间的愁",
+      "vi": "Mượn một làn gió đêm thổi tan nỗi sầu trên mi.",
+      "en": "Let an evening breeze blow away the sorrow on my brow.",
+      "ja": "夕風に眉間の憂いを吹き散らしてもらおう。",
+      "ko": "저녁 바람에 미간의 근심을 날려 보내고 싶어."
+    },
+    {
+      "start": 40.2,
+      "end": 47.34,
+      "cn": "吹过千山吹不回年少时候",
+      "vi": "Gió qua ngàn núi, chẳng thể đưa tuổi trẻ trở về.",
+      "en": "It blows across a thousand mountains, but cannot bring back my youth.",
+      "ja": "千の山を吹き抜けても、若き日は戻らない。",
+      "ko": "천 개의 산을 넘어 불어도 젊은 시절은 돌아오지 않아."
+    },
+    {
+      "start": 47.34,
+      "end": 54.04,
+      "cn": "有些遗憾终究要留在身后",
+      "vi": "Có những tiếc nuối cuối cùng phải để lại phía sau.",
+      "en": "Some regrets must eventually be left behind.",
+      "ja": "悔いの中には、いつか後に残していくものもある。",
+      "ko": "어떤 후회는 결국 뒤에 남겨 두어야 해."
+    },
+    {
+      "start": 54.04,
+      "end": 60.99,
+      "cn": "别让昨日忧愁错过了所有",
+      "vi": "Đừng vì nỗi buồn hôm qua mà bỏ lỡ mọi điều.",
+      "en": "Do not let yesterday’s sorrow make you miss everything.",
+      "ja": "昨日の憂いのために、すべてを逃さないで。",
+      "ko": "어제의 슬픔 때문에 모든 것을 놓치지 마."
+    },
+    {
+      "start": 60.99,
+      "end": 68.07,
+      "cn": "这些年为别人撑伞走了太久",
+      "vi": "Bao năm che ô cho người khác, đã đi quá lâu.",
+      "en": "For years I have walked too long holding an umbrella for others.",
+      "ja": "長い年月、誰かのために傘を差して歩き続けてきた。",
+      "ko": "오랜 세월 남을 위해 우산을 씌워 주며 너무 오래 걸어왔어."
+    },
+    {
+      "start": 68.07,
+      "end": 75.82,
+      "cn": "却忘了自己也曾淋湿过衣袖",
+      "vi": "Lại quên rằng tay áo mình cũng từng ướt mưa.",
+      "en": "Yet I forgot that my own sleeves had once been soaked too.",
+      "ja": "自分の袖も雨に濡れたことを忘れていた。",
+      "ko": "내 소매도 한때 비에 젖었다는 걸 잊었어."
+    },
+    {
+      "start": 75.82,
+      "end": 82.31,
+      "cn": "半生的风雨已不愿再回首",
+      "vi": "Mưa gió nửa đời, chẳng còn muốn ngoảnh lại.",
+      "en": "I no longer wish to look back on half a lifetime of storms.",
+      "ja": "半生の風雨をもう振り返りたくない。",
+      "ko": "반평생의 비바람을 더는 돌아보고 싶지 않아."
+    },
+    {
+      "start": 82.31,
+      "end": 89.65,
+      "cn": "只想在剩下的光阴里慢慢走",
+      "vi": "Chỉ muốn thong thả bước đi trong những tháng ngày còn lại.",
+      "en": "I only want to walk slowly through the time I have left.",
+      "ja": "残された時間をただゆっくり歩いていきたい。",
+      "ko": "남은 시간 속을 그저 천천히 걸어가고 싶어."
+    },
+    {
+      "start": 89.65,
+      "end": 96.73,
+      "cn": "我与这生活相拥哪怕它不曾温柔",
+      "vi": "Tôi ôm lấy cuộc đời này, dù đời chưa từng dịu dàng.",
+      "en": "I embrace this life, even if it has never been gentle.",
+      "ja": "優しくなかったとしても、この人生を抱きしめる。",
+      "ko": "한 번도 다정하지 않았어도 이 삶을 끌어안아."
+    },
+    {
+      "start": 96.73,
+      "end": 103.68,
+      "cn": "如果岁月疼我别急着催我白头",
+      "vi": "Nếu thời gian thương tôi, xin đừng vội giục tóc tôi bạc.",
+      "en": "If time cares for me, let it not rush my hair to turn white.",
+      "ja": "歳月が私をいたわるなら、白髪になるのを急がせないで。",
+      "ko": "세월이 나를 아낀다면 머리가 희어지도록 재촉하지 마."
+    },
+    {
+      "start": 103.68,
+      "end": 110.89,
+      "cn": "我与这长夜为伍 熬尽了半生的苦",
+      "vi": "Tôi làm bạn với đêm dài, chịu đựng hết cay đắng nửa đời.",
+      "en": "I keep company with the long night, enduring half a lifetime of hardship.",
+      "ja": "長い夜を友とし、半生の苦しみを耐え抜いてきた。",
+      "ko": "긴 밤을 벗 삼아 반평생의 고통을 견뎌 왔어."
+    },
+    {
+      "start": 110.89,
+      "end": 118.89,
+      "cn": "如果天亮有路 别再让我孤独",
+      "vi": "Nếu bình minh có lối đi, xin đừng để tôi cô đơn nữa.",
+      "en": "If there is a road at dawn, please do not leave me lonely again.",
+      "ja": "夜明けに道があるなら、もう私を孤独にしないで。",
+      "ko": "새벽에 길이 있다면 다시는 나를 외롭게 하지 마."
+    },
+    {
+      "start": 146.28,
+      "end": 153.31,
+      "cn": "这些年为别人撑伞走了太久",
+      "vi": "Bao năm che ô cho người khác, đã đi quá lâu.",
+      "en": "For years I have walked too long holding an umbrella for others.",
+      "ja": "長い年月、誰かのために傘を差して歩き続けてきた。",
+      "ko": "오랜 세월 남을 위해 우산을 씌워 주며 너무 오래 걸어왔어."
+    },
+    {
+      "start": 153.31,
+      "end": 160.94,
+      "cn": "却忘了自己也曾淋湿过衣袖",
+      "vi": "Lại quên rằng tay áo mình cũng từng ướt mưa.",
+      "en": "Yet I forgot that my own sleeves had once been soaked too.",
+      "ja": "自分の袖も雨に濡れたことを忘れていた。",
+      "ko": "내 소매도 한때 비에 젖었다는 걸 잊었어."
+    },
+    {
+      "start": 160.94,
+      "end": 167.47,
+      "cn": "半生的风雨已不愿再回首",
+      "vi": "Mưa gió nửa đời, chẳng còn muốn ngoảnh lại.",
+      "en": "I no longer wish to look back on half a lifetime of storms.",
+      "ja": "半生の風雨をもう振り返りたくない。",
+      "ko": "반평생의 비바람을 더는 돌아보고 싶지 않아."
+    },
+    {
+      "start": 167.47,
+      "end": 174.68,
+      "cn": "只想在剩下的光阴里慢慢走",
+      "vi": "Chỉ muốn thong thả bước đi trong những tháng ngày còn lại.",
+      "en": "I only want to walk slowly through the time I have left.",
+      "ja": "残された時間をただゆっくり歩いていきたい。",
+      "ko": "남은 시간 속을 그저 천천히 걸어가고 싶어."
+    },
+    {
+      "start": 174.68,
+      "end": 181.81,
+      "cn": "我与这生活相拥哪怕它不曾温柔",
+      "vi": "Tôi ôm lấy cuộc đời này, dù đời chưa từng dịu dàng.",
+      "en": "I embrace this life, even if it has never been gentle.",
+      "ja": "優しくなかったとしても、この人生を抱きしめる。",
+      "ko": "한 번도 다정하지 않았어도 이 삶을 끌어안아."
+    },
+    {
+      "start": 181.81,
+      "end": 188.81,
+      "cn": "如果岁月疼我别急着催我白头",
+      "vi": "Nếu thời gian thương tôi, xin đừng vội giục tóc tôi bạc.",
+      "en": "If time cares for me, let it not rush my hair to turn white.",
+      "ja": "歳月が私をいたわるなら、白髪になるのを急がせないで。",
+      "ko": "세월이 나를 아낀다면 머리가 희어지도록 재촉하지 마."
+    },
+    {
+      "start": 188.81,
+      "end": 195.91,
+      "cn": "我与这长夜为伍 熬尽了半生的苦",
+      "vi": "Tôi làm bạn với đêm dài, chịu đựng hết cay đắng nửa đời.",
+      "en": "I keep company with the long night, enduring half a lifetime of hardship.",
+      "ja": "長い夜を友とし、半生の苦しみを耐え抜いてきた。",
+      "ko": "긴 밤을 벗 삼아 반평생의 고통을 견뎌 왔어."
+    },
+    {
+      "start": 195.91,
+      "end": 203.91,
+      "cn": "如果天亮有路 别再让我孤独",
+      "vi": "Nếu bình minh có lối đi, xin đừng để tôi cô đơn nữa.",
+      "en": "If there is a road at dawn, please do not leave me lonely again.",
+      "ja": "夜明けに道があるなら、もう私を孤独にしないで。",
+      "ko": "새벽에 길이 있다면 다시는 나를 외롭게 하지 마."
+    }
+  ],
+  "vocabNote": "Từ vựng theo chủ đề học, không phải lời bài hát.",
+  "note": "Phụ đề 5 ngôn ngữ theo mốc LRC gốc. Nếu lệch bản thu, dùng Phụ đề & đồng bộ để điều chỉnh.",
+  "artist": "卓吉拉姆",
+  "rows": [
+    {
+      "vi": "Tựa đề 我与这生活相拥 có thể hiểu là “Tôi ôm lấy cuộc sống này”. Cùng học từ vựng về cuộc sống và hy vọng.",
+      "ja": "タイトルは「この生活を抱きしめる」という意味。生活や希望に関する言葉を学ぼう。",
+      "en": "The title means roughly “I embrace this life.” Explore vocabulary about life and hope.",
+      "cn": "歌名是《我与这生活相拥》。学习与生活和希望有关的词汇。",
+      "ko": "제목은 “이 삶을 끌어안다”라는 뜻이다. 삶과 희망에 관한 어휘를 배워 보자."
+    }
+  ]
+}

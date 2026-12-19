@@ -1,0 +1,282 @@
+{
+  "id": "free-09",
+  "number": 9,
+  "title": "다시 너를 (Once Again)",
+  "titles": {
+    "vi": "다시 너를 (Once Again)",
+    "ja": "다시 너를 (Once Again)",
+    "en": "다시 너를 (Once Again)",
+    "cn": "다시 너를 (Once Again)",
+    "ko": "다시 너를 (Once Again)"
+  },
+  "category": "Tiếng Hàn",
+  "cover": 9,
+  "words": {
+    "ja": [
+      [
+        "もう一度",
+        "もういちど",
+        "một lần nữa",
+        "Làm hoặc trải qua điều gì thêm lần nữa; gần nghĩa với tên bài."
+      ],
+      [
+        "君",
+        "きみ",
+        "em / bạn",
+        "Đại từ chỉ người đối diện, tùy quan hệ và ngữ cảnh."
+      ],
+      [
+        "再会する",
+        "さいかいする",
+        "gặp lại",
+        "Gặp người mình từng biết sau một thời gian."
+      ],
+      [
+        "恋しく思う",
+        "こいしくおもう",
+        "nhớ nhung",
+        "Mong gặp hoặc nhớ về người đã xa."
+      ],
+      [
+        "記憶",
+        "きおく",
+        "ký ức",
+        "Những điều được lưu giữ trong trí nhớ."
+      ],
+      [
+        "悲しみ",
+        "かなしみ",
+        "nỗi buồn",
+        "Cảm xúc khi mất mát hoặc thất vọng."
+      ],
+      [
+        "心",
+        "こころ",
+        "trái tim",
+        "Cơ quan hoặc hình ảnh tượng trưng cho tình cảm."
+      ],
+      [
+        "約束",
+        "やくそく",
+        "lời hứa",
+        "Cam kết sẽ làm một việc."
+      ],
+      [
+        "待つ",
+        "まつ",
+        "chờ đợi",
+        "Đợi một người hoặc sự việc xảy ra."
+      ],
+      [
+        "バラード",
+        "バラード",
+        "bản ballad",
+        "Bài nhạc nhẹ, thường giàu cảm xúc."
+      ]
+    ],
+    "en": [
+      [
+        "once again",
+        "/wʌns əˈɡen/",
+        "một lần nữa",
+        "Làm hoặc trải qua điều gì thêm lần nữa; gần nghĩa với tên bài."
+      ],
+      [
+        "you",
+        "/juː/",
+        "em / bạn",
+        "Đại từ chỉ người đối diện, tùy quan hệ và ngữ cảnh."
+      ],
+      [
+        "meet again",
+        "/miːt əˈɡen/",
+        "gặp lại",
+        "Gặp người mình từng biết sau một thời gian."
+      ],
+      [
+        "miss",
+        "/mɪs/",
+        "nhớ nhung",
+        "Mong gặp hoặc nhớ về người đã xa."
+      ],
+      [
+        "memory",
+        "/ˈmeməri/",
+        "ký ức",
+        "Những điều được lưu giữ trong trí nhớ."
+      ],
+      [
+        "sadness",
+        "/ˈsædnəs/",
+        "nỗi buồn",
+        "Cảm xúc khi mất mát hoặc thất vọng."
+      ],
+      [
+        "heart",
+        "/hɑːt/",
+        "trái tim",
+        "Cơ quan hoặc hình ảnh tượng trưng cho tình cảm."
+      ],
+      [
+        "promise",
+        "/ˈprɒmɪs/",
+        "lời hứa",
+        "Cam kết sẽ làm một việc."
+      ],
+      [
+        "wait",
+        "/weɪt/",
+        "chờ đợi",
+        "Đợi một người hoặc sự việc xảy ra."
+      ],
+      [
+        "ballad",
+        "/ˈbæləd/",
+        "bản ballad",
+        "Bài nhạc nhẹ, thường giàu cảm xúc."
+      ]
+    ],
+    "cn": [
+      [
+        "再一次",
+        "zài yí cì",
+        "một lần nữa",
+        "Làm hoặc trải qua điều gì thêm lần nữa; gần nghĩa với tên bài."
+      ],
+      [
+        "你",
+        "nǐ",
+        "em / bạn",
+        "Đại từ chỉ người đối diện, tùy quan hệ và ngữ cảnh."
+      ],
+      [
+        "重逢",
+        "chóngféng",
+        "gặp lại",
+        "Gặp người mình từng biết sau một thời gian."
+      ],
+      [
+        "想念",
+        "xiǎngniàn",
+        "nhớ nhung",
+        "Mong gặp hoặc nhớ về người đã xa."
+      ],
+      [
+        "记忆",
+        "jìyì",
+        "ký ức",
+        "Những điều được lưu giữ trong trí nhớ."
+      ],
+      [
+        "悲伤",
+        "bēishāng",
+        "nỗi buồn",
+        "Cảm xúc khi mất mát hoặc thất vọng."
+      ],
+      [
+        "心",
+        "xīn",
+        "trái tim",
+        "Cơ quan hoặc hình ảnh tượng trưng cho tình cảm."
+      ],
+      [
+        "约定",
+        "yuēdìng",
+        "lời hứa",
+        "Cam kết sẽ làm một việc."
+      ],
+      [
+        "等待",
+        "děngdài",
+        "chờ đợi",
+        "Đợi một người hoặc sự việc xảy ra."
+      ],
+      [
+        "抒情歌曲",
+        "shūqíng gēqǔ",
+        "bản ballad",
+        "Bài nhạc nhẹ, thường giàu cảm xúc."
+      ]
+    ],
+    "ko": [
+      [
+        "다시 한 번",
+        "dasi han beon",
+        "một lần nữa",
+        "Làm hoặc trải qua điều gì thêm lần nữa; gần nghĩa với tên bài."
+      ],
+      [
+        "너",
+        "neo",
+        "em / bạn",
+        "Đại từ chỉ người đối diện, tùy quan hệ và ngữ cảnh."
+      ],
+      [
+        "다시 만나다",
+        "dasi mannada",
+        "gặp lại",
+        "Gặp người mình từng biết sau một thời gian."
+      ],
+      [
+        "그리워하다",
+        "geuriwohada",
+        "nhớ nhung",
+        "Mong gặp hoặc nhớ về người đã xa."
+      ],
+      [
+        "기억",
+        "gieok",
+        "ký ức",
+        "Những điều được lưu giữ trong trí nhớ."
+      ],
+      [
+        "슬픔",
+        "seulpeum",
+        "nỗi buồn",
+        "Cảm xúc khi mất mát hoặc thất vọng."
+      ],
+      [
+        "마음",
+        "maeum",
+        "trái tim",
+        "Cơ quan hoặc hình ảnh tượng trưng cho tình cảm."
+      ],
+      [
+        "약속",
+        "yaksok",
+        "lời hứa",
+        "Cam kết sẽ làm một việc."
+      ],
+      [
+        "기다리다",
+        "gidarida",
+        "chờ đợi",
+        "Đợi một người hoặc sự việc xảy ra."
+      ],
+      [
+        "발라드",
+        "balladeu",
+        "bản ballad",
+        "Bài nhạc nhẹ, thường giàu cảm xúc."
+      ]
+    ]
+  },
+  "kind": "music",
+  "media": "free-content/09.mp3",
+  "mediaType": "audio",
+  "duration": "3:43",
+  "language": "ko",
+  "cues": [],
+  "vocabNote": "Từ vựng theo chủ đề học, không phải lời bài hát.",
+  "note": "Từ vựng theo chủ đề bài hát. Nhập phụ đề LRC, SRT, VTT hoặc JSON có mốc thời gian để học song ngữ theo nhạc.",
+  "artist": "Mad Clown & Kim Na Young",
+  "rows": [
+    {
+      "vi": "다시 너를 có thể hiểu là “Lại là em / lại gặp em”. Khám phá từ vựng về nỗi nhớ, ký ức và tình cảm.",
+      "ja": "「다시 너를」は「もう一度君を」という意味。記憶や感情に関する言葉を学ぼう。",
+      "en": "다시 너를 roughly means “you once again.” Explore words about memories, longing and feelings.",
+      "cn": "歌名 다시 너를 大致意为“再次想起你 / 再次遇见你”。学习回忆、思念和情感有关的词汇。",
+      "ko": "「다시 너를」이라는 제목에서 출발해 기억, 그리움, 감정에 관한 어휘를 배워 보자."
+    }
+  ]
+}

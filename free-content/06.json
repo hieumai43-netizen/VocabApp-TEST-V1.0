@@ -1,0 +1,345 @@
+{
+  "id": "free-06",
+  "number": 6,
+  "title": "さがしていたんだよ",
+  "titles": {
+    "vi": "Giai điệu Enka Nhật Bản",
+    "ja": "日本の演歌",
+    "en": "Japanese enka melodies",
+    "cn": "日本演歌旋律",
+    "ko": "일본 엔카 멜로디"
+  },
+  "category": "Tiếng Nhật · Enka",
+  "cover": 6,
+  "words": {
+    "ja": [
+      [
+        "演歌",
+        "えんか",
+        "nhạc enka",
+        "Dòng nhạc đại chúng Nhật Bản mang màu sắc truyền thống, trữ tình."
+      ],
+      [
+        "歌手",
+        "かしゅ",
+        "ca sĩ",
+        "Người trình bày bài hát."
+      ],
+      [
+        "メロディー",
+        "メロディー",
+        "giai điệu",
+        "Chuỗi âm thanh tạo nên đường nét bài hát."
+      ],
+      [
+        "恋しさ",
+        "こいしさ",
+        "nỗi nhớ",
+        "Cảm giác mong hoặc nhớ người, nơi nào đó."
+      ],
+      [
+        "雨",
+        "あめ",
+        "mưa",
+        "Nước rơi từ mây, hình ảnh thường gặp trong nhạc trữ tình."
+      ],
+      [
+        "夜",
+        "よる",
+        "đêm",
+        "Thời gian sau khi mặt trời lặn."
+      ],
+      [
+        "孤独",
+        "こどく",
+        "cô đơn",
+        "Cảm giác thiếu sự đồng hành."
+      ],
+      [
+        "思い出",
+        "おもいで",
+        "kỷ niệm",
+        "Điều từng trải qua và còn ghi nhớ."
+      ],
+      [
+        "別れ",
+        "わかれ",
+        "chia tay",
+        "Rời xa một người hoặc kết thúc mối quan hệ."
+      ],
+      [
+        "歌声",
+        "うたごえ",
+        "giọng hát",
+        "Âm thanh khi một người cất tiếng hát."
+      ]
+    ],
+    "en": [
+      [
+        "enka",
+        "/ˈeŋkə/",
+        "nhạc enka",
+        "Dòng nhạc đại chúng Nhật Bản mang màu sắc truyền thống, trữ tình."
+      ],
+      [
+        "singer",
+        "/ˈsɪŋə/",
+        "ca sĩ",
+        "Người trình bày bài hát."
+      ],
+      [
+        "melody",
+        "/ˈmelədi/",
+        "giai điệu",
+        "Chuỗi âm thanh tạo nên đường nét bài hát."
+      ],
+      [
+        "longing",
+        "/ˈlɒŋɪŋ/",
+        "nỗi nhớ",
+        "Cảm giác mong hoặc nhớ người, nơi nào đó."
+      ],
+      [
+        "rain",
+        "/reɪn/",
+        "mưa",
+        "Nước rơi từ mây, hình ảnh thường gặp trong nhạc trữ tình."
+      ],
+      [
+        "night",
+        "/naɪt/",
+        "đêm",
+        "Thời gian sau khi mặt trời lặn."
+      ],
+      [
+        "lonely",
+        "/ˈləʊnli/",
+        "cô đơn",
+        "Cảm giác thiếu sự đồng hành."
+      ],
+      [
+        "memory",
+        "/ˈmeməri/",
+        "kỷ niệm",
+        "Điều từng trải qua và còn ghi nhớ."
+      ],
+      [
+        "farewell",
+        "/ˌfeəˈwel/",
+        "chia tay",
+        "Rời xa một người hoặc kết thúc mối quan hệ."
+      ],
+      [
+        "singing voice",
+        "/ˈsɪŋɪŋ vɔɪs/",
+        "giọng hát",
+        "Âm thanh khi một người cất tiếng hát."
+      ]
+    ],
+    "cn": [
+      [
+        "演歌",
+        "yǎngē",
+        "nhạc enka",
+        "Dòng nhạc đại chúng Nhật Bản mang màu sắc truyền thống, trữ tình."
+      ],
+      [
+        "歌手",
+        "gēshǒu",
+        "ca sĩ",
+        "Người trình bày bài hát."
+      ],
+      [
+        "旋律",
+        "xuánlǜ",
+        "giai điệu",
+        "Chuỗi âm thanh tạo nên đường nét bài hát."
+      ],
+      [
+        "思念",
+        "sīniàn",
+        "nỗi nhớ",
+        "Cảm giác mong hoặc nhớ người, nơi nào đó."
+      ],
+      [
+        "雨",
+        "yǔ",
+        "mưa",
+        "Nước rơi từ mây, hình ảnh thường gặp trong nhạc trữ tình."
+      ],
+      [
+        "夜晚",
+        "yèwǎn",
+        "đêm",
+        "Thời gian sau khi mặt trời lặn."
+      ],
+      [
+        "孤独",
+        "gūdú",
+        "cô đơn",
+        "Cảm giác thiếu sự đồng hành."
+      ],
+      [
+        "回忆",
+        "huíyì",
+        "kỷ niệm",
+        "Điều từng trải qua và còn ghi nhớ."
+      ],
+      [
+        "离别",
+        "líbié",
+        "chia tay",
+        "Rời xa một người hoặc kết thúc mối quan hệ."
+      ],
+      [
+        "歌声",
+        "gēshēng",
+        "giọng hát",
+        "Âm thanh khi một người cất tiếng hát."
+      ]
+    ],
+    "ko": [
+      [
+        "엔카",
+        "enka",
+        "nhạc enka",
+        "Dòng nhạc đại chúng Nhật Bản mang màu sắc truyền thống, trữ tình."
+      ],
+      [
+        "가수",
+        "gasu",
+        "ca sĩ",
+        "Người trình bày bài hát."
+      ],
+      [
+        "멜로디",
+        "mellodi",
+        "giai điệu",
+        "Chuỗi âm thanh tạo nên đường nét bài hát."
+      ],
+      [
+        "그리움",
+        "geurium",
+        "nỗi nhớ",
+        "Cảm giác mong hoặc nhớ người, nơi nào đó."
+      ],
+      [
+        "비",
+        "bi",
+        "mưa",
+        "Nước rơi từ mây, hình ảnh thường gặp trong nhạc trữ tình."
+      ],
+      [
+        "밤",
+        "bam",
+        "đêm",
+        "Thời gian sau khi mặt trời lặn."
+      ],
+      [
+        "외롭다",
+        "oeropda",
+        "cô đơn",
+        "Cảm giác thiếu sự đồng hành."
+      ],
+      [
+        "추억",
+        "chueok",
+        "kỷ niệm",
+        "Điều từng trải qua và còn ghi nhớ."
+      ],
+      [
+        "이별",
+        "ibyeol",
+        "chia tay",
+        "Rời xa một người hoặc kết thúc mối quan hệ."
+      ],
+      [
+        "노랫소리",
+        "noraessori",
+        "giọng hát",
+        "Âm thanh khi một người cất tiếng hát."
+      ]
+    ]
+  },
+  "kind": "music",
+  "media": "free-content/06.mp3",
+  "mediaType": "audio",
+  "duration": "1:09",
+  "language": "ja",
+  "cues": [
+    {
+      "start": 0.84,
+      "end": 12.12,
+      "ja": "あなたのために生まれてきたのと",
+      "vi": "Em nói rằng em sinh ra là để dành cho anh.",
+      "en": "I was born for you, you say.",
+      "cn": "你说你是为我而生的。",
+      "ko": "나를 위해 태어났다고 말하는 너."
+    },
+    {
+      "start": 12.12,
+      "end": 19.57,
+      "ja": "おまえは羞らい　小指をからませる",
+      "vi": "Em e thẹn, đan ngón tay út vào tay anh.",
+      "en": "Shyly, you entwine your little finger with mine.",
+      "cn": "你羞涩地勾住我的小指。",
+      "ko": "수줍게 내 새끼손가락에 네 손가락을 걸지."
+    },
+    {
+      "start": 19.57,
+      "end": 25.03,
+      "ja": "さがしていたんだよ",
+      "vi": "Anh đã luôn kiếm tìm.",
+      "en": "I have been searching.",
+      "cn": "我一直在寻找。",
+      "ko": "줄곧 찾아왔어."
+    },
+    {
+      "start": 25.03,
+      "end": 30.46,
+      "ja": "ちいさなしあわせを",
+      "vi": "Một niềm hạnh phúc nhỏ bé.",
+      "en": "For a little happiness.",
+      "cn": "寻找一点小小的幸福。",
+      "ko": "작은 행복을."
+    },
+    {
+      "start": 30.46,
+      "end": 40.94,
+      "ja": "俺のこころをささえてくれる",
+      "vi": "Một người luôn nâng đỡ tâm hồn anh.",
+      "en": "Someone who supports my heart.",
+      "cn": "一个能支撑我心灵的人。",
+      "ko": "내 마음을 지탱해 주는 사람."
+    },
+    {
+      "start": 40.94,
+      "end": 50.08,
+      "ja": "やさしい女を　さがしていたんだよ",
+      "vi": "Anh đã luôn tìm kiếm một người phụ nữ dịu dàng như thế.",
+      "en": "I have been searching for a gentle woman.",
+      "cn": "我一直在寻找一个温柔的女人。",
+      "ko": "다정한 여인을 줄곧 찾아왔어."
+    },
+    {
+      "start": 50.08,
+      "end": 69.041633,
+      "ja": "からだのためにわるいと叱って",
+      "vi": "Em trách anh rằng điều đó không tốt cho sức khỏe.",
+      "en": "You scold me, saying it is bad for my health.",
+      "cn": "你责备我，说这样对身体不好。",
+      "ko": "몸에 좋지 않다며 나를 꾸짖는 너."
+    }
+  ],
+  "vocabNote": "Từ vựng theo chủ đề học, không phải lời bài hát.",
+  "note": "Phụ đề 5 ngôn ngữ theo LRC đã căn thủ công. Có thể chỉnh độ lệch trong Phụ đề & đồng bộ.",
+  "rows": [
+    {
+      "vi": "Cùng thưởng thức giai điệu Enka và khám phá từ vựng về cảm xúc, nỗi nhớ và kỷ niệm.",
+      "ja": "演歌を聴きながら、感情、恋しさ、思い出に関する言葉を学ぼう。",
+      "en": "Enjoy enka and explore vocabulary about feelings, longing and memories.",
+      "cn": "欣赏演歌，学习与情感、思念和回忆有关的词汇。",
+      "ko": "엔카를 감상하며 감정, 그리움, 추억에 관한 어휘를 배워 보자."
+    }
+  ]
+}

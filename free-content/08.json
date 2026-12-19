@@ -1,0 +1,281 @@
+{
+  "id": "free-08",
+  "number": 8,
+  "title": "Giai điệu tiếng Anh",
+  "titles": {
+    "vi": "Giai điệu tiếng Anh",
+    "ja": "英語のメロディー",
+    "en": "English melody",
+    "cn": "英文旋律",
+    "ko": "영어 멜로디"
+  },
+  "category": "Tiếng Anh",
+  "cover": 8,
+  "words": {
+    "ja": [
+      [
+        "歌",
+        "うた",
+        "bài hát",
+        "Tác phẩm âm nhạc có lời hoặc giai điệu để hát."
+      ],
+      [
+        "歌詞",
+        "かし",
+        "lời bài hát",
+        "Những từ được hát, khác với giai điệu."
+      ],
+      [
+        "サビ",
+        "サビ",
+        "điệp khúc",
+        "Phần thường được lặp lại trong một bài hát."
+      ],
+      [
+        "リズム",
+        "リズム",
+        "nhịp điệu",
+        "Mô hình tiết tấu trong âm nhạc."
+      ],
+      [
+        "愛",
+        "あい",
+        "tình yêu",
+        "Tình cảm sâu sắc đối với người khác."
+      ],
+      [
+        "感情",
+        "かんじょう",
+        "cảm xúc",
+        "Trạng thái tình cảm như vui, buồn, nhớ nhung."
+      ],
+      [
+        "耳を傾ける",
+        "みみをかたむける",
+        "lắng nghe",
+        "Nghe có chủ ý và tập trung."
+      ],
+      [
+        "発音",
+        "はつおん",
+        "phát âm",
+        "Cách tạo ra âm của từ."
+      ],
+      [
+        "繰り返す",
+        "くりかえす",
+        "lặp lại",
+        "Nói hoặc làm lại một lần nữa."
+      ],
+      [
+        "ギター",
+        "ギター",
+        "guitar",
+        "Nhạc cụ dây thường dùng đệm hát."
+      ]
+    ],
+    "en": [
+      [
+        "song",
+        "/sɒŋ/",
+        "bài hát",
+        "Tác phẩm âm nhạc có lời hoặc giai điệu để hát."
+      ],
+      [
+        "lyrics",
+        "/ˈlɪrɪks/",
+        "lời bài hát",
+        "Những từ được hát, khác với giai điệu."
+      ],
+      [
+        "chorus",
+        "/ˈkɔːrəs/",
+        "điệp khúc",
+        "Phần thường được lặp lại trong một bài hát."
+      ],
+      [
+        "rhythm",
+        "/ˈrɪðəm/",
+        "nhịp điệu",
+        "Mô hình tiết tấu trong âm nhạc."
+      ],
+      [
+        "love",
+        "/lʌv/",
+        "tình yêu",
+        "Tình cảm sâu sắc đối với người khác."
+      ],
+      [
+        "emotion",
+        "/ɪˈməʊʃən/",
+        "cảm xúc",
+        "Trạng thái tình cảm như vui, buồn, nhớ nhung."
+      ],
+      [
+        "listen carefully",
+        "/ˈlɪsən ˈkeəfəli/",
+        "lắng nghe",
+        "Nghe có chủ ý và tập trung."
+      ],
+      [
+        "pronunciation",
+        "/prəˌnʌnsiˈeɪʃən/",
+        "phát âm",
+        "Cách tạo ra âm của từ."
+      ],
+      [
+        "repeat",
+        "/rɪˈpiːt/",
+        "lặp lại",
+        "Nói hoặc làm lại một lần nữa."
+      ],
+      [
+        "guitar",
+        "/ɡɪˈtɑː/",
+        "guitar",
+        "Nhạc cụ dây thường dùng đệm hát."
+      ]
+    ],
+    "cn": [
+      [
+        "歌曲",
+        "gēqǔ",
+        "bài hát",
+        "Tác phẩm âm nhạc có lời hoặc giai điệu để hát."
+      ],
+      [
+        "歌词",
+        "gēcí",
+        "lời bài hát",
+        "Những từ được hát, khác với giai điệu."
+      ],
+      [
+        "副歌",
+        "fùgē",
+        "điệp khúc",
+        "Phần thường được lặp lại trong một bài hát."
+      ],
+      [
+        "节奏",
+        "jiézòu",
+        "nhịp điệu",
+        "Mô hình tiết tấu trong âm nhạc."
+      ],
+      [
+        "爱情",
+        "àiqíng",
+        "tình yêu",
+        "Tình cảm sâu sắc đối với người khác."
+      ],
+      [
+        "情感",
+        "qínggǎn",
+        "cảm xúc",
+        "Trạng thái tình cảm như vui, buồn, nhớ nhung."
+      ],
+      [
+        "仔细听",
+        "zǐxì tīng",
+        "lắng nghe",
+        "Nghe có chủ ý và tập trung."
+      ],
+      [
+        "发音",
+        "fāyīn",
+        "phát âm",
+        "Cách tạo ra âm của từ."
+      ],
+      [
+        "重复",
+        "chóngfù",
+        "lặp lại",
+        "Nói hoặc làm lại một lần nữa."
+      ],
+      [
+        "吉他",
+        "jítā",
+        "guitar",
+        "Nhạc cụ dây thường dùng đệm hát."
+      ]
+    ],
+    "ko": [
+      [
+        "노래",
+        "norae",
+        "bài hát",
+        "Tác phẩm âm nhạc có lời hoặc giai điệu để hát."
+      ],
+      [
+        "가사",
+        "gasa",
+        "lời bài hát",
+        "Những từ được hát, khác với giai điệu."
+      ],
+      [
+        "후렴",
+        "huryeom",
+        "điệp khúc",
+        "Phần thường được lặp lại trong một bài hát."
+      ],
+      [
+        "리듬",
+        "rideum",
+        "nhịp điệu",
+        "Mô hình tiết tấu trong âm nhạc."
+      ],
+      [
+        "사랑",
+        "sarang",
+        "tình yêu",
+        "Tình cảm sâu sắc đối với người khác."
+      ],
+      [
+        "감정",
+        "gamjeong",
+        "cảm xúc",
+        "Trạng thái tình cảm như vui, buồn, nhớ nhung."
+      ],
+      [
+        "주의 깊게 듣다",
+        "juui gipge deutda",
+        "lắng nghe",
+        "Nghe có chủ ý và tập trung."
+      ],
+      [
+        "발음",
+        "bareum",
+        "phát âm",
+        "Cách tạo ra âm của từ."
+      ],
+      [
+        "반복하다",
+        "banbokhada",
+        "lặp lại",
+        "Nói hoặc làm lại một lần nữa."
+      ],
+      [
+        "기타",
+        "gita",
+        "guitar",
+        "Nhạc cụ dây thường dùng đệm hát."
+      ]
+    ]
+  },
+  "kind": "music",
+  "media": "free-content/08.mp3",
+  "mediaType": "audio",
+  "duration": "0:23",
+  "language": "en",
+  "cues": [],
+  "vocabNote": "Từ vựng theo chủ đề học, không phải lời bài hát.",
+  "note": "Từ vựng theo chủ đề bài hát. Nhập phụ đề LRC, SRT, VTT hoặc JSON có mốc thời gian để học song ngữ theo nhạc.",
+  "rows": [
+    {
+      "vi": "Luyện nghe đoạn nhạc tiếng Anh và làm quen với từ vựng về âm nhạc, cảm xúc và kỹ năng nghe.",
+      "ja": "英語の音楽を聴き、音楽、感情、リスニングに関する語彙に親しもう。",
+      "en": "Listen to this English music clip and explore vocabulary about music, feelings and listening.",
+      "cn": "听英文音乐片段，学习音乐、情感和听力方面的词汇。",
+      "ko": "영어 음악을 들으며 음악, 감정, 듣기에 관한 어휘를 익혀 보자."
+    }
+  ]
+}

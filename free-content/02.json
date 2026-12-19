@@ -1,0 +1,447 @@
+{
+  "id": "free-02",
+  "number": 2,
+  "title": "Chuyện lũ chuột ham ăn và con chó",
+  "titles": {
+    "vi": "Chuyện lũ chuột ham ăn và con chó",
+    "ja": "食いしん坊のネズミと犬",
+    "en": "The greedy mice and the dog",
+    "cn": "贪吃的老鼠与狗",
+    "ko": "욕심 많은 쥐들과 개"
+  },
+  "category": "Kinh doanh",
+  "cover": 2,
+  "words": {
+    "ja": [
+      [
+        "ネズミたち",
+        "ネズミたち",
+        "lũ chuột",
+        "Nhóm nhiều con chuột."
+      ],
+      [
+        "盗み食い",
+        "ぬすみぐい",
+        "ăn vụng",
+        "Lén ăn thứ không được phép."
+      ],
+      [
+        "肉一切れ",
+        "にくひときれ",
+        "miếng thịt",
+        "Một phần nhỏ của thịt."
+      ],
+      [
+        "驚く",
+        "おどろく",
+        "hoảng hốt",
+        "Bất ngờ sợ hãi hoặc mất bình tĩnh."
+      ],
+      [
+        "飼い犬",
+        "かいいぬ",
+        "chó nhà",
+        "Chó được nuôi để giữ nhà."
+      ],
+      [
+        "目を覚ます",
+        "めをさます",
+        "thức giấc",
+        "Chuyển từ ngủ sang tỉnh."
+      ],
+      [
+        "策を考える",
+        "さくをかんがえる",
+        "nghĩ kế",
+        "Nghĩ ra một kế hoạch để đạt mục đích."
+      ],
+      [
+        "持ちかける",
+        "もちかける",
+        "thương lượng",
+        "Trao đổi nhằm đạt thỏa thuận."
+      ],
+      [
+        "黙っている",
+        "だまっている",
+        "im lặng",
+        "Không nói hoặc không tiết lộ sự việc."
+      ],
+      [
+        "同意する",
+        "どういする",
+        "đồng ý",
+        "Chấp nhận lời đề nghị."
+      ],
+      [
+        "きっぱり断る",
+        "きっぱりことわる",
+        "từ chối thẳng thừng",
+        "Không chấp nhận và nói rõ ràng."
+      ],
+      [
+        "疑う",
+        "うたがう",
+        "nghi ngờ",
+        "Cho rằng ai đó có thể có lỗi hoặc có ý xấu."
+      ],
+      [
+        "わずかな利益",
+        "わずかなりえき",
+        "lợi ích nhỏ",
+        "Lợi ích trước mắt không đáng kể."
+      ],
+      [
+        "不正",
+        "ふせい",
+        "gian dối",
+        "Hành động thiếu trung thực."
+      ],
+      [
+        "誠実",
+        "せいじつ",
+        "chính trực",
+        "Làm việc trung thực, có trách nhiệm."
+      ],
+      [
+        "事業",
+        "じぎょう",
+        "sự nghiệp",
+        "Công việc hoặc việc kinh doanh lâu dài."
+      ]
+    ],
+    "en": [
+      [
+        "mice",
+        "/maɪs/",
+        "lũ chuột",
+        "Nhóm nhiều con chuột."
+      ],
+      [
+        "steal food",
+        "/stiːl fuːd/",
+        "ăn vụng",
+        "Lén ăn thứ không được phép."
+      ],
+      [
+        "piece of meat",
+        "/piːs əv miːt/",
+        "miếng thịt",
+        "Một phần nhỏ của thịt."
+      ],
+      [
+        "panic",
+        "/ˈpænɪk/",
+        "hoảng hốt",
+        "Bất ngờ sợ hãi hoặc mất bình tĩnh."
+      ],
+      [
+        "household dog",
+        "/ˈhaʊshəʊld dɒɡ/",
+        "chó nhà",
+        "Chó được nuôi để giữ nhà."
+      ],
+      [
+        "wake up",
+        "/weɪk ʌp/",
+        "thức giấc",
+        "Chuyển từ ngủ sang tỉnh."
+      ],
+      [
+        "come up with a plan",
+        "/kʌm ʌp wɪð ə plæn/",
+        "nghĩ kế",
+        "Nghĩ ra một kế hoạch để đạt mục đích."
+      ],
+      [
+        "negotiate",
+        "/nɪˈɡəʊʃieɪt/",
+        "thương lượng",
+        "Trao đổi nhằm đạt thỏa thuận."
+      ],
+      [
+        "keep quiet",
+        "/kiːp ˈkwaɪət/",
+        "im lặng",
+        "Không nói hoặc không tiết lộ sự việc."
+      ],
+      [
+        "agree",
+        "/əˈɡriː/",
+        "đồng ý",
+        "Chấp nhận lời đề nghị."
+      ],
+      [
+        "flatly refuse",
+        "/ˈflætli rɪˈfjuːz/",
+        "từ chối thẳng thừng",
+        "Không chấp nhận và nói rõ ràng."
+      ],
+      [
+        "suspect",
+        "/səˈspekt/",
+        "nghi ngờ",
+        "Cho rằng ai đó có thể có lỗi hoặc có ý xấu."
+      ],
+      [
+        "small gain",
+        "/smɔːl ɡeɪn/",
+        "lợi ích nhỏ",
+        "Lợi ích trước mắt không đáng kể."
+      ],
+      [
+        "dishonesty",
+        "/dɪsˈɒnəsti/",
+        "gian dối",
+        "Hành động thiếu trung thực."
+      ],
+      [
+        "integrity",
+        "/ɪnˈteɡrəti/",
+        "chính trực",
+        "Làm việc trung thực, có trách nhiệm."
+      ],
+      [
+        "career",
+        "/kəˈrɪə/",
+        "sự nghiệp",
+        "Công việc hoặc việc kinh doanh lâu dài."
+      ]
+    ],
+    "cn": [
+      [
+        "一群老鼠",
+        "yì qún lǎoshǔ",
+        "lũ chuột",
+        "Nhóm nhiều con chuột."
+      ],
+      [
+        "偷吃",
+        "tōuchī",
+        "ăn vụng",
+        "Lén ăn thứ không được phép."
+      ],
+      [
+        "一块肉",
+        "yí kuài ròu",
+        "miếng thịt",
+        "Một phần nhỏ của thịt."
+      ],
+      [
+        "惊恐",
+        "jīngkǒng",
+        "hoảng hốt",
+        "Bất ngờ sợ hãi hoặc mất bình tĩnh."
+      ],
+      [
+        "看家狗",
+        "kānjiāgǒu",
+        "chó nhà",
+        "Chó được nuôi để giữ nhà."
+      ],
+      [
+        "醒来",
+        "xǐnglái",
+        "thức giấc",
+        "Chuyển từ ngủ sang tỉnh."
+      ],
+      [
+        "想出办法",
+        "xiǎngchū bànfǎ",
+        "nghĩ kế",
+        "Nghĩ ra một kế hoạch để đạt mục đích."
+      ],
+      [
+        "商量",
+        "shāngliang",
+        "thương lượng",
+        "Trao đổi nhằm đạt thỏa thuận."
+      ],
+      [
+        "保持沉默",
+        "bǎochí chénmò",
+        "im lặng",
+        "Không nói hoặc không tiết lộ sự việc."
+      ],
+      [
+        "同意",
+        "tóngyì",
+        "đồng ý",
+        "Chấp nhận lời đề nghị."
+      ],
+      [
+        "断然拒绝",
+        "duànrán jùjué",
+        "từ chối thẳng thừng",
+        "Không chấp nhận và nói rõ ràng."
+      ],
+      [
+        "怀疑",
+        "huáiyí",
+        "nghi ngờ",
+        "Cho rằng ai đó có thể có lỗi hoặc có ý xấu."
+      ],
+      [
+        "小利益",
+        "xiǎo lìyì",
+        "lợi ích nhỏ",
+        "Lợi ích trước mắt không đáng kể."
+      ],
+      [
+        "欺诈",
+        "qīzhà",
+        "gian dối",
+        "Hành động thiếu trung thực."
+      ],
+      [
+        "诚信",
+        "chéngxìn",
+        "chính trực",
+        "Làm việc trung thực, có trách nhiệm."
+      ],
+      [
+        "事业",
+        "shìyè",
+        "sự nghiệp",
+        "Công việc hoặc việc kinh doanh lâu dài."
+      ]
+    ],
+    "ko": [
+      [
+        "쥐들",
+        "jwideul",
+        "lũ chuột",
+        "Nhóm nhiều con chuột."
+      ],
+      [
+        "훔쳐 먹다",
+        "humchyeo meokda",
+        "ăn vụng",
+        "Lén ăn thứ không được phép."
+      ],
+      [
+        "고기 한 점",
+        "gogi han jeom",
+        "miếng thịt",
+        "Một phần nhỏ của thịt."
+      ],
+      [
+        "깜짝 놀라다",
+        "kkamjjak nollada",
+        "hoảng hốt",
+        "Bất ngờ sợ hãi hoặc mất bình tĩnh."
+      ],
+      [
+        "집주인의 개",
+        "jipjuinui gae",
+        "chó nhà",
+        "Chó được nuôi để giữ nhà."
+      ],
+      [
+        "깨어나다",
+        "kkaeeonada",
+        "thức giấc",
+        "Chuyển từ ngủ sang tỉnh."
+      ],
+      [
+        "꾀를 내다",
+        "kkoereul naeda",
+        "nghĩ kế",
+        "Nghĩ ra một kế hoạch để đạt mục đích."
+      ],
+      [
+        "제안하다",
+        "jeanhada",
+        "thương lượng",
+        "Trao đổi nhằm đạt thỏa thuận."
+      ],
+      [
+        "모른 척하다",
+        "moreun cheokhada",
+        "im lặng",
+        "Không nói hoặc không tiết lộ sự việc."
+      ],
+      [
+        "동의하다",
+        "donguihada",
+        "đồng ý",
+        "Chấp nhận lời đề nghị."
+      ],
+      [
+        "단호하게 거절하다",
+        "danhohage geojeolhada",
+        "từ chối thẳng thừng",
+        "Không chấp nhận và nói rõ ràng."
+      ],
+      [
+        "의심하다",
+        "uisimhada",
+        "nghi ngờ",
+        "Cho rằng ai đó có thể có lỗi hoặc có ý xấu."
+      ],
+      [
+        "작은 이익",
+        "jageun iik",
+        "lợi ích nhỏ",
+        "Lợi ích trước mắt không đáng kể."
+      ],
+      [
+        "속임수",
+        "sogimsu",
+        "gian dối",
+        "Hành động thiếu trung thực."
+      ],
+      [
+        "정직",
+        "jeongjik",
+        "chính trực",
+        "Làm việc trung thực, có trách nhiệm."
+      ],
+      [
+        "사업",
+        "saeop",
+        "sự nghiệp",
+        "Công việc hoặc việc kinh doanh lâu dài."
+      ]
+    ]
+  },
+  "rows": [
+    {
+      "vi": "Một lũ chuột trèo lên bàn định ăn vụng thịt nhưng lại hoảng hốt vì thấy con chó của chủ nhà nằm cạnh bàn thức giấc. Chúng bèn nghĩ kế và dịu ngọt thương lượng với con chó:",
+      "ja": "ネズミたちが肉を盗み食いしようとテーブルに上ると、そばで寝ていた飼い犬が目を覚ました。驚いたネズミたちは策を考え、甘い言葉で犬に持ちかけた。",
+      "en": "A group of mice climbed onto a table to steal some meat, but panicked when the household dog lying nearby woke up. They came up with a plan and tried to sweet-talk him.",
+      "cn": "一群老鼠爬上桌子想偷吃肉，却惊恐地发现躺在桌边的看家狗醒了。它们想出一个办法，甜言蜜语地和狗商量。",
+      "ko": "쥐들이 고기를 훔쳐 먹으려고 식탁에 올라갔다가 옆에서 자고 있던 집주인의 개가 깨어나자 깜짝 놀랐다. 쥐들은 꾀를 내어 다정한 말로 개에게 제안했다."
+    },
+    {
+      "vi": "– Này anh chó, nếu anh im lặng thì chúng tôi sẽ chia cho anh một miếng thịt, anh đồng ý chứ?",
+      "ja": "「犬さん、黙っていてくれたら肉を一切れ分けてあげるよ。どうだい？」",
+      "en": "“Hey, Mr. Dog, if you keep quiet, we’ll give you a piece of meat. Do you agree?”",
+      "cn": "“狗大哥，只要你保持沉默，我们就分你一块肉，你同意吗？”",
+      "ko": "“개 형님, 모른 척해 주시면 고기 한 점을 나눠 드릴게요. 어때요?”"
+    },
+    {
+      "vi": "Chó nghiêm mặt, từ chối thẳng thừng:",
+      "ja": "犬は真剣な顔で、きっぱりと断った。",
+      "en": "The dog looked serious and flatly refused.",
+      "cn": "狗板着脸，断然拒绝了。",
+      "ko": "개는 진지한 얼굴로 단호하게 거절했다."
+    },
+    {
+      "vi": "– Bọn mày mau cút đi! Bà chủ mà thấy thịt mất thì chắc chắn sẽ nghi ngờ ta. Lúc ấy ta lại trở thành miếng thịt trên bàn chứ chẳng chơi!",
+      "ja": "「さっさと出ていけ！ 肉がなくなれば、女主人はきっと私を疑う。今度は私がテーブルの上の肉になるかもしれないぞ！」",
+      "en": "“Get out of here! If the mistress finds the meat missing, she will certainly suspect me. Then I might end up as the meat on the table myself!”",
+      "cn": "“你们赶快滚开！女主人发现肉少了，肯定会怀疑我。到时候，说不定我就会变成桌上的一块肉！”",
+      "ko": "“당장 꺼져! 주인 아주머니가 고기가 없어진 걸 알면 틀림없이 나를 의심할 거야. 그때는 내가 식탁 위의 고기가 될 수도 있다고!”"
+    },
+    {
+      "vi": "Bài học kinh doanh: Đừng vì một chút lợi ích nhỏ mà kinh doanh gian dối suốt cả cuộc đời, hãy kinh doanh có tâm vì bạn chẳng biết lúc nào sự nghiệp của mình rơi xuống hố đâu!",
+      "ja": "商売の教訓：わずかな利益のために不正に手を染めてはいけない。誠実に商売をしよう。いつ事業が行き詰まるか分からないのだから。",
+      "en": "Business lesson: Never let a small gain lead you into a lifetime of dishonesty. Do business with integrity, because you never know when your career might come crashing down.",
+      "cn": "经营启示：不要为了眼前的一点小利益而陷入一生的欺诈。做生意要讲诚信，因为你不知道自己的事业什么时候会跌入低谷。",
+      "ko": "사업의 교훈: 작은 이익 때문에 평생 속임수를 쓰지 말자. 언제 사업이 무너질지 모르니 정직한 마음으로 일해야 한다."
+    }
+  ],
+  "sourceImage": "free-content/02.webp",
+  "vocabNote": "Từ và cụm từ theo nội dung truyện; một số được đưa về dạng từ điển."
+}

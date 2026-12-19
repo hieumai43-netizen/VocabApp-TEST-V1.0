@@ -1,0 +1,502 @@
+{
+  "id": "free-04",
+  "number": 4,
+  "title": "Khó khăn thử thách để lại gì?",
+  "titles": {
+    "vi": "Khó khăn thử thách để lại gì?",
+    "ja": "困難は何を残すのか",
+    "en": "What do challenges leave behind?",
+    "cn": "困难和挑战留下什么？",
+    "ko": "어려움과 도전은 무엇을 남길까?"
+  },
+  "category": "Truyền cảm hứng",
+  "cover": 4,
+  "words": {
+    "ja": [
+      [
+        "苦難",
+        "くなん",
+        "gian nan",
+        "Hoàn cảnh khó khăn, nhiều trở ngại."
+      ],
+      [
+        "試練",
+        "しれん",
+        "thử thách",
+        "Việc khó đòi hỏi khả năng vượt qua."
+      ],
+      [
+        "乗り越える",
+        "のりこえる",
+        "vượt qua",
+        "Đi qua và thoát khỏi điều khó khăn."
+      ],
+      [
+        "心が傷つく",
+        "こころがきずつく",
+        "tổn thương",
+        "Bị đau về thể chất hoặc tinh thần."
+      ],
+      [
+        "信頼を失う",
+        "しんらいをうしなう",
+        "mất niềm tin",
+        "Không còn tin tưởng vào điều từng hy vọng."
+      ],
+      [
+        "賢い",
+        "かしこい",
+        "thông thái",
+        "Có kiến thức và kinh nghiệm sâu sắc."
+      ],
+      [
+        "助言",
+        "じょげん",
+        "lời khuyên",
+        "Ý kiến giúp người khác quyết định."
+      ],
+      [
+        "鍋",
+        "なべ",
+        "chiếc nồi",
+        "Đồ dùng để nấu thức ăn hoặc đun nước."
+      ],
+      [
+        "ニンジン",
+        "ニンジン",
+        "cà rốt",
+        "Loại rau củ màu cam."
+      ],
+      [
+        "塩",
+        "しお",
+        "muối",
+        "Gia vị có thể hòa tan trong nước."
+      ],
+      [
+        "卵",
+        "たまご",
+        "quả trứng",
+        "Thực phẩm có vỏ mỏng, nhân bên trong."
+      ],
+      [
+        "熱湯",
+        "ねっとう",
+        "nước sôi",
+        "Nước đang sôi do được đun nóng."
+      ],
+      [
+        "考え深げに",
+        "かんがえふかげに",
+        "trầm ngâm",
+        "Im lặng trong lúc suy nghĩ sâu."
+      ],
+      [
+        "溶ける",
+        "とける",
+        "hòa tan",
+        "Chất rắn tan và phân tán trong chất lỏng."
+      ],
+      [
+        "柔らかくなる",
+        "やわらかくなる",
+        "mềm đi",
+        "Trở nên không còn cứng như trước."
+      ],
+      [
+        "もろい",
+        "もろい",
+        "mong manh",
+        "Dễ vỡ hoặc dễ bị tổn thương."
+      ],
+      [
+        "貴重なチャンス",
+        "きちょうなチャンス",
+        "cơ hội vàng",
+        "Cơ hội tốt, đáng nắm bắt."
+      ],
+      [
+        "とらえる",
+        "とらえる",
+        "nắm bắt",
+        "Tận dụng kịp thời cơ hội."
+      ]
+    ],
+    "en": [
+      [
+        "hardship",
+        "/ˈhɑːdʃɪp/",
+        "gian nan",
+        "Hoàn cảnh khó khăn, nhiều trở ngại."
+      ],
+      [
+        "challenge",
+        "/ˈtʃælɪndʒ/",
+        "thử thách",
+        "Việc khó đòi hỏi khả năng vượt qua."
+      ],
+      [
+        "get through",
+        "/ɡet θruː/",
+        "vượt qua",
+        "Đi qua và thoát khỏi điều khó khăn."
+      ],
+      [
+        "hurt",
+        "/hɜːt/",
+        "tổn thương",
+        "Bị đau về thể chất hoặc tinh thần."
+      ],
+      [
+        "lose faith",
+        "/luːz feɪθ/",
+        "mất niềm tin",
+        "Không còn tin tưởng vào điều từng hy vọng."
+      ],
+      [
+        "wise",
+        "/waɪz/",
+        "thông thái",
+        "Có kiến thức và kinh nghiệm sâu sắc."
+      ],
+      [
+        "advice",
+        "/ədˈvaɪs/",
+        "lời khuyên",
+        "Ý kiến giúp người khác quyết định."
+      ],
+      [
+        "pot",
+        "/pɒt/",
+        "chiếc nồi",
+        "Đồ dùng để nấu thức ăn hoặc đun nước."
+      ],
+      [
+        "carrot",
+        "/ˈkærət/",
+        "cà rốt",
+        "Loại rau củ màu cam."
+      ],
+      [
+        "salt",
+        "/sɔːlt/",
+        "muối",
+        "Gia vị có thể hòa tan trong nước."
+      ],
+      [
+        "egg",
+        "/eɡ/",
+        "quả trứng",
+        "Thực phẩm có vỏ mỏng, nhân bên trong."
+      ],
+      [
+        "boiling water",
+        "/ˈbɔɪlɪŋ ˈwɔːtə/",
+        "nước sôi",
+        "Nước đang sôi do được đun nóng."
+      ],
+      [
+        "thoughtfully",
+        "/ˈθɔːtfəli/",
+        "trầm ngâm",
+        "Im lặng trong lúc suy nghĩ sâu."
+      ],
+      [
+        "dissolve",
+        "/dɪˈzɒlv/",
+        "hòa tan",
+        "Chất rắn tan và phân tán trong chất lỏng."
+      ],
+      [
+        "soften",
+        "/ˈsɒfən/",
+        "mềm đi",
+        "Trở nên không còn cứng như trước."
+      ],
+      [
+        "fragile",
+        "/ˈfrædʒaɪl/",
+        "mong manh",
+        "Dễ vỡ hoặc dễ bị tổn thương."
+      ],
+      [
+        "golden opportunity",
+        "/ˈɡəʊldən ˌɒpəˈtjuːnəti/",
+        "cơ hội vàng",
+        "Cơ hội tốt, đáng nắm bắt."
+      ],
+      [
+        "seize",
+        "/siːz/",
+        "nắm bắt",
+        "Tận dụng kịp thời cơ hội."
+      ]
+    ],
+    "cn": [
+      [
+        "困境",
+        "kùnjìng",
+        "gian nan",
+        "Hoàn cảnh khó khăn, nhiều trở ngại."
+      ],
+      [
+        "挑战",
+        "tiǎozhàn",
+        "thử thách",
+        "Việc khó đòi hỏi khả năng vượt qua."
+      ],
+      [
+        "穿越",
+        "chuānyuè",
+        "vượt qua",
+        "Đi qua và thoát khỏi điều khó khăn."
+      ],
+      [
+        "受伤",
+        "shòushāng",
+        "tổn thương",
+        "Bị đau về thể chất hoặc tinh thần."
+      ],
+      [
+        "失去信心",
+        "shīqù xìnxīn",
+        "mất niềm tin",
+        "Không còn tin tưởng vào điều từng hy vọng."
+      ],
+      [
+        "睿智",
+        "ruìzhì",
+        "thông thái",
+        "Có kiến thức và kinh nghiệm sâu sắc."
+      ],
+      [
+        "建议",
+        "jiànyì",
+        "lời khuyên",
+        "Ý kiến giúp người khác quyết định."
+      ],
+      [
+        "锅",
+        "guō",
+        "chiếc nồi",
+        "Đồ dùng để nấu thức ăn hoặc đun nước."
+      ],
+      [
+        "胡萝卜",
+        "húluóbo",
+        "cà rốt",
+        "Loại rau củ màu cam."
+      ],
+      [
+        "盐",
+        "yán",
+        "muối",
+        "Gia vị có thể hòa tan trong nước."
+      ],
+      [
+        "鸡蛋",
+        "jīdàn",
+        "quả trứng",
+        "Thực phẩm có vỏ mỏng, nhân bên trong."
+      ],
+      [
+        "沸水",
+        "fèishuǐ",
+        "nước sôi",
+        "Nước đang sôi do được đun nóng."
+      ],
+      [
+        "若有所思",
+        "ruò yǒu suǒ sī",
+        "trầm ngâm",
+        "Im lặng trong lúc suy nghĩ sâu."
+      ],
+      [
+        "溶化",
+        "rónghuà",
+        "hòa tan",
+        "Chất rắn tan và phân tán trong chất lỏng."
+      ],
+      [
+        "变软",
+        "biàn ruǎn",
+        "mềm đi",
+        "Trở nên không còn cứng như trước."
+      ],
+      [
+        "脆弱",
+        "cuìruò",
+        "mong manh",
+        "Dễ vỡ hoặc dễ bị tổn thương."
+      ],
+      [
+        "宝贵的机会",
+        "bǎoguì de jīhuì",
+        "cơ hội vàng",
+        "Cơ hội tốt, đáng nắm bắt."
+      ],
+      [
+        "把握",
+        "bǎwò",
+        "nắm bắt",
+        "Tận dụng kịp thời cơ hội."
+      ]
+    ],
+    "ko": [
+      [
+        "고난",
+        "gonan",
+        "gian nan",
+        "Hoàn cảnh khó khăn, nhiều trở ngại."
+      ],
+      [
+        "도전",
+        "dojeon",
+        "thử thách",
+        "Việc khó đòi hỏi khả năng vượt qua."
+      ],
+      [
+        "통과하다",
+        "tonggwahada",
+        "vượt qua",
+        "Đi qua và thoát khỏi điều khó khăn."
+      ],
+      [
+        "상처받다",
+        "sangcheobatda",
+        "tổn thương",
+        "Bị đau về thể chất hoặc tinh thần."
+      ],
+      [
+        "믿음을 잃다",
+        "mideumeul ilda",
+        "mất niềm tin",
+        "Không còn tin tưởng vào điều từng hy vọng."
+      ],
+      [
+        "지혜롭다",
+        "jihyeropda",
+        "thông thái",
+        "Có kiến thức và kinh nghiệm sâu sắc."
+      ],
+      [
+        "조언",
+        "joeon",
+        "lời khuyên",
+        "Ý kiến giúp người khác quyết định."
+      ],
+      [
+        "냄비",
+        "naembi",
+        "chiếc nồi",
+        "Đồ dùng để nấu thức ăn hoặc đun nước."
+      ],
+      [
+        "당근",
+        "danggeun",
+        "cà rốt",
+        "Loại rau củ màu cam."
+      ],
+      [
+        "소금",
+        "sogeum",
+        "muối",
+        "Gia vị có thể hòa tan trong nước."
+      ],
+      [
+        "달걀",
+        "dalgyal",
+        "quả trứng",
+        "Thực phẩm có vỏ mỏng, nhân bên trong."
+      ],
+      [
+        "끓는 물",
+        "kkeulneun mul",
+        "nước sôi",
+        "Nước đang sôi do được đun nóng."
+      ],
+      [
+        "생각에 잠기다",
+        "saenggage jamgida",
+        "trầm ngâm",
+        "Im lặng trong lúc suy nghĩ sâu."
+      ],
+      [
+        "녹다",
+        "nokda",
+        "hòa tan",
+        "Chất rắn tan và phân tán trong chất lỏng."
+      ],
+      [
+        "부드러워지다",
+        "budeureowojida",
+        "mềm đi",
+        "Trở nên không còn cứng như trước."
+      ],
+      [
+        "연약하다",
+        "yeonyakhada",
+        "mong manh",
+        "Dễ vỡ hoặc dễ bị tổn thương."
+      ],
+      [
+        "황금 같은 기회",
+        "hwanggeum gateun gihoe",
+        "cơ hội vàng",
+        "Cơ hội tốt, đáng nắm bắt."
+      ],
+      [
+        "붙잡다",
+        "butjapda",
+        "nắm bắt",
+        "Tận dụng kịp thời cơ hội."
+      ]
+    ]
+  },
+  "rows": [
+    {
+      "vi": "“Con đường ngắn nhất để thoát khỏi gian nan là đi xuyên qua nó”.",
+      "ja": "「苦難から抜け出す一番短い道は、その中を通り抜けることだ。」",
+      "en": "“The shortest way out of hardship is through it.”",
+      "cn": "“走出困境的最短道路，就是穿越困境本身。”",
+      "ko": "“고난에서 벗어나는 가장 짧은 길은 그 고난을 통과하는 것이다.”"
+    },
+    {
+      "vi": "Một chàng trai đang gặp nhiều khó khăn, anh bị tổn thương và trở nên mất niềm tin vào cuộc sống. Anh đến hỏi một ông già thông thái.",
+      "ja": "ある若者は多くの困難に直面し、心が傷つき、人生への信頼を失いかけていた。彼は賢い老人のもとに相談に行った。",
+      "en": "A young man was facing many difficulties. Hurt and losing faith in life, he sought advice from a wise old man.",
+      "cn": "一个年轻人遇到了很多困难，内心受伤，渐渐失去对生活的信心。他向一位睿智的老人请教。",
+      "ko": "한 청년이 많은 어려움을 겪으며 상처받고 삶에 대한 믿음을 잃어 가고 있었다. 그는 지혜로운 노인을 찾아가 조언을 구했다."
+    },
+    {
+      "vi": "Nghe kể xong, ông chẳng nói lời nào mà chỉ im lặng đặt chiếc nồi lên bếp, đổ vào nồi một ít nước và cho vào một củ cà rốt, một cục muối và một quả trứng. Sau khi đun sôi, ông mở nắp và trầm ngâm nhìn anh ta.",
+      "ja": "話を聞き終えた老人は何も言わず、鍋を火にかけ、水とニンジン、塩のかたまり、卵を入れた。沸騰するとふたを開け、考え深げに若者を見つめた。",
+      "en": "After listening, the old man said nothing. He put a pot on the stove, added water, a carrot, a lump of salt and an egg. Once the water boiled, he lifted the lid and looked thoughtfully at the young man.",
+      "cn": "老人听完后什么也没说，默默把锅放在炉子上，倒入一些水，再放进一根胡萝卜、一块盐和一个鸡蛋。水烧开后，他揭开锅盖，若有所思地看着年轻人。",
+      "ko": "이야기를 들은 노인은 말없이 냄비를 불에 올리고 물과 당근 하나, 소금 덩어리 하나, 달걀 하나를 넣었다. 물이 끓자 뚜껑을 열고 생각에 잠긴 채 청년을 바라보았다."
+    },
+    {
+      "vi": "Sau một hồi ông bắt đầu nói: “Ai sống trên đời cũng phải trải qua khó khăn, thử thách cả. Nhưng điều quan trọng là sau đó mọi việc sẽ như thế nào?”",
+      "ja": "しばらくして老人は言った。「誰もが人生で困難や試練を経験する。だが大切なのは、そのあとどうなるかだ。」",
+      "en": "After a while he spoke: “Everyone faces difficulties and challenges in life. But what matters is what happens afterward.”",
+      "cn": "过了一会儿，老人说道：“每个人一生中都会经历困难和挑战。但重要的是，经历之后会变成什么样。”",
+      "ko": "잠시 후 노인이 말했다. “누구나 살면서 어려움과 도전을 겪지. 하지만 중요한 것은 그 뒤에 어떻게 되느냐는 거야.”"
+    },
+    {
+      "vi": "“Hãy nhìn xem cục muối với vẻ rắn chắc bên ngoài nhưng khi bỏ vào nước là tan, củ cà rốt cứng cáp khi bị nóng cũng trở nên mềm đi. Còn quả trứng tuy mỏng manh nhưng khi qua nước sôi nóng bỏng lại trở nên cứng cáp hơn.”",
+      "ja": "「塩は硬そうに見えるが、水に入れると溶ける。硬いニンジンも熱を加えると柔らかくなる。だが、もろい卵は熱湯を通してかえって硬くなる。」",
+      "en": "“Look at the salt: it seems solid outside, but dissolves in water. The firm carrot softens when heated. Yet the fragile egg becomes firmer after going through boiling water.”",
+      "cn": "“你看，盐块外表坚硬，放进水里却会溶化；结实的胡萝卜受热后也变软了。鸡蛋虽然脆弱，经过滚烫的开水反而变得更坚实。”",
+      "ko": "“소금은 겉보기엔 단단하지만 물에 넣으면 녹고, 단단한 당근도 열을 받으면 부드러워진단다. 그러나 연약한 달걀은 끓는 물을 거치고 나면 오히려 더 단단해지지.”"
+    },
+    {
+      "vi": "“Một thử thách cũng có thể trở thành một cơ hội vàng khi ta biết nắm bắt và xoay chuyển nó.”",
+      "ja": "「試練も、うまくとらえて乗り越えれば、貴重なチャンスに変えることができる。」",
+      "en": "“A challenge can also become a golden opportunity if we know how to seize it and turn it around.”",
+      "cn": "“只要懂得把握并改变局势，一次挑战也能成为一个宝贵的机会。”",
+      "ko": "“도전을 잘 붙잡고 상황을 바꿀 줄 안다면 황금 같은 기회가 될 수도 있단다.”"
+    }
+  ],
+  "sourceImage": "free-content/04.webp",
+  "vocabNote": "Từ và cụm từ theo nội dung truyện; một số được đưa về dạng từ điển."
+}

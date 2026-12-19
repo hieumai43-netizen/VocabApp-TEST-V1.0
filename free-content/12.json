@@ -1,0 +1,554 @@
+{
+  "id": "free-12",
+  "number": 12,
+  "title": "Bác Hồ – Hành trình 1911–1969",
+  "titles": {
+    "vi": "Bác Hồ – Hành trình 1911–1969",
+    "ja": "ホー・チ・ミンの歩み 1911–1969",
+    "en": "Ho Chi Minh: A journey, 1911–1969",
+    "cn": "胡志明的历程 1911–1969",
+    "ko": "호찌민의 여정 1911–1969"
+  },
+  "category": "Lịch sử Việt Nam",
+  "cover": 12,
+  "words": {
+    "ja": [
+      [
+        "主席",
+        "しゅせき",
+        "Chủ tịch",
+        "Chức danh đứng đầu một cơ quan hoặc nhà nước."
+      ],
+      [
+        "歩み",
+        "あゆみ",
+        "hành trình",
+        "Chặng đường dài, nghĩa đen hoặc nghĩa bóng."
+      ],
+      [
+        "港",
+        "みなと",
+        "bến cảng",
+        "Nơi tàu thuyền neo đậu."
+      ],
+      [
+        "出発する",
+        "しゅっぱつする",
+        "rời đi",
+        "Bắt đầu chuyến đi từ một nơi."
+      ],
+      [
+        "ベトナムの歴史",
+        "ベトナムのれきし",
+        "lịch sử Việt Nam",
+        "Các sự kiện và quá trình lịch sử của Việt Nam."
+      ],
+      [
+        "祖国",
+        "そこく",
+        "tổ quốc",
+        "Đất nước mà một người gắn bó."
+      ],
+      [
+        "独立",
+        "どくりつ",
+        "độc lập",
+        "Tự chủ, không chịu sự thống trị của bên khác."
+      ],
+      [
+        "自由",
+        "じゆう",
+        "tự do",
+        "Quyền sống và hành động không bị áp đặt trái phép."
+      ],
+      [
+        "民族",
+        "みんぞく",
+        "dân tộc",
+        "Cộng đồng người có bản sắc lịch sử, văn hóa chung."
+      ],
+      [
+        "人民",
+        "じんみん",
+        "nhân dân",
+        "Người dân của một đất nước."
+      ],
+      [
+        "革命",
+        "かくめい",
+        "cách mạng",
+        "Quá trình thay đổi sâu sắc về chính trị hoặc xã hội."
+      ],
+      [
+        "粘り強さ",
+        "ねばりづよさ",
+        "kiên trì",
+        "Tiếp tục cố gắng dù gặp trở ngại."
+      ],
+      [
+        "質素",
+        "しっそ",
+        "giản dị",
+        "Không cầu kỳ, sống hoặc thể hiện đơn giản."
+      ],
+      [
+        "献身",
+        "けんしん",
+        "cống hiến",
+        "Đóng góp công sức vì một mục tiêu lớn."
+      ],
+      [
+        "遺産",
+        "いさん",
+        "di sản",
+        "Những giá trị được để lại cho thế hệ sau."
+      ]
+    ],
+    "en": [
+      [
+        "president",
+        "/ˈprezɪdənt/",
+        "Chủ tịch",
+        "Chức danh đứng đầu một cơ quan hoặc nhà nước."
+      ],
+      [
+        "journey",
+        "/ˈdʒɜːni/",
+        "hành trình",
+        "Chặng đường dài, nghĩa đen hoặc nghĩa bóng."
+      ],
+      [
+        "wharf",
+        "/wɔːf/",
+        "bến cảng",
+        "Nơi tàu thuyền neo đậu."
+      ],
+      [
+        "depart",
+        "/dɪˈpɑːt/",
+        "rời đi",
+        "Bắt đầu chuyến đi từ một nơi."
+      ],
+      [
+        "Vietnamese history",
+        "/ˌvjetnəˈmiːz ˈhɪstəri/",
+        "lịch sử Việt Nam",
+        "Các sự kiện và quá trình lịch sử của Việt Nam."
+      ],
+      [
+        "homeland",
+        "/ˈhəʊmlænd/",
+        "tổ quốc",
+        "Đất nước mà một người gắn bó."
+      ],
+      [
+        "independence",
+        "/ˌɪndɪˈpendəns/",
+        "độc lập",
+        "Tự chủ, không chịu sự thống trị của bên khác."
+      ],
+      [
+        "freedom",
+        "/ˈfriːdəm/",
+        "tự do",
+        "Quyền sống và hành động không bị áp đặt trái phép."
+      ],
+      [
+        "nation",
+        "/ˈneɪʃən/",
+        "dân tộc",
+        "Cộng đồng người có bản sắc lịch sử, văn hóa chung."
+      ],
+      [
+        "the people",
+        "/ðə ˈpiːpəl/",
+        "nhân dân",
+        "Người dân của một đất nước."
+      ],
+      [
+        "revolution",
+        "/ˌrevəˈluːʃən/",
+        "cách mạng",
+        "Quá trình thay đổi sâu sắc về chính trị hoặc xã hội."
+      ],
+      [
+        "perseverance",
+        "/ˌpɜːsɪˈvɪərəns/",
+        "kiên trì",
+        "Tiếp tục cố gắng dù gặp trở ngại."
+      ],
+      [
+        "simplicity",
+        "/sɪmˈplɪsəti/",
+        "giản dị",
+        "Không cầu kỳ, sống hoặc thể hiện đơn giản."
+      ],
+      [
+        "dedication",
+        "/ˌdedɪˈkeɪʃən/",
+        "cống hiến",
+        "Đóng góp công sức vì một mục tiêu lớn."
+      ],
+      [
+        "legacy",
+        "/ˈleɡəsi/",
+        "di sản",
+        "Những giá trị được để lại cho thế hệ sau."
+      ]
+    ],
+    "cn": [
+      [
+        "主席",
+        "zhǔxí",
+        "Chủ tịch",
+        "Chức danh đứng đầu một cơ quan hoặc nhà nước."
+      ],
+      [
+        "历程",
+        "lìchéng",
+        "hành trình",
+        "Chặng đường dài, nghĩa đen hoặc nghĩa bóng."
+      ],
+      [
+        "港口",
+        "gǎngkǒu",
+        "bến cảng",
+        "Nơi tàu thuyền neo đậu."
+      ],
+      [
+        "离开",
+        "líkāi",
+        "rời đi",
+        "Bắt đầu chuyến đi từ một nơi."
+      ],
+      [
+        "越南历史",
+        "Yuènán lìshǐ",
+        "lịch sử Việt Nam",
+        "Các sự kiện và quá trình lịch sử của Việt Nam."
+      ],
+      [
+        "祖国",
+        "zǔguó",
+        "tổ quốc",
+        "Đất nước mà một người gắn bó."
+      ],
+      [
+        "独立",
+        "dúlì",
+        "độc lập",
+        "Tự chủ, không chịu sự thống trị của bên khác."
+      ],
+      [
+        "自由",
+        "zìyóu",
+        "tự do",
+        "Quyền sống và hành động không bị áp đặt trái phép."
+      ],
+      [
+        "民族",
+        "mínzú",
+        "dân tộc",
+        "Cộng đồng người có bản sắc lịch sử, văn hóa chung."
+      ],
+      [
+        "人民",
+        "rénmín",
+        "nhân dân",
+        "Người dân của một đất nước."
+      ],
+      [
+        "革命",
+        "gémìng",
+        "cách mạng",
+        "Quá trình thay đổi sâu sắc về chính trị hoặc xã hội."
+      ],
+      [
+        "坚持",
+        "jiānchí",
+        "kiên trì",
+        "Tiếp tục cố gắng dù gặp trở ngại."
+      ],
+      [
+        "朴素",
+        "pǔsù",
+        "giản dị",
+        "Không cầu kỳ, sống hoặc thể hiện đơn giản."
+      ],
+      [
+        "奉献",
+        "fèngxiàn",
+        "cống hiến",
+        "Đóng góp công sức vì một mục tiêu lớn."
+      ],
+      [
+        "遗产",
+        "yíchǎn",
+        "di sản",
+        "Những giá trị được để lại cho thế hệ sau."
+      ]
+    ],
+    "ko": [
+      [
+        "주석",
+        "juseok",
+        "Chủ tịch",
+        "Chức danh đứng đầu một cơ quan hoặc nhà nước."
+      ],
+      [
+        "여정",
+        "yeojeong",
+        "hành trình",
+        "Chặng đường dài, nghĩa đen hoặc nghĩa bóng."
+      ],
+      [
+        "항구",
+        "hanggu",
+        "bến cảng",
+        "Nơi tàu thuyền neo đậu."
+      ],
+      [
+        "떠나다",
+        "tteonada",
+        "rời đi",
+        "Bắt đầu chuyến đi từ một nơi."
+      ],
+      [
+        "베트남 역사",
+        "beteunam yeoksa",
+        "lịch sử Việt Nam",
+        "Các sự kiện và quá trình lịch sử của Việt Nam."
+      ],
+      [
+        "조국",
+        "joguk",
+        "tổ quốc",
+        "Đất nước mà một người gắn bó."
+      ],
+      [
+        "독립",
+        "dongnip",
+        "độc lập",
+        "Tự chủ, không chịu sự thống trị của bên khác."
+      ],
+      [
+        "자유",
+        "jayu",
+        "tự do",
+        "Quyền sống và hành động không bị áp đặt trái phép."
+      ],
+      [
+        "민족",
+        "minjok",
+        "dân tộc",
+        "Cộng đồng người có bản sắc lịch sử, văn hóa chung."
+      ],
+      [
+        "인민",
+        "inmin",
+        "nhân dân",
+        "Người dân của một đất nước."
+      ],
+      [
+        "혁명",
+        "hyeongmyeong",
+        "cách mạng",
+        "Quá trình thay đổi sâu sắc về chính trị hoặc xã hội."
+      ],
+      [
+        "끈기",
+        "kkeungi",
+        "kiên trì",
+        "Tiếp tục cố gắng dù gặp trở ngại."
+      ],
+      [
+        "소박함",
+        "sobakham",
+        "giản dị",
+        "Không cầu kỳ, sống hoặc thể hiện đơn giản."
+      ],
+      [
+        "헌신",
+        "heonsin",
+        "cống hiến",
+        "Đóng góp công sức vì một mục tiêu lớn."
+      ],
+      [
+        "유산",
+        "yusan",
+        "di sản",
+        "Những giá trị được để lại cho thế hệ sau."
+      ]
+    ]
+  },
+  "kind": "review",
+  "media": "free-content/12.mp4",
+  "mediaType": "video",
+  "duration": "5:00",
+  "language": "vi",
+  "cues": [
+    {
+      "start": 0,
+      "end": 19.611,
+      "vi": "Từ bến Nhà Rồng — Nguyễn Tất Thành rời Sài Gòn với tên gọi Văn Ba.",
+      "ja": "ニャロン埠頭から — グエン・タット・タインはヴァン・バーの名でサイゴンを出発した。",
+      "en": "From Nhà Rồng Wharf — Nguyễn Tất Thành left Saigon under the name Văn Ba.",
+      "cn": "从龙屋码头出发——阮必成以文三之名离开西贡。",
+      "ko": "나롱 부두에서 — 응우옌 떳 타인은 반 바라는 이름으로 사이공을 떠났다."
+    },
+    {
+      "start": 19.611,
+      "end": 37.778,
+      "vi": "Những năm xa xứ — Qua nhiều châu lục, người phụ bếp trẻ tuổi vừa làm việc vừa học hỏi.",
+      "ja": "海外生活の日々 — 若い調理助手は大陸を巡り、働きながら学んだ。",
+      "en": "Years abroad — Across several continents, the young kitchen assistant worked and learned.",
+      "cn": "旅居海外的岁月——这位年轻的厨工走过多个大洲，边工作边学习。",
+      "ko": "타향에서 보낸 세월 — 젊은 주방 보조는 여러 대륙을 다니며 일하고 배웠다."
+    },
+    {
+      "start": 37.778,
+      "end": 56,
+      "vi": "Tám điểm yêu sách — Tại Paris, một cái tên xuất hiện trên bản yêu sách gửi tới Versailles.",
+      "ja": "八項目の要求 — パリで、ヴェルサイユに送られた請願書に一つの名前が現れた。",
+      "en": "Eight demands — In Paris, a name appeared on the petition submitted to Versailles.",
+      "cn": "八项诉求——在巴黎，一份递交凡尔赛的请愿书上出现了一个名字。",
+      "ko": "여덟 가지 요구 — 파리에서 베르사유에 제출된 청원서에 한 이름이 등장했다."
+    },
+    {
+      "start": 56,
+      "end": 74.611,
+      "vi": "Nguyễn Ái Quốc — Từ những trang luận cương đến Đại hội Tours ở Pháp.",
+      "ja": "グエン・アイ・クオック — テーゼを読み、フランスのトゥール大会へ。",
+      "en": "Nguyễn Ái Quốc — From reading the theses to the Tours Congress in France.",
+      "cn": "阮爱国——从阅读论纲到参加法国图尔大会。",
+      "ko": "응우옌 아이 꾸옥 — 테제를 읽고 프랑스 투르 대회에 이르기까지."
+    },
+    {
+      "start": 74.611,
+      "end": 92.389,
+      "vi": "Người cùng khổ — Tờ báo Le Paria kể chuyện đời sống ở các thuộc địa của Pháp.",
+      "ja": "『被圧迫者』— 新聞ル・パリアはフランス植民地の暮らしを伝えた。",
+      "en": "Le Paria — The newspaper described life in France's colonies.",
+      "cn": "《被压迫者报》——报道法国殖民地的生活。",
+      "ko": "르 파리아 — 이 신문은 프랑스 식민지의 삶을 전했다."
+    },
+    {
+      "start": 92.389,
+      "end": 109.389,
+      "vi": "Những ngày ở Liên Xô — Tiếng nói của người nông dân thuộc địa tại các diễn đàn quốc tế.",
+      "ja": "ソ連での日々 — 国際的な場で植民地の農民の声を伝えた。",
+      "en": "Days in the Soviet Union — A voice for colonial peasants in international forums.",
+      "cn": "在苏联的日子——在国际论坛上传达殖民地农民的声音。",
+      "ko": "소련에서의 나날 — 국제 무대에서 식민지 농민의 목소리를 전했다."
+    },
+    {
+      "start": 109.389,
+      "end": 127,
+      "vi": "Lớp học ở Quảng Châu — Từ những bài giảng cho thanh niên đến cuốn Đường Kách mệnh.",
+      "ja": "広州での授業 — 青年への講義から『革命の道』へ。",
+      "en": "Classes in Guangzhou — From lectures for young people to The Revolutionary Path.",
+      "cn": "广州的课堂——从面向青年的讲课到《革命之路》。",
+      "ko": "광저우의 교실 — 청년들을 위한 강의에서 《혁명의 길》까지."
+    },
+    {
+      "start": 127,
+      "end": 145.778,
+      "vi": "Hội nghị tại Hương Cảng — Đầu năm 1930, Đảng Cộng sản Việt Nam ra đời.",
+      "ja": "香港での会議 — 1930年初め、ベトナム共産党が誕生した。",
+      "en": "The Hong Kong conference — In early 1930, the Communist Party of Vietnam was founded.",
+      "cn": "香港会议——1930年初，越南共产党成立。",
+      "ko": "홍콩 회의 — 1930년 초 베트남 공산당이 창당되었다."
+    },
+    {
+      "start": 145.778,
+      "end": 164,
+      "vi": "Trở về Pác Bó — Sau gần ba mươi năm xa quê, Nguyễn Ái Quốc trở về Cao Bằng.",
+      "ja": "パクボーへの帰還 — 約30年の海外生活を経て、グエン・アイ・クオックはカオバンに戻った。",
+      "en": "Return to Pác Bó — After nearly thirty years abroad, Nguyễn Ái Quốc returned to Cao Bằng.",
+      "cn": "返回北坡——离乡近三十年后，阮爱国回到了高平。",
+      "ko": "팍보로의 귀환 — 약 30년간의 타향 생활 끝에 응우옌 아이 꾸옥은 까오방으로 돌아왔다."
+    },
+    {
+      "start": 164,
+      "end": 183.389,
+      "vi": "Nhật ký trong tù — Những vần thơ chữ Hán ra đời trong các nhà lao ở Quảng Tây.",
+      "ja": "獄中日記 — 広西の監獄で漢詩が生まれた。",
+      "en": "Prison Diary — Poems in Classical Chinese were written in prisons in Guangxi.",
+      "cn": "《狱中日记》——汉诗诞生于广西的监狱中。",
+      "ko": "옥중일기 — 광시의 감옥에서 한시가 탄생했다."
+    },
+    {
+      "start": 183.389,
+      "end": 202,
+      "vi": "Mùa thu Tân Trào — Từ căn cứ ở Tuyên Quang đến cuộc Tổng khởi nghĩa tháng Tám.",
+      "ja": "タンチャオの秋 — トゥエンクアンの拠点から八月総蜂起へ。",
+      "en": "Autumn in Tân Trào — From the base in Tuyên Quang to the August General Uprising.",
+      "cn": "新潮的秋天——从宣光根据地到八月总起义。",
+      "ko": "떤짜오의 가을 — 뚜옌꽝의 근거지에서 8월 총봉기까지."
+    },
+    {
+      "start": 202,
+      "end": 220.611,
+      "vi": "Ngày Độc lập — Chủ tịch Hồ Chí Minh đọc Tuyên ngôn Độc lập tại Quảng trường Ba Đình.",
+      "ja": "独立の日 — ホー・チ・ミン主席はバーディン広場で独立宣言を読み上げた。",
+      "en": "Independence Day — President Hồ Chí Minh read the Declaration of Independence in Ba Đình Square.",
+      "cn": "独立日——胡志明主席在巴亭广场宣读独立宣言。",
+      "ko": "독립의 날 — 호찌민 주석은 바딘 광장에서 독립선언문을 낭독했다."
+    },
+    {
+      "start": 220.611,
+      "end": 238.778,
+      "vi": "Những lớp bình dân — Chống đói, xóa mù chữ và tổ chức cuộc tổng tuyển cử đầu tiên.",
+      "ja": "大衆教育の教室 — 飢餓対策、識字教育、初の総選挙が進められた。",
+      "en": "Popular education classes — Fighting hunger, improving literacy and organizing the first general election.",
+      "cn": "大众教育课堂——抗击饥荒、扫除文盲并组织首次大选。",
+      "ko": "대중 교육 교실 — 기아 퇴치, 문맹 퇴치와 첫 총선이 추진되었다."
+    },
+    {
+      "start": 238.778,
+      "end": 258.222,
+      "vi": "Chín năm kháng chiến — Từ chiến khu Việt Bắc đến chiến thắng Điện Biên Phủ và Hiệp định Genève.",
+      "ja": "九年間の抗戦 — ヴィエットバックの根拠地からディエンビエンフーの勝利とジュネーヴ協定へ。",
+      "en": "Nine years of resistance — From the Việt Bắc base to the victory at Điện Biên Phủ and the Geneva Accords.",
+      "cn": "九年抗战——从越北根据地到奠边府胜利及日内瓦协议。",
+      "ko": "9년간의 항전 — 비엣박 근거지에서 디엔비엔푸 승리와 제네바 협정까지."
+    },
+    {
+      "start": 258.222,
+      "end": 277.611,
+      "vi": "Nhà sàn bên ao cá — Giữa lòng Hà Nội, Bác vẫn mong một ngày trở lại miền Nam.",
+      "ja": "池のそばの高床式の家 — ハノイの中心で、ホー主席は南部に戻る日を願い続けた。",
+      "en": "The stilt house by the fishpond — In the heart of Hanoi, Hồ Chí Minh still hoped to return to the South one day.",
+      "cn": "鱼塘旁的高脚屋——在河内市中心，胡志明仍盼望有一天重返南方。",
+      "ko": "연못가의 고상 가옥 — 하노이 한복판에서 호찌민은 언젠가 남부에 돌아가기를 바랐다."
+    },
+    {
+      "start": 277.611,
+      "end": 300,
+      "vi": "Những lời để lại — Bác qua đời ở Hà Nội, tròn 24 năm sau ngày đọc Tuyên ngôn Độc lập.",
+      "ja": "遺された言葉 — 独立宣言を読み上げてちょうど24年後、ホー主席はハノイで亡くなった。",
+      "en": "Words left behind — Hồ Chí Minh died in Hanoi exactly 24 years after reading the Declaration of Independence.",
+      "cn": "留下的话语——宣读独立宣言整整24年后，胡志明在河内逝世。",
+      "ko": "남겨진 말 — 독립선언문을 낭독한 지 정확히 24년 뒤 호찌민은 하노이에서 세상을 떠났다."
+    }
+  ],
+  "vocabNote": "Từ vựng về chủ đề và nội dung giới thiệu của video.",
+  "note": "Phụ đề song ngữ bám theo từng phân đoạn hình ảnh; không phải bản chép nguyên văn lời thuyết minh.",
+  "rows": [
+    {
+      "vi": "Video nhìn lại hành trình của Chủ tịch Hồ Chí Minh từ khi rời bến Nhà Rồng năm 1911 đến năm 1969.",
+      "ja": "1911年にニャロン港を出発してから1969年までのホー・チ・ミン主席の歩みを振り返る映像。",
+      "en": "This video looks back on the journey of President Ho Chi Minh from his departure from Nha Rong Wharf in 1911 to 1969.",
+      "cn": "这段视频回顾胡志明主席从1911年离开龙屋港到1969年的历程。",
+      "ko": "1911년 냐롱 항구를 떠난 때부터 1969년까지 호찌민 주석의 여정을 돌아보는 영상이다."
+    },
+    {
+      "vi": "Cùng học ngôn ngữ qua những câu chuyện về lịch sử Việt Nam.",
+      "ja": "ベトナムの歴史にまつわる物語を通して言語を学ぼう。",
+      "en": "Learn languages through stories from Vietnamese history.",
+      "cn": "通过越南历史故事学习语言。",
+      "ko": "베트남 역사 이야기를 통해 언어를 배워 보자."
+    }
+  ],
+  "captionKind": "scene"
+}

@@ -1,0 +1,440 @@
+{
+  "id": "free-01",
+  "number": 1,
+  "title": "Cú chốt triệu đô",
+  "titles": {
+    "vi": "Cú chốt triệu đô",
+    "ja": "100万ドルのオチ",
+    "en": "The million-dollar punchline",
+    "cn": "百万美元的反转",
+    "ko": "백만 달러의 반전"
+  },
+  "category": "Hài hước",
+  "cover": 1,
+  "words": {
+    "ja": [
+      [
+        "お嬢様",
+        "おじょうさま",
+        "tiểu thư nhà giàu",
+        "Con gái của gia đình giàu có; cách nói về xuất thân."
+      ],
+      [
+        "気位の高い",
+        "きぐらいのたかい",
+        "kiêu kỳ",
+        "Tỏ ra tự cao hoặc khó gần."
+      ],
+      [
+        "初めてのキス",
+        "はじめてのキス",
+        "nụ hôn đầu",
+        "Nụ hôn lần đầu của hai người."
+      ],
+      [
+        "ささやく",
+        "ささやく",
+        "thì thầm",
+        "Nói rất nhỏ, thường chỉ người bên cạnh nghe được."
+      ],
+      [
+        "価値がある",
+        "かちがある",
+        "đáng giá",
+        "Có giá trị tương đương một số tiền."
+      ],
+      [
+        "100万ドル",
+        "ひゃくまんドル",
+        "một triệu đô la",
+        "1.000.000 đô la; đơn vị tiền trong câu chuyện."
+      ],
+      [
+        "青年",
+        "せいねん",
+        "chàng trai",
+        "Người đàn ông trẻ tuổi."
+      ],
+      [
+        "平然と",
+        "へいぜんと",
+        "tỉnh bơ",
+        "Bình thản, không tỏ ra bối rối."
+      ],
+      [
+        "笑う",
+        "わらう",
+        "cười",
+        "Biểu lộ sự vui vẻ bằng nét mặt."
+      ],
+      [
+        "答える",
+        "こたえる",
+        "trả lời",
+        "Đáp lại lời hỏi hoặc lời nói."
+      ],
+      [
+        "結婚する",
+        "けっこんする",
+        "kết hôn",
+        "Trở thành vợ chồng; từ dùng trong lời cầu hôn."
+      ],
+      [
+        "首を振る",
+        "くびをふる",
+        "lắc đầu",
+        "Cử chỉ thể hiện sự phủ định."
+      ],
+      [
+        "もちろん",
+        "もちろん",
+        "dĩ nhiên",
+        "Nhấn mạnh việc hiển nhiên, chắc chắn."
+      ],
+      [
+        "肩をすくめる",
+        "かたをすくめる",
+        "nhún vai",
+        "Cử chỉ thể hiện không bận tâm hoặc không biết."
+      ],
+      [
+        "失う",
+        "うしなう",
+        "mất",
+        "Không còn sở hữu thứ đã có hoặc mong có."
+      ],
+      [
+        "気分",
+        "きぶん",
+        "cảm giác",
+        "Trải nghiệm, cảm nhận bên trong."
+      ]
+    ],
+    "en": [
+      [
+        "heiress",
+        "/ˈeəres/",
+        "tiểu thư nhà giàu",
+        "Con gái của gia đình giàu có; cách nói về xuất thân."
+      ],
+      [
+        "proud",
+        "/praʊd/",
+        "kiêu kỳ",
+        "Tỏ ra tự cao hoặc khó gần."
+      ],
+      [
+        "first kiss",
+        "/fɜːst kɪs/",
+        "nụ hôn đầu",
+        "Nụ hôn lần đầu của hai người."
+      ],
+      [
+        "whisper",
+        "/ˈwɪspə/",
+        "thì thầm",
+        "Nói rất nhỏ, thường chỉ người bên cạnh nghe được."
+      ],
+      [
+        "be worth",
+        "/bi wɜːθ/",
+        "đáng giá",
+        "Có giá trị tương đương một số tiền."
+      ],
+      [
+        "a million dollars",
+        "/ə ˈmɪljən ˈdɒləz/",
+        "một triệu đô la",
+        "1.000.000 đô la; đơn vị tiền trong câu chuyện."
+      ],
+      [
+        "young man",
+        "/jʌŋ mæn/",
+        "chàng trai",
+        "Người đàn ông trẻ tuổi."
+      ],
+      [
+        "calmly",
+        "/ˈkɑːmli/",
+        "tỉnh bơ",
+        "Bình thản, không tỏ ra bối rối."
+      ],
+      [
+        "smile",
+        "/smaɪl/",
+        "cười",
+        "Biểu lộ sự vui vẻ bằng nét mặt."
+      ],
+      [
+        "reply",
+        "/rɪˈplaɪ/",
+        "trả lời",
+        "Đáp lại lời hỏi hoặc lời nói."
+      ],
+      [
+        "marry",
+        "/ˈmæri/",
+        "kết hôn",
+        "Trở thành vợ chồng; từ dùng trong lời cầu hôn."
+      ],
+      [
+        "shake one's head",
+        "/ʃeɪk wʌnz hed/",
+        "lắc đầu",
+        "Cử chỉ thể hiện sự phủ định."
+      ],
+      [
+        "of course",
+        "/əv kɔːs/",
+        "dĩ nhiên",
+        "Nhấn mạnh việc hiển nhiên, chắc chắn."
+      ],
+      [
+        "shrug",
+        "/ʃrʌɡ/",
+        "nhún vai",
+        "Cử chỉ thể hiện không bận tâm hoặc không biết."
+      ],
+      [
+        "lose",
+        "/luːz/",
+        "mất",
+        "Không còn sở hữu thứ đã có hoặc mong có."
+      ],
+      [
+        "feeling",
+        "/ˈfiːlɪŋ/",
+        "cảm giác",
+        "Trải nghiệm, cảm nhận bên trong."
+      ]
+    ],
+    "cn": [
+      [
+        "富家小姐",
+        "fùjiā xiǎojiě",
+        "tiểu thư nhà giàu",
+        "Con gái của gia đình giàu có; cách nói về xuất thân."
+      ],
+      [
+        "傲慢",
+        "àomàn",
+        "kiêu kỳ",
+        "Tỏ ra tự cao hoặc khó gần."
+      ],
+      [
+        "第一次接吻",
+        "dì yī cì jiēwěn",
+        "nụ hôn đầu",
+        "Nụ hôn lần đầu của hai người."
+      ],
+      [
+        "低声说",
+        "dīshēng shuō",
+        "thì thầm",
+        "Nói rất nhỏ, thường chỉ người bên cạnh nghe được."
+      ],
+      [
+        "值",
+        "zhí",
+        "đáng giá",
+        "Có giá trị tương đương một số tiền."
+      ],
+      [
+        "一百万美元",
+        "yì bǎi wàn měiyuán",
+        "một triệu đô la",
+        "1.000.000 đô la; đơn vị tiền trong câu chuyện."
+      ],
+      [
+        "年轻人",
+        "niánqīngrén",
+        "chàng trai",
+        "Người đàn ông trẻ tuổi."
+      ],
+      [
+        "若无其事",
+        "ruòwúqíshì",
+        "tỉnh bơ",
+        "Bình thản, không tỏ ra bối rối."
+      ],
+      [
+        "笑",
+        "xiào",
+        "cười",
+        "Biểu lộ sự vui vẻ bằng nét mặt."
+      ],
+      [
+        "回答",
+        "huídá",
+        "trả lời",
+        "Đáp lại lời hỏi hoặc lời nói."
+      ],
+      [
+        "嫁给",
+        "jiàgěi",
+        "kết hôn",
+        "Trở thành vợ chồng; từ dùng trong lời cầu hôn."
+      ],
+      [
+        "摇头",
+        "yáotóu",
+        "lắc đầu",
+        "Cử chỉ thể hiện sự phủ định."
+      ],
+      [
+        "当然",
+        "dāngrán",
+        "dĩ nhiên",
+        "Nhấn mạnh việc hiển nhiên, chắc chắn."
+      ],
+      [
+        "耸肩",
+        "sǒngjiān",
+        "nhún vai",
+        "Cử chỉ thể hiện không bận tâm hoặc không biết."
+      ],
+      [
+        "失去",
+        "shīqù",
+        "mất",
+        "Không còn sở hữu thứ đã có hoặc mong có."
+      ],
+      [
+        "感觉",
+        "gǎnjué",
+        "cảm giác",
+        "Trải nghiệm, cảm nhận bên trong."
+      ]
+    ],
+    "ko": [
+      [
+        "부잣집 아가씨",
+        "bujatjip agassi",
+        "tiểu thư nhà giàu",
+        "Con gái của gia đình giàu có; cách nói về xuất thân."
+      ],
+      [
+        "도도하다",
+        "dodohada",
+        "kiêu kỳ",
+        "Tỏ ra tự cao hoặc khó gần."
+      ],
+      [
+        "첫 키스",
+        "cheot kiseu",
+        "nụ hôn đầu",
+        "Nụ hôn lần đầu của hai người."
+      ],
+      [
+        "속삭이다",
+        "soksagida",
+        "thì thầm",
+        "Nói rất nhỏ, thường chỉ người bên cạnh nghe được."
+      ],
+      [
+        "가치가 있다",
+        "gachiga itda",
+        "đáng giá",
+        "Có giá trị tương đương một số tiền."
+      ],
+      [
+        "백만 달러",
+        "baekman dalleo",
+        "một triệu đô la",
+        "1.000.000 đô la; đơn vị tiền trong câu chuyện."
+      ],
+      [
+        "청년",
+        "cheongnyeon",
+        "chàng trai",
+        "Người đàn ông trẻ tuổi."
+      ],
+      [
+        "태연하게",
+        "taeyeonhage",
+        "tỉnh bơ",
+        "Bình thản, không tỏ ra bối rối."
+      ],
+      [
+        "웃다",
+        "utda",
+        "cười",
+        "Biểu lộ sự vui vẻ bằng nét mặt."
+      ],
+      [
+        "대답하다",
+        "daedaphada",
+        "trả lời",
+        "Đáp lại lời hỏi hoặc lời nói."
+      ],
+      [
+        "결혼하다",
+        "gyeolhonhada",
+        "kết hôn",
+        "Trở thành vợ chồng; từ dùng trong lời cầu hôn."
+      ],
+      [
+        "고개를 젓다",
+        "gogaereul jeotda",
+        "lắc đầu",
+        "Cử chỉ thể hiện sự phủ định."
+      ],
+      [
+        "당연히",
+        "dangyeonhi",
+        "dĩ nhiên",
+        "Nhấn mạnh việc hiển nhiên, chắc chắn."
+      ],
+      [
+        "어깨를 으쓱하다",
+        "eokkaereul eusseukhada",
+        "nhún vai",
+        "Cử chỉ thể hiện không bận tâm hoặc không biết."
+      ],
+      [
+        "잃다",
+        "ilda",
+        "mất",
+        "Không còn sở hữu thứ đã có hoặc mong có."
+      ],
+      [
+        "기분",
+        "gibun",
+        "cảm giác",
+        "Trải nghiệm, cảm nhận bên trong."
+      ]
+    ]
+  },
+  "rows": [
+    {
+      "vi": "Nàng tiểu thư nhà giàu kiêu kỳ sau nụ hôn đầu thì thầm: “Em đáng giá triệu đô đó.”",
+      "ja": "裕福で気位の高いお嬢様は、初めてキスをしたあと、ささやいた。「私は100万ドルの価値があるのよ。」",
+      "en": "After their first kiss, a proud young heiress whispered, “I’m worth a million dollars.”",
+      "cn": "第一次接吻后，一位傲慢的富家小姐低声说：“我可是值一百万美元呢。”",
+      "ko": "첫 키스가 끝난 뒤, 도도한 부잣집 아가씨가 속삭였다. “난 백만 달러의 가치가 있는 여자야.”"
+    },
+    {
+      "vi": "Chàng trai tỉnh bơ cười đáp: “Em có đồng ý lấy anh không?”",
+      "ja": "青年は平然と笑って答えた。「僕と結婚してくれる？」",
+      "en": "The young man smiled calmly and replied, “Will you marry me?”",
+      "cn": "年轻人若无其事地笑着回答：“你愿意嫁给我吗？”",
+      "ko": "청년은 태연하게 웃으며 대답했다. “나랑 결혼해 줄래?”"
+    },
+    {
+      "vi": "Nàng lắc đầu: “Dĩ nhiên là không!”",
+      "ja": "彼女は首を振った。「もちろん、嫌よ！」",
+      "en": "She shook her head. “Of course not!”",
+      "cn": "她摇摇头：“当然不愿意！”",
+      "ko": "그녀는 고개를 저었다. “당연히 싫지!”"
+    },
+    {
+      "vi": "Chàng nhún vai: “Vậy anh chỉ muốn thử cảm giác mất triệu đô sẽ ra sao thôi.”",
+      "ja": "青年は肩をすくめた。「じゃあ、100万ドルを失う気分ってどんなものか、試してみたかっただけさ。」",
+      "en": "He shrugged. “Well, I just wanted to know what it felt like to lose a million dollars.”",
+      "cn": "他耸耸肩：“那我只是想体验一下失去一百万美元是什么感觉罢了。”",
+      "ko": "청년은 어깨를 으쓱했다. “그럼 백만 달러를 잃는 기분이 어떤지 한번 느껴 보고 싶었을 뿐이야.”"
+    }
+  ],
+  "sourceImage": "free-content/01.webp",
+  "vocabNote": "Từ và cụm từ theo nội dung truyện; một số được đưa về dạng từ điển."
+}

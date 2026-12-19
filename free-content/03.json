@@ -1,0 +1,550 @@
+{
+  "id": "free-03",
+  "number": 3,
+  "title": "Hợp tác",
+  "titles": {
+    "vi": "Hợp tác",
+    "ja": "協力すること",
+    "en": "Cooperation",
+    "cn": "合作",
+    "ko": "협력"
+  },
+  "category": "Đối nhân xử thế",
+  "cover": 3,
+  "words": {
+    "ja": [
+      [
+        "錠前",
+        "じょうまえ",
+        "ổ khóa",
+        "Dụng cụ khóa cửa hoặc đồ vật."
+      ],
+      [
+        "鍵",
+        "かぎ",
+        "chìa khóa",
+        "Dụng cụ dùng để mở ổ khóa."
+      ],
+      [
+        "夜更け",
+        "よふけ",
+        "đêm khuya",
+        "Thời điểm muộn vào ban đêm."
+      ],
+      [
+        "不満を言う",
+        "ふまんをいう",
+        "oán trách",
+        "Bày tỏ sự bất mãn, trách móc."
+      ],
+      [
+        "守る",
+        "まもる",
+        "canh gác",
+        "Trông coi và bảo vệ."
+      ],
+      [
+        "主人",
+        "しゅじん",
+        "chủ nhân",
+        "Người sở hữu hoặc sử dụng đồ vật."
+      ],
+      [
+        "うらやましい",
+        "うらやましい",
+        "ngưỡng mộ",
+        "Mong muốn điều tốt mà người khác đang có."
+      ],
+      [
+        "気楽",
+        "きらく",
+        "an nhàn",
+        "Thoải mái, ít phải lao động vất vả."
+      ],
+      [
+        "雨や日差し",
+        "あめやひざし",
+        "mưa nắng",
+        "Sự vất vả do phải ở ngoài trời."
+      ],
+      [
+        "隠す",
+        "かくす",
+        "giấu",
+        "Để thứ gì đó ở chỗ khó tìm."
+      ],
+      [
+        "腹を立てる",
+        "はらをたてる",
+        "bực bội",
+        "Khó chịu do tình huống không như mong muốn."
+      ],
+      [
+        "錠前職人",
+        "じょうまえしょくにん",
+        "thợ khóa",
+        "Người chuyên sửa hoặc mở khóa."
+      ],
+      [
+        "ゴミ",
+        "ゴミ",
+        "đống rác",
+        "Nơi vứt những vật không còn dùng."
+      ],
+      [
+        "価値",
+        "かち",
+        "giá trị",
+        "Ích lợi hoặc vai trò của người hay vật."
+      ],
+      [
+        "努力",
+        "どりょく",
+        "sự nỗ lực",
+        "Công sức bỏ ra để hoàn thành việc gì."
+      ],
+      [
+        "ねたむ",
+        "ねたむ",
+        "đố kỵ",
+        "Khó chịu vì người khác có điều tốt hơn mình."
+      ],
+      [
+        "互いを補う",
+        "たがいをおぎなう",
+        "bổ sung cho nhau",
+        "Mỗi bên bù đắp điều bên kia còn thiếu."
+      ],
+      [
+        "協力する",
+        "きょうりょくする",
+        "hợp tác",
+        "Cùng làm việc để đạt kết quả chung."
+      ],
+      [
+        "信頼する",
+        "しんらいする",
+        "tin tưởng",
+        "Tin vào sự đáng tin cậy của nhau."
+      ],
+      [
+        "大切にする",
+        "たいせつにする",
+        "trân quý",
+        "Biết coi trọng người hoặc điều có ích."
+      ]
+    ],
+    "en": [
+      [
+        "lock",
+        "/lɒk/",
+        "ổ khóa",
+        "Dụng cụ khóa cửa hoặc đồ vật."
+      ],
+      [
+        "key",
+        "/kiː/",
+        "chìa khóa",
+        "Dụng cụ dùng để mở ổ khóa."
+      ],
+      [
+        "late at night",
+        "/leɪt ət naɪt/",
+        "đêm khuya",
+        "Thời điểm muộn vào ban đêm."
+      ],
+      [
+        "complain",
+        "/kəmˈpleɪn/",
+        "oán trách",
+        "Bày tỏ sự bất mãn, trách móc."
+      ],
+      [
+        "guard",
+        "/ɡɑːd/",
+        "canh gác",
+        "Trông coi và bảo vệ."
+      ],
+      [
+        "master",
+        "/ˈmɑːstə/",
+        "chủ nhân",
+        "Người sở hữu hoặc sử dụng đồ vật."
+      ],
+      [
+        "envy",
+        "/ˈenvi/",
+        "ngưỡng mộ",
+        "Mong muốn điều tốt mà người khác đang có."
+      ],
+      [
+        "comfortable",
+        "/ˈkʌmftəbl/",
+        "an nhàn",
+        "Thoải mái, ít phải lao động vất vả."
+      ],
+      [
+        "rain and sun",
+        "/reɪn ənd sʌn/",
+        "mưa nắng",
+        "Sự vất vả do phải ở ngoài trời."
+      ],
+      [
+        "hide",
+        "/haɪd/",
+        "giấu",
+        "Để thứ gì đó ở chỗ khó tìm."
+      ],
+      [
+        "frustrated",
+        "/frʌˈstreɪtɪd/",
+        "bực bội",
+        "Khó chịu do tình huống không như mong muốn."
+      ],
+      [
+        "locksmith",
+        "/ˈlɒksmɪθ/",
+        "thợ khóa",
+        "Người chuyên sửa hoặc mở khóa."
+      ],
+      [
+        "rubbish",
+        "/ˈrʌbɪʃ/",
+        "đống rác",
+        "Nơi vứt những vật không còn dùng."
+      ],
+      [
+        "value",
+        "/ˈvæljuː/",
+        "giá trị",
+        "Ích lợi hoặc vai trò của người hay vật."
+      ],
+      [
+        "effort",
+        "/ˈefət/",
+        "sự nỗ lực",
+        "Công sức bỏ ra để hoàn thành việc gì."
+      ],
+      [
+        "jealous",
+        "/ˈdʒeləs/",
+        "đố kỵ",
+        "Khó chịu vì người khác có điều tốt hơn mình."
+      ],
+      [
+        "complement one another",
+        "/ˈkɒmplɪmənt wʌn əˈnʌðə/",
+        "bổ sung cho nhau",
+        "Mỗi bên bù đắp điều bên kia còn thiếu."
+      ],
+      [
+        "cooperate",
+        "/kəʊˈɒpəreɪt/",
+        "hợp tác",
+        "Cùng làm việc để đạt kết quả chung."
+      ],
+      [
+        "trust",
+        "/trʌst/",
+        "tin tưởng",
+        "Tin vào sự đáng tin cậy của nhau."
+      ],
+      [
+        "value",
+        "/ˈvæljuː/",
+        "trân quý",
+        "Biết coi trọng người hoặc điều có ích."
+      ]
+    ],
+    "cn": [
+      [
+        "锁",
+        "suǒ",
+        "ổ khóa",
+        "Dụng cụ khóa cửa hoặc đồ vật."
+      ],
+      [
+        "钥匙",
+        "yàoshi",
+        "chìa khóa",
+        "Dụng cụ dùng để mở ổ khóa."
+      ],
+      [
+        "深夜",
+        "shēnyè",
+        "đêm khuya",
+        "Thời điểm muộn vào ban đêm."
+      ],
+      [
+        "抱怨",
+        "bàoyuàn",
+        "oán trách",
+        "Bày tỏ sự bất mãn, trách móc."
+      ],
+      [
+        "看家",
+        "kānjiā",
+        "canh gác",
+        "Trông coi và bảo vệ."
+      ],
+      [
+        "主人",
+        "zhǔrén",
+        "chủ nhân",
+        "Người sở hữu hoặc sử dụng đồ vật."
+      ],
+      [
+        "羡慕",
+        "xiànmù",
+        "ngưỡng mộ",
+        "Mong muốn điều tốt mà người khác đang có."
+      ],
+      [
+        "悠闲",
+        "yōuxián",
+        "an nhàn",
+        "Thoải mái, ít phải lao động vất vả."
+      ],
+      [
+        "风吹日晒",
+        "fēng chuī rì shài",
+        "mưa nắng",
+        "Sự vất vả do phải ở ngoài trời."
+      ],
+      [
+        "藏起来",
+        "cáng qǐlái",
+        "giấu",
+        "Để thứ gì đó ở chỗ khó tìm."
+      ],
+      [
+        "生气",
+        "shēngqì",
+        "bực bội",
+        "Khó chịu do tình huống không như mong muốn."
+      ],
+      [
+        "锁匠",
+        "suǒjiàng",
+        "thợ khóa",
+        "Người chuyên sửa hoặc mở khóa."
+      ],
+      [
+        "垃圾堆",
+        "lājīduī",
+        "đống rác",
+        "Nơi vứt những vật không còn dùng."
+      ],
+      [
+        "价值",
+        "jiàzhí",
+        "giá trị",
+        "Ích lợi hoặc vai trò của người hay vật."
+      ],
+      [
+        "付出",
+        "fùchū",
+        "sự nỗ lực",
+        "Công sức bỏ ra để hoàn thành việc gì."
+      ],
+      [
+        "嫉妒",
+        "jídù",
+        "đố kỵ",
+        "Khó chịu vì người khác có điều tốt hơn mình."
+      ],
+      [
+        "相互补充",
+        "xiānghù bǔchōng",
+        "bổ sung cho nhau",
+        "Mỗi bên bù đắp điều bên kia còn thiếu."
+      ],
+      [
+        "合作",
+        "hézuò",
+        "hợp tác",
+        "Cùng làm việc để đạt kết quả chung."
+      ],
+      [
+        "信任",
+        "xìnrèn",
+        "tin tưởng",
+        "Tin vào sự đáng tin cậy của nhau."
+      ],
+      [
+        "珍惜",
+        "zhēnxī",
+        "trân quý",
+        "Biết coi trọng người hoặc điều có ích."
+      ]
+    ],
+    "ko": [
+      [
+        "자물쇠",
+        "jamulsoe",
+        "ổ khóa",
+        "Dụng cụ khóa cửa hoặc đồ vật."
+      ],
+      [
+        "열쇠",
+        "yeolsoe",
+        "chìa khóa",
+        "Dụng cụ dùng để mở ổ khóa."
+      ],
+      [
+        "늦은 밤",
+        "neujeun bam",
+        "đêm khuya",
+        "Thời điểm muộn vào ban đêm."
+      ],
+      [
+        "불평하다",
+        "bulpyeonghada",
+        "oán trách",
+        "Bày tỏ sự bất mãn, trách móc."
+      ],
+      [
+        "지키다",
+        "jikida",
+        "canh gác",
+        "Trông coi và bảo vệ."
+      ],
+      [
+        "주인",
+        "juin",
+        "chủ nhân",
+        "Người sở hữu hoặc sử dụng đồ vật."
+      ],
+      [
+        "부럽다",
+        "bureopda",
+        "ngưỡng mộ",
+        "Mong muốn điều tốt mà người khác đang có."
+      ],
+      [
+        "편하다",
+        "pyeonhada",
+        "an nhàn",
+        "Thoải mái, ít phải lao động vất vả."
+      ],
+      [
+        "비와 햇빛",
+        "biwa haetbit",
+        "mưa nắng",
+        "Sự vất vả do phải ở ngoài trời."
+      ],
+      [
+        "숨기다",
+        "sumgida",
+        "giấu",
+        "Để thứ gì đó ở chỗ khó tìm."
+      ],
+      [
+        "화가 나다",
+        "hwaga nada",
+        "bực bội",
+        "Khó chịu do tình huống không như mong muốn."
+      ],
+      [
+        "기술자",
+        "gisulja",
+        "thợ khóa",
+        "Người chuyên sửa hoặc mở khóa."
+      ],
+      [
+        "쓰레기 더미",
+        "sseuregi deomi",
+        "đống rác",
+        "Nơi vứt những vật không còn dùng."
+      ],
+      [
+        "가치",
+        "gachi",
+        "giá trị",
+        "Ích lợi hoặc vai trò của người hay vật."
+      ],
+      [
+        "노력",
+        "noryeok",
+        "sự nỗ lực",
+        "Công sức bỏ ra để hoàn thành việc gì."
+      ],
+      [
+        "질투하다",
+        "jiltuhada",
+        "đố kỵ",
+        "Khó chịu vì người khác có điều tốt hơn mình."
+      ],
+      [
+        "서로 보완하다",
+        "seoro bowanhada",
+        "bổ sung cho nhau",
+        "Mỗi bên bù đắp điều bên kia còn thiếu."
+      ],
+      [
+        "협력하다",
+        "hyeomnyeokhada",
+        "hợp tác",
+        "Cùng làm việc để đạt kết quả chung."
+      ],
+      [
+        "신뢰하다",
+        "silloihada",
+        "tin tưởng",
+        "Tin vào sự đáng tin cậy của nhau."
+      ],
+      [
+        "소중히 여기다",
+        "sojunghi yeogida",
+        "trân quý",
+        "Biết coi trọng người hoặc điều có ích."
+      ]
+    ]
+  },
+  "rows": [
+    {
+      "vi": "Một ngày nọ, đêm khuya thanh vắng, ổ khóa gọi chìa khóa dậy, rồi oán trách: “Tôi mỗi ngày phải vất vả cực nhọc mà canh gác nhà cửa cho chủ nhân, vậy mà chủ nhân chỉ thích cậu thôi, lúc nào cũng mang cậu theo bên mình, thật là ngưỡng mộ cậu quá!”",
+      "ja": "ある静かな夜更け、錠前は鍵を起こして不満を言った。「僕は毎日苦労して主人の家を守っているのに、主人は君ばかり気に入って、いつも君を持ち歩く。うらやましいよ！」",
+      "en": "One quiet night, a lock woke up its key and complained, “I work hard every day guarding our master’s home, yet he only seems to like you, always carrying you with him. How I envy you!”",
+      "cn": "一天深夜，四周一片寂静，锁把钥匙叫醒，抱怨道：“我每天辛辛苦苦为主人看家，可主人却只喜欢你，总把你带在身边，真羡慕你！”",
+      "ko": "어느 고요한 밤, 자물쇠가 열쇠를 깨워 불평했다. “나는 매일 힘들게 주인의 집을 지키는데, 주인은 너만 좋아해서 늘 데리고 다녀. 정말 부럽다!”"
+    },
+    {
+      "vi": "Thế là chìa khóa cũng bất mãn, nói: “Cậu mỗi ngày chỉ ngồi ở nhà chờ đợi, thật là an nhàn thoải mái biết bao! Còn tôi hàng ngày phải đi theo chủ nhân, dầm mưa dãi nắng, khổ sở biết chừng nào! Mình phải hâm mộ cậu thì đúng hơn”.",
+      "ja": "鍵も不満そうに答えた。「君は毎日家で待っているだけで、なんて気楽なんだ！ 僕は毎日主人についていき、雨にも日差しにもさらされて本当に大変だ。うらやましいのは僕のほうだよ。」",
+      "en": "The key replied unhappily, “You just sit at home waiting all day, so comfortably! I follow our master every day, exposed to rain and sun. I should be the one envying you.”",
+      "cn": "钥匙也不满地说：“你每天只在家里等着，多么悠闲舒服！我却天天跟着主人，风吹日晒，多辛苦啊！应该是我羡慕你才对。”",
+      "ko": "열쇠도 불만스럽게 말했다. “넌 매일 집에서 편하게 기다리기만 하잖아! 난 매일 주인을 따라다니며 비와 햇빛을 맞아 얼마나 힘든데. 내가 너를 부러워해야지.”"
+    },
+    {
+      "vi": "Một lần kia, chiếc chìa khóa cũng muốn được sống những tháng ngày an nhàn, thế là liền giấu bản thân mình vào chỗ khác. Người chủ sau khi trở về thì không thấy chìa khóa đâu cả, trong lúc bực bội đã kêu thợ đến phá khóa, rồi tiện tay quẳng luôn ổ khóa vào đống rác.",
+      "ja": "ある日、鍵は楽な暮らしをしたくなり、別の場所に身を隠した。帰宅した主人は鍵を見つけられず、腹を立てて職人に錠前を壊してもらい、そのままゴミに捨てた。",
+      "en": "One day, the key wanted a peaceful life and hid itself elsewhere. When its owner returned, he could not find the key. Frustrated, he called a locksmith to break the lock and threw it away.",
+      "cn": "有一次，钥匙也想过上悠闲的日子，便把自己藏了起来。主人回家找不到钥匙，一气之下叫来锁匠砸开门锁，顺手把锁扔进了垃圾堆。",
+      "ko": "어느 날 열쇠는 편하게 살고 싶어서 다른 곳에 몸을 숨겼다. 집에 돌아온 주인은 열쇠를 찾지 못했다. 화가 나서 기술자를 불러 자물쇠를 부수고 쓰레기 더미에 던졌다."
+    },
+    {
+      "vi": "Sau khi vào nhà, chủ nhà đã tìm thấy chiếc chìa khóa, tức giận nói: “Ổ khóa cũng đã đập bỏ rồi, bây giờ giữ ngươi lại thì còn có ích gì nữa”. Nói xong, ông cũng tiện tay quẳng chiếc chìa khóa vào trong đống rác.",
+      "ja": "家に入ると主人は鍵を見つけ、怒って言った。「錠前はもう壊したんだ。今さらお前に何の役がある？」そう言って鍵もゴミに捨てた。",
+      "en": "Once inside, the owner found the key. Angrily he said, “The lock is already broken. What use are you now?” Then he threw the key into the rubbish too.",
+      "cn": "进屋后，主人找到了钥匙，生气地说：“锁都已经砸坏了，现在留着你还有什么用？”说完，他也把钥匙扔进了垃圾堆。",
+      "ko": "집에 들어간 주인은 열쇠를 발견하고 화를 냈다. “자물쇠도 이미 부쉈는데, 이제 네가 무슨 소용이야?” 그러고는 열쇠도 쓰레기 더미에 던졌다."
+    },
+    {
+      "vi": "Ở trong đống rác, ổ khóa và chìa khóa gặp nhau, bất giác tự cảm thán rằng: “Hôm nay, chúng ta rơi vào tình cảnh này, đều vì trong quá khứ, chúng ta không có nhìn thấy giá trị và phó xuất của đối phương, mà chỉ biết đứng núi này trông núi nọ, đôi bên chỉ biết so đo tính toán, đố kỵ và ngờ vực lẫn nhau”.",
+      "ja": "ゴミの中で再会した錠前と鍵は嘆いた。「こんなことになったのは、互いの価値や努力に気づかず、隣の芝生ばかり見て、損得を考え、ねたみ、疑い合っていたからだね。」",
+      "en": "Meeting again in the rubbish, the lock and the key sighed: “We ended up here because we failed to see each other’s value and effort. Instead, we envied what the other had, compared ourselves, and became jealous and suspicious.”",
+      "cn": "锁和钥匙在垃圾堆里相遇，不禁感叹：“今天落到这种地步，是因为过去我们看不到对方的价值和付出，只会这山望着那山高，彼此计较、嫉妒和猜疑。”",
+      "ko": "쓰레기 더미에서 다시 만난 자물쇠와 열쇠는 한탄했다. “이렇게 된 건 서로의 가치와 노력을 보지 못하고 남의 처지만 부러워하며 서로 계산하고 질투하고 의심했기 때문이야.”"
+    },
+    {
+      "vi": "Rất nhiều lúc, mối quan hệ giữa con người với nhau đều là bổ sung cho nhau, những cuộc cãi vã, tranh đấu chỉ có thể mang lại thương tổn cho đôi bên, chỉ có phối hợp với nhau, tán thưởng, đoàn kết, ủng hộ, tín nhiệm, trân quý nhau, chỉ có như vậy chúng ta mới có thể hợp tác thành công được.",
+      "ja": "人間関係も多くの場合、互いを補うものだ。争いは双方を傷つけるだけ。協力し、認め合い、支え合い、信頼し、大切にすることで、初めて成功できる。",
+      "en": "Human relationships often complement one another. Quarrels and conflicts only hurt both sides. Only by cooperating, appreciating, supporting, trusting and valuing one another can we work together successfully.",
+      "cn": "很多时候，人与人之间的关系是相互补充的。争吵和争斗只会伤害双方。只有相互配合、欣赏、团结、支持、信任和珍惜，才能成功合作。",
+      "ko": "사람 사이의 관계는 서로를 보완하는 경우가 많다. 다툼과 경쟁은 양쪽에 상처만 준다. 서로 협력하고 인정하며 응원하고 신뢰하고 소중히 여겨야 비로소 성공할 수 있다."
+    }
+  ],
+  "sourceImage": "free-content/03.webp",
+  "vocabNote": "Từ và cụm từ theo nội dung truyện; một số được đưa về dạng từ điển."
+}
