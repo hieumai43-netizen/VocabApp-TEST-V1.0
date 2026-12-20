@@ -1,0 +1,779 @@
+{
+  "id": "free-13",
+  "number": 13,
+  "title": "只剩无声的回忆",
+  "titles": {
+    "vi": "只剩无声的回忆",
+    "ja": "只剩无声的回忆",
+    "en": "只剩无声的回忆",
+    "cn": "只剩无声的回忆",
+    "ko": "只剩无声的回忆"
+  },
+  "category": "Tiếng Trung",
+  "cover": 13,
+  "words": {
+    "ja": [
+      [
+        "思い出",
+        "おもいで",
+        "hồi ức",
+        "Từ vựng chủ đề ký ức và chia ly."
+      ],
+      [
+        "出会い",
+        "であい",
+        "gặp gỡ",
+        "Từ vựng chủ đề ký ức và chia ly."
+      ],
+      [
+        "縁",
+        "えん",
+        "duyên phận",
+        "Từ vựng chủ đề ký ức và chia ly."
+      ],
+      [
+        "悔い",
+        "くい",
+        "tiếc nuối",
+        "Từ vựng chủ đề ký ức và chia ly."
+      ],
+      [
+        "孤独",
+        "こどく",
+        "cô quạnh",
+        "Từ vựng chủ đề ký ức và chia ly."
+      ],
+      [
+        "ためらい",
+        "ためらい",
+        "do dự",
+        "Từ vựng chủ đề ký ức và chia ly."
+      ],
+      [
+        "別れ",
+        "わかれ",
+        "chia ly",
+        "Từ vựng chủ đề ký ức và chia ly."
+      ],
+      [
+        "時間",
+        "じかん",
+        "thời gian",
+        "Từ vựng chủ đề ký ức và chia ly."
+      ],
+      [
+        "手放す",
+        "てばなす",
+        "buông bỏ",
+        "Từ vựng chủ đề ký ức và chia ly."
+      ],
+      [
+        "無力",
+        "むりょく",
+        "bất lực",
+        "Từ vựng chủ đề ký ức và chia ly."
+      ]
+    ],
+    "en": [
+      [
+        "memory",
+        "/mˈɛmɚɹi/",
+        "hồi ức",
+        "Từ vựng chủ đề ký ức và chia ly."
+      ],
+      [
+        "encounter",
+        "/ɛnkˈaʊntɚ/",
+        "gặp gỡ",
+        "Từ vựng chủ đề ký ức và chia ly."
+      ],
+      [
+        "fate",
+        "/fˈeɪt/",
+        "duyên phận",
+        "Từ vựng chủ đề ký ức và chia ly."
+      ],
+      [
+        "regret",
+        "/ɹɪɡɹˈɛt/",
+        "tiếc nuối",
+        "Từ vựng chủ đề ký ức và chia ly."
+      ],
+      [
+        "loneliness",
+        "/lˈoʊnlɪnəs/",
+        "cô quạnh",
+        "Từ vựng chủ đề ký ức và chia ly."
+      ],
+      [
+        "hesitation",
+        "/hˌɛsɪtˈeɪʃən/",
+        "do dự",
+        "Từ vựng chủ đề ký ức và chia ly."
+      ],
+      [
+        "separation",
+        "/sˌɛpɚɹˈeɪʃən/",
+        "chia ly",
+        "Từ vựng chủ đề ký ức và chia ly."
+      ],
+      [
+        "time",
+        "/tˈaɪm/",
+        "thời gian",
+        "Từ vựng chủ đề ký ức và chia ly."
+      ],
+      [
+        "let go",
+        "/lˈɛt ɡˈoʊ/",
+        "buông bỏ",
+        "Từ vựng chủ đề ký ức và chia ly."
+      ],
+      [
+        "helpless",
+        "/hˈɛlpləs/",
+        "bất lực",
+        "Từ vựng chủ đề ký ức và chia ly."
+      ]
+    ],
+    "cn": [
+      [
+        "回忆",
+        "huí yì",
+        "hồi ức",
+        "Từ vựng chủ đề ký ức và chia ly."
+      ],
+      [
+        "相遇",
+        "xiāngyù",
+        "gặp gỡ",
+        "Từ vựng chủ đề ký ức và chia ly."
+      ],
+      [
+        "缘分",
+        "yuán fēn",
+        "duyên phận",
+        "Từ vựng chủ đề ký ức và chia ly."
+      ],
+      [
+        "遗憾",
+        "yí hàn",
+        "tiếc nuối",
+        "Từ vựng chủ đề ký ức và chia ly."
+      ],
+      [
+        "孤寂",
+        "gū jì",
+        "cô quạnh",
+        "Từ vựng chủ đề ký ức và chia ly."
+      ],
+      [
+        "犹豫",
+        "yóuyù",
+        "do dự",
+        "Từ vựng chủ đề ký ức và chia ly."
+      ],
+      [
+        "分离",
+        "fēn lí",
+        "chia ly",
+        "Từ vựng chủ đề ký ức và chia ly."
+      ],
+      [
+        "时光",
+        "shí guāng",
+        "thời gian",
+        "Từ vựng chủ đề ký ức và chia ly."
+      ],
+      [
+        "放下",
+        "fàngxià",
+        "buông bỏ",
+        "Từ vựng chủ đề ký ức và chia ly."
+      ],
+      [
+        "无能为力",
+        "wú néng wèi lì",
+        "bất lực",
+        "Từ vựng chủ đề ký ức và chia ly."
+      ]
+    ],
+    "ko": [
+      [
+        "추억",
+        "chueog",
+        "hồi ức",
+        "Từ vựng chủ đề ký ức và chia ly."
+      ],
+      [
+        "만남",
+        "mannam",
+        "gặp gỡ",
+        "Từ vựng chủ đề ký ức và chia ly."
+      ],
+      [
+        "인연",
+        "in-yeon",
+        "duyên phận",
+        "Từ vựng chủ đề ký ức và chia ly."
+      ],
+      [
+        "후회",
+        "huhoe",
+        "tiếc nuối",
+        "Từ vựng chủ đề ký ức và chia ly."
+      ],
+      [
+        "외로움",
+        "oeloum",
+        "cô quạnh",
+        "Từ vựng chủ đề ký ức và chia ly."
+      ],
+      [
+        "망설임",
+        "mangseol-im",
+        "do dự",
+        "Từ vựng chủ đề ký ức và chia ly."
+      ],
+      [
+        "이별",
+        "ibyeol",
+        "chia ly",
+        "Từ vựng chủ đề ký ức và chia ly."
+      ],
+      [
+        "시간",
+        "sigan",
+        "thời gian",
+        "Từ vựng chủ đề ký ức và chia ly."
+      ],
+      [
+        "내려놓다",
+        "naelyeonohda",
+        "buông bỏ",
+        "Từ vựng chủ đề ký ức và chia ly."
+      ],
+      [
+        "무력하다",
+        "mulyeoghada",
+        "bất lực",
+        "Từ vựng chủ đề ký ức và chia ly."
+      ]
+    ]
+  },
+  "kind": "music",
+  "media": "free-content/13.mp3",
+  "mediaType": "audio",
+  "duration": "4:23",
+  "language": "cn",
+  "cues": [
+    {
+      "start": 36.6,
+      "end": 40.89,
+      "cn": "不必追问相遇意义",
+      "vi": "Không cần truy hỏi ý nghĩa của cuộc gặp gỡ.",
+      "en": "No need to question what our meeting meant.",
+      "ja": "出会いの意味を問い詰める必要はない。",
+      "ko": "만남의 의미를 캐물을 필요는 없어.",
+      "reading": {
+        "en": "/nˈoʊ nˈiːd tə kwˈɛstʃən wʌt ˌaʊɚ mˈiːɾɪŋ mˈɛnt/",
+        "cn": "bù bì zhuī wèn xiāngyù yì yì",
+        "ko": "mannamui uimileul kaemuleul pil-yoneun eobs-eo."
+      }
+    },
+    {
+      "start": 40.89,
+      "end": 45.29,
+      "cn": "缘分自有它的归期",
+      "vi": "Duyên phận tự có lúc kết thúc.",
+      "en": "Every bond has its own appointed end.",
+      "ja": "縁にはおのずと終わる時がある。",
+      "ko": "인연에는 저마다 끝나는 때가 있어.",
+      "reading": {
+        "en": "/ˈɛvɹi bˈɑːnd hɐz ɪts ˈoʊn ɐpˈɔɪntᵻd ˈɛnd/",
+        "cn": "yuán fēn zì yǒu tā de guī qī",
+        "ko": "in-yeon-eneun jeomada kkeutnaneun ttaega iss-eo."
+      }
+    },
+    {
+      "start": 45.29,
+      "end": 49.53,
+      "cn": "不必非要分出对错",
+      "vi": "Không nhất thiết phải phân định đúng sai.",
+      "en": "There is no need to decide who was right or wrong.",
+      "ja": "無理に正しいか間違いかを決めなくていい。",
+      "ko": "굳이 옳고 그름을 가릴 필요는 없어.",
+      "reading": {
+        "en": "/ðɛɹ ɪz nˈoʊ nˈiːd tə dᵻsˈaɪd hˌuː wʌz ɹˈaɪt ɔːɹ ɹˈɔŋ/",
+        "cn": "bù bì fēi yào fēn chū duì cuò",
+        "ko": "gud-i olhgo geuleum-eul galil pil-yoneun eobs-eo."
+      }
+    },
+    {
+      "start": 49.53,
+      "end": 54.06,
+      "cn": "相逢终究各有来去",
+      "vi": "Gặp nhau rồi cuối cùng mỗi người cũng có lối đi riêng.",
+      "en": "Those who meet eventually go their separate ways.",
+      "ja": "出会っても、いつかはそれぞれの道を行く。",
+      "ko": "만나도 결국 각자의 길을 가게 돼.",
+      "reading": {
+        "en": "/ðoʊz hˌuː mˈiːt ɪvˈɛntʃuːəli ɡˌoʊ ðɛɹ sˈɛpɹət wˈeɪz/",
+        "cn": "xiāngféng zhōng jiū gè yǒu lái qù",
+        "ko": "mannado gyeolgug gagjaui gileul gage dwae."
+      }
+    },
+    {
+      "start": 54.06,
+      "end": 58.28,
+      "cn": "也曾许诺招夕相依",
+      "vi": "Từng hứa sẽ bên nhau sớm tối.",
+      "en": "We once promised to stay together day and night.",
+      "ja": "朝も夜も寄り添うと約束したこともあった。",
+      "ko": "한때 아침저녁으로 함께하자고 약속했지.",
+      "reading": {
+        "en": "/wiː wˈʌns pɹˈɑːmɪsd tə stˈeɪ təɡˌɛðɚ dˈeɪ ænd nˈaɪt/",
+        "cn": "yě céngxǔ nuò zhāo xī xiāngyī",
+        "ko": "hanttae achimjeonyeog-eulo hamkkehajago yagsoghaessji."
+      }
+    },
+    {
+      "start": 58.28,
+      "end": 62.6,
+      "cn": "人心却会慢慢偏移",
+      "vi": "Nhưng lòng người lại dần đổi thay.",
+      "en": "Yet people's hearts slowly change.",
+      "ja": "それでも人の心は少しずつ変わっていく。",
+      "ko": "하지만 사람의 마음은 서서히 변해.",
+      "reading": {
+        "en": "/jˈɛt pˈiːpəlz hˈɑːɹts slˈoʊli tʃˈeɪndʒ/",
+        "cn": "rén xīn què huì màn màn piān yí",
+        "ko": "hajiman salam-ui ma-eum-eun seoseohi byeonhae."
+      }
+    },
+    {
+      "start": 62.6,
+      "end": 67.1,
+      "cn": "心事不敢轻易提起",
+      "vi": "Tâm sự chẳng dám dễ dàng nhắc tới.",
+      "en": "I dare not easily speak of what weighs on my heart.",
+      "ja": "胸の内を簡単には打ち明けられない。",
+      "ko": "속마음을 쉽게 꺼내지 못해.",
+      "reading": {
+        "en": "/aɪ dˈɛɹ nˌɑːt ˈiːzɪli spˈiːk ʌv wʌt wˈeɪz ˌɑːn maɪ hˈɑːɹt/",
+        "cn": "xīn shì bù gǎn qīng yì tí qǐ",
+        "ko": "sogma-eum-eul swibge kkeonaeji moshae."
+      }
+    },
+    {
+      "start": 67.1,
+      "end": 71.34,
+      "cn": "遗憾卡在某个夜里",
+      "vi": "Tiếc nuối mắc kẹt trong một đêm nào đó.",
+      "en": "Regret remains trapped in a certain night.",
+      "ja": "悔いはある夜に取り残されたまま。",
+      "ko": "후회는 어느 밤에 갇혀 있어.",
+      "reading": {
+        "en": "/ɹɪɡɹˈɛt ɹɪmˈeɪnz tɹˈæpt ɪn ɐ sˈɜːʔn̩ nˈaɪt/",
+        "cn": "yí hànkǎ zài mǒu gè yè lǐ",
+        "ko": "huhoeneun eoneu bam-e gadhyeo iss-eo."
+      }
+    },
+    {
+      "start": 71.34,
+      "end": 75.26,
+      "cn": "有人独自熬过孤寂",
+      "vi": "Có người một mình chịu đựng cô quạnh.",
+      "en": "Someone endures loneliness alone.",
+      "ja": "ひとりで寂しさに耐える人もいる。",
+      "ko": "누군가는 홀로 외로움을 견뎌.",
+      "reading": {
+        "en": "/sˈʌmwʌn ɛndˈʊɹz lˈoʊnlɪnəs ɐlˈoʊn/",
+        "cn": "yǒu rén dúzì áoguò gū jì",
+        "ko": "nugunganeun hollo oeloum-eul gyeondyeo."
+      }
+    },
+    {
+      "start": 75.26,
+      "end": 80.09,
+      "cn": "反复和回忆拉扯交替",
+      "vi": "Cứ giằng co mãi với những hồi ức.",
+      "en": "Over and over, struggling with memories.",
+      "ja": "思い出との葛藤を繰り返す。",
+      "ko": "추억과의 씨름을 되풀이해.",
+      "reading": {
+        "en": "/ˌoʊvɚɹ ænd ˈoʊvɚ  stɹˈʌɡlɪŋ wɪð mˈɛmɚɹiz/",
+        "cn": "fǎn fù hé huí yì lā chějiāo tì",
+        "ko": "chueoggwaui ssileum-eul doepul-ihae."
+      }
+    },
+    {
+      "start": 80.09,
+      "end": 84.45,
+      "cn": "心底攒下几分歉意",
+      "vi": "Trong lòng tích tụ đôi phần áy náy.",
+      "en": "A little guilt builds up deep inside.",
+      "ja": "心の奥にいくらかの罪悪感が積もる。",
+      "ko": "마음 깊은 곳에 미안함이 쌓여.",
+      "reading": {
+        "en": "/ɐ lˈɪɾəl ɡˈɪlt bˈɪldz ˌʌp dˈiːp ɪnsˈaɪd/",
+        "cn": "xīn dǐ zǎn xià jǐ fēn qiàn yì",
+        "ko": "ma-eum gip-eun gos-e mianham-i ssah-yeo."
+      }
+    },
+    {
+      "start": 84.45,
+      "end": 88.85,
+      "cn": "始终没法彻底平息",
+      "vi": "Mãi vẫn chẳng thể hoàn toàn nguôi ngoai.",
+      "en": "It never quite settles down.",
+      "ja": "いつまでも完全には静まらない。",
+      "ko": "끝내 완전히 가라앉지 않아.",
+      "reading": {
+        "en": "/ɪt nˈɛvɚ kwˈaɪt sˈɛɾəlz dˈaʊn/",
+        "cn": "shǐ zhōng méi fǎ chè dǐ píng xī",
+        "ko": "kkeutnae wanjeonhi galaanj-ji anh-a."
+      }
+    },
+    {
+      "start": 88.85,
+      "end": 92.96,
+      "cn": "难熬从不是别离",
+      "vi": "Điều khó chịu đựng chưa bao giờ là chia xa.",
+      "en": "What is hard to bear has never been parting itself.",
+      "ja": "耐え難いのは別れそのものではない。",
+      "ko": "견디기 힘든 건 이별 자체가 아니야.",
+      "reading": {
+        "en": "/wˌʌt ɪz hˈɑːɹd tə bˈɛɹ hɐz nˈɛvɚ bˌɪn pˈɑːɹɾɪŋ ɪtsˈɛlf/",
+        "cn": "nán áocóng bù shìbié lí",
+        "ko": "gyeondigi himdeun geon ibyeol jachega aniya."
+      }
+    },
+    {
+      "start": 92.96000000000001,
+      "end": 97.68,
+      "cn": "是清醒各藏愧意",
+      "vi": "Mà là tỉnh táo nhận ra mỗi người đều giấu nỗi áy náy.",
+      "en": "It is knowing that both of us hide our guilt.",
+      "ja": "互いに罪悪感を隠していると分かっていることだ。",
+      "ko": "서로 죄책감을 숨긴다는 걸 아는 거야.",
+      "reading": {
+        "en": "/ɪɾ ɪz nˈoʊɪŋ ðæt bˈoʊθ ʌv ˌʌs hˈaɪd ˌaʊɚ ɡˈɪlt/",
+        "cn": "shìqīng xǐng gè cáng kuì yì",
+        "ko": "seolo joechaeggam-eul sumgindaneun geol aneun geoya."
+      }
+    },
+    {
+      "start": 97.68,
+      "end": 102.0,
+      "cn": "慢慢放下满心期许",
+      "vi": "Dần buông bỏ những kỳ vọng đầy lòng.",
+      "en": "Slowly let go of all those expectations.",
+      "ja": "胸いっぱいの期待を少しずつ手放す。",
+      "ko": "가득했던 기대를 천천히 내려놓아.",
+      "reading": {
+        "en": "/slˈoʊli lˈɛt ɡˌoʊ ʌv ˈɔːl ðoʊz ɛkspɪktˈeɪʃənz/",
+        "cn": "màn màn fàngxià mǎn xīn qī xǔ",
+        "ko": "gadeughaessdeon gidaeleul cheoncheonhi naelyeonoh-a."
+      }
+    },
+    {
+      "start": 102.0,
+      "end": 106.23,
+      "cn": "不再奢望再度相遇",
+      "vi": "Không còn mong mỏi được gặp lại.",
+      "en": "No longer longing to meet again.",
+      "ja": "再会をもう望まない。",
+      "ko": "다시 만나기를 더는 바라지 않아.",
+      "reading": {
+        "en": "/nˌoʊ lˈɑːŋɡɚ lˈɑːŋɪŋ tə mˈiːt ɐɡˈɛn/",
+        "cn": "bù zài shē wàng zài dù xiāngyù",
+        "ko": "dasi mannagileul deoneun balaji anh-a."
+      }
+    },
+    {
+      "start": 106.22999999999999,
+      "end": 109.92,
+      "cn": "伤人的从不是分离",
+      "vi": "Điều làm tổn thương chưa bao giờ là chia ly.",
+      "en": "What hurts has never been separation itself.",
+      "ja": "傷つけるのは別れそのものではない。",
+      "ko": "상처를 주는 건 이별 자체가 아니야.",
+      "reading": {
+        "en": "/wˌʌt hˈɜːts hɐz nˈɛvɚ bˌɪn sˌɛpɚɹˈeɪʃən ɪtsˈɛlf/",
+        "cn": "shāng rén de cóng bù shìfēn lí",
+        "ko": "sangcheoleul juneun geon ibyeol jachega aniya."
+      }
+    },
+    {
+      "start": 109.92,
+      "end": 114.29,
+      "cn": "是两个人都无能为力",
+      "vi": "Mà là cả hai đều bất lực.",
+      "en": "It is that neither of us can do anything.",
+      "ja": "二人ともどうすることもできないことだ。",
+      "ko": "두 사람 모두 어쩔 수 없다는 거야.",
+      "reading": {
+        "en": "/ɪɾ ɪz ðæt nˈiːðɚɹ ʌv ˌʌs kæn dˈuː ˈɛnɪθˌɪŋ/",
+        "cn": "shìliǎng gè rén dōu wú néng wèi lì",
+        "ko": "du salam modu eojjeol su eobsdaneun geoya."
+      }
+    },
+    {
+      "start": 114.28999999999999,
+      "end": 119.43,
+      "cn": "这一程缘分走到这里",
+      "vi": "Đoạn duyên này đã đi đến đây.",
+      "en": "This chapter of our bond has reached its end.",
+      "ja": "この縁の旅はここまで来た。",
+      "ko": "이 인연의 여정은 여기까지 왔어.",
+      "reading": {
+        "en": "/ðɪs tʃˈæptɚɹ ʌv ˌaʊɚ bˈɑːnd hɐz ɹˈiːtʃt ɪts ˈɛnd/",
+        "cn": "zhè yī chéng yuán fēn zǒu dào zhè lǐ",
+        "ko": "i in-yeon-ui yeojeong-eun yeogikkaji wass-eo."
+      }
+    },
+    {
+      "start": 119.43,
+      "end": 125.43,
+      "cn": "各自赶路各自惦记",
+      "vi": "Mỗi người đi đường riêng, mỗi người vẫn nhớ thương.",
+      "en": "We go our own ways, each still thinking of the other.",
+      "ja": "それぞれの道を行き、それぞれに相手を思う。",
+      "ko": "각자의 길을 가며 서로를 그리워해.",
+      "reading": {
+        "en": "/wiː ɡˌoʊ ˌaʊɚɹ ˈoʊn wˈeɪz  ˈiːtʃ stˈɪl θˈɪŋkɪŋ ʌvðɪ ˈʌðɚ/",
+        "cn": "gè zì gǎn lù gè zì diàn jì",
+        "ko": "gagjaui gileul gamyeo seololeul geuliwohae."
+      }
+    },
+    {
+      "start": 158.21,
+      "end": 162.41,
+      "cn": "当初说好岁岁相依",
+      "vi": "Ban đầu từng hứa năm tháng bên nhau.",
+      "en": "At first we promised to stay together year after year.",
+      "ja": "初めはいつまでも寄り添うと約束した。",
+      "ko": "처음에는 해마다 함께하자고 약속했지.",
+      "reading": {
+        "en": "/æt fˈɜːst wiː pɹˈɑːmɪsd tə stˈeɪ təɡˌɛðɚ jˈɪɹ ˈæftɚ jˈɪɹ/",
+        "cn": "dāng chū shuō hǎo suì suì xiāngyī",
+        "ko": "cheoeum-eneun haemada hamkkehajago yagsoghaessji."
+      }
+    },
+    {
+      "start": 162.41,
+      "end": 166.83,
+      "cn": "输给当时迟疑犹豫",
+      "vi": "Lại thua trước sự chần chừ do dự lúc ấy.",
+      "en": "But we lost to our hesitation back then.",
+      "ja": "あの時のためらいに負けてしまった。",
+      "ko": "그때의 망설임에 지고 말았어.",
+      "reading": {
+        "en": "/bˌʌt wiː lˈɔst tʊ ˌaʊɚ hˌɛsɪtˈeɪʃən bˈæk ðˈɛn/",
+        "cn": "shū gěi dāng shí chí yí yóuyù",
+        "ko": "geuttaeui mangseol-im-e jigo mal-ass-eo."
+      }
+    },
+    {
+      "start": 166.82999999999998,
+      "end": 171.18,
+      "cn": "往事没能彻底沉寂",
+      "vi": "Chuyện cũ vẫn chưa hoàn toàn lắng xuống.",
+      "en": "The past has not completely faded into silence.",
+      "ja": "過去はまだ完全には静まっていない。",
+      "ko": "지난 일은 아직 완전히 가라앉지 않았어.",
+      "reading": {
+        "en": "/ðə pˈæst həznɑːt kəmplˈiːtli fˈeɪdᵻd ˌɪntʊ sˈaɪləns/",
+        "cn": "wǎng shì méi néng chè dǐ chén jì",
+        "ko": "jinan il-eun ajig wanjeonhi galaanj-ji anh-ass-eo."
+      }
+    },
+    {
+      "start": 171.18,
+      "end": 175.65,
+      "cn": "牵挂还在暗处游移",
+      "vi": "Nỗi nhớ thương vẫn âm thầm quanh quẩn.",
+      "en": "Lingering concern still wanders in the shadows.",
+      "ja": "気がかりは今もひそかにさまよっている。",
+      "ko": "그리움은 아직도 어둠 속을 맴돌아.",
+      "reading": {
+        "en": "/lˈɪŋɡɚɹɪŋ kənsˈɜːn stˈɪl wˈɑːndɚz ɪnðə ʃˈædoʊz/",
+        "cn": "qiān guà hái zài àn chù yóuyí",
+        "ko": "geulium-eun ajigdo eodum sog-eul maemdol-a."
+      }
+    },
+    {
+      "start": 175.65,
+      "end": 179.96,
+      "cn": "就算当初少些犹豫",
+      "vi": "Dù ngày ấy có ít do dự hơn.",
+      "en": "Even if we had hesitated less back then.",
+      "ja": "あの時もう少しためらわなかったとしても。",
+      "ko": "그때 조금 덜 망설였더라도.",
+      "reading": {
+        "en": "/ˈiːvən ɪf wiː hæd hˈɛsᵻtˌeɪɾᵻd lˈɛs bˈæk ðˈɛn/",
+        "cn": "jiù suàn dāng chū shǎo xiē yóuyù",
+        "ko": "geuttae jogeum deol mangseol-yeossdeolado."
+      }
+    },
+    {
+      "start": 179.96,
+      "end": 184.22,
+      "cn": "未必就能走到结局",
+      "vi": "Chưa chắc đã có thể đi đến cuối cùng.",
+      "en": "We might still not have made it to the end.",
+      "ja": "最後までたどり着けたとは限らない。",
+      "ko": "끝까지 갈 수 있었을지는 몰라.",
+      "reading": {
+        "en": "/wiː mˌaɪt stˈɪl nˌɑːɾɐv mˌeɪd ɪt tə ðɪ ˈɛnd/",
+        "cn": "wèibì jiù néng zǒu dào jié jú",
+        "ko": "kkeutkkaji gal su iss-eoss-euljineun molla."
+      }
+    },
+    {
+      "start": 184.22,
+      "end": 188.72,
+      "cn": "时光从来不会回头",
+      "vi": "Thời gian chưa bao giờ quay đầu.",
+      "en": "Time never turns back.",
+      "ja": "時は決して戻らない。",
+      "ko": "시간은 결코 되돌아오지 않아.",
+      "reading": {
+        "en": "/tˈaɪm nˈɛvɚ tˈɜːnz bˈæk/",
+        "cn": "shí guāng cóng lái bù huì huí tóu",
+        "ko": "sigan-eun gyeolko doedol-aoji anh-a."
+      }
+    },
+    {
+      "start": 188.72,
+      "end": 193.53,
+      "cn": "遗憾只能默默拾起",
+      "vi": "Chỉ có thể lặng lẽ nhặt lại những tiếc nuối.",
+      "en": "We can only quietly gather up our regrets.",
+      "ja": "悔いを黙って拾い集めるしかない。",
+      "ko": "후회를 말없이 주워 담을 뿐이야.",
+      "reading": {
+        "en": "/wiː kæn ˈoʊnli kwˈaɪətli ɡˈæðɚɹ ˌʌp ˌaʊɚ ɹɪɡɹˈɛts/",
+        "cn": "yí hànzhǐ néng mò mò shíqǐ",
+        "ko": "huhoeleul mal-eobs-i juwo dam-eul ppun-iya."
+      }
+    },
+    {
+      "start": 193.53,
+      "end": 197.18,
+      "cn": "伤人的从不是分离",
+      "vi": "Điều làm tổn thương chưa bao giờ là chia ly.",
+      "en": "What hurts has never been separation itself.",
+      "ja": "傷つけるのは別れそのものではない。",
+      "ko": "상처를 주는 건 이별 자체가 아니야.",
+      "reading": {
+        "en": "/wˌʌt hˈɜːts hɐz nˈɛvɚ bˌɪn sˌɛpɚɹˈeɪʃən ɪtsˈɛlf/",
+        "cn": "shāng rén de cóng bù shìfēn lí",
+        "ko": "sangcheoleul juneun geon ibyeol jachega aniya."
+      }
+    },
+    {
+      "start": 197.18,
+      "end": 201.56,
+      "cn": "是两个人都无能为力",
+      "vi": "Mà là cả hai đều bất lực.",
+      "en": "It is that neither of us can do anything.",
+      "ja": "二人ともどうすることもできないことだ。",
+      "ko": "두 사람 모두 어쩔 수 없다는 거야.",
+      "reading": {
+        "en": "/ɪɾ ɪz ðæt nˈiːðɚɹ ʌv ˌʌs kæn dˈuː ˈɛnɪθˌɪŋ/",
+        "cn": "shìliǎng gè rén dōu wú néng wèi lì",
+        "ko": "du salam modu eojjeol su eobsdaneun geoya."
+      }
+    },
+    {
+      "start": 201.56,
+      "end": 206.15,
+      "cn": "这一程缘分走到这里",
+      "vi": "Đoạn duyên này đã đi đến đây.",
+      "en": "This chapter of our bond has reached its end.",
+      "ja": "この縁の旅はここまで来た。",
+      "ko": "이 인연의 여정은 여기까지 왔어.",
+      "reading": {
+        "en": "/ðɪs tʃˈæptɚɹ ʌv ˌaʊɚ bˈɑːnd hɐz ɹˈiːtʃt ɪts ˈɛnd/",
+        "cn": "zhè yī chéng yuán fēn zǒu dào zhè lǐ",
+        "ko": "i in-yeon-ui yeojeong-eun yeogikkaji wass-eo."
+      }
+    },
+    {
+      "start": 206.15,
+      "end": 212.15,
+      "cn": "往后不提也不忘记",
+      "vi": "Sau này không nhắc lại nhưng cũng không quên.",
+      "en": "From now on, we will not speak of it, nor forget it.",
+      "ja": "これからは口にしないが、忘れもしない。",
+      "ko": "앞으로 말하지도 잊지도 않을 거야.",
+      "reading": {
+        "en": "/fɹʌm nˈaʊ ˈɑːn  wiː wɪl nˌɑːt spˈiːk ʌv ɪt  nˈɔːɹ fɚɡˈɛt ɪt/",
+        "cn": "wǎng hòu bù tí yě bù wàng jì",
+        "ko": "ap-eulo malhajido ij-jido anh-eul geoya."
+      }
+    },
+    {
+      "start": 219.0,
+      "end": 226.94,
+      "cn": "这一程缘分走到这里",
+      "vi": "Đoạn duyên này đã đi đến đây.",
+      "en": "This chapter of our bond has reached its end.",
+      "ja": "この縁の旅はここまで来た。",
+      "ko": "이 인연의 여정은 여기까지 왔어.",
+      "reading": {
+        "en": "/ðɪs tʃˈæptɚɹ ʌv ˌaʊɚ bˈɑːnd hɐz ɹˈiːtʃt ɪts ˈɛnd/",
+        "cn": "zhè yī chéng yuán fēn zǒu dào zhè lǐ",
+        "ko": "i in-yeon-ui yeojeong-eun yeogikkaji wass-eo."
+      }
+    },
+    {
+      "start": 226.94,
+      "end": 234.94,
+      "cn": "只剩无声的回忆",
+      "vi": "Chỉ còn lại những hồi ức không lời.",
+      "en": "Only silent memories remain.",
+      "ja": "声のない思い出だけが残る。",
+      "ko": "소리 없는 추억만 남아.",
+      "reading": {
+        "en": "/ˈoʊnli sˈaɪlənt mˈɛmɚɹiz ɹɪmˈeɪn/",
+        "cn": "zhǐ shèng wú shēng de huí yì",
+        "ko": "soli eobsneun chueogman nama."
+      }
+    },
+    {
+      "start": 246.93,
+      "end": 262.81,
+      "cn": "只剩无声的回忆",
+      "vi": "Chỉ còn lại những hồi ức không lời.",
+      "en": "Only silent memories remain.",
+      "ja": "声のない思い出だけが残る。",
+      "ko": "소리 없는 추억만 남아.",
+      "reading": {
+        "en": "/ˈoʊnli sˈaɪlənt mˈɛmɚɹiz ɹɪmˈeɪn/",
+        "cn": "zhǐ shèng wú shēng de huí yì",
+        "ko": "soli eobsneun chueogman nama."
+      }
+    }
+  ],
+  "vocabNote": "Từ vựng theo chủ đề ký ức và chia ly.",
+  "note": "Phụ đề theo LRC cung cấp; một số điểm kết thúc ước tính để tránh hiện chữ trong đoạn nhạc đệm. Phiên âm tự động cần rà soát.",
+  "artist": "音悦库",
+  "rows": [
+    {
+      "vi": "Tựa đề có nghĩa là “Chỉ còn lại những hồi ức không lời”.",
+      "ja": "タイトルは「声のない思い出だけが残る」という意味。",
+      "en": "The title means “Only silent memories remain.”",
+      "cn": "歌名是《只剩无声的回忆》。",
+      "ko": "제목은 “소리 없는 추억만 남아”라는 뜻이다.",
+      "reading": {
+        "en": "/ðə tˈaɪɾəl mˈiːnz ˈoʊnli sˈaɪlənt mˈɛmɚɹiz ɹɪmˈeɪn/",
+        "cn": "gē míng shì«zhǐ shèng wú shēng de huí yì».",
+        "ko": "jemogeun “soli eobsneun chueogman nama”laneun tteusida."
+      }
+    }
+  ],
+  "coverImage": "free-content/13.webp"
+}

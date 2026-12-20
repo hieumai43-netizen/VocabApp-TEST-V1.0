@@ -9,9 +9,15 @@
     return Number.isInteger(n) && n >= 1 && n <= 12 ? `--cover-x:${(n-1)%4};--cover-y:${Math.floor((n-1)/4)}` : '';
   }
   function coverHTML(item, cls='freeDetailCover') {
+    if(item?.coverImage) return `<img class="storyCover ${esc(cls)}" src="${esc(item.coverImage)}" alt="Ảnh minh họa ${esc(item.title)}" data-independent-cover style="object-fit:cover">`;
     if(coverStyle(item?.cover)) return `<div class="freeCover ${cls}" style="${coverStyle(item.cover)}" role="img" aria-label="Ảnh minh họa ${esc(item.title)}"></div>`;
     return item?.image ? `<img class="storyCover" src="${esc(item.image)}" alt="Ảnh minh họa">` : '';
   }
+  document.addEventListener('error', e => {
+    const img=e.target;
+    if(!img?.matches?.('img[data-independent-cover]'))return;
+    const fallback=document.createElement('span');fallback.className='freeFallbackIcon';fallback.textContent='♫';fallback.setAttribute('role','img');fallback.setAttribute('aria-label','Ảnh bìa không khả dụng');img.replaceWith(fallback);
+  }, true);
   function words(data,lang,note) {
     const rows = data?.[lang];
     if(!Array.isArray(rows)||!rows.length) return '<p class="storyHint">Chưa có từ vựng cho nội dung này.</p>';
@@ -44,7 +50,8 @@
         for(const item of filtered.slice(page*10,page*10+10)){
           const b=document.createElement('button');b.className='freeLibraryCard';b.type='button';b.setAttribute('aria-label',item.title);
           const thumb=document.createElement('div');thumb.className='freeCardPicture';
-          if(coverStyle(item.cover)){thumb.classList.add('freeCover');thumb.style.cssText=coverStyle(item.cover)}
+          if(item.coverImage){const img=document.createElement('img');img.src=item.coverImage;img.alt='';img.loading='lazy';img.dataset.independentCover='';thumb.append(img)}
+          else if(coverStyle(item.cover)){thumb.classList.add('freeCover');thumb.style.cssText=coverStyle(item.cover)}
           else if(item.image){const img=document.createElement('img');img.src=item.image;img.alt='';img.loading='lazy';thumb.append(img)}
           else{const icon=document.createElement('span');icon.className='freeFallbackIcon';icon.textContent=item.kind==='music'?'♫':item.kind==='review'?'▶':'📖';thumb.append(icon)}
           if(item.number){const num=document.createElement('span');num.className='freeNumber';num.textContent=String(item.number).padStart(2,'0');thumb.append(num)}
