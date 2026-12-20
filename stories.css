@@ -56,3 +56,5 @@
 .freeCaptionOptions .storyRow{align-items:center;flex-wrap:wrap}
 .vDark .freeCaptionNow{background:#223c36;border-color:#475569}
 .vDark .freeCaptionClock,.vDark .freeCaptionOptions,.vDark .freeCaptionOptions summary{color:#b9ded0}
+
+.learningPronunciation{font-size:.78em;line-height:1.5;color:#18754c;font-weight:400;margin:4px 0;overflow-wrap:anywhere}.vDark .learningPronunciation{color:#86efac}

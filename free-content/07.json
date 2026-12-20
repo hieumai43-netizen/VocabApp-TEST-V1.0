@@ -274,7 +274,12 @@
       "vi": "Mượn một làn gió đêm thổi tan nỗi sầu trên mi.",
       "en": "Let an evening breeze blow away the sorrow on my brow.",
       "ja": "夕風に眉間の憂いを吹き散らしてもらおう。",
-      "ko": "저녁 바람에 미간의 근심을 날려 보내고 싶어."
+      "ko": "저녁 바람에 미간의 근심을 날려 보내고 싶어.",
+      "reading": {
+        "en": "/ˈlɛt ɐn ˈiːvnɪŋ ˈbɹiːz ˈbloʊ ɐwˈeɪ ðə ˈsɔɹoʊ ˌɑːn maɪ ˈbɹaʊ/",
+        "cn": "jiè yī chǎng wǎn fēng chuī sàn méi jiān de chóu",
+        "ko": "jeonyeog balam-e migan-ui geunsim-eul nallyeo bonaego sip-eo."
+      }
     },
     {
       "start": 40.2,
@@ -283,7 +288,12 @@
       "vi": "Gió qua ngàn núi, chẳng thể đưa tuổi trẻ trở về.",
       "en": "It blows across a thousand mountains, but cannot bring back my youth.",
       "ja": "千の山を吹き抜けても、若き日は戻らない。",
-      "ko": "천 개의 산을 넘어 불어도 젊은 시절은 돌아오지 않아."
+      "ko": "천 개의 산을 넘어 불어도 젊은 시절은 돌아오지 않아.",
+      "reading": {
+        "en": "/ɪt ˈbloʊz əkɹˌɑːs ɐ ˈθaʊzənd ˈmaʊntɪnz ˌbʌt kænˈɑːt ˈbɹɪŋ ˈbæk maɪ ˈjuːθ/",
+        "cn": "chuī guò qiān shān chuī bù huí nián shǎo shí hòu",
+        "ko": "cheon gaeui san-eul neom-eo bul-eodo jeolm-eun sijeol-eun dol-aoji anh-a."
+      }
     },
     {
       "start": 47.34,
@@ -292,7 +302,12 @@
       "vi": "Có những tiếc nuối cuối cùng phải để lại phía sau.",
       "en": "Some regrets must eventually be left behind.",
       "ja": "悔いの中には、いつか後に残していくものもある。",
-      "ko": "어떤 후회는 결국 뒤에 남겨 두어야 해."
+      "ko": "어떤 후회는 결국 뒤에 남겨 두어야 해.",
+      "reading": {
+        "en": "/ˌsʌm ɹɪɡɹˈɛts ˈmʌst ɪvˈɛntʃuːəli biː ˈlɛft bɪhˈaɪnd/",
+        "cn": "yǒu xiē yí hànzhōng jiū yào liú zài shēn hòu",
+        "ko": "eotteon huhoeneun gyeolgug dwie namgyeo dueoya hae."
+      }
     },
     {
       "start": 54.04,
@@ -301,7 +316,12 @@
       "vi": "Đừng vì nỗi buồn hôm qua mà bỏ lỡ mọi điều.",
       "en": "Do not let yesterday’s sorrow make you miss everything.",
       "ja": "昨日の憂いのために、すべてを逃さないで。",
-      "ko": "어제의 슬픔 때문에 모든 것을 놓치지 마."
+      "ko": "어제의 슬픔 때문에 모든 것을 놓치지 마.",
+      "reading": {
+        "en": "/duːnˌɑːt ˈlɛt ˈjɛstɚdˌeɪz ˈsɔɹoʊ ˌmeɪk juː ˈmɪs ˈɛvɹɪθˌɪŋ/",
+        "cn": "bié ràng zuórì yōu chóu cuò guò le suǒ yǒu",
+        "ko": "eoje-ui seulpeum ttaemune modeun geos-eul nohchiji ma."
+      }
     },
     {
       "start": 60.99,
@@ -310,7 +330,12 @@
       "vi": "Bao năm che ô cho người khác, đã đi quá lâu.",
       "en": "For years I have walked too long holding an umbrella for others.",
       "ja": "長い年月、誰かのために傘を差して歩き続けてきた。",
-      "ko": "오랜 세월 남을 위해 우산을 씌워 주며 너무 오래 걸어왔어."
+      "ko": "오랜 세월 남을 위해 우산을 씌워 주며 너무 오래 걸어왔어.",
+      "reading": {
+        "en": "/fɔɹ ˈjɪɹz aɪ hæv ˈwɔːkt ˈtuː ˈlɑːŋ ˈhoʊldɪŋ ɐn ʌmbɹˈɛlə fɔɹ ˈʌðɚz/",
+        "cn": "zhè xiē nián wèi bié rén chēng sǎn zǒu le tài jiǔ",
+        "ko": "olaen sewol nameul wihae usan-eul ssuiwo jumyeo neomu olae geoleowass-eo."
+      }
     },
     {
       "start": 68.07,
@@ -319,7 +344,12 @@
       "vi": "Lại quên rằng tay áo mình cũng từng ướt mưa.",
       "en": "Yet I forgot that my own sleeves had once been soaked too.",
       "ja": "自分の袖も雨に濡れたことを忘れていた。",
-      "ko": "내 소매도 한때 비에 젖었다는 걸 잊었어."
+      "ko": "내 소매도 한때 비에 젖었다는 걸 잊었어.",
+      "reading": {
+        "en": "/ˈjɛt aɪ fɚɡˈɑːt ðæt maɪ ˈoʊn ˈsliːvz hæd ˈwʌns ˌbɪn ˈsoʊkt ˈtuː/",
+        "cn": "què wàng le zì jǐ yě cénglín shīguò yī xiù",
+        "ko": "nae somaedo hanttae bie jeoj-eossdaneun geol ij-eoss-eo."
+      }
     },
     {
       "start": 75.82,
@@ -328,7 +358,12 @@
       "vi": "Mưa gió nửa đời, chẳng còn muốn ngoảnh lại.",
       "en": "I no longer wish to look back on half a lifetime of storms.",
       "ja": "半生の風雨をもう振り返りたくない。",
-      "ko": "반평생의 비바람을 더는 돌아보고 싶지 않아."
+      "ko": "반평생의 비바람을 더는 돌아보고 싶지 않아.",
+      "reading": {
+        "en": "/aɪ ˌnoʊ ˈlɑːŋɡɚ ˈwɪʃ tə ˈlʊk ˈbæk ˌɑːn ˈhæf ɐ ˈlaɪftaɪm ʌv ˈstoɹmz/",
+        "cn": "bàn shēng de fēng yǔ yǐ bù yuànzài huí shǒu",
+        "ko": "banpyeongsaeng-ui bibalam-eul deoneun dol-abogo sipji anh-a."
+      }
     },
     {
       "start": 82.31,
@@ -337,7 +372,12 @@
       "vi": "Chỉ muốn thong thả bước đi trong những tháng ngày còn lại.",
       "en": "I only want to walk slowly through the time I have left.",
       "ja": "残された時間をただゆっくり歩いていきたい。",
-      "ko": "남은 시간 속을 그저 천천히 걸어가고 싶어."
+      "ko": "남은 시간 속을 그저 천천히 걸어가고 싶어.",
+      "reading": {
+        "en": "/aɪ ˈoʊnli ˈwɑːnt tə ˈwɔːk ˈsloʊli θɹuː ðə ˈtaɪm aɪ hæv ˈlɛft/",
+        "cn": "zhǐ xiǎng zài shèng xià de guāng yīn lǐ màn màn zǒu",
+        "ko": "nameun sigan sog-eul geujeo cheoncheonhi geoleogago sip-eo."
+      }
     },
     {
       "start": 89.65,
@@ -346,7 +386,12 @@
       "vi": "Tôi ôm lấy cuộc đời này, dù đời chưa từng dịu dàng.",
       "en": "I embrace this life, even if it has never been gentle.",
       "ja": "優しくなかったとしても、この人生を抱きしめる。",
-      "ko": "한 번도 다정하지 않았어도 이 삶을 끌어안아."
+      "ko": "한 번도 다정하지 않았어도 이 삶을 끌어안아.",
+      "reading": {
+        "en": "/aɪ ɛmbɹˈeɪs ðɪs ˈlaɪf ˈiːvən ɪf ɪt hɐz ˈnɛvɚ ˌbɪn ˈdʒɛntəl/",
+        "cn": "wǒ yǔ zhè shēng huóxiāngyōng nǎ pà tā bù céngwēnróu",
+        "ko": "han beondo dajeonghaji anh-ass-eodo i salm-eul kkeul-eoan-a."
+      }
     },
     {
       "start": 96.73,
@@ -355,7 +400,12 @@
       "vi": "Nếu thời gian thương tôi, xin đừng vội giục tóc tôi bạc.",
       "en": "If time cares for me, let it not rush my hair to turn white.",
       "ja": "歳月が私をいたわるなら、白髪になるのを急がせないで。",
-      "ko": "세월이 나를 아낀다면 머리가 희어지도록 재촉하지 마."
+      "ko": "세월이 나를 아낀다면 머리가 희어지도록 재촉하지 마.",
+      "reading": {
+        "en": "/ɪf ˈtaɪm ˈkɛɹz fɔɹ ˌmiː ˈlɛt ɪt ˌnɑːt ˈɹʌʃ maɪ ˈhɛɹ tə ˈtɜːn ˈwaɪt/",
+        "cn": "rú guǒ suì yuè téngwǒ bié jí zhe cuī wǒ báitóu",
+        "ko": "sewol-i naleul akkindamyeon meoliga huieojidolog jaechoghaji ma."
+      }
     },
     {
       "start": 103.68,
@@ -364,7 +414,12 @@
       "vi": "Tôi làm bạn với đêm dài, chịu đựng hết cay đắng nửa đời.",
       "en": "I keep company with the long night, enduring half a lifetime of hardship.",
       "ja": "長い夜を友とし、半生の苦しみを耐え抜いてきた。",
-      "ko": "긴 밤을 벗 삼아 반평생의 고통을 견뎌 왔어."
+      "ko": "긴 밤을 벗 삼아 반평생의 고통을 견뎌 왔어.",
+      "reading": {
+        "en": "/aɪ ˈkiːp ˈkʌmpəni wɪððə ˈlɑːŋ ˈnaɪt ɛndˈʊɹɹɪŋ ˈhæf ɐ ˈlaɪftaɪm ʌv ˈhɑɹdʃɪp/",
+        "cn": "wǒ yǔ zhè zhǎng yè wèi wǔ áojǐn le bàn shēng de kǔ",
+        "ko": "gin bam-eul beos sam-a banpyeongsaeng-ui gotong-eul gyeondyeo wass-eo."
+      }
     },
     {
       "start": 110.89,
@@ -373,7 +428,12 @@
       "vi": "Nếu bình minh có lối đi, xin đừng để tôi cô đơn nữa.",
       "en": "If there is a road at dawn, please do not leave me lonely again.",
       "ja": "夜明けに道があるなら、もう私を孤独にしないで。",
-      "ko": "새벽에 길이 있다면 다시는 나를 외롭게 하지 마."
+      "ko": "새벽에 길이 있다면 다시는 나를 외롭게 하지 마.",
+      "reading": {
+        "en": "/ɪf ðɛɹ ɪz ɐ ˈɹoʊd æt ˈdɔːn ˈpliːz duːnˌɑːt ˈliːv ˌmiː ˈloʊnli ɐɡˈɛn/",
+        "cn": "rú guǒ tiān liàng yǒu lù bié zài ràng wǒ gū dú",
+        "ko": "saebyeoge gili issdamyeon dasineun naleul oelobge haji ma."
+      }
     },
     {
       "start": 146.28,
@@ -382,7 +442,12 @@
       "vi": "Bao năm che ô cho người khác, đã đi quá lâu.",
       "en": "For years I have walked too long holding an umbrella for others.",
       "ja": "長い年月、誰かのために傘を差して歩き続けてきた。",
-      "ko": "오랜 세월 남을 위해 우산을 씌워 주며 너무 오래 걸어왔어."
+      "ko": "오랜 세월 남을 위해 우산을 씌워 주며 너무 오래 걸어왔어.",
+      "reading": {
+        "en": "/fɔɹ ˈjɪɹz aɪ hæv ˈwɔːkt ˈtuː ˈlɑːŋ ˈhoʊldɪŋ ɐn ʌmbɹˈɛlə fɔɹ ˈʌðɚz/",
+        "cn": "zhè xiē nián wèi bié rén chēng sǎn zǒu le tài jiǔ",
+        "ko": "olaen sewol nameul wihae usan-eul ssuiwo jumyeo neomu olae geoleowass-eo."
+      }
     },
     {
       "start": 153.31,
@@ -391,7 +456,12 @@
       "vi": "Lại quên rằng tay áo mình cũng từng ướt mưa.",
       "en": "Yet I forgot that my own sleeves had once been soaked too.",
       "ja": "自分の袖も雨に濡れたことを忘れていた。",
-      "ko": "내 소매도 한때 비에 젖었다는 걸 잊었어."
+      "ko": "내 소매도 한때 비에 젖었다는 걸 잊었어.",
+      "reading": {
+        "en": "/ˈjɛt aɪ fɚɡˈɑːt ðæt maɪ ˈoʊn ˈsliːvz hæd ˈwʌns ˌbɪn ˈsoʊkt ˈtuː/",
+        "cn": "què wàng le zì jǐ yě cénglín shīguò yī xiù",
+        "ko": "nae somaedo hanttae bie jeoj-eossdaneun geol ij-eoss-eo."
+      }
     },
     {
       "start": 160.94,
@@ -400,7 +470,12 @@
       "vi": "Mưa gió nửa đời, chẳng còn muốn ngoảnh lại.",
       "en": "I no longer wish to look back on half a lifetime of storms.",
       "ja": "半生の風雨をもう振り返りたくない。",
-      "ko": "반평생의 비바람을 더는 돌아보고 싶지 않아."
+      "ko": "반평생의 비바람을 더는 돌아보고 싶지 않아.",
+      "reading": {
+        "en": "/aɪ ˌnoʊ ˈlɑːŋɡɚ ˈwɪʃ tə ˈlʊk ˈbæk ˌɑːn ˈhæf ɐ ˈlaɪftaɪm ʌv ˈstoɹmz/",
+        "cn": "bàn shēng de fēng yǔ yǐ bù yuànzài huí shǒu",
+        "ko": "banpyeongsaeng-ui bibalam-eul deoneun dol-abogo sipji anh-a."
+      }
     },
     {
       "start": 167.47,
@@ -409,7 +484,12 @@
       "vi": "Chỉ muốn thong thả bước đi trong những tháng ngày còn lại.",
       "en": "I only want to walk slowly through the time I have left.",
       "ja": "残された時間をただゆっくり歩いていきたい。",
-      "ko": "남은 시간 속을 그저 천천히 걸어가고 싶어."
+      "ko": "남은 시간 속을 그저 천천히 걸어가고 싶어.",
+      "reading": {
+        "en": "/aɪ ˈoʊnli ˈwɑːnt tə ˈwɔːk ˈsloʊli θɹuː ðə ˈtaɪm aɪ hæv ˈlɛft/",
+        "cn": "zhǐ xiǎng zài shèng xià de guāng yīn lǐ màn màn zǒu",
+        "ko": "nameun sigan sog-eul geujeo cheoncheonhi geoleogago sip-eo."
+      }
     },
     {
       "start": 174.68,
@@ -418,7 +498,12 @@
       "vi": "Tôi ôm lấy cuộc đời này, dù đời chưa từng dịu dàng.",
       "en": "I embrace this life, even if it has never been gentle.",
       "ja": "優しくなかったとしても、この人生を抱きしめる。",
-      "ko": "한 번도 다정하지 않았어도 이 삶을 끌어안아."
+      "ko": "한 번도 다정하지 않았어도 이 삶을 끌어안아.",
+      "reading": {
+        "en": "/aɪ ɛmbɹˈeɪs ðɪs ˈlaɪf ˈiːvən ɪf ɪt hɐz ˈnɛvɚ ˌbɪn ˈdʒɛntəl/",
+        "cn": "wǒ yǔ zhè shēng huóxiāngyōng nǎ pà tā bù céngwēnróu",
+        "ko": "han beondo dajeonghaji anh-ass-eodo i salm-eul kkeul-eoan-a."
+      }
     },
     {
       "start": 181.81,
@@ -427,7 +512,12 @@
       "vi": "Nếu thời gian thương tôi, xin đừng vội giục tóc tôi bạc.",
       "en": "If time cares for me, let it not rush my hair to turn white.",
       "ja": "歳月が私をいたわるなら、白髪になるのを急がせないで。",
-      "ko": "세월이 나를 아낀다면 머리가 희어지도록 재촉하지 마."
+      "ko": "세월이 나를 아낀다면 머리가 희어지도록 재촉하지 마.",
+      "reading": {
+        "en": "/ɪf ˈtaɪm ˈkɛɹz fɔɹ ˌmiː ˈlɛt ɪt ˌnɑːt ˈɹʌʃ maɪ ˈhɛɹ tə ˈtɜːn ˈwaɪt/",
+        "cn": "rú guǒ suì yuè téngwǒ bié jí zhe cuī wǒ báitóu",
+        "ko": "sewol-i naleul akkindamyeon meoliga huieojidolog jaechoghaji ma."
+      }
     },
     {
       "start": 188.81,
@@ -436,7 +526,12 @@
       "vi": "Tôi làm bạn với đêm dài, chịu đựng hết cay đắng nửa đời.",
       "en": "I keep company with the long night, enduring half a lifetime of hardship.",
       "ja": "長い夜を友とし、半生の苦しみを耐え抜いてきた。",
-      "ko": "긴 밤을 벗 삼아 반평생의 고통을 견뎌 왔어."
+      "ko": "긴 밤을 벗 삼아 반평생의 고통을 견뎌 왔어.",
+      "reading": {
+        "en": "/aɪ ˈkiːp ˈkʌmpəni wɪððə ˈlɑːŋ ˈnaɪt ɛndˈʊɹɹɪŋ ˈhæf ɐ ˈlaɪftaɪm ʌv ˈhɑɹdʃɪp/",
+        "cn": "wǒ yǔ zhè zhǎng yè wèi wǔ áojǐn le bàn shēng de kǔ",
+        "ko": "gin bam-eul beos sam-a banpyeongsaeng-ui gotong-eul gyeondyeo wass-eo."
+      }
     },
     {
       "start": 195.91,
@@ -445,7 +540,12 @@
       "vi": "Nếu bình minh có lối đi, xin đừng để tôi cô đơn nữa.",
       "en": "If there is a road at dawn, please do not leave me lonely again.",
       "ja": "夜明けに道があるなら、もう私を孤独にしないで。",
-      "ko": "새벽에 길이 있다면 다시는 나를 외롭게 하지 마."
+      "ko": "새벽에 길이 있다면 다시는 나를 외롭게 하지 마.",
+      "reading": {
+        "en": "/ɪf ðɛɹ ɪz ɐ ˈɹoʊd æt ˈdɔːn ˈpliːz duːnˌɑːt ˈliːv ˌmiː ˈloʊnli ɐɡˈɛn/",
+        "cn": "rú guǒ tiān liàng yǒu lù bié zài ràng wǒ gū dú",
+        "ko": "saebyeoge gili issdamyeon dasineun naleul oelobge haji ma."
+      }
     }
   ],
   "vocabNote": "Từ vựng theo chủ đề học, không phải lời bài hát.",
@@ -457,7 +557,12 @@
       "ja": "タイトルは「この生活を抱きしめる」という意味。生活や希望に関する言葉を学ぼう。",
       "en": "The title means roughly “I embrace this life.” Explore vocabulary about life and hope.",
       "cn": "歌名是《我与这生活相拥》。学习与生活和希望有关的词汇。",
-      "ko": "제목은 “이 삶을 끌어안다”라는 뜻이다. 삶과 희망에 관한 어휘를 배워 보자."
+      "ko": "제목은 “이 삶을 끌어안다”라는 뜻이다. 삶과 희망에 관한 어휘를 배워 보자.",
+      "reading": {
+        "en": "/ðə ˈtaɪɾəl ˈmiːnz ˈɹʌfli aɪ ɛmbɹˈeɪs ðɪs ˈlaɪf ɛksplˈoɹ voʊkˈæbjʊlˌɛɹi ɐbˌaʊt ˈlaɪf ænd ˈhoʊp/",
+        "cn": "gē míng shì«wǒ yǔ zhè shēng huóxiāngyōng». xué xí yǔ shēng huóhé xī wàng yǒu guān de cí huì.",
+        "ko": "jemogeun “i salm-eul kkeul-eoanda”laneun tteusida. salmgwa huimang-e gwanhan eohwileul baewo boja."
+      }
     }
   ]
 }

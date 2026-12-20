@@ -411,28 +411,48 @@
       "ja": "裕福で気位の高いお嬢様は、初めてキスをしたあと、ささやいた。「私は100万ドルの価値があるのよ。」",
       "en": "After their first kiss, a proud young heiress whispered, “I’m worth a million dollars.”",
       "cn": "第一次接吻后，一位傲慢的富家小姐低声说：“我可是值一百万美元呢。”",
-      "ko": "첫 키스가 끝난 뒤, 도도한 부잣집 아가씨가 속삭였다. “난 백만 달러의 가치가 있는 여자야.”"
+      "ko": "첫 키스가 끝난 뒤, 도도한 부잣집 아가씨가 속삭였다. “난 백만 달러의 가치가 있는 여자야.”",
+      "reading": {
+        "en": "/ˈæftɚ ðɛɹ ˈfɜːst ˈkɪs ɐ ˈpɹaʊd ˈjʌŋ ˈɛɹɛs ˈwɪspɚd aɪm ˈwɜːθ ɐ ˈmɪliən ˈdɑːlɚz/",
+        "cn": "dìyī cì jiē wěn hòu， yī wèi ào màn de fù jiā xiǎo jiě dī shēng shuō：“wǒ kě shìzhí yī bǎiwàn měi yuán ne.”",
+        "ko": "cheos kiseuga kkeutnan dwi, dodohan bujasjib agassiga sogsag-yeossda. “nan baegman dalleoui gachiga issneun yeojaya.”"
+      }
     },
     {
       "vi": "Chàng trai tỉnh bơ cười đáp: “Em có đồng ý lấy anh không?”",
       "ja": "青年は平然と笑って答えた。「僕と結婚してくれる？」",
       "en": "The young man smiled calmly and replied, “Will you marry me?”",
       "cn": "年轻人若无其事地笑着回答：“你愿意嫁给我吗？”",
-      "ko": "청년은 태연하게 웃으며 대답했다. “나랑 결혼해 줄래?”"
+      "ko": "청년은 태연하게 웃으며 대답했다. “나랑 결혼해 줄래?”",
+      "reading": {
+        "en": "/ðə ˈjʌŋ ˈmæn ˈsmaɪld ˈkɑːmli ænd ɹɪplˈaɪd wɪl juː ˈmæɹi ˌmiː/",
+        "cn": "nián qīng rén ruò wú qí shì de xiào zhe huí dá：“nǐ yuànyì jià gěi wǒ ma？”",
+        "ko": "cheongnyeon-eun taeyeonhage us-eumyeo daedabhaessda. “nalang gyeolhonhae jullae?”"
+      }
     },
     {
       "vi": "Nàng lắc đầu: “Dĩ nhiên là không!”",
       "ja": "彼女は首を振った。「もちろん、嫌よ！」",
       "en": "She shook her head. “Of course not!”",
       "cn": "她摇摇头：“当然不愿意！”",
-      "ko": "그녀는 고개를 저었다. “당연히 싫지!”"
+      "ko": "그녀는 고개를 저었다. “당연히 싫지!”",
+      "reading": {
+        "en": "/ʃiː ˈʃʊk hɜː ˈhɛd ʌv ˈkoɹs ˈnɑːt/",
+        "cn": "tā yáo yáo tóu：“dāng rán bù yuànyì！”",
+        "ko": "geunyeoneun gogaeleul jeoeossda. “dangyeonhi silhji!”"
+      }
     },
     {
       "vi": "Chàng nhún vai: “Vậy anh chỉ muốn thử cảm giác mất triệu đô sẽ ra sao thôi.”",
       "ja": "青年は肩をすくめた。「じゃあ、100万ドルを失う気分ってどんなものか、試してみたかっただけさ。」",
       "en": "He shrugged. “Well, I just wanted to know what it felt like to lose a million dollars.”",
       "cn": "他耸耸肩：“那我只是想体验一下失去一百万美元是什么感觉罢了。”",
-      "ko": "청년은 어깨를 으쓱했다. “그럼 백만 달러를 잃는 기분이 어떤지 한번 느껴 보고 싶었을 뿐이야.”"
+      "ko": "청년은 어깨를 으쓱했다. “그럼 백만 달러를 잃는 기분이 어떤지 한번 느껴 보고 싶었을 뿐이야.”",
+      "reading": {
+        "en": "/hiː ˈʃɹʌɡd ˈwɛl aɪ ˈdʒʌst ˈwɑːntᵻd tə ˈnoʊ wʌt ɪt ˈfɛlt ˈlaɪk tə ˈluːz ɐ ˈmɪliən ˈdɑːlɚz/",
+        "cn": "tā sǒng sǒng jiān：“nà wǒ zhǐ shìxiǎng tǐ yàn yī xià shī qù yī bǎiwàn měi yuán shìshén me gǎn jué bà le.”",
+        "ko": "cheongnyeon-eun eokkaeleul eusseughaessda. “geuleom baegman dalleoleul ilhneun gibun-i eotteonji hanbeon neukkyeo bogo sip-eoss-eul ppun-iya.”"
+      }
     }
   ],
   "sourceImage": "free-content/01.webp",

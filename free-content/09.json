@@ -274,7 +274,12 @@
       "ja": "ほかの少年たちに触れる［不明］",
       "en": "touching other boys who is their God",
       "cn": "触碰其他男孩［不清楚］",
-      "ko": "다른 소년들에게 닿다 [불명확]"
+      "ko": "다른 소년들에게 닿다 [불명확]",
+      "reading": {
+        "en": "/ˈtʌtʃɪŋ ˈʌðɚ ˈbɔɪz ˌhuː ɪz ðɛɹ ˈɡɑːd/",
+        "cn": "chù pèng qí tā nán hái ［bù qīng chǔ］",
+        "ko": "daleun sonyeondeul-ege dahda [bulmyeonghwag]"
+      }
     },
     {
       "start": 7.26,
@@ -283,7 +288,12 @@
       "ja": "触れる…そんな夢",
       "en": "touching eh such a dream",
       "cn": "触碰……这样的梦",
-      "ko": "닿다… 그런 꿈"
+      "ko": "닿다… 그런 꿈",
+      "reading": {
+        "en": "/ˈtʌtʃɪŋ ˈeɪ ˈsʌtʃ ɐ ˈdɹiːm/",
+        "cn": "chù pèng……zhè yàng de mèng",
+        "ko": "dahda… geuleon kkum"
+      }
     },
     {
       "start": 9.9,
@@ -292,7 +302,12 @@
       "ja": "君が外にいると抑えられない［不明］",
       "en": "I can't hold it when you're out this hole",
       "cn": "你在外面时我无法克制［不清楚］",
-      "ko": "네가 밖에 있을 때 참을 수 없어 [불명확]"
+      "ko": "네가 밖에 있을 때 참을 수 없어 [불명확]",
+      "reading": {
+        "en": "/aɪ ˈkænt ˈhoʊld ɪt wɛn jʊɹ ˈaʊt ðɪs ˈhoʊl/",
+        "cn": "nǐ zài wài miàn shí wǒ wú fǎ kè zhì ［bù qīng chǔ］",
+        "ko": "nega bakk-e iss-eul ttae cham-eul su eobs-eo [bulmyeonghwag]"
+      }
     },
     {
       "start": 13.87,
@@ -301,7 +316,12 @@
       "ja": "ああ、ああ、ああ",
       "en": "it's so ho ho ho",
       "cn": "哦，哦，哦",
-      "ko": "오, 오, 오"
+      "ko": "오, 오, 오",
+      "reading": {
+        "en": "/ɪts ˌsoʊ ˈhɑː ˈhɑː ˈhɑː/",
+        "cn": "ó， ó， ó",
+        "ko": "o, o, o"
+      }
     },
     {
       "start": 16.628,
@@ -310,7 +330,12 @@
       "ja": "あのロミオの夢を見られない",
       "en": "can't dream of that Romeo",
       "cn": "无法梦见那个罗密欧",
-      "ko": "그 로미오를 꿈꿀 수 없어"
+      "ko": "그 로미오를 꿈꿀 수 없어",
+      "reading": {
+        "en": "/ˈkænt ˈdɹiːm ʌv ðæt ˈɹoʊmɪˌoʊ/",
+        "cn": "wú fǎ mèng jiàn nà gè luó mì ōu",
+        "ko": "geu lomioleul kkumkkul su eobs-eo"
+      }
     },
     {
       "start": 18.618,
@@ -319,7 +344,12 @@
       "ja": "円、円…［不明］",
       "en": "Circle circle oh dear eh more",
       "cn": "圆圈，圆圈……［不清楚］",
-      "ko": "원, 원… [불명확]"
+      "ko": "원, 원… [불명확]",
+      "reading": {
+        "en": "/ˈsɜːkəl ˈsɜːkəl ˈoʊ ˈdɪɹ ˈeɪ ˈmoɹ/",
+        "cn": "yuán quān， yuán quān……［bù qīng chǔ］",
+        "ko": "won, won… [bulmyeonghwag]"
+      }
     },
     {
       "start": 22.54,
@@ -328,7 +358,12 @@
       "ja": "君に時間があるとは知らなかった［不明］",
       "en": "or didn't know you got time as we moved and saw",
       "cn": "不知道你有时间［不清楚］",
-      "ko": "네게 시간이 있는 줄 몰랐어 [불명확]"
+      "ko": "네게 시간이 있는 줄 몰랐어 [불명확]",
+      "reading": {
+        "en": "/ɔɹ ˈdɪdnt ˈnoʊ juː ɡɑːt ˈtaɪm æz wiː ˈmuːvd ænd ˈsɔː/",
+        "cn": "bù zhī dào nǐ yǒu shí jiān ［bù qīng chǔ］",
+        "ko": "nege sigan-i issneun jul mollass-eo [bulmyeonghwag]"
+      }
     },
     {
       "start": 27.16,
@@ -337,7 +372,12 @@
       "ja": "それでも僕は去った",
       "en": "I'm gone though",
       "cn": "不过我已经离开了",
-      "ko": "그래도 난 떠났어"
+      "ko": "그래도 난 떠났어",
+      "reading": {
+        "en": "/aɪm ˈɡɔn ˌðoʊ/",
+        "cn": "bù guò wǒ yǐ jīng líkāi le",
+        "ko": "geulaedo nan tteonasseo"
+      }
     },
     {
       "start": 29.8,
@@ -346,7 +386,12 @@
       "ja": "今こそ心に留める時",
       "en": "now it's time I'm here to keep in mind",
       "cn": "现在是铭记的时候",
-      "ko": "이제 마음에 새길 때야"
+      "ko": "이제 마음에 새길 때야",
+      "reading": {
+        "en": "/ˈnaʊ ɪts ˈtaɪm aɪm ˈhɪɹ tə ˈkiːp ɪn ˈmaɪnd/",
+        "cn": "xiàn zài shìmíng jì de shí hòu",
+        "ko": "ije ma-eum-e saegil ttaeya"
+      }
     },
     {
       "start": 35.3,
@@ -355,7 +400,12 @@
       "ja": "どうか僕を泣かせないで",
       "en": "and soul don't let me cry",
       "cn": "请别让我哭",
-      "ko": "제발 날 울리지 마"
+      "ko": "제발 날 울리지 마",
+      "reading": {
+        "en": "/ænd ˈsoʊl ˈdoʊnt ˈlɛt ˌmiː ˈkɹaɪ/",
+        "cn": "qǐng bié ràng wǒ kū",
+        "ko": "jebal nal ulliji ma"
+      }
     },
     {
       "start": 42.008,
@@ -364,7 +414,12 @@
       "ja": "僕を愚か者だと言わないで",
       "en": "don't tell me I'm such a fool",
       "cn": "别说我是个傻瓜",
-      "ko": "나를 바보라고 하지 마"
+      "ko": "나를 바보라고 하지 마",
+      "reading": {
+        "en": "/ˈdoʊnt ˈtɛl ˌmiː aɪm ˈsʌtʃ ɐ ˈfuːl/",
+        "cn": "bié shuō wǒ shìgè shǎ guā",
+        "ko": "naleul babolago haji ma"
+      }
     },
     {
       "start": 43.728,
@@ -373,7 +428,12 @@
       "ja": "やめて…［不明］",
       "en": "don't carry your body none",
       "cn": "别……［不清楚］",
-      "ko": "하지 마… [불명확]"
+      "ko": "하지 마… [불명확]",
+      "reading": {
+        "en": "/ˈdoʊnt ˈkæɹi jʊɹ ˈbɑːdi ˈnʌn/",
+        "cn": "bié……［bù qīng chǔ］",
+        "ko": "haji ma… [bulmyeonghwag]"
+      }
     },
     {
       "start": 62.08,
@@ -382,7 +442,12 @@
       "ja": "［歌詞不明・要確認］",
       "en": "how would he's in Got Kids with having none",
       "cn": "［歌词不清，待核对］",
-      "ko": "[가사 불명확 – 확인 필요]"
+      "ko": "[가사 불명확 – 확인 필요]",
+      "reading": {
+        "en": "/ˌhaʊ wʊd hiːz ɪn ɡɑːt ˈkɪdz wɪð ˌhævɪŋ ˈnʌn/",
+        "cn": "［gē cí bù qīng， dài héduì］",
+        "ko": "[gasa bulmyeonghwag – hwag-in pil-yo]"
+      }
     },
     {
       "start": 63.48,
@@ -391,7 +456,12 @@
       "ja": "［歌詞不明・要確認］",
       "en": "they cast him a tool in Devil's Own",
       "cn": "［歌词不清，待核对］",
-      "ko": "[가사 불명확 – 확인 필요]"
+      "ko": "[가사 불명확 – 확인 필요]",
+      "reading": {
+        "en": "/ðeɪ ˈkæst ˌhɪm ɐ ˈtuːl ɪn ˈdɛvəlz ˈoʊn/",
+        "cn": "［gē cí bù qīng， dài héduì］",
+        "ko": "[gasa bulmyeonghwag – hwag-in pil-yo]"
+      }
     },
     {
       "start": 65.14,
@@ -400,7 +470,12 @@
       "ja": "彼らには少し必要だ…［不明］",
       "en": "they need a little and I'm nice",
       "cn": "他们需要一点……［不清楚］",
-      "ko": "그들에게 조금 필요해… [불명확]"
+      "ko": "그들에게 조금 필요해… [불명확]",
+      "reading": {
+        "en": "/ðeɪ ˈniːd ɐ ˈlɪɾəl ænd aɪm ˈnaɪs/",
+        "cn": "tā men xū yào yī diǎn……［bù qīng chǔ］",
+        "ko": "geudeul-ege jogeum pil-yohae… [bulmyeonghwag]"
+      }
     },
     {
       "start": 66.6,
@@ -409,7 +484,12 @@
       "ja": "君の声…［不明］",
       "en": "so on this it comes to your voice",
       "cn": "你的声音……［不清楚］",
-      "ko": "너의 목소리… [불명확]"
+      "ko": "너의 목소리… [불명확]",
+      "reading": {
+        "en": "/ˌsoʊ ˌɑːn ðɪs ɪt ˈkʌmz tə jʊɹ ˈvɔɪs/",
+        "cn": "nǐ de shēng yīn……［bù qīng chǔ］",
+        "ko": "neoui mogsoli… [bulmyeonghwag]"
+      }
     },
     {
       "start": 68.16,
@@ -418,7 +498,12 @@
       "ja": "君を…させない［不明］",
       "en": "so I'll never let you be without you anymore",
       "cn": "我不会让你……［不清楚］",
-      "ko": "널… 두지 않을 거야 [불명확]"
+      "ko": "널… 두지 않을 거야 [불명확]",
+      "reading": {
+        "en": "/ˌsoʊ aɪl ˈnɛvɚ ˈlɛt juː biː wɪðˌaʊt juː ˌɛnɪmˈoɹ/",
+        "cn": "wǒ bù huì ràng nǐ……［bù qīng chǔ］",
+        "ko": "neol… duji anh-eul geoya [bulmyeonghwag]"
+      }
     },
     {
       "start": 72.128,
@@ -427,7 +512,12 @@
       "ja": "はいかいいえか…［不明］",
       "en": "sing God can't do more than yes or no",
       "cn": "是或不是……［不清楚］",
-      "ko": "예 또는 아니오… [불명확]"
+      "ko": "예 또는 아니오… [불명확]",
+      "reading": {
+        "en": "/ˈsɪŋ ˈɡɑːd ˈkænt ˈduː ˈmoɹ ðɐn ˈjɛs ɔɹ ˈnoʊ/",
+        "cn": "shìhuò bù shì……［bù qīng chǔ］",
+        "ko": "ye ttoneun anio… [bulmyeonghwag]"
+      }
     },
     {
       "start": 74.0,
@@ -436,7 +526,12 @@
       "ja": "彼女は嫌だと言った…君を失う［不明］",
       "en": "she said no I'm gonna lose you be without you anymore",
       "cn": "她说不……我会失去你［不清楚］",
-      "ko": "그녀는 아니라고 했어… 널 잃겠지 [불명확]"
+      "ko": "그녀는 아니라고 했어… 널 잃겠지 [불명확]",
+      "reading": {
+        "en": "/ʃiː ˈsɛd ˈnoʊ aɪm ˌɡənə ˈluːz juː biː wɪðˌaʊt juː ˌɛnɪmˈoɹ/",
+        "cn": "tā shuō bù……wǒ huì shī qù nǐ ［bù qīng chǔ］",
+        "ko": "geunyeoneun anilago haess-eo… neol ilhgessji [bulmyeonghwag]"
+      }
     },
     {
       "start": 79.126,
@@ -445,7 +540,12 @@
       "ja": "もう少し近くに…円",
       "en": "just a little closer in circle circle",
       "cn": "再靠近一点……圆圈",
-      "ko": "조금 더 가까이… 원"
+      "ko": "조금 더 가까이… 원",
+      "reading": {
+        "en": "/ˈdʒʌst ɐ ˈlɪɾəl ˈkloʊsɚɹ ɪn ˈsɜːkəl ˈsɜːkəl/",
+        "cn": "zài kào jìn yī diǎn……yuán quān",
+        "ko": "jogeum deo gakkai… won"
+      }
     },
     {
       "start": 82.846,
@@ -454,7 +554,12 @@
       "ja": "僕は言った…［不明］",
       "en": "I said hey since your day",
       "cn": "我说过……［不清楚］",
-      "ko": "난 말했어… [불명확]"
+      "ko": "난 말했어… [불명확]",
+      "reading": {
+        "en": "/aɪ ˈsɛd ˈheɪ ˈsɪns jʊɹ ˈdeɪ/",
+        "cn": "wǒ shuō guò……［bù qīng chǔ］",
+        "ko": "nan malhaess-eo… [bulmyeonghwag]"
+      }
     },
     {
       "start": 85.46,
@@ -463,7 +568,12 @@
       "ja": "君が外に出ると抑えられない",
       "en": "and I can't hold it when you're out",
       "cn": "你出去时我无法克制",
-      "ko": "네가 밖에 나가면 참을 수 없어"
+      "ko": "네가 밖에 나가면 참을 수 없어",
+      "reading": {
+        "en": "/ænd aɪ ˈkænt ˈhoʊld ɪt wɛn jʊɹ ˈaʊt/",
+        "cn": "nǐ chū qù shí wǒ wú fǎ kè zhì",
+        "ko": "nega bakk-e nagamyeon cham-eul su eobs-eo"
+      }
     },
     {
       "start": 88.768,
@@ -472,7 +582,12 @@
       "ja": "悲しみの中に空洞がある",
       "en": "there's hole in sorrow",
       "cn": "悲伤中有一个空洞",
-      "ko": "슬픔 속에 빈자리가 있어"
+      "ko": "슬픔 속에 빈자리가 있어",
+      "reading": {
+        "en": "/ðɛɹz ˈhoʊl ɪn ˈsɔɹoʊ/",
+        "cn": "bēi shāng zhōng yǒu yī gè kōngdòng",
+        "ko": "seulpeum sog-e binjaliga iss-eo"
+      }
     },
     {
       "start": 92.29,
@@ -481,7 +596,12 @@
       "ja": "［歌詞不明・要確認］",
       "en": "catching up to call me your circle",
       "cn": "［歌词不清，待核对］",
-      "ko": "[가사 불명확 – 확인 필요]"
+      "ko": "[가사 불명확 – 확인 필요]",
+      "reading": {
+        "en": "/ˈkætʃɪŋ ˌʌp tə ˈkɔːl ˌmiː jʊɹ ˈsɜːkəl/",
+        "cn": "［gē cí bù qīng， dài héduì］",
+        "ko": "[gasa bulmyeonghwag – hwag-in pil-yo]"
+      }
     },
     {
       "start": 97.8,
@@ -490,7 +610,12 @@
       "ja": "君が時間を割いたとは知らなかった［不明］",
       "en": "more I didn't know you gave time has it all played",
       "cn": "不知道你付出了时间［不清楚］",
-      "ko": "네가 시간을 내준 줄 몰랐어 [불명확]"
+      "ko": "네가 시간을 내준 줄 몰랐어 [불명확]",
+      "reading": {
+        "en": "/ˈmoɹ aɪ ˈdɪdnt ˈnoʊ juː ˈɡeɪv ˈtaɪm hɐz ɪɾ ˈɔːl ˈpleɪd/",
+        "cn": "bù zhī dào nǐ fù chū le shí jiān ［bù qīng chǔ］",
+        "ko": "nega sigan-eul naejun jul mollass-eo [bulmyeonghwag]"
+      }
     },
     {
       "start": 102.228,
@@ -499,7 +624,12 @@
       "ja": "それでも僕は去った",
       "en": "so I'm gone though",
       "cn": "不过我已经离开了",
-      "ko": "그래도 난 떠났어"
+      "ko": "그래도 난 떠났어",
+      "reading": {
+        "en": "/ˌsoʊ aɪm ˈɡɔn ˌðoʊ/",
+        "cn": "bù guò wǒ yǐ jīng líkāi le",
+        "ko": "geulaedo nan tteonasseo"
+      }
     },
     {
       "start": 105.393,
@@ -508,7 +638,12 @@
       "ja": "今はつらい…［不明］",
       "en": "now it's hard I can't they keep my mind",
       "cn": "现在很难……［不清楚］",
-      "ko": "지금은 힘들어… [불명확]"
+      "ko": "지금은 힘들어… [불명확]",
+      "reading": {
+        "en": "/ˈnaʊ ɪts ˈhɑɹd aɪ ˈkænt ðeɪ ˈkiːp maɪ ˈmaɪnd/",
+        "cn": "xiàn zài hěn nán……［bù qīng chǔ］",
+        "ko": "jigeum-eun himdeul-eo… [bulmyeonghwag]"
+      }
     },
     {
       "start": 111.08,
@@ -517,7 +652,12 @@
       "ja": "どうか僕を泣かせないで",
       "en": "so don't let me cry",
       "cn": "请别让我哭",
-      "ko": "제발 날 울리지 마"
+      "ko": "제발 날 울리지 마",
+      "reading": {
+        "en": "/ˌsoʊ ˈdoʊnt ˈlɛt ˌmiː ˈkɹaɪ/",
+        "cn": "qǐng bié ràng wǒ kū",
+        "ko": "jebal nal ulliji ma"
+      }
     },
     {
       "start": 117.4,
@@ -526,7 +666,12 @@
       "ja": "［歌詞不明・要確認］",
       "en": "that cattle to that cash to be damn young",
       "cn": "［歌词不清，待核对］",
-      "ko": "[가사 불명확 – 확인 필요]"
+      "ko": "[가사 불명확 – 확인 필요]",
+      "reading": {
+        "en": "/ðæt ˈkæɾəl tə ðæt ˈkæʃ təbi ˈdæm ˈjʌŋ/",
+        "cn": "［gē cí bù qīng， dài héduì］",
+        "ko": "[gasa bulmyeonghwag – hwag-in pil-yo]"
+      }
     },
     {
       "start": 119.24,
@@ -535,7 +680,12 @@
       "ja": "［歌詞不明・要確認］",
       "en": "can I look nice I still be damn young",
       "cn": "［歌词不清，待核对］",
-      "ko": "[가사 불명확 – 확인 필요]"
+      "ko": "[가사 불명확 – 확인 필요]",
+      "reading": {
+        "en": "/kæn aɪ ˈlʊk ˈnaɪs aɪ ˈstɪl biː ˈdæm ˈjʌŋ/",
+        "cn": "［gē cí bù qīng， dài héduì］",
+        "ko": "[gasa bulmyeonghwag – hwag-in pil-yo]"
+      }
     },
     {
       "start": 121.0,
@@ -544,7 +694,12 @@
       "ja": "［歌詞不明・要確認］",
       "en": "don't have to get high my GUI hang",
       "cn": "［歌词不清，待核对］",
-      "ko": "[가사 불명확 – 확인 필요]"
+      "ko": "[가사 불명확 – 확인 필요]",
+      "reading": {
+        "en": "/ˈdoʊnt hæv tə ɡɛt ˈhaɪ maɪ ˈɡuːi ˈhæŋ/",
+        "cn": "［gē cí bù qīng， dài héduì］",
+        "ko": "[gasa bulmyeonghwag – hwag-in pil-yo]"
+      }
     },
     {
       "start": 122.784,
@@ -553,7 +708,12 @@
       "ja": "［歌詞不明・要確認］",
       "en": "don't get don't leave so we damn young",
       "cn": "［歌词不清，待核对］",
-      "ko": "[가사 불명확 – 확인 필요]"
+      "ko": "[가사 불명확 – 확인 필요]",
+      "reading": {
+        "en": "/ˈdoʊnt ɡɛt ˈdoʊnt ˈliːv ˌsoʊ wiː ˈdæm ˈjʌŋ/",
+        "cn": "［gē cí bù qīng， dài héduì］",
+        "ko": "[gasa bulmyeonghwag – hwag-in pil-yo]"
+      }
     },
     {
       "start": 124.38,
@@ -562,7 +722,12 @@
       "ja": "［歌詞不明・要確認］",
       "en": "no time we don't get high",
       "cn": "［歌词不清，待核对］",
-      "ko": "[가사 불명확 – 확인 필요]"
+      "ko": "[가사 불명확 – 확인 필요]",
+      "reading": {
+        "en": "/ˈnoʊ ˈtaɪm wiː ˈdoʊnt ɡɛt ˈhaɪ/",
+        "cn": "［gē cí bù qīng， dài héduì］",
+        "ko": "[gasa bulmyeonghwag – hwag-in pil-yo]"
+      }
     },
     {
       "start": 125.54,
@@ -571,7 +736,12 @@
       "ja": "［歌詞不明・要確認］",
       "en": "go talk whack and it's so we damn need to",
       "cn": "［歌词不清，待核对］",
-      "ko": "[가사 불명확 – 확인 필요]"
+      "ko": "[가사 불명확 – 확인 필요]",
+      "reading": {
+        "en": "/ˌɡoʊ ˈtɔːk ˈwæk ænd ɪts ˌsoʊ wiː ˈdæm ˈniːd tuː/",
+        "cn": "［gē cí bù qīng， dài héduì］",
+        "ko": "[gasa bulmyeonghwag – hwag-in pil-yo]"
+      }
     },
     {
       "start": 127.82,
@@ -580,7 +750,12 @@
       "ja": "［歌詞不明・要確認］",
       "en": "get worse than I'm good at all",
       "cn": "［歌词不清，待核对］",
-      "ko": "[가사 불명확 – 확인 필요]"
+      "ko": "[가사 불명확 – 확인 필요]",
+      "reading": {
+        "en": "/ɡɛt ˈwɜːs ðɐn aɪm ˈɡʊd æɾ ˈɔːl/",
+        "cn": "［gē cí bù qīng， dài héduì］",
+        "ko": "[gasa bulmyeonghwag – hwag-in pil-yo]"
+      }
     },
     {
       "start": 129.09,
@@ -589,7 +764,12 @@
       "ja": "［歌詞不明・要確認］",
       "en": "passing there get you watching Damian",
       "cn": "［歌词不清，待核对］",
-      "ko": "[가사 불명확 – 확인 필요]"
+      "ko": "[가사 불명확 – 확인 필요]",
+      "reading": {
+        "en": "/ˈpæsɪŋ ðɛɹ ɡɛt juː ˈwɑːtʃɪŋ ˈdeɪmiən/",
+        "cn": "［gē cí bù qīng， dài héduì］",
+        "ko": "[gasa bulmyeonghwag – hwag-in pil-yo]"
+      }
     },
     {
       "start": 131.069,
@@ -598,7 +778,12 @@
       "ja": "［歌詞不明・要確認］",
       "en": "passing the niggas I'm east on track",
       "cn": "［歌词不清，待核对］",
-      "ko": "[가사 불명확 – 확인 필요]"
+      "ko": "[가사 불명확 – 확인 필요]",
+      "reading": {
+        "en": "/ˈpæsɪŋ ðə ˈnɪɡəz aɪm ˈiːst ˌɑːn ˈtɹæk/",
+        "cn": "［gē cí bù qīng， dài héduì］",
+        "ko": "[gasa bulmyeonghwag – hwag-in pil-yo]"
+      }
     },
     {
       "start": 132.66,
@@ -607,7 +792,12 @@
       "ja": "［歌詞不明・要確認］",
       "en": "they don't know chatting get nigga no yeah",
       "cn": "［歌词不清，待核对］",
-      "ko": "[가사 불명확 – 확인 필요]"
+      "ko": "[가사 불명확 – 확인 필요]",
+      "reading": {
+        "en": "/ðeɪ ˈdoʊnt ˈnoʊ ˈtʃæɾɪŋ ɡɛt ˈnɪɡə ˈnoʊ ˈjɛh/",
+        "cn": "［gē cí bù qīng， dài héduì］",
+        "ko": "[gasa bulmyeonghwag – hwag-in pil-yo]"
+      }
     },
     {
       "start": 134.657,
@@ -616,7 +806,12 @@
       "ja": "［歌詞不明・要確認］",
       "en": "biggie man pimping them know we here",
       "cn": "［歌词不清，待核对］",
-      "ko": "[가사 불명확 – 확인 필요]"
+      "ko": "[가사 불명확 – 확인 필요]",
+      "reading": {
+        "en": "/ˈbɪɡi ˈmæn ˈpɪmpɪŋ ˌðɛm ˈnoʊ wiː ˈhɪɹ/",
+        "cn": "［gē cí bù qīng， dài héduì］",
+        "ko": "[gasa bulmyeonghwag – hwag-in pil-yo]"
+      }
     },
     {
       "start": 135.94,
@@ -625,7 +820,12 @@
       "ja": "［歌詞不明・要確認］",
       "en": "sell cash like a click",
       "cn": "［歌词不清，待核对］",
-      "ko": "[가사 불명확 – 확인 필요]"
+      "ko": "[가사 불명확 – 확인 필요]",
+      "reading": {
+        "en": "/ˈsɛl ˈkæʃ ˈlaɪk ɐ ˈklɪk/",
+        "cn": "［gē cí bù qīng， dài héduì］",
+        "ko": "[gasa bulmyeonghwag – hwag-in pil-yo]"
+      }
     },
     {
       "start": 136.74,
@@ -634,7 +834,12 @@
       "ja": "［歌詞不明・要確認］",
       "en": "get nigga and peanut",
       "cn": "［歌词不清，待核对］",
-      "ko": "[가사 불명확 – 확인 필요]"
+      "ko": "[가사 불명확 – 확인 필요]",
+      "reading": {
+        "en": "/ɡɛt ˈnɪɡə ænd ˈpiːnʌt/",
+        "cn": "［gē cí bù qīng， dài héduì］",
+        "ko": "[gasa bulmyeonghwag – hwag-in pil-yo]"
+      }
     },
     {
       "start": 137.967,
@@ -643,7 +848,12 @@
       "ja": "［歌詞不明・要確認］",
       "en": "mother ran will last if I could dinner",
       "cn": "［歌词不清，待核对］",
-      "ko": "[가사 불명확 – 확인 필요]"
+      "ko": "[가사 불명확 – 확인 필요]",
+      "reading": {
+        "en": "/ˈmʌðɚ ˈɹæn wɪl ˈlæst ɪf aɪ kʊd ˈdɪnɚ/",
+        "cn": "［gē cí bù qīng， dài héduì］",
+        "ko": "[gasa bulmyeonghwag – hwag-in pil-yo]"
+      }
     },
     {
       "start": 139.477,
@@ -652,7 +862,12 @@
       "ja": "［歌詞不明・要確認］",
       "en": "jam a diamond til I should go",
       "cn": "［歌词不清，待核对］",
-      "ko": "[가사 불명확 – 확인 필요]"
+      "ko": "[가사 불명확 – 확인 필요]",
+      "reading": {
+        "en": "/ˈdʒæm ɐ ˈdaɪəmənd ˈtɪl aɪ ˌʃʊd ˈɡoʊ/",
+        "cn": "［gē cí bù qīng， dài héduì］",
+        "ko": "[gasa bulmyeonghwag – hwag-in pil-yo]"
+      }
     },
     {
       "start": 140.709,
@@ -661,7 +876,12 @@
       "ja": "［歌詞不明・要確認］",
       "en": "now I'm tapping on it no time to budget a cogal",
       "cn": "［歌词不清，待核对］",
-      "ko": "[가사 불명확 – 확인 필요]"
+      "ko": "[가사 불명확 – 확인 필요]",
+      "reading": {
+        "en": "/ˈnaʊ aɪm ˈtæpɪŋ ˌɑːn ɪt ˈnoʊ ˈtaɪm tə ˈbʌdʒɪt ɐ ˈkɑːɡəl/",
+        "cn": "［gē cí bù qīng， dài héduì］",
+        "ko": "[gasa bulmyeonghwag – hwag-in pil-yo]"
+      }
     },
     {
       "start": 143.32,
@@ -670,7 +890,12 @@
       "ja": "もう君なしではいられない",
       "en": "I'm tapping on this I can't be without you anymore",
       "cn": "我再也不能没有你",
-      "ko": "이제 너 없이는 안 돼"
+      "ko": "이제 너 없이는 안 돼",
+      "reading": {
+        "en": "/aɪm ˈtæpɪŋ ˌɑːn ðɪs aɪ ˈkænt biː wɪðˌaʊt juː ˌɛnɪmˈoɹ/",
+        "cn": "wǒ zài yě bù néng méi yǒu nǐ",
+        "ko": "ije neo eobs-ineun an dwae"
+      }
     },
     {
       "start": 147.749,
@@ -679,7 +904,12 @@
       "ja": "もうできない…［不明］",
       "en": "sing I can't no more to get some nerves",
       "cn": "我再也不能……［不清楚］",
-      "ko": "더는 못 해… [불명확]"
+      "ko": "더는 못 해… [불명확]",
+      "reading": {
+        "en": "/ˈsɪŋ aɪ ˈkænt ˈnoʊmˌoɹ tə ɡɛt ˌsʌm ˈnɜːvz/",
+        "cn": "wǒ zài yě bù néng……［bù qīng chǔ］",
+        "ko": "deoneun mos hae… [bulmyeonghwag]"
+      }
     },
     {
       "start": 149.74,
@@ -688,7 +918,12 @@
       "ja": "彼女は言った…［不明］",
       "en": "she said won't you be without you anymore",
       "cn": "她说……［不清楚］",
-      "ko": "그녀는 말했어… [불명확]"
+      "ko": "그녀는 말했어… [불명확]",
+      "reading": {
+        "en": "/ʃiː ˈsɛd woʊnt juː biː wɪðˌaʊt juː ˌɛnɪmˈoɹ/",
+        "cn": "tā shuō……［bù qīng chǔ］",
+        "ko": "geunyeoneun malhaess-eo… [bulmyeonghwag]"
+      }
     },
     {
       "start": 154.729,
@@ -697,7 +932,12 @@
       "ja": "もう少し近くに…円",
       "en": "there's a little closer in circle",
       "cn": "再靠近一点……圆圈",
-      "ko": "조금 더 가까이… 원"
+      "ko": "조금 더 가까이… 원",
+      "reading": {
+        "en": "/ðɛɹz ɐ ˈlɪɾəl ˈkloʊsɚɹ ɪn ˈsɜːkəl/",
+        "cn": "zài kào jìn yī diǎn……yuán quān",
+        "ko": "jogeum deo gakkai… won"
+      }
     },
     {
       "start": 157.809,
@@ -706,7 +946,12 @@
       "ja": "抑えきれない小さなことがある",
       "en": "there's a little thing I can't hold in",
       "cn": "有件小事我无法克制",
-      "ko": "참을 수 없는 작은 것이 있어"
+      "ko": "참을 수 없는 작은 것이 있어",
+      "reading": {
+        "en": "/ðɛɹz ɐ ˈlɪɾəl ˈθɪŋ aɪ ˈkænt ˈhoʊld ˈɪn/",
+        "cn": "yǒu jiàn xiǎo shì wǒ wú fǎ kè zhì",
+        "ko": "cham-eul su eobsneun jag-eun geos-i iss-eo"
+      }
     },
     {
       "start": 163.465,
@@ -715,7 +960,12 @@
       "ja": "［歌詞不明・要確認］",
       "en": "when your mouth is on your soul",
       "cn": "［歌词不清，待核对］",
-      "ko": "[가사 불명확 – 확인 필요]"
+      "ko": "[가사 불명확 – 확인 필요]",
+      "reading": {
+        "en": "/ˌwɛn jʊɹ ˈmaʊθ ɪz ˌɑːn jʊɹ ˈsoʊl/",
+        "cn": "［gē cí bù qīng， dài héduì］",
+        "ko": "[gasa bulmyeonghwag – hwag-in pil-yo]"
+      }
     },
     {
       "start": 167.889,
@@ -724,7 +974,12 @@
       "ja": "［歌詞不明・要確認］",
       "en": "can't seem to take all of me your circle",
       "cn": "［歌词不清，待核对］",
-      "ko": "[가사 불명확 – 확인 필요]"
+      "ko": "[가사 불명확 – 확인 필요]",
+      "reading": {
+        "en": "/ˈkænt ˈsiːm tə ˈteɪk ˈɔːl ʌv ˌmiː jʊɹ ˈsɜːkəl/",
+        "cn": "［gē cí bù qīng， dài héduì］",
+        "ko": "[gasa bulmyeonghwag – hwag-in pil-yo]"
+      }
     },
     {
       "start": 171.84,
@@ -733,7 +988,12 @@
       "ja": "もう一度夜に僕を抱く…［不明］",
       "en": "holding me models in the night again",
       "cn": "再次在夜里抱着我……［不清楚］",
-      "ko": "다시 밤에 날 안아 줘… [불명확]"
+      "ko": "다시 밤에 날 안아 줘… [불명확]",
+      "reading": {
+        "en": "/ˈhoʊldɪŋ ˌmiː ˈmɑːdəlz ɪnðə ˈnaɪt ɐɡˈɛn/",
+        "cn": "zài cì zài yè lǐ bào zhe wǒ……［bù qīng chǔ］",
+        "ko": "dasi bam-e nal an-a jwo… [bulmyeonghwag]"
+      }
     },
     {
       "start": 176.105,
@@ -742,7 +1002,12 @@
       "ja": "たくさんの涙…［不明］",
       "en": "so much in my tears on now you're my human",
       "cn": "多少眼泪……［不清楚］",
-      "ko": "수많은 눈물… [불명확]"
+      "ko": "수많은 눈물… [불명확]",
+      "reading": {
+        "en": "/ˈsoʊ ˌmʌtʃ ɪn maɪ ˈtɪɹz ˌɑːn ˈnaʊ jʊɹ maɪ ˈhjuːmən/",
+        "cn": "duō shǎo yǎnlèi……［bù qīng chǔ］",
+        "ko": "sumanh-eun nunmul… [bulmyeonghwag]"
+      }
     },
     {
       "start": 181.265,
@@ -751,7 +1016,12 @@
       "ja": "［歌詞不明・要確認］",
       "en": "I took the world for each other",
       "cn": "［歌词不清，待核对］",
-      "ko": "[가사 불명확 – 확인 필요]"
+      "ko": "[가사 불명확 – 확인 필요]",
+      "reading": {
+        "en": "/aɪ ˈtʊk ðə ˈwɜːld fɔɹ ˈiːtʃ ˈʌðɚ/",
+        "cn": "［gē cí bù qīng， dài héduì］",
+        "ko": "[gasa bulmyeonghwag – hwag-in pil-yo]"
+      }
     },
     {
       "start": 186.88,
@@ -760,7 +1030,12 @@
       "ja": "僕たちは泣く…［不明］",
       "en": "we cry you look so key that each other",
       "cn": "我们哭泣……［不清楚］",
-      "ko": "우리는 울어… [불명확]"
+      "ko": "우리는 울어… [불명확]",
+      "reading": {
+        "en": "/wiː ˈkɹaɪ juː ˈlʊk ˌsoʊ ˈkiː ðæt ˈiːtʃ ˈʌðɚ/",
+        "cn": "wǒ men kū qì……［bù qīng chǔ］",
+        "ko": "ulineun ul-eo… [bulmyeonghwag]"
+      }
     },
     {
       "start": 191.294,
@@ -769,7 +1044,12 @@
       "ja": "世界を変える必要がある",
       "en": "that's the need to change the world",
       "cn": "需要改变世界",
-      "ko": "세상을 바꿀 필요가 있어"
+      "ko": "세상을 바꿀 필요가 있어",
+      "reading": {
+        "en": "/ðæts ðə ˈniːd tə ˈtʃeɪndʒ ðə ˈwɜːld/",
+        "cn": "xū yào gǎibiàn shì jiè",
+        "ko": "sesang-eul bakkul pil-yoga iss-eo"
+      }
     },
     {
       "start": 194.04,
@@ -778,7 +1058,12 @@
       "ja": "さよならを言わないで",
       "en": "don't say goodbye",
       "cn": "别说再见",
-      "ko": "작별 인사를 하지 마"
+      "ko": "작별 인사를 하지 마",
+      "reading": {
+        "en": "/ˈdoʊnt ˈseɪ ɡʊdbˈaɪ/",
+        "cn": "bié shuō zài jiàn",
+        "ko": "jagbyeol insaleul haji ma"
+      }
     },
     {
       "start": 209.48,
@@ -787,7 +1072,12 @@
       "ja": "ああ",
       "en": "oh",
       "cn": "哦",
-      "ko": "오"
+      "ko": "오",
+      "reading": {
+        "en": "/ˈoʊ/",
+        "cn": "ó",
+        "ko": "o"
+      }
     },
     {
       "start": 212.76,
@@ -796,7 +1086,12 @@
       "ja": "ああ、ああ",
       "en": "oh oh",
       "cn": "哦，哦",
-      "ko": "오, 오"
+      "ko": "오, 오",
+      "reading": {
+        "en": "/ˈoʊ ˈoʊ/",
+        "cn": "ó， ó",
+        "ko": "o, o"
+      }
     },
     {
       "start": 216.88,
@@ -805,7 +1100,12 @@
       "ja": "ああ",
       "en": "oh",
       "cn": "哦",
-      "ko": "오"
+      "ko": "오",
+      "reading": {
+        "en": "/ˈoʊ/",
+        "cn": "ó",
+        "ko": "o"
+      }
     }
   ],
   "vocabNote": "Từ vựng theo chủ đề học, không phải lời bài hát.",
@@ -817,7 +1117,12 @@
       "ja": "「다시 너를」は「もう一度君を」という意味。記憶や感情に関する言葉を学ぼう。",
       "en": "다시 너를 roughly means “you once again.” Explore words about memories, longing and feelings.",
       "cn": "歌名 다시 너를 大致意为“再次想起你 / 再次遇见你”。学习回忆、思念和情感有关的词汇。",
-      "ko": "「다시 너를」이라는 제목에서 출발해 기억, 그리움, 감정에 관한 어휘를 배워 보자."
+      "ko": "「다시 너를」이라는 제목에서 출발해 기억, 그리움, 감정에 관한 어휘를 배워 보자.",
+      "reading": {
+        "en": "/(ko)dˈɐsinʌɾˈɯɫ(en-us) ˈɹʌfli ˈmiːnz juː ˈwʌns ɐɡˈɛn ɛksplˈoɹ ˈwɜːdz ɐbˌaʊt ˈmɛmɚɹiz ˈlɑːŋɪŋ ænd ˈfiːlɪŋz/",
+        "cn": "gē míng 다시 너를 dà zhì yì wèi “zài cì xiǎng qǐ nǐ / zài cì yù jiàn nǐ”. xué xí huí yì, sī niàn hé qíng gǎn yǒu guān de cí huì.",
+        "ko": "「dasi neoleul」ilaneun jemogeseo chulbalhae gieog, geulium, gamjeong-e gwanhan eohwileul baewo boja."
+      }
     }
   ]
 }

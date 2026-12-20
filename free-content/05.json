@@ -459,35 +459,60 @@
       "ja": "ミルクフルーツの木の伝説は、母親に甘やかされて次第にいたずらっ子になった少年の話から始まる。ある日、母に叱られ、すねて家を飛び出した。",
       "en": "The legend of the milk fruit tree begins with a boy who grew mischievous because his mother spoiled him. One day, after she scolded him, he ran away from home in a fit of anger.",
       "cn": "牛奶果树的传说开始于一个被母亲宠爱、渐渐变得顽皮的小男孩。有一次，他挨了母亲的责骂，便赌气离家出走。",
-      "ko": "우유과일나무의 전설은 어머니의 사랑을 듬뿍 받아 점점 장난꾸러기가 된 소년의 이야기로 시작한다. 어느 날 어머니에게 꾸중을 듣자 그는 화가 나서 집을 나갔다."
+      "ko": "우유과일나무의 전설은 어머니의 사랑을 듬뿍 받아 점점 장난꾸러기가 된 소년의 이야기로 시작한다. 어느 날 어머니에게 꾸중을 듣자 그는 화가 나서 집을 나갔다.",
+      "reading": {
+        "en": "/ðə ˈlɛdʒənd ʌvðə ˈmɪlk ˈfɹuːt ˈtɹiː bɪɡˈɪnz wɪð ɐ ˈbɔɪ ˌhuː ˈɡɹuː ˈmɪstʃɪvəs bɪkˈʌz hɪz ˈmʌðɚ ˈspɔɪld ˌhɪm ˈwʌn ˈdeɪ ˈæftɚ ʃiː ˈskoʊldᵻd ˌhɪm hiː ˈɹæn ɐwˈeɪ fɹʌm ˈhoʊm ɪn ɐ ˈfɪt ʌv ˈæŋɡɚ/",
+        "cn": "niú nǎi guǒ shù de chuán shuō kāi shǐ yú yī gè bèi mǔ qīn chǒng ài, jiàn jiàn biàn dé wán píde xiǎo nán hái. yǒu yī cì， tā āile mǔ qīn de zé mà， biàn dǔ qì líjiā chū zǒu.",
+        "ko": "uyugwailnamuui jeonseol-eun eomeoniui salang-eul deumppug bad-a jeomjeom jangnankkuleogiga doen sonyeon-ui iyagilo sijaghanda. eoneu nal eomeoniege kkujung-eul deudja geuneun hwaga naseo jib-eul nagassda."
+      }
     },
     {
       "vi": "Lang thang bên ngoài vừa mệt vừa đói cậu lại tìm về nhà vì nhớ mẹ. Nhưng khi ấy mẹ đã vì đau buồn nên sinh bệnh rồi qua đời.",
       "ja": "外をさまよい、疲れと空腹に苦しんだ少年は、母が恋しくなり家に帰った。しかし、その頃には母は悲しみのあまり病気になり、亡くなっていた。",
       "en": "Tired and hungry after wandering outside, he missed his mother and returned home. But by then, grief had made her ill and she had passed away.",
       "cn": "在外流浪的他又累又饿，因为想念母亲而回到家中。可是那时母亲已经因悲伤而生病，最终去世了。",
-      "ko": "밖을 떠돌며 지치고 배가 고팠던 소년은 어머니가 그리워 집으로 돌아갔다. 하지만 그때 어머니는 이미 슬픔으로 병을 얻어 세상을 떠난 뒤였다."
+      "ko": "밖을 떠돌며 지치고 배가 고팠던 소년은 어머니가 그리워 집으로 돌아갔다. 하지만 그때 어머니는 이미 슬픔으로 병을 얻어 세상을 떠난 뒤였다.",
+      "reading": {
+        "en": "/ˈtaɪɚd ænd ˈhʌŋɡɹi ˈæftɚ ˈwɑːndɚɹɪŋ aʊtsˈaɪd hiː ˈmɪst hɪz ˈmʌðɚ ænd ɹɪtˈɜːnd ˈhoʊm ˌbʌt baɪ ˈðɛn ˈɡɹiːf hæd ˌmeɪd hɜɹ ˈɪl ænd ʃiː hæd ˈpæst ɐwˈeɪ/",
+        "cn": "zài wài liú làngde tā yòu lèiyòu è， yīn wèi xiǎng niàn mǔ qīn ér huí dào jiā zhōng. kě shìnà shí mǔ qīn yǐ jīng yīn bēi shāng ér shēng bìng， zuì zhōng qù shì le.",
+        "ko": "bakk-eul tteodolmyeo jichigo baega gopassdeon sonyeon-eun eomeoniga geuliwo jib-eulo dol-agassda. hajiman geuttae eomeonineun imi seulpeum-eulo byeong-eul eod-eo sesang-eul tteonan dwiyeossda."
+      }
     },
     {
       "vi": "Cậu không gặp được mẹ dù có gọi đến khản giọng. Khi ấy cái cây mà cậu bé ôm bỗng trổ hoa, kết trái với bề ngoài căng mịn, óng ánh.",
       "ja": "声がかれるまで呼んでも母には会えなかった。そのとき少年が抱きしめていた木に突然花が咲き、つややかで張りのある実がなった。",
       "en": "He called until his voice was hoarse, but his mother was nowhere to be found. Suddenly, the tree he was embracing bloomed and bore fruit with smooth, glossy skin.",
       "cn": "即使喊到声音沙哑，他也找不到母亲。这时，他抱着的那棵树突然开花结果，果实饱满光滑、闪着光泽。",
-      "ko": "목이 쉬도록 불러도 어머니를 만날 수 없었다. 그때 소년이 끌어안고 있던 나무에 갑자기 꽃이 피고 매끄럽고 윤기 나는 열매가 맺혔다."
+      "ko": "목이 쉬도록 불러도 어머니를 만날 수 없었다. 그때 소년이 끌어안고 있던 나무에 갑자기 꽃이 피고 매끄럽고 윤기 나는 열매가 맺혔다.",
+      "reading": {
+        "en": "/hiː ˈkɔːld ʌntˈɪl hɪz ˈvɔɪs wʌz ˈhoɹs ˌbʌt hɪz ˈmʌðɚ wʌz ˈnoʊwɛɹ təbi ˈfaʊnd ˈsʌdənli ðə ˈtɹiː hiː wʌz ɛmbɹˈeɪsɪŋ ˈbluːmd ænd ˈboɹ ˈfɹuːt wɪð ˈsmuːð ˈɡlɔsi ˈskɪn/",
+        "cn": "jí shǐ hǎn dào shēng yīn shā yǎ， tā yě zhǎobù dào mǔ qīn. zhè shí， tā bào zhe de nà kē shù tū rán kāi huā jié guǒ， guǒ shí bǎo mǎn guāng huá, shǎn zhe guāng zé.",
+        "ko": "mogi swidolog bulleodo eomeonileul mannal su eobs-eossda. geuttae sonyeon-i kkeul-eoango issdeon namue gabjagi kkoch-i pigo maekkeuleobgo yungi naneun yeolmaega maejhyeossda."
+      }
     },
     {
       "vi": "Cậu lần lượt nếm thử hai quả, đến quả thứ ba thì cậu cảm nhận được dòng sữa trắng ngọt như sữa mẹ. Cậu bé òa khóc khi biết mình không còn mẹ.",
       "ja": "二つの実を順に味わい、三つ目の実を食べたとき、母乳のように甘い白い汁が流れ出た。少年は母がもういないことを悟り、泣き出した。",
       "en": "He tasted two fruits, one after the other. When he tried the third, he found sweet white juice like his mother’s milk. Realizing she was gone, the boy burst into tears.",
       "cn": "他先后尝了两个果实，尝到第三个时，感受到像母乳一样香甜的白色汁液。意识到再也没有母亲了，小男孩放声大哭。",
-      "ko": "소년은 두 개의 열매를 차례로 맛보고 세 번째 열매에서 어머니의 젖처럼 달콤한 하얀 즙을 느꼈다. 어머니가 더 이상 곁에 없다는 사실을 깨닫고 울음을 터뜨렸다."
+      "ko": "소년은 두 개의 열매를 차례로 맛보고 세 번째 열매에서 어머니의 젖처럼 달콤한 하얀 즙을 느꼈다. 어머니가 더 이상 곁에 없다는 사실을 깨닫고 울음을 터뜨렸다.",
+      "reading": {
+        "en": "/hiː ˈteɪstᵻd ˈtuː ˈfɹuːts ˈwʌn ˈæftɚ ðɪ ˈʌðɚ ˌwɛn hiː ˈtɹaɪd ðə ˈθɜːd hiː ˈfaʊnd ˈswiːt ˈwaɪt ˈdʒuːs ˈlaɪk hɪz ˈmʌðɚz ˈmɪlk ˈɹiːəlˌaɪzɪŋ ʃiː wʌz ˈɡɔn ðə ˈbɔɪ ˈbɜːst ˌɪntʊ ˈtɪɹz/",
+        "cn": "tā xiān hòu cháng le liǎng gè guǒ shí， cháng dào dìsān gè shí， gǎn shòu dào xiàng mǔ rǔ yī yàng xiāng tián de báisè zhī yè. yì shí dào zài yě méi yǒu mǔ qīn le， xiǎo nán hái fàngshēng dà kū.",
+        "ko": "sonyeon-eun du gaeui yeolmaeleul chalyelo masbogo se beonjjae yeolmaeeseo eomeoniui jeojcheoleom dalkomhan hayan jeub-eul neukkyeossda. eomeoniga deo isang gyeot-e eobsdaneun sasil-eul kkaedadgo ul-eum-eul teotteulyeossda."
+      }
     },
     {
       "vi": "Sau này cậu mang hạt giống của cây cho mọi người gieo trồng và được đặt tên là cây Vú sữa.",
       "ja": "その後、少年は木の種を人々に配って育ててもらい、その木はミルクフルーツと呼ばれるようになった。",
       "en": "Later, he shared the tree’s seeds with others to grow. It came to be known as the milk fruit tree.",
       "cn": "后来，他把树的种子送给大家种植，这种树便被称为牛奶果树。",
-      "ko": "이후 소년은 나무의 씨앗을 사람들에게 나누어 주었고 그 나무는 우유과일나무라고 불리게 되었다."
+      "ko": "이후 소년은 나무의 씨앗을 사람들에게 나누어 주었고 그 나무는 우유과일나무라고 불리게 되었다.",
+      "reading": {
+        "en": "/ˈleɪɾɚ hiː ˈʃɛɹd ðə ˈtɹiːz ˈsiːdz wɪð ˈʌðɚz tə ˈɡɹoʊ ɪt ˈkeɪm təbi ˈnoʊn æz ðə ˈmɪlk ˈfɹuːt ˈtɹiː/",
+        "cn": "hòu lái， tā bǎ shù de zhǒng zǐ sòng gěi dà jiā zhǒng zhí， zhè zhǒng shù biàn bèi chēng wèi niú nǎi guǒ shù.",
+        "ko": "ihu sonyeon-eun namuui ssias-eul salamdeul-ege nanueo jueossgo geu namuneun uyugwailnamulago bullige doeeossda."
+      }
     }
   ],
   "sourceImage": "free-content/05.webp",

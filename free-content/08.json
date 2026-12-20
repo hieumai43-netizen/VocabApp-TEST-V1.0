@@ -274,7 +274,13 @@
       "ja": "君は僕の光に寄り添う影だった",
       "en": "you were the shadow to my light",
       "cn": "你曾是我光芒下的影子",
-      "ko": "너는 내 빛에 드리운 그림자였어"
+      "ko": "너는 내 빛에 드리운 그림자였어",
+      "reading": {
+        "en": "/juː wɜː ðə ˈʃædoʊ tə maɪ ˈlaɪt/",
+        "cn": "nǐ céngshìwǒ guāng máng xià de yǐng zǐ",
+        "ko": "neoneun nae bich-e deuliun geulimjayeoss-eo",
+        "ja": "Kimi wa boku no hikari ni yorisou kage datta"
+      }
     },
     {
       "start": 3.44,
@@ -283,7 +289,13 @@
       "ja": "僕たちを感じていた？ もう一つの星",
       "en": "did you feel us another star",
       "cn": "你感受到我们的存在了吗？另一颗星",
-      "ko": "우리의 존재를 느꼈니? 또 하나의 별"
+      "ko": "우리의 존재를 느꼈니? 또 하나의 별",
+      "reading": {
+        "en": "/ˈdɪd juː ˈfiːl ˌʌs ɐnˈʌðɚ ˈstɑɹ/",
+        "cn": "nǐ gǎn shòu dào wǒ men de cún zài le ma？ lìng yī kē xīng",
+        "ko": "uliui jonjaeleul neukkyeossni? tto hanaui byeol",
+        "ja": "Bokutachi o kanjite ita? Mō hitotsu no hoshi"
+      }
     },
     {
       "start": 8.98,
@@ -292,7 +304,13 @@
       "ja": "君は消えてゆく、僕たちの目指すものが見えなくなるのが怖い",
       "en": "you fade away afraid our aim is out of sight",
       "cn": "你渐渐消失，我害怕我们的目标消失在视线之外",
-      "ko": "너는 점점 사라져 가고, 우리의 목표가 보이지 않게 될까 두려워"
+      "ko": "너는 점점 사라져 가고, 우리의 목표가 보이지 않게 될까 두려워",
+      "reading": {
+        "en": "/juː ˈfeɪd ɐwˈeɪ ɐfɹˈeɪd ˌaʊɚɹ ˈeɪm ɪz ˌaʊɾəv ˈsaɪt/",
+        "cn": "nǐ jiàn jiàn xiāo shī， wǒ hài pà wǒ men de mùbiāo xiāo shī zài shì xiànzhī wài",
+        "ko": "neoneun jeomjeom salajyeo gago, uliui mogpyoga boiji anhge doelkka dulyeowo",
+        "ja": "Kimi wa kiete yuku, bokutachi no mezasu mono ga mienaku naru no ga kowai"
+      }
     },
     {
       "start": 14.145,
@@ -301,7 +319,13 @@
       "ja": "僕たちが生きている姿を見たい",
       "en": "Wanna see us",
       "cn": "我想看到我们",
-      "ko": "우리의 모습을 보고 싶어"
+      "ko": "우리의 모습을 보고 싶어",
+      "reading": {
+        "en": "/ˈwɑːnə ˈsiː ˌʌs/",
+        "cn": "wǒ xiǎng kàn dào wǒ men",
+        "ko": "uliui moseub-eul bogo sip-eo",
+        "ja": "Bokutachi ga ikite iru sugata o mitai"
+      }
     },
     {
       "start": 18.02,
@@ -310,7 +334,13 @@
       "ja": "生きている",
       "en": "alive",
       "cn": "依然活着",
-      "ko": "살아 있는"
+      "ko": "살아 있는",
+      "reading": {
+        "en": "/ɐlˈaɪv/",
+        "cn": "yī rán huózhe",
+        "ko": "sal-a issneun",
+        "ja": "Ikite iru"
+      }
     },
     {
       "start": 20.34,
@@ -319,7 +349,13 @@
       "ja": "今、君はどこにいるの？",
       "en": "where are you now",
       "cn": "你现在在哪里？",
-      "ko": "지금 넌 어디에 있니?"
+      "ko": "지금 넌 어디에 있니?",
+      "reading": {
+        "en": "/ˌwɛɹ ɑɹ juː ˈnaʊ/",
+        "cn": "nǐ xiàn zài zài nǎ lǐ？",
+        "ko": "jigeum neon eodie issni?",
+        "ja": "Ima, kimi wa doko ni iru no?"
+      }
     }
   ],
   "vocabNote": "Từ vựng theo chủ đề học, không phải lời bài hát.",
@@ -330,42 +366,78 @@
       "ja": "君は僕の光に寄り添う影だった",
       "en": "you were the shadow to my light",
       "cn": "你曾是我光芒下的影子",
-      "ko": "너는 내 빛에 드리운 그림자였어"
+      "ko": "너는 내 빛에 드리운 그림자였어",
+      "reading": {
+        "en": "/juː wɜː ðə ˈʃædoʊ tə maɪ ˈlaɪt/",
+        "cn": "nǐ céngshìwǒ guāng máng xià de yǐng zǐ",
+        "ko": "neoneun nae bich-e deuliun geulimjayeoss-eo",
+        "ja": "Kimi wa boku no hikari ni yorisou kage datta"
+      }
     },
     {
       "vi": "Em có cảm nhận được đôi ta không? Một vì sao khác",
       "ja": "僕たちを感じていた？ もう一つの星",
       "en": "did you feel us another star",
       "cn": "你感受到我们的存在了吗？另一颗星",
-      "ko": "우리의 존재를 느꼈니? 또 하나의 별"
+      "ko": "우리의 존재를 느꼈니? 또 하나의 별",
+      "reading": {
+        "en": "/ˈdɪd juː ˈfiːl ˌʌs ɐnˈʌðɚ ˈstɑɹ/",
+        "cn": "nǐ gǎn shòu dào wǒ men de cún zài le ma？ lìng yī kē xīng",
+        "ko": "uliui jonjaeleul neukkyeossni? tto hanaui byeol",
+        "ja": "Bokutachi o kanjite ita? Mō hitotsu no hoshi"
+      }
     },
     {
       "vi": "Em dần biến mất, anh sợ mục tiêu của đôi ta khuất khỏi tầm mắt",
       "ja": "君は消えてゆく、僕たちの目指すものが見えなくなるのが怖い",
       "en": "you fade away afraid our aim is out of sight",
       "cn": "你渐渐消失，我害怕我们的目标消失在视线之外",
-      "ko": "너는 점점 사라져 가고, 우리의 목표가 보이지 않게 될까 두려워"
+      "ko": "너는 점점 사라져 가고, 우리의 목표가 보이지 않게 될까 두려워",
+      "reading": {
+        "en": "/juː ˈfeɪd ɐwˈeɪ ɐfɹˈeɪd ˌaʊɚɹ ˈeɪm ɪz ˌaʊɾəv ˈsaɪt/",
+        "cn": "nǐ jiàn jiàn xiāo shī， wǒ hài pà wǒ men de mùbiāo xiāo shī zài shì xiànzhī wài",
+        "ko": "neoneun jeomjeom salajyeo gago, uliui mogpyoga boiji anhge doelkka dulyeowo",
+        "ja": "Kimi wa kiete yuku, bokutachi no mezasu mono ga mienaku naru no ga kowai"
+      }
     },
     {
       "vi": "Anh muốn thấy đôi ta",
       "ja": "僕たちが生きている姿を見たい",
       "en": "Wanna see us",
       "cn": "我想看到我们",
-      "ko": "우리의 모습을 보고 싶어"
+      "ko": "우리의 모습을 보고 싶어",
+      "reading": {
+        "en": "/ˈwɑːnə ˈsiː ˌʌs/",
+        "cn": "wǒ xiǎng kàn dào wǒ men",
+        "ko": "uliui moseub-eul bogo sip-eo",
+        "ja": "Bokutachi ga ikite iru sugata o mitai"
+      }
     },
     {
       "vi": "Vẫn sống",
       "ja": "生きている",
       "en": "alive",
       "cn": "依然活着",
-      "ko": "살아 있는"
+      "ko": "살아 있는",
+      "reading": {
+        "en": "/ɐlˈaɪv/",
+        "cn": "yī rán huózhe",
+        "ko": "sal-a issneun",
+        "ja": "Ikite iru"
+      }
     },
     {
       "vi": "Giờ em ở đâu?",
       "ja": "今、君はどこにいるの？",
       "en": "where are you now",
       "cn": "你现在在哪里？",
-      "ko": "지금 넌 어디에 있니?"
+      "ko": "지금 넌 어디에 있니?",
+      "reading": {
+        "en": "/ˌwɛɹ ɑɹ juː ˈnaʊ/",
+        "cn": "nǐ xiàn zài zài nǎ lǐ？",
+        "ko": "jigeum neon eodie issni?",
+        "ja": "Ima, kimi wa doko ni iru no?"
+      }
     }
   ]
 }

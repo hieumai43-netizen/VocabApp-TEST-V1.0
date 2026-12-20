@@ -63,3 +63,6 @@
     }
   };
 })();
+
+// Shared pronunciation lookup; never guess missing readings.
+window.learningPronunciation={get(row,lang){const value=row?.reading?.[lang]||row?.[lang+'Read'];return typeof value==='string'?value.replace(/\|/g,' ').trim():'';}};

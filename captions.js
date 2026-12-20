@@ -13,7 +13,7 @@ function normalize(rows,duration=Infinity){
  const row={start:Number(c.start)};
  if(c.end!=null&&Number.isFinite(Number(c.end)))row.end=Math.min(duration,Number(c.end));
  for(const l of languages){const t=clean(c[l]);if(t)row[l]=t;}
- if(c.reading&&typeof c.reading==='object')row.reading=Object.fromEntries(languages.map(l=>[l,clean(c.reading[l])]).filter(([,v])=>v));
+ row.reading=Object.fromEntries(languages.map(l=>[l,clean(c.reading?.[l]||c[l+'Read'])]).filter(([,v])=>v));
  return row;
  }).filter(c=>languages.some(l=>c[l])).sort((a,b)=>a.start-b.start);
  for(let i=0;i<out.length;i++){const c=out[i];if(!Number.isFinite(c.end))c.end=Math.min(duration,out[i+1]?.start??c.start+8);}

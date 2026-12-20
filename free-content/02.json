@@ -411,35 +411,60 @@
       "ja": "ネズミたちが肉を盗み食いしようとテーブルに上ると、そばで寝ていた飼い犬が目を覚ました。驚いたネズミたちは策を考え、甘い言葉で犬に持ちかけた。",
       "en": "A group of mice climbed onto a table to steal some meat, but panicked when the household dog lying nearby woke up. They came up with a plan and tried to sweet-talk him.",
       "cn": "一群老鼠爬上桌子想偷吃肉，却惊恐地发现躺在桌边的看家狗醒了。它们想出一个办法，甜言蜜语地和狗商量。",
-      "ko": "쥐들이 고기를 훔쳐 먹으려고 식탁에 올라갔다가 옆에서 자고 있던 집주인의 개가 깨어나자 깜짝 놀랐다. 쥐들은 꾀를 내어 다정한 말로 개에게 제안했다."
+      "ko": "쥐들이 고기를 훔쳐 먹으려고 식탁에 올라갔다가 옆에서 자고 있던 집주인의 개가 깨어나자 깜짝 놀랐다. 쥐들은 꾀를 내어 다정한 말로 개에게 제안했다.",
+      "reading": {
+        "en": "/ɐ ˈɡɹuːp ʌv ˈmaɪs ˈklaɪmd ˌɑːntʊ ɐ ˈteɪbəl tə ˈstiːl ˌsʌm ˈmiːt ˌbʌt ˈpænɪkt wɛn ðə ˈhaʊshoʊld ˈdɑːɡ ˈlaɪɪŋ ˈnɪɹbaɪ ˈwoʊk ˈʌp ðeɪ ˈkeɪm ˌʌp wɪð ɐ ˈplæn ænd ˈtɹaɪd tə ˈswiːttˈɔːk ˌhɪm/",
+        "cn": "yī qún lǎo shǔ páshàng zhuō zǐ xiǎng tōu chī ròu， què jīng kǒng de fā xiàn tǎng zài zhuō biān de kàn jiā gǒu xǐng le. tā men xiǎng chū yī gè bàn fǎ， tián yán mì yǔ de hé gǒu shāng liàng.",
+        "ko": "jwideul-i gogileul humchyeo meogeulyeogo sigtag-e ollagassdaga yeop-eseo jago issdeon jibju-in-ui gaega kkaeeonaja kkamjjag nollassda. jwideul-eun kkoeleul naeeo dajeonghan mallo gaeege jeanhaessda."
+      }
     },
     {
       "vi": "– Này anh chó, nếu anh im lặng thì chúng tôi sẽ chia cho anh một miếng thịt, anh đồng ý chứ?",
       "ja": "「犬さん、黙っていてくれたら肉を一切れ分けてあげるよ。どうだい？」",
       "en": "“Hey, Mr. Dog, if you keep quiet, we’ll give you a piece of meat. Do you agree?”",
       "cn": "“狗大哥，只要你保持沉默，我们就分你一块肉，你同意吗？”",
-      "ko": "“개 형님, 모른 척해 주시면 고기 한 점을 나눠 드릴게요. 어때요?”"
+      "ko": "“개 형님, 모른 척해 주시면 고기 한 점을 나눠 드릴게요. 어때요?”",
+      "reading": {
+        "en": "/ˈheɪ ˈmɪstɚ ˈdɑːɡ ɪf juː ˈkiːp ˈkwaɪət wiːl ˈɡɪv juː ɐ ˈpiːs ʌv ˈmiːt ˈduː juː ɐɡɹˈiː/",
+        "cn": "“gǒu dà gē， zhǐ yào nǐ bǎo chí chén mò， wǒ men jiù fēn nǐ yī kuài ròu， nǐ tóng yì ma？”",
+        "ko": "“gae hyeongnim, moleun cheoghae jusimyeon gogi han jeom-eul nanwo deulilgeyo. eottaeyo?”"
+      }
     },
     {
       "vi": "Chó nghiêm mặt, từ chối thẳng thừng:",
       "ja": "犬は真剣な顔で、きっぱりと断った。",
       "en": "The dog looked serious and flatly refused.",
       "cn": "狗板着脸，断然拒绝了。",
-      "ko": "개는 진지한 얼굴로 단호하게 거절했다."
+      "ko": "개는 진지한 얼굴로 단호하게 거절했다.",
+      "reading": {
+        "en": "/ðə ˈdɑːɡ ˈlʊkt ˈsiəɹɪəs ænd ˈflætli ɹɪfjˈuːzd/",
+        "cn": "gǒu bǎnzhe liǎn， duànrán jù jué le.",
+        "ko": "gaeneun jinjihan eolgullo danhohage geojeolhaessda."
+      }
     },
     {
       "vi": "– Bọn mày mau cút đi! Bà chủ mà thấy thịt mất thì chắc chắn sẽ nghi ngờ ta. Lúc ấy ta lại trở thành miếng thịt trên bàn chứ chẳng chơi!",
       "ja": "「さっさと出ていけ！ 肉がなくなれば、女主人はきっと私を疑う。今度は私がテーブルの上の肉になるかもしれないぞ！」",
       "en": "“Get out of here! If the mistress finds the meat missing, she will certainly suspect me. Then I might end up as the meat on the table myself!”",
       "cn": "“你们赶快滚开！女主人发现肉少了，肯定会怀疑我。到时候，说不定我就会变成桌上的一块肉！”",
-      "ko": "“당장 꺼져! 주인 아주머니가 고기가 없어진 걸 알면 틀림없이 나를 의심할 거야. 그때는 내가 식탁 위의 고기가 될 수도 있다고!”"
+      "ko": "“당장 꺼져! 주인 아주머니가 고기가 없어진 걸 알면 틀림없이 나를 의심할 거야. 그때는 내가 식탁 위의 고기가 될 수도 있다고!”",
+      "reading": {
+        "en": "/ɡɛt ˌaʊɾəv ˈhɪɹ ɪf ðə ˈmɪstɹəs ˈfaɪndz ðə ˈmiːt ˈmɪsɪŋ ʃiː wɪl ˈsɜːʔn̩li ˈsʌspɛkt ˌmiː ˈðɛn aɪ ˌmaɪt ˈɛnd ˌʌp æz ðə ˈmiːt ɑːnðə ˈteɪbəl maɪsˈɛlf/",
+        "cn": "“nǐ men gǎn kuài gǔn kāi！ nǚ zhǔ rén fā xiàn ròu shǎo le， kěn dìng huì huái yí wǒ. dào shí hòu， shuō bù dìng wǒ jiù huì biàn chéng zhuō shàng de yī kuài ròu！”",
+        "ko": "“dangjang kkeojyeo! ju-in ajumeoniga gogiga eobs-eojin geol almyeon teullimeobs-i naleul uisimhal geoya. geuttaeneun naega sigtag wiui gogiga doel sudo issdago!”"
+      }
     },
     {
       "vi": "Bài học kinh doanh: Đừng vì một chút lợi ích nhỏ mà kinh doanh gian dối suốt cả cuộc đời, hãy kinh doanh có tâm vì bạn chẳng biết lúc nào sự nghiệp của mình rơi xuống hố đâu!",
       "ja": "商売の教訓：わずかな利益のために不正に手を染めてはいけない。誠実に商売をしよう。いつ事業が行き詰まるか分からないのだから。",
       "en": "Business lesson: Never let a small gain lead you into a lifetime of dishonesty. Do business with integrity, because you never know when your career might come crashing down.",
       "cn": "经营启示：不要为了眼前的一点小利益而陷入一生的欺诈。做生意要讲诚信，因为你不知道自己的事业什么时候会跌入低谷。",
-      "ko": "사업의 교훈: 작은 이익 때문에 평생 속임수를 쓰지 말자. 언제 사업이 무너질지 모르니 정직한 마음으로 일해야 한다."
+      "ko": "사업의 교훈: 작은 이익 때문에 평생 속임수를 쓰지 말자. 언제 사업이 무너질지 모르니 정직한 마음으로 일해야 한다.",
+      "reading": {
+        "en": "/ˈbɪznəs ˈlɛsən ˈnɛvɚ ˈlɛt ɐ ˈsmɔːl ˈɡeɪn ˈliːd juː ˌɪntʊ ɐ ˈlaɪftaɪm ʌv dɪsˈɑːnɪsti ˈduː ˈbɪznəs wɪð ɪntˈɛɡɹɪɾi bɪkˈʌz juː ˈnɛvɚ ˈnoʊ wɛn jʊɹ kɚɹˈɪɹ ˌmaɪt ˈkʌm ˈkɹæʃɪŋ ˈdaʊn/",
+        "cn": "jīng yíng qǐ shì： bù yào wèi le yǎnqián de yī diǎnxiǎo lì yì ér xiàn rù yī shēng de qīzhà. zuò shēng yì yào jiǎng chéng xìn， yīn wèi nǐ bù zhī dào zì jǐ de shì yè shén me shí hòu huì diē rù dī gǔ.",
+        "ko": "sa-eob-ui gyohun: jag-eun iig ttaemune pyeongsaeng sog-imsuleul sseuji malja. eonje sa-eob-i muneojilji moleuni jeongjighan ma-eum-eulo ilhaeya handa."
+      }
     }
   ],
   "sourceImage": "free-content/02.webp",

@@ -274,7 +274,13 @@
       "vi": "Em nói rằng em sinh ra là để dành cho anh.",
       "en": "I was born for you, you say.",
       "cn": "你说你是为我而生的。",
-      "ko": "나를 위해 태어났다고 말하는 너."
+      "ko": "나를 위해 태어났다고 말하는 너.",
+      "reading": {
+        "en": "/aɪ wʌz ˈbɔɹn fɔɹ juː juː ˈseɪ/",
+        "cn": "nǐ shuō nǐ shìwèi wǒ ér shēng de.",
+        "ko": "naleul wihae taeeonassdago malhaneun neo.",
+        "ja": "Anata no tame ni umarete kita no to"
+      }
     },
     {
       "start": 12.12,
@@ -283,7 +289,13 @@
       "vi": "Em e thẹn, đan ngón tay út vào tay anh.",
       "en": "Shyly, you entwine your little finger with mine.",
       "cn": "你羞涩地勾住我的小指。",
-      "ko": "수줍게 내 새끼손가락에 네 손가락을 걸지."
+      "ko": "수줍게 내 새끼손가락에 네 손가락을 걸지.",
+      "reading": {
+        "en": "/ˈʃaɪli juː ɛntwˈaɪn jʊɹ ˈlɪɾəl ˈfɪŋɡɚ wɪð ˈmaɪn/",
+        "cn": "nǐ xiū sède gōu zhù wǒ de xiǎo zhǐ.",
+        "ko": "sujubge nae saekkisongalage ne songalageul geolji.",
+        "ja": "Omae wa hajirai, koyubi o karamaseru"
+      }
     },
     {
       "start": 19.57,
@@ -292,7 +304,13 @@
       "vi": "Anh đã luôn kiếm tìm.",
       "en": "I have been searching.",
       "cn": "我一直在寻找。",
-      "ko": "줄곧 찾아왔어."
+      "ko": "줄곧 찾아왔어.",
+      "reading": {
+        "en": "/aɪ hɐvbɪn ˈsɜːtʃɪŋ/",
+        "cn": "wǒ yī zhí zài xún zhǎo.",
+        "ko": "julgod chaj-awass-eo.",
+        "ja": "Sagashite ita n da yo"
+      }
     },
     {
       "start": 25.03,
@@ -301,7 +319,13 @@
       "vi": "Một niềm hạnh phúc nhỏ bé.",
       "en": "For a little happiness.",
       "cn": "寻找一点小小的幸福。",
-      "ko": "작은 행복을."
+      "ko": "작은 행복을.",
+      "reading": {
+        "en": "/fɚɹə ˈlɪɾəl ˈhæpɪnəs/",
+        "cn": "xún zhǎoyī diǎnxiǎo xiǎo de xìng fú.",
+        "ko": "jag-eun haengbog-eul.",
+        "ja": "Chiisana shiawase o"
+      }
     },
     {
       "start": 30.46,
@@ -310,7 +334,13 @@
       "vi": "Một người luôn nâng đỡ tâm hồn anh.",
       "en": "Someone who supports my heart.",
       "cn": "一个能支撑我心灵的人。",
-      "ko": "내 마음을 지탱해 주는 사람."
+      "ko": "내 마음을 지탱해 주는 사람.",
+      "reading": {
+        "en": "/ˈsʌmwʌn ˌhuː səpˈoɹts maɪ ˈhɑɹt/",
+        "cn": "yī gè néng zhīchēng wǒ xīn líng de rén.",
+        "ko": "nae ma-eum-eul jitaenghae juneun salam.",
+        "ja": "Ore no kokoro o sasaete kureru"
+      }
     },
     {
       "start": 40.94,
@@ -319,7 +349,13 @@
       "vi": "Anh đã luôn tìm kiếm một người phụ nữ dịu dàng như thế.",
       "en": "I have been searching for a gentle woman.",
       "cn": "我一直在寻找一个温柔的女人。",
-      "ko": "다정한 여인을 줄곧 찾아왔어."
+      "ko": "다정한 여인을 줄곧 찾아왔어.",
+      "reading": {
+        "en": "/aɪ hɐvbɪn ˈsɜːtʃɪŋ fɚɹə ˈdʒɛntəl ˈwʊmən/",
+        "cn": "wǒ yī zhí zài xún zhǎoyī gè wēnróu de nǚ rén.",
+        "ko": "dajeonghan yeoin-eul julgod chaj-awass-eo.",
+        "ja": "Yasashii onna o sagashite ita n da yo"
+      }
     },
     {
       "start": 50.08,
@@ -328,7 +364,13 @@
       "vi": "Em trách anh rằng điều đó không tốt cho sức khỏe.",
       "en": "You scold me, saying it is bad for my health.",
       "cn": "你责备我，说这样对身体不好。",
-      "ko": "몸에 좋지 않다며 나를 꾸짖는 너."
+      "ko": "몸에 좋지 않다며 나를 꾸짖는 너.",
+      "reading": {
+        "en": "/juː skoʊld miː, ˈseɪɪŋ ɪt ɪz bæd fər maɪ helθ/",
+        "cn": "nǐ zé bèi wǒ， shuō zhè yàng duì shēn tǐ bù hǎo.",
+        "ko": "mome johji anhdamyeo naleul kkujijneun neo.",
+        "ja": "Karada no tame ni warui to shikatte"
+      }
     }
   ],
   "vocabNote": "Từ vựng theo chủ đề học, không phải lời bài hát.",
@@ -339,7 +381,13 @@
       "ja": "演歌を聴きながら、感情、恋しさ、思い出に関する言葉を学ぼう。",
       "en": "Enjoy enka and explore vocabulary about feelings, longing and memories.",
       "cn": "欣赏演歌，学习与情感、思念和回忆有关的词汇。",
-      "ko": "엔카를 감상하며 감정, 그리움, 추억에 관한 어휘를 배워 보자."
+      "ko": "엔카를 감상하며 감정, 그리움, 추억에 관한 어휘를 배워 보자.",
+      "reading": {
+        "en": "/ɛndʒˈɔɪ ɛnkˈæ ænd ɛksplˈoɹ voʊkˈæbjʊlˌɛɹi ɐbˌaʊt ˈfiːlɪŋz ˈlɑːŋɪŋ ænd ˈmɛmɚɹiz/",
+        "cn": "xīn shǎng yǎn gē， xué xí yǔ qíng gǎn, sī niàn hé huí yì yǒu guān de cí huì.",
+        "ko": "enkaleul gamsanghamyeo gamjeong, geulium, chueog-e gwanhan eohwileul baewo boja.",
+        "ja": "Enka o kikinagara, kanjō, koishisa, omoide ni kansuru kotoba o manabō."
+      }
     }
   ]
 }

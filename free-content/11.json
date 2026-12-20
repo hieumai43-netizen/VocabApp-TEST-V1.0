@@ -394,7 +394,12 @@
       "ja": "義兄弟二人と共に",
       "en": "With two sworn brothers",
       "cn": "如果和两位结义兄弟",
-      "ko": "의형제 두 사람과 함께"
+      "ko": "의형제 두 사람과 함께",
+      "reading": {
+        "en": "/wɪð ˈtuː ˈswoɹn ˈbɹʌðɚz/",
+        "cn": "rú guǒ hé liǎng wèi jié yì xiōng dì",
+        "ko": "uihyeongje du salamgwa hamkke"
+      }
     },
     {
       "start": 4.75,
@@ -403,7 +408,12 @@
       "ja": "一つの大業を築いたなら",
       "en": "you built a great enterprise,",
       "cn": "建立了一番基业",
-      "ko": "큰 기반을 일구었다면"
+      "ko": "큰 기반을 일구었다면",
+      "reading": {
+        "en": "/juː ˈbɪlt ɐ ˈɡɹeɪt ˈɛntɚpɹˌaɪz/",
+        "cn": "jiàn lì le yī fānjī yè",
+        "ko": "keun giban-eul ilgueossdamyeon"
+      }
     },
     {
       "start": 6.08,
@@ -412,7 +422,12 @@
       "ja": "そのすべてを賭ける勇気があるだろうか",
       "en": "would you dare risk it all",
       "cn": "你敢拿整个基业去赌吗",
-      "ko": "그 모든 것을 걸 용기가 있을까"
+      "ko": "그 모든 것을 걸 용기가 있을까",
+      "reading": {
+        "en": "/wʊd juː ˈdɛɹ ˈɹɪsk ɪɾ ˈɔːl/",
+        "cn": "nǐ gǎn názhěng gè jī yè qù dǔ ma",
+        "ko": "geu modeun geos-eul geol yong-giga iss-eulkka"
+      }
     },
     {
       "start": 8.54,
@@ -421,7 +436,12 @@
       "ja": "彼らの仇を討つために",
       "en": "to avenge them?",
       "cn": "只为替他们报仇",
-      "ko": "그들의 원수를 갚기 위해"
+      "ko": "그들의 원수를 갚기 위해",
+      "reading": {
+        "en": "/tʊ ɐvˈɛndʒ ˌðɛm/",
+        "cn": "zhǐ wèi tìtā men bào chóu",
+        "ko": "geudeul-ui wonsuleul gapgi wihae"
+      }
     },
     {
       "start": 9.84,
@@ -430,7 +450,12 @@
       "ja": "それは劉備の生涯で最も苦しい選択だった",
       "en": "It was the most painful choice of Liu Bei's life.",
       "cn": "这是刘备一生中最痛苦的选择",
-      "ko": "그것은 유비의 생애에서 가장 고통스러운 선택이었다"
+      "ko": "그것은 유비의 생애에서 가장 고통스러운 선택이었다",
+      "reading": {
+        "en": "/ɪt wʌzðə ˈmoʊst ˈpeɪnfəl ˈtʃɔɪs ʌv ˈlɪuː ˈbeɪz ˈlaɪf/",
+        "cn": "zhè shìliú bèi yī shēng zhōng zuì tòng kǔ de xuǎn zé",
+        "ko": "geugeos-eun yubiui saeng-aeeseo gajang gotongseuleoun seontaeg-ieossda"
+      }
     },
     {
       "start": 12.6,
@@ -439,7 +464,12 @@
       "ja": "物語は後漢末期に始まる",
       "en": "The story begins in the final years of the Eastern Han.",
       "cn": "故事始于东汉末年",
-      "ko": "이야기는 후한 말기에 시작된다"
+      "ko": "이야기는 후한 말기에 시작된다",
+      "reading": {
+        "en": "/ðə ˈstoɹi bɪɡˈɪnz ɪnðə ˈfaɪnəl ˈjɪɹz ʌvðɪ ˈiːstɚn ˈhæn/",
+        "cn": "gù shì shǐ yú dōng hàn mònián",
+        "ko": "iyagineun huhan malgie sijagdoenda"
+      }
     },
     {
       "start": 14.41,
@@ -448,7 +478,12 @@
       "ja": "朝廷は腐敗し",
       "en": "The court was corrupt,",
       "cn": "朝廷腐败",
-      "ko": "조정은 부패했고"
+      "ko": "조정은 부패했고",
+      "reading": {
+        "en": "/ðə ˈkoɹt wʌz kɚɹˈʌpt/",
+        "cn": "cháo tíng fǔ bài",
+        "ko": "jojeong-eun bupaehaessgo"
+      }
     },
     {
       "start": 15.27,
@@ -457,7 +492,12 @@
       "ja": "民は飢え、黄巾の乱が各地で起きた",
       "en": "the people starved, and Yellow Turban rebels rose everywhere.",
       "cn": "百姓饥苦，黄巾军四处起义",
-      "ko": "백성은 굶주리고 황건적이 곳곳에서 봉기했다"
+      "ko": "백성은 굶주리고 황건적이 곳곳에서 봉기했다",
+      "reading": {
+        "en": "/ðə ˈpiːpəl ˈstɑɹvd ænd ˈjɛloʊ ˈtɜːbən ˈɹɛbəlz ˈɹoʊz ˈɛvɹɪwˌɛɹ/",
+        "cn": "bǎixìng jī kǔ， huáng jīn jūn sì chù qǐ yì",
+        "ko": "baegseong-eun gulmjuligo hwang-geonjeog-i gosgos-eseo bong-gihaessda"
+      }
     },
     {
       "start": 17.62,
@@ -466,7 +506,12 @@
       "ja": "兵を募る布告の前で",
       "en": "Before a recruitment notice,",
       "cn": "在一张募兵告示前",
-      "ko": "모병 공고 앞에서"
+      "ko": "모병 공고 앞에서",
+      "reading": {
+        "en": "/bɪfˌoɹ ɐ ɹɪkɹˈuːtmənt ˈnoʊɾɪs/",
+        "cn": "zài yī zhāng mù bīng gào shìqián",
+        "ko": "mobyeong gong-go ap-eseo"
+      }
     },
     {
       "start": 19.14,
@@ -475,7 +520,12 @@
       "ja": "草鞋売りの劉備がため息をついていた",
       "en": "a straw sandal seller named Liu Bei sighed.",
       "cn": "卖草鞋的刘备站着叹气",
-      "ko": "짚신 장수 유비가 한숨을 쉬고 있었다"
+      "ko": "짚신 장수 유비가 한숨을 쉬고 있었다",
+      "reading": {
+        "en": "/ɐ ˈstɹɔː ˈsændəl ˈsɛlɚ ˈneɪmd ˈlɪuː ˈbeɪ ˈsaɪd/",
+        "cn": "mài cǎo xié de liú bèi zhàn zhe tàn qì",
+        "ko": "jipsin jangsu yubiga hansum-eul swigo iss-eossda"
+      }
     },
     {
       "start": 21.88,
@@ -484,7 +534,12 @@
       "ja": "背後から力強い声が響いた",
       "en": "A booming voice rang out behind him.",
       "cn": "身后传来洪亮的声音",
-      "ko": "뒤에서 우렁찬 목소리가 들렸다"
+      "ko": "뒤에서 우렁찬 목소리가 들렸다",
+      "reading": {
+        "en": "/ɐ ˈbuːmɪŋ ˈvɔɪs ˈɹæŋ ˈaʊt bɪhˈaɪnd ˌhɪm/",
+        "cn": "shēn hòu chuán lái hóngliàng de shēng yīn",
+        "ko": "dwieseo uleongchan mogsoliga deullyeossda"
+      }
     },
     {
       "start": 23.899,
@@ -493,7 +548,12 @@
       "ja": "大丈夫がなぜここで嘆いているのか",
       "en": "Why does a real man stand here lamenting?",
       "cn": "大丈夫为何在此叹息？",
-      "ko": "대장부가 어찌 여기서 탄식하는가"
+      "ko": "대장부가 어찌 여기서 탄식하는가",
+      "reading": {
+        "en": "/ˌwaɪ ˈdʌz ɐ ˈɹiːəl ˈmæn ˈstænd ˈhɪɹ lɐmˈɛntɪŋ/",
+        "cn": "dà zhàng fū wèi hé zài cǐ tàn xī？",
+        "ko": "daejangbuga eojji yeogiseo tansighaneunga"
+      }
     },
     {
       "start": 25.9,
@@ -502,7 +562,12 @@
       "ja": "その男は張飛だった",
       "en": "The man was Zhang Fei.",
       "cn": "此人正是张飞",
-      "ko": "그 사람은 장비였다"
+      "ko": "그 사람은 장비였다",
+      "reading": {
+        "en": "/ðə ˈmæn wʌz ˈʒæŋ ˈfeɪ/",
+        "cn": "cǐ rén zhèng shìzhāng fēi",
+        "ko": "geu salam-eun jangbiyeossda"
+      }
     },
     {
       "start": 27.0,
@@ -511,7 +576,12 @@
       "ja": "やがて赤い顔と長いひげの豪傑、関羽に出会った",
       "en": "They then met Guan Yu, a red-faced warrior with a long beard.",
       "cn": "随后他们遇见了红脸长须的壮士关羽",
-      "ko": "이어서 붉은 얼굴에 긴 수염을 지닌 장수 관우를 만났다"
+      "ko": "이어서 붉은 얼굴에 긴 수염을 지닌 장수 관우를 만났다",
+      "reading": {
+        "en": "/ðeɪ ˈðɛn ˈmɛt ˈɡwɑːn ˈjuː ɐ ˈɹɛdfˈeɪsd ˈwɔɹɪɚ wɪð ɐ ˈlɑːŋ ˈbɪɹd/",
+        "cn": "suí hòu tā men yù jiàn le hóng liǎn zhǎng xū de zhuàng shì guān yǔ",
+        "ko": "ieoseo bulg-eun eolgul-e gin suyeom-eul jinin jangsu gwan-uleul mannassda"
+      }
     },
     {
       "start": 29.76,
@@ -520,7 +590,12 @@
       "ja": "三人はすぐに意気投合した",
       "en": "The three immediately hit it off.",
       "cn": "三人一见如故",
-      "ko": "세 사람은 만나자마자 뜻이 통했다"
+      "ko": "세 사람은 만나자마자 뜻이 통했다",
+      "reading": {
+        "en": "/ðə ˈθɹiː ɪmˈiːdɪətli ˈhɪt ɪɾ ˈɔf/",
+        "cn": "sān rén yī jiàn rú gù",
+        "ko": "se salam-eun mannajamaja tteusi tonghaessda"
+      }
     },
     {
       "start": 32.04,
@@ -529,7 +604,12 @@
       "ja": "桃園で香をたき、義兄弟の契りを結んだ",
       "en": "In a peach garden they burned incense and swore brotherhood.",
       "cn": "他们在桃园焚香结义",
-      "ko": "복숭아밭에서 향을 피우고 의형제를 맺었다"
+      "ko": "복숭아밭에서 향을 피우고 의형제를 맺었다",
+      "reading": {
+        "en": "/ɪn ɐ ˈpiːtʃ ˈɡɑɹdən ðeɪ ˈbɜːnd ˈɪnsɛns ænd ˈswoɹ ˈbɹʌðɚhˌʊd/",
+        "cn": "tā men zài táo yuán fén xiāng jié yì",
+        "ko": "bogsung-abateseo hyang-eul piugo uihyeongjeleul maejeossda"
+      }
     },
     {
       "start": 34.077,
@@ -538,7 +618,12 @@
       "ja": "生まれた年、月、日は違っても",
       "en": "Though born in different years, months and days,",
       "cn": "虽不求同年同月同日生",
-      "ko": "비록 같은 해 같은 달 같은 날 태어나지 않았으나"
+      "ko": "비록 같은 해 같은 달 같은 날 태어나지 않았으나",
+      "reading": {
+        "en": "/ˌðoʊ ˈbɔɹn ɪn ˈdɪfɹənt ˈjɪɹz ˈmʌnθs ænd ˈdeɪz/",
+        "cn": "suī bù qiú tóng nián tóng yuè tóng rì shēng",
+        "ko": "bilog gat-eun hae gat-eun dal gat-eun nal taeeonaji anh-ass-euna"
+      }
     },
     {
       "start": 36.71,
@@ -547,7 +632,12 @@
       "ja": "同じ年、月、日に死ぬことを誓った",
       "en": "they vowed to die on the same day.",
       "cn": "但愿同年同月同日死",
-      "ko": "같은 해 같은 달 같은 날 죽기를 맹세했다"
+      "ko": "같은 해 같은 달 같은 날 죽기를 맹세했다",
+      "reading": {
+        "en": "/ðeɪ ˈvaʊd tə ˈdaɪ ɑːnðə ˈseɪm ˈdeɪ/",
+        "cn": "dàn yuàntóng nián tóng yuè tóng rì sǐ",
+        "ko": "gat-eun hae gat-eun dal gat-eun nal juggileul maengsehaessda"
+      }
     },
     {
       "start": 39.28,
@@ -556,7 +646,12 @@
       "ja": "その時三人は最大の敵が待つ場所は",
       "en": "At the time, all three believed their greatest enemy awaited them",
       "cn": "当时三人都相信最大的敌人正等着他们",
-      "ko": "당시 세 사람은 가장 큰 적이 기다리는 곳이"
+      "ko": "당시 세 사람은 가장 큰 적이 기다리는 곳이",
+      "reading": {
+        "en": "/æt ðə ˈtaɪm ˈɔːl ˈθɹiː bɪlˈiːvd ðɛɹ ˈɡɹeɪɾəst ˈɛnəmi ɐwˈeɪɾᵻd ˌðɛm/",
+        "cn": "dāng shí sān rén dōu xiāngxìn zuì dà de dí rén zhèng děng zhe tā men",
+        "ko": "dangsi se salam-eun gajang keun jeog-i gidalineun gos-i"
+      }
     },
     {
       "start": 42.688,
@@ -565,7 +660,12 @@
       "ja": "戦場だと信じていた",
       "en": "on the battlefield.",
       "cn": "在战场上",
-      "ko": "전장이라고 믿었다"
+      "ko": "전장이라고 믿었다",
+      "reading": {
+        "en": "/ɑːnðə ˈbæɾəlfˌiːld/",
+        "cn": "zài zhàn chǎng shàng",
+        "ko": "jeonjang-ilago mideossda"
+      }
     },
     {
       "start": 43.84,
@@ -574,7 +674,12 @@
       "ja": "黄巾軍が崩壊すると、都は",
       "en": "After the Yellow Turbans dispersed, the capital",
       "cn": "黄巾军瓦解后，京城",
-      "ko": "황건군이 무너지자 수도는"
+      "ko": "황건군이 무너지자 수도는",
+      "reading": {
+        "en": "/ˈæftɚ ðə ˈjɛloʊ ˈtɜːbənz dɪspˈɜːsd ðə ˈkæpɪɾəl/",
+        "cn": "huáng jīn jūn wǎ jiě hòu， jīng chéng",
+        "ko": "hwang-geongun-i muneojija sudoneun"
+      }
     },
     {
       "start": 45.28,
@@ -583,7 +688,12 @@
       "ja": "董卓の手に落ちた",
       "en": "fell into Dong Zhuo's hands.",
       "cn": "又落入董卓手中",
-      "ko": "동탁의 손에 넘어갔다"
+      "ko": "동탁의 손에 넘어갔다",
+      "reading": {
+        "en": "/ˈfɛl ˌɪntʊ ˈdɑːŋ ˈʒjuːoʊz ˈhændz/",
+        "cn": "yòu luò rù dǒng zhuó shǒu zhōng",
+        "ko": "dongtag-ui son-e neom-eogassda"
+      }
     },
     {
       "start": 46.38,
@@ -592,7 +702,12 @@
       "ja": "彼は皇帝を廃立し、横暴を極めた。十八路の",
       "en": "He deposed and installed emperors at will. Eighteen",
       "cn": "他废立皇帝，肆意专权。十八路",
-      "ko": "그는 황제를 폐하고 세우며 전횡을 일삼았다. 열여덟 진영의"
+      "ko": "그는 황제를 폐하고 세우며 전횡을 일삼았다. 열여덟 진영의",
+      "reading": {
+        "en": "/hiː dɪpˈoʊzd ænd ɪnstˈɔːld ˈɛmpɚɹɚz ɐtwˈɪl ˈeɪtiːn/",
+        "cn": "tā fèi lì huáng dì， sì yì zhuān quán. shí bā lù",
+        "ko": "geuneun hwangjeleul pyehago se-umyeo jeonhoeng-eul ilsam-assda. yeol-yeodeolb jin-yeong-ui"
+      }
     },
     {
       "start": 49.2,
@@ -601,7 +716,12 @@
       "ja": "諸侯が討伐に集まった",
       "en": "warlords gathered to fight him.",
       "cn": "诸侯前来讨伐",
-      "ko": "제후들이 토벌에 나섰다"
+      "ko": "제후들이 토벌에 나섰다",
+      "reading": {
+        "en": "/ˈwɔɹlɔɹdz ˈɡæðɚd tə ˈfaɪt ˌhɪm/",
+        "cn": "zhū hóu qián lái tǎo fá",
+        "ko": "jehudeul-i tobeol-e naseossda"
+      }
     },
     {
       "start": 50.471,
@@ -610,7 +730,12 @@
       "ja": "しかし各自に思惑があり",
       "en": "But each had his own agenda,",
       "cn": "但各怀心思",
-      "ko": "하지만 각자 속셈이 있었고"
+      "ko": "하지만 각자 속셈이 있었고",
+      "reading": {
+        "en": "/ˌbʌt ˈiːtʃ hæd hɪz ˈoʊn ɐdʒˈɛndə/",
+        "cn": "dàn gè huái xīn sī",
+        "ko": "hajiman gagja sogsem-i iss-eossgo"
+      }
     },
     {
       "start": 52.22,
@@ -619,7 +744,12 @@
       "ja": "連合はすぐに崩壊した",
       "en": "and the alliance quickly fell apart.",
       "cn": "联盟很快瓦解",
-      "ko": "연합은 곧 와해되었다"
+      "ko": "연합은 곧 와해되었다",
+      "reading": {
+        "en": "/ænd ðɪ ɐlˈaɪəns ˈkwɪkli ˈfɛl ɐpˈɑɹt/",
+        "cn": "lián méng hěn kuài wǎ jiě",
+        "ko": "yeonhab-eun god wahaedoeeossda"
+      }
     },
     {
       "start": 54.075,
@@ -628,7 +758,12 @@
       "ja": "乱世の中、曹操は献帝を許都に迎えた",
       "en": "Amid the chaos, Cao Cao brought Emperor Xian to Xu.",
       "cn": "乱世中，曹操迎汉献帝至许都",
-      "ko": "난세 속에서 조조는 헌제를 허도로 맞아들였다"
+      "ko": "난세 속에서 조조는 헌제를 허도로 맞아들였다",
+      "reading": {
+        "en": "/ɐmˈɪd ðə ˈkeɪɑːs ˈkaʊ ˈkaʊ ˈbɹɔːt ˈɛmpɚɹɚ ˈzaɪən tə ˈzuː/",
+        "cn": "luàn shì zhōng， cáocāo yíng hàn xiàndì zhì xǔ dōu",
+        "ko": "nanse sog-eseo jojoneun heonjeleul heodolo maj-adeul-yeossda"
+      }
     },
     {
       "start": 57.12,
@@ -637,7 +772,12 @@
       "ja": "これにより天子の名を借りて",
       "en": "From then on, in the emperor's name,",
       "cn": "从此他可以借天子之名",
-      "ko": "이로써 천자의 이름으로"
+      "ko": "이로써 천자의 이름으로",
+      "reading": {
+        "en": "/fɹʌm ˈðɛn ˈɑːn ɪnðɪ ˈɛmpɚɹɚz ˈneɪm/",
+        "cn": "cóng cǐ tā kě yǐ jiè tiān zǐ zhī míng",
+        "ko": "ilosseo cheonjaui ileum-eulo"
+      }
     },
     {
       "start": 59.28,
@@ -646,7 +786,12 @@
       "ja": "諸侯に命令できるようになった",
       "en": "he could issue orders to the warlords.",
       "cn": "号令诸侯",
-      "ko": "제후들에게 명령할 수 있었다"
+      "ko": "제후들에게 명령할 수 있었다",
+      "reading": {
+        "en": "/hiː kʊd ˈɪʃuː ˈɔɹdɚz tə ðə ˈwɔɹlɔɹdz/",
+        "cn": "hào lìng zhū hóu",
+        "ko": "jehudeul-ege myeonglyeonghal su iss-eossda"
+      }
     },
     {
       "start": 60.289,
@@ -655,7 +800,12 @@
       "ja": "一方、劉備は城を失うたびに",
       "en": "Meanwhile, Liu Bei kept losing cities and had to",
       "cn": "而刘备屡次失城，只得",
-      "ko": "한편 유비는 성을 잃을 때마다"
+      "ko": "한편 유비는 성을 잃을 때마다",
+      "reading": {
+        "en": "/ˈmiːnwaɪl ˈlɪuː ˈbeɪ ˈkɛpt ˈluːzɪŋ ˈsɪɾiz ænd ˈhædtuː/",
+        "cn": "ér liú bèi lǚ cì shī chéng， zhǐ dé",
+        "ko": "hanpyeon yubineun seong-eul ilh-eul ttaemada"
+      }
     },
     {
       "start": 62.298,
@@ -664,7 +814,12 @@
       "ja": "他人を頼らざるを得なかった",
       "en": "seek refuge with others.",
       "cn": "投靠他人",
-      "ko": "다른 사람에게 의지해야 했다"
+      "ko": "다른 사람에게 의지해야 했다",
+      "reading": {
+        "en": "/ˈsiːk ˈɹɛfjuːdʒ wɪð ˈʌðɚz/",
+        "cn": "tóu kào tā rén",
+        "ko": "daleun salam-ege uijihaeya haessda"
+      }
     },
     {
       "start": 63.315,
@@ -673,7 +828,12 @@
       "ja": "ある日曹操は劉備を酒に招き、突然言った",
       "en": "One day Cao Cao invited Liu Bei for wine and suddenly said,",
       "cn": "一天曹操邀刘备饮酒，突然说道",
-      "ko": "어느 날 조조는 유비를 술자리에 초대해 갑자기 말했다"
+      "ko": "어느 날 조조는 유비를 술자리에 초대해 갑자기 말했다",
+      "reading": {
+        "en": "/ˈwʌn ˈdeɪ ˈkaʊ ˈkaʊ ɪnvˈaɪɾᵻd ˈlɪuː ˈbeɪ fɔɹ ˈwaɪn ænd ˈsʌdənli ˈsɛd/",
+        "cn": "yī tiān cáocāo yāo liú bèi yǐn jiǔ， tū rán shuō dào",
+        "ko": "eoneu nal jojoneun yubileul suljalie chodaehae gabjagi malhaessda"
+      }
     },
     {
       "start": 66.34,
@@ -682,7 +842,12 @@
       "ja": "今の天下の英雄は君と私だけだ",
       "en": "The only heroes in the realm today are you and I.",
       "cn": "当今天下英雄，唯有你我二人",
-      "ko": "오늘날 천하의 영웅은 그대와 나뿐이오"
+      "ko": "오늘날 천하의 영웅은 그대와 나뿐이오",
+      "reading": {
+        "en": "/ðɪ ˈoʊnli ˈhiəɹoʊz ɪnðə ˈɹɛlm tədˈeɪ ɑɹ juː ænd ˈaɪ/",
+        "cn": "dāng jīn tiān xià yīng xióng， wéi yǒu nǐ wǒ èr rén",
+        "ko": "oneulnal cheonhaui yeong-ung-eun geudaewa nappun-io"
+      }
     },
     {
       "start": 69.28,
@@ -691,7 +856,12 @@
       "ja": "劉備は驚いて箸を落とした。幸いにも",
       "en": "Startled, Liu Bei dropped his chopsticks. Fortunately,",
       "cn": "刘备大惊，筷子落地。幸好",
-      "ko": "유비는 놀라 젓가락을 떨어뜨렸다. 다행히"
+      "ko": "유비는 놀라 젓가락을 떨어뜨렸다. 다행히",
+      "reading": {
+        "en": "/ˈstɑɹɾəld ˈlɪuː ˈbeɪ ˈdɹɑːpt hɪz ˈtʃɑːpstɪks ˈfɔɹtʃənətli/",
+        "cn": "liú bèi dà jīng， kuài zǐ luò de. xìng hǎo",
+        "ko": "yubineun nolla jeosgalageul tteoleotteulyeossda. dahaenghi"
+      }
     },
     {
       "start": 71.56,
@@ -700,7 +870,12 @@
       "ja": "ちょうどその時、雷が鳴った",
       "en": "just then thunder struck.",
       "cn": "此时恰好响起一声惊雷",
-      "ko": "마침 그때 천둥이 울렸다"
+      "ko": "마침 그때 천둥이 울렸다",
+      "reading": {
+        "en": "/ˈdʒʌst ˈðɛn ˈθʌndɚ ˈstɹʌk/",
+        "cn": "cǐ shí qià hǎo xiǎng qǐ yī shēng jīng léi",
+        "ko": "machim geuttae cheondung-i ullyeossda"
+      }
     },
     {
       "start": 74.084,
@@ -709,7 +884,12 @@
       "ja": "劉備は雷を恐れたふりをして動揺を隠した",
       "en": "Liu Bei pretended to fear the thunder to hide his terror.",
       "cn": "刘备便借怕雷掩饰内心的惊恐",
-      "ko": "유비는 천둥이 무서운 척하며 놀란 마음을 감췄다"
+      "ko": "유비는 천둥이 무서운 척하며 놀란 마음을 감췄다",
+      "reading": {
+        "en": "/ˈlɪuː ˈbeɪ pɹɪtˈɛndᵻd tə ˈfɪɹ ðə ˈθʌndɚ tə ˈhaɪd hɪz ˈtɛɹɚ/",
+        "cn": "liú bèi biàn jiè pà léi yǎnshì nèi xīn de jīng kǒng",
+        "ko": "yubineun cheondung-i museoun cheoghamyeo nollan ma-eum-eul gamchwossda"
+      }
     },
     {
       "start": 76.83,
@@ -718,7 +898,12 @@
       "ja": "曹操に自分の大志を見抜かれたと悟った",
       "en": "He realized Cao Cao had seen through his ambition.",
       "cn": "他明白曹操已看透自己的雄心",
-      "ko": "그는 조조가 자신의 큰 뜻을 꿰뚫어 보았음을 깨달았다"
+      "ko": "그는 조조가 자신의 큰 뜻을 꿰뚫어 보았음을 깨달았다",
+      "reading": {
+        "en": "/hiː ˈɹiːəlaɪzd ˈkaʊ ˈkaʊ hæd ˈsiːn θɹuː hɪz æmbˈɪʃən/",
+        "cn": "tā míng báicáocāo yǐ kàn tòu zì jǐ de xióng xīn",
+        "ko": "geuneun jojoga jasin-ui keun tteuseul kkwettulheo boass-eum-eul kkaedalassda"
+      }
     },
     {
       "start": 79.18,
@@ -727,7 +912,12 @@
       "ja": "ほどなくして彼は去る方法を探した",
       "en": "Soon afterward he sought a way to leave.",
       "cn": "不久后他设法离开",
-      "ko": "얼마 후 그는 떠날 방법을 찾았다"
+      "ko": "얼마 후 그는 떠날 방법을 찾았다",
+      "reading": {
+        "en": "/ˈsuːn ˈæftɚwɚd hiː ˈsɔːt ɐ ˈweɪ tə ˈliːv/",
+        "cn": "bù jiǔ hòu tā shè fǎ líkāi",
+        "ko": "eolma hu geuneun tteonal bangbeob-eul chaj-assda"
+      }
     },
     {
       "start": 81.03999999999999,
@@ -736,7 +926,12 @@
       "ja": "かつて同じ酒席にいた二人は",
       "en": "The two who once shared a table of wine",
       "cn": "曾经同席饮酒的两人",
-      "ko": "한때 같은 술자리에 앉았던 두 사람은"
+      "ko": "한때 같은 술자리에 앉았던 두 사람은",
+      "reading": {
+        "en": "/ðə ˈtuː ˌhuː ˈwʌns ˈʃɛɹd ɐ ˈteɪbəl ʌv ˈwaɪn/",
+        "cn": "céngjīng tóng xí yǐn jiǔ de liǎng rén",
+        "ko": "hanttae gat-eun suljalie anj-assdeon du salam-eun"
+      }
     },
     {
       "start": 82.441,
@@ -745,7 +940,12 @@
       "ja": "それ以来、敵同士となった",
       "en": "became rivals from then on.",
       "cn": "从此成为对手",
-      "ko": "그때부터 적수가 되었다"
+      "ko": "그때부터 적수가 되었다",
+      "reading": {
+        "en": "/bɪkˌeɪm ˈɹaɪvəlz fɹʌm ˈðɛn ˈɑːn/",
+        "cn": "cóng cǐ chéng wèi duì shǒu",
+        "ko": "geuttaebuteo jeogsuga doeeossda"
+      }
     },
     {
       "start": 84.196,
@@ -754,7 +954,12 @@
       "ja": "官渡で曹操は少数の兵で大軍に対抗した",
       "en": "At Guandu, Cao Cao faced a larger army with fewer troops.",
       "cn": "官渡之战中，曹操以少敌多",
-      "ko": "관도에서 조조는 적은 병력으로 대군에 맞섰다"
+      "ko": "관도에서 조조는 적은 병력으로 대군에 맞섰다",
+      "reading": {
+        "en": "/æt ˈɡwɑːnduː ˈkaʊ ˈkaʊ ˈfeɪsd ɐ ˈlɑɹdʒɚɹ ˈɑɹmi wɪð ˈfjuːɚ ˈtɹuːps/",
+        "cn": "guān dù zhī zhàn zhōng， cáocāo yǐ shǎo dí duō",
+        "ko": "gwando-eseo jojoneun jeog-eun byeonglyeog-eulo daegun-e majseossda"
+      }
     },
     {
       "start": 86.64,
@@ -763,7 +968,12 @@
       "ja": "彼は奇襲をかけた",
       "en": "He launched a surprise attack",
       "cn": "他突然袭击",
-      "ko": "그는 기습을 감행했다"
+      "ko": "그는 기습을 감행했다",
+      "reading": {
+        "en": "/hiː ˈlɑːntʃt ɐ sɚpɹˈaɪz ɐtˈæk/",
+        "cn": "tā tū rán xí jī",
+        "ko": "geuneun giseub-eul gamhaenghaessda"
+      }
     },
     {
       "start": 87.679,
@@ -772,7 +982,12 @@
       "ja": "烏巣の袁紹の兵糧庫を焼き尽くした",
       "en": "on Yuan Shao's supply depot at Wuchao, burning the provisions.",
       "cn": "袁绍在乌巢的粮仓，粮草被烧光",
-      "ko": "오소에 있던 원소의 군량 창고를 불태웠다"
+      "ko": "오소에 있던 원소의 군량 창고를 불태웠다",
+      "reading": {
+        "en": "/ˌɑːn ˈjuːən ˈʃaʊz səplˈaɪ ˈdiːpoʊ æt ˈwuːtʃaʊ ˈbɜːnɪŋ ðə pɹəvˈɪʒənz/",
+        "cn": "yuán shào zài wū cháo de liángcāng， liángcǎo bèi shāo guāng",
+        "ko": "oso-e issdeon wonsoui gunlyang chang-goleul bultaewossda"
+      }
     },
     {
       "start": 90.299,
@@ -781,7 +996,12 @@
       "ja": "袁紹の大軍は崩壊した",
       "en": "Yuan Shao's great army collapsed.",
       "cn": "袁绍大军溃败",
-      "ko": "원소의 대군은 무너졌다"
+      "ko": "원소의 대군은 무너졌다",
+      "reading": {
+        "en": "/ˈjuːən ˈʃaʊz ˈɡɹeɪt ˈɑɹmi kəlˈæpsd/",
+        "cn": "yuán shào dà jūn kuì bài",
+        "ko": "wonsoui daegun-eun muneojyeossda"
+      }
     },
     {
       "start": 91.62,
@@ -790,7 +1010,12 @@
       "ja": "北方を制する道が開かれた",
       "en": "The way to controlling the north was open.",
       "cn": "称霸北方的道路就此打开",
-      "ko": "북방을 장악할 길이 열렸다"
+      "ko": "북방을 장악할 길이 열렸다",
+      "reading": {
+        "en": "/ðə ˈweɪ tə kəntɹˈoʊlɪŋ ðə ˈnɔɹθ wʌz ˈoʊpən/",
+        "cn": "chēng bà běi fāngde dào lù jiù cǐ dǎ kāi",
+        "ko": "bugbangeul jang-aghal gili yeollyeossda"
+      }
     },
     {
       "start": 93.99600000000001,
@@ -799,7 +1024,12 @@
       "ja": "その頃、劉備にはまだ土地がなかった",
       "en": "Meanwhile, Liu Bei still had no territory",
       "cn": "与此同时，刘备仍没有一块土地",
-      "ko": "그 무렵 유비에게는 아직 땅이 없었다"
+      "ko": "그 무렵 유비에게는 아직 땅이 없었다",
+      "reading": {
+        "en": "/ˈmiːnwaɪl ˈlɪuː ˈbeɪ ˈstɪl hæd ˈnoʊ ˈtɛɹɪtˌoɹi/",
+        "cn": "yǔ cǐ tóng shí， liú bèi réng méi yǒu yī kuài tǔ de",
+        "ko": "geu mulyeob yubiegeneun ajig ttang-i eobs-eossda"
+      }
     },
     {
       "start": 96.382,
@@ -808,7 +1038,12 @@
       "ja": "確かな足場となるような土地が",
       "en": "where he could establish a firm foothold.",
       "cn": "可以稳稳立足",
-      "ko": "안정적으로 자리 잡을 만한 땅이"
+      "ko": "안정적으로 자리 잡을 만한 땅이",
+      "reading": {
+        "en": "/ˌwɛɹ hiː kʊd ɪstˈæblɪʃ ɐ ˈfɜːm ˈfʊthoʊld/",
+        "cn": "kě yǐ wěn wěn lì zú",
+        "ko": "anjeongjeog-eulo jali jab-eul manhan ttang-i"
+      }
     },
     {
       "start": 97.12899999999999,
@@ -817,7 +1052,12 @@
       "ja": "隆中に隠居する賢人の評判を聞き",
       "en": "Hearing of a talented recluse in Longzhong,",
       "cn": "听闻隆中隐居着一位贤才",
-      "ko": "융중에 은거하는 인재의 명성을 듣고"
+      "ko": "융중에 은거하는 인재의 명성을 듣고",
+      "reading": {
+        "en": "/ˈhɪɹɪŋ əvə ˈtæləntᵻd ˈɹɛkluːs ɪn ˈlɑːŋʒɑːŋ/",
+        "cn": "tīng wén lóng zhōng yǐn jū zhe yī wèi xián cái",
+        "ko": "yungjung-e eungeohaneun injaeui myeongseong-eul deudgo"
+      }
     },
     {
       "start": 99.16,
@@ -826,7 +1066,12 @@
       "ja": "二人の弟と三度その草庵を訪ねた",
       "en": "he visited the thatched cottage three times with his two brothers.",
       "cn": "他与两位义弟三顾茅庐",
-      "ko": "두 의동생과 함께 초가집을 세 번 찾아갔다"
+      "ko": "두 의동생과 함께 초가집을 세 번 찾아갔다",
+      "reading": {
+        "en": "/hiː ˈvɪzɪɾᵻd ðə ˈθætʃt ˈkɑːɾɪdʒ ˈθɹiː ˈtaɪmz wɪð hɪz ˈtuː ˈbɹʌðɚz/",
+        "cn": "tā yǔ liǎng wèi yì dì sān gù máo lú",
+        "ko": "du uidongsaeng-gwa hamkke chogajib-eul se beon chaj-agassda"
+      }
     },
     {
       "start": 101.5,
@@ -835,7 +1080,12 @@
       "ja": "三度目には主人が眠っていた",
       "en": "On the third visit, the host was asleep.",
       "cn": "第三次到访时，主人正在睡觉",
-      "ko": "세 번째 방문 때 주인은 잠들어 있었다"
+      "ko": "세 번째 방문 때 주인은 잠들어 있었다",
+      "reading": {
+        "en": "/ɑːnðə ˈθɜːd ˈvɪzɪt ðə ˈhoʊst wʌz ɐslˈiːp/",
+        "cn": "dìsān cì dào fǎng shí， zhǔ rén zhèng zài shuì jué",
+        "ko": "se beonjjae bangmun ttae ju-in-eun jamdeul-eo iss-eossda"
+      }
     },
     {
       "start": 103.453,
@@ -844,7 +1094,12 @@
       "ja": "張飛はしびれを切らし、家に火をつけようとした",
       "en": "Impatient, Zhang Fei wanted to set the house on fire.",
       "cn": "张飞心急，嚷着要放火烧屋",
-      "ko": "장비는 조급해져 집에 불을 지르려 했다"
+      "ko": "장비는 조급해져 집에 불을 지르려 했다",
+      "reading": {
+        "en": "/ɪmpˈeɪʃənt ˈʒæŋ ˈfeɪ ˈwɑːntᵻd tə ˈsɛt ðə ˈhaʊs ˌɑːn ˈfaɪɚ/",
+        "cn": "zhāng fēi xīn jí， rǎng zhe yào fànghuǒshāo wū",
+        "ko": "jangbineun jogeubhaejyeo jib-e bul-eul jileulyeo haessda"
+      }
     },
     {
       "start": 105.68,
@@ -853,7 +1108,12 @@
       "ja": "劉備は止めて静かに待った",
       "en": "Liu Bei stopped him and waited quietly.",
       "cn": "刘备拦住他，静静等候",
-      "ko": "유비는 그를 말리고 조용히 기다렸다"
+      "ko": "유비는 그를 말리고 조용히 기다렸다",
+      "reading": {
+        "en": "/ˈlɪuː ˈbeɪ ˈstɑːpt ˌhɪm ænd ˈweɪɾᵻd ˈkwaɪətli/",
+        "cn": "liú bèi lán zhù tā， jìng jìng děng hòu",
+        "ko": "yubineun geuleul malligo joyonghi gidalyeossda"
+      }
     },
     {
       "start": 107.68,
@@ -862,7 +1122,12 @@
       "ja": "彼をこれほど辛抱強くさせた人物は",
       "en": "The man who inspired such patience",
       "cn": "让他如此耐心的人",
-      "ko": "그토록 인내하게 만든 사람은"
+      "ko": "그토록 인내하게 만든 사람은",
+      "reading": {
+        "en": "/ðə ˈmæn ˌhuː ɪnspˈaɪɚd ˈsʌtʃ ˈpeɪʃəns/",
+        "cn": "ràng tā rú cǐ nài xīn de rén",
+        "ko": "geutolog innaehage mandeun salam-eun"
+      }
     },
     {
       "start": 109.24000000000001,
@@ -871,7 +1136,12 @@
       "ja": "諸葛亮、字は孔明だった",
       "en": "was Zhuge Liang, courtesy name Kongming.",
       "cn": "正是诸葛亮，字孔明",
-      "ko": "제갈량, 자는 공명이었다"
+      "ko": "제갈량, 자는 공명이었다",
+      "reading": {
+        "en": "/wʌz ˈʒjuːdʒ ˈljæŋ ˈkɜːɾəsi ˈneɪm ˈkɑːŋəmɪŋ/",
+        "cn": "zhèng shìzhū gé liàng， zì kǒng míng",
+        "ko": "jegallyang, janeun gongmyeong-ieossda"
+      }
     },
     {
       "start": 110.82,
@@ -880,7 +1150,12 @@
       "ja": "目を覚ますと",
       "en": "Upon waking,",
       "cn": "醒来后",
-      "ko": "잠에서 깨자"
+      "ko": "잠에서 깨자",
+      "reading": {
+        "en": "/əpˌɑːn ˈweɪkɪŋ/",
+        "cn": "xǐng lái hòu",
+        "ko": "jam-eseo kkaeja"
+      }
     },
     {
       "start": 111.593,
@@ -889,7 +1164,12 @@
       "ja": "若い書生は彼の前に地図を広げた",
       "en": "the young scholar spread a map before him.",
       "cn": "年轻书生在他面前展开地图",
-      "ko": "젊은 선비는 그의 앞에 지도를 펼쳤다"
+      "ko": "젊은 선비는 그의 앞에 지도를 펼쳤다",
+      "reading": {
+        "en": "/ðə ˈjʌŋ ˈskɑːlɚ ˈspɹɛd ɐ ˈmæp bɪfˈoɹ ˌhɪm/",
+        "cn": "nián qīng shū shēng zài tā miàn qián zhǎn kāi de tú",
+        "ko": "jeolm-eun seonbineun geuui ap-e jidoleul pyeolchyeossda"
+      }
     },
     {
       "start": 114.75999999999999,
@@ -898,7 +1178,12 @@
       "ja": "北では曹操が強く、東では孫権が守っている",
       "en": "In the north Cao Cao was powerful, while in the east Sun Quan held",
       "cn": "北方曹操势强，东方孙权牢牢守住",
-      "ko": "북쪽에는 조조가 강성하고 동쪽에는 손권이 지키고 있는"
+      "ko": "북쪽에는 조조가 강성하고 동쪽에는 손권이 지키고 있는",
+      "reading": {
+        "en": "/ɪnðə ˈnɔɹθ ˈkaʊ ˈkaʊ wʌz ˈpaʊɚfəl ˌwaɪl ɪnðɪ ˈiːst ˈsʌn ˈkwɑːn ˈhɛld/",
+        "cn": "běi fāngcáocāo shì qiáng， dōng fāngsūn quán láo láo shǒu zhù",
+        "ko": "bugjjog-eneun jojoga gangseonghago dongjjog-eneun songwon-i jikigo issneun"
+      }
     },
     {
       "start": 117.41,
@@ -907,7 +1192,12 @@
       "ja": "江東を。大業を成すには",
       "en": "Jiangdong. To build an enterprise,",
       "cn": "江东。若想成就大业",
-      "ko": "강동이 있다. 대업을 이루려면"
+      "ko": "강동이 있다. 대업을 이루려면",
+      "reading": {
+        "en": "/ˈdʒjɑːŋdɑːŋ tə ˈbɪld ɐn ˈɛntɚpɹˌaɪz/",
+        "cn": "jiāng dōng. ruò xiǎng chéng jiù dà yè",
+        "ko": "gangdong-i issda. daeeob-eul ilulyeomyeon"
+      }
     },
     {
       "start": 118.61,
@@ -916,7 +1206,12 @@
       "ja": "まず孫権と同盟し、それから",
       "en": "first ally with Sun Quan, then seize",
       "cn": "先与孙权结盟，再夺取",
-      "ko": "먼저 손권과 동맹을 맺고 이어서"
+      "ko": "먼저 손권과 동맹을 맺고 이어서",
+      "reading": {
+        "en": "/ˈfɜːst ˈælaɪ wɪð ˈsʌn ˈkwɑːn ˈðɛn ˈsiːz/",
+        "cn": "xiān yǔ sūn quán jié méng， zài duó qǔ",
+        "ko": "meonjeo songwongwa dongmaengeul maejgo ieoseo"
+      }
     },
     {
       "start": 120.698,
@@ -925,7 +1220,12 @@
       "ja": "荊州と益州を取るべきだ",
       "en": "Jingzhou and Yizhou.",
       "cn": "荆州和益州",
-      "ko": "형주와 익주를 차지해야 한다"
+      "ko": "형주와 익주를 차지해야 한다",
+      "reading": {
+        "en": "/ˈdʒɪŋʒuː ænd ˈjɪʒuː/",
+        "cn": "jīng zhōu hé yì zhōu",
+        "ko": "hyeongjuwa igjuleul chajihaeya handa"
+      }
     },
     {
       "start": 121.86,
@@ -934,7 +1234,12 @@
       "ja": "小さな草庵で三国鼎立の構想が現れた",
       "en": "In that little cottage, the three-way balance of power took shape.",
       "cn": "就在小小茅庐中，三足鼎立之势浮现",
-      "ko": "작은 초가집에서 삼국 정립의 구상이 모습을 드러냈다"
+      "ko": "작은 초가집에서 삼국 정립의 구상이 모습을 드러냈다",
+      "reading": {
+        "en": "/ɪn ðæt ˈlɪɾəl ˈkɑːɾɪdʒ ðə ˈθɹiːwˈeɪ ˈbæləns ʌv ˈpaʊɚ ˈtʊk ˈʃeɪp/",
+        "cn": "jiù zài xiǎo xiǎo máo lú zhōng， sān zú dǐng lì zhī shì fúxiàn",
+        "ko": "jag-eun chogajib-eseo samgug jeonglibui gusang-i moseub-eul deuleonaessda"
+      }
     },
     {
       "start": 124.88,
@@ -943,7 +1248,12 @@
       "ja": "ほどなく曹操の大軍が南下した",
       "en": "Before long, Cao Cao's army swept south.",
       "cn": "不久曹操大军南下",
-      "ko": "얼마 지나지 않아 조조의 대군이 남하했다"
+      "ko": "얼마 지나지 않아 조조의 대군이 남하했다",
+      "reading": {
+        "en": "/bɪfˌoɹ ˈlɑːŋ ˈkaʊ ˈkaʊz ˈɑɹmi ˈswɛpt ˈsaʊθ/",
+        "cn": "bù jiǔ cáocāo dà jūn nán xià",
+        "ko": "eolma jinaji anh-a jojoui daegun-i namhahaessda"
+      }
     },
     {
       "start": 127.38,
@@ -952,7 +1262,12 @@
       "ja": "劉備は避難する民を伴い、進みが遅かった",
       "en": "Liu Bei traveled slowly with fleeing civilians.",
       "cn": "刘备带着逃难百姓，行进缓慢",
-      "ko": "유비는 피난민을 데리고 가느라 진군이 느렸다"
+      "ko": "유비는 피난민을 데리고 가느라 진군이 느렸다",
+      "reading": {
+        "en": "/ˈlɪuː ˈbeɪ ˈtɹævəld ˈsloʊli wɪð ˈfliːɪŋ sɪvˈɪliənz/",
+        "cn": "liú bèi dài zhe táo nán bǎixìng， xíng jìn huǎn màn",
+        "ko": "yubineun pinanmineul deligo ganeula jingun-i neulyeossda"
+      }
     },
     {
       "start": 129.86,
@@ -961,7 +1276,12 @@
       "ja": "長坂の混乱の中で",
       "en": "At Changban, amid the chaos,",
       "cn": "在长坂的混乱人群中",
-      "ko": "장판의 혼란 속에서"
+      "ko": "장판의 혼란 속에서",
+      "reading": {
+        "en": "/æt ˈtʃæŋbən ɐmˈɪd ðə ˈkeɪɑːs/",
+        "cn": "zài zhǎng bǎn de hùn luàn rén qún zhōng",
+        "ko": "jangpan-ui honlan sog-eseo"
+      }
     },
     {
       "start": 131.9,
@@ -970,7 +1290,12 @@
       "ja": "まだ乳飲み子の息子とはぐれた",
       "en": "he lost his infant son.",
       "cn": "他与尚在襁褓中的儿子失散",
-      "ko": "그는 아직 강보에 싸인 아들을 잃어버렸다"
+      "ko": "그는 아직 강보에 싸인 아들을 잃어버렸다",
+      "reading": {
+        "en": "/hiː ˈlɔst hɪz ˈɪnfənt ˈsʌn/",
+        "cn": "tā yǔ shàng zài qiǎng bǎo zhōng de ér zǐ shī sàn",
+        "ko": "geuneun ajig gangbo-e ssain adeul-eul ilh-eobeolyeossda"
+      }
     },
     {
       "start": 134.489,
@@ -979,7 +1304,12 @@
       "ja": "趙雲は単騎で引き返した",
       "en": "Zhao Yun rode back alone,",
       "cn": "赵云单枪匹马返回",
-      "ko": "조운은 홀로 말을 타고 돌아갔다"
+      "ko": "조운은 홀로 말을 타고 돌아갔다",
+      "reading": {
+        "en": "/ˈʒaʊ ˈjʌn ˈɹoʊd ˈbæk ɐlˈoʊn/",
+        "cn": "zhào yún dān qiāngpǐ mǎ fǎn huí",
+        "ko": "joun-eun hollo mal-eul tago dol-agassda"
+      }
     },
     {
       "start": 136.22,
@@ -988,7 +1318,12 @@
       "ja": "阿斗を抱き、包囲を突破した",
       "en": "rescued A Dou and broke through the encirclement.",
       "cn": "抱起阿斗，冲出重围",
-      "ko": "아두를 안고 포위망을 돌파했다"
+      "ko": "아두를 안고 포위망을 돌파했다",
+      "reading": {
+        "en": "/ˈɹɛskjuːd ɐ ˈduː ænd ˈbɹoʊk θɹuː ðɪ ɛnsˈɜːkəlmənt/",
+        "cn": "bào qǐ ā dòu， chōng chū zhòng wéi",
+        "ko": "aduleul ango powimang-eul dolpahaessda"
+      }
     },
     {
       "start": 138.25,
@@ -997,7 +1332,12 @@
       "ja": "張飛は橋の上で雷のように叫んだ",
       "en": "Zhang Fei stood on the bridge and roared like thunder.",
       "cn": "张飞立于桥上，声如惊雷",
-      "ko": "장비는 다리 위에서 천둥처럼 고함쳤다"
+      "ko": "장비는 다리 위에서 천둥처럼 고함쳤다",
+      "reading": {
+        "en": "/ˈʒæŋ ˈfeɪ ˈstʊd ɑːnðə ˈbɹɪdʒ ænd ˈɹoɹd ˈlaɪk ˈθʌndɚ/",
+        "cn": "zhāng fēi lì yú qiáo shàng， shēng rú jīng léi",
+        "ko": "jangbineun dali wieseo cheondungcheoleom gohamchyeossda"
+      }
     },
     {
       "start": 140.447,
@@ -1006,7 +1346,12 @@
       "ja": "曹操軍は林の奥に砂ぼこりを見て",
       "en": "Cao Cao's troops saw dust rising behind the woods",
       "cn": "曹军看见树林后尘土飞扬",
-      "ko": "조조군은 숲 뒤로 먼지가 일어나는 것을 보고"
+      "ko": "조조군은 숲 뒤로 먼지가 일어나는 것을 보고",
+      "reading": {
+        "en": "/ˈkaʊ ˈkaʊz ˈtɹuːps ˈsɔː ˈdʌst ˈɹaɪzɪŋ bɪhˌaɪnd ðə ˈwʊdz/",
+        "cn": "cáojūn kàn jiàn shù lín hòu chén tǔ fēi yáng",
+        "ko": "jojogun-eun sup dwilo meonjiga il-eonaneun geos-eul bogo"
+      }
     },
     {
       "start": 142.067,
@@ -1015,7 +1360,12 @@
       "ja": "伏兵を疑い、誰も進めなかった",
       "en": "and suspected an ambush; none dared advance.",
       "cn": "疑有伏兵，无人敢上前",
-      "ko": "매복을 의심해 아무도 나아가지 못했다"
+      "ko": "매복을 의심해 아무도 나아가지 못했다",
+      "reading": {
+        "en": "/ænd səspˈɛktᵻd ɐn ˈæmbʊʃ ˈnʌn ˈdɛɹd ɐdvˈæns/",
+        "cn": "yí yǒu fú bīng， wú rén gǎn shàng qián",
+        "ko": "maebog-eul uisimhae amudo naagaji moshaessda"
+      }
     },
     {
       "start": 144.76,
@@ -1024,7 +1374,12 @@
       "ja": "川の対岸で孫権も選択を迫られていた",
       "en": "Across the river, Sun Quan also faced a choice:",
       "cn": "江对岸的孙权也面临抉择",
-      "ko": "강 건너 손권도 선택의 기로에 놓였다"
+      "ko": "강 건너 손권도 선택의 기로에 놓였다",
+      "reading": {
+        "en": "/əkɹˌɑːs ðə ˈɹɪvɚ ˈsʌn ˈkwɑːn ˈɑːlsoʊ ˈfeɪsd ɐ ˈtʃɔɪs/",
+        "cn": "jiāng duì àn de sūn quán yě miàn lín jué zé",
+        "ko": "gang geonneo songwondo seontaeg-ui gilo-e noh-yeossda"
+      }
     },
     {
       "start": 147.28,
@@ -1033,7 +1388,12 @@
       "ja": "降伏か抗戦か。諸葛亮は東呉へ説得に向かった",
       "en": "surrender or fight. Zhuge Liang went to Eastern Wu to persuade him.",
       "cn": "降还是战？诸葛亮前往东吴游说",
-      "ko": "항복할 것인가 싸울 것인가. 제갈량은 동오로 가서 설득했다"
+      "ko": "항복할 것인가 싸울 것인가. 제갈량은 동오로 가서 설득했다",
+      "reading": {
+        "en": "/sɚɹˈɛndɚɹ ɔɹ ˈfaɪt ˈʒjuːdʒ ˈljæŋ wɛnt tʊ ˈiːstɚn ˈwuː tə pɚswˈeɪd ˌhɪm/",
+        "cn": "jiàng hái shìzhàn？ zhū gé liàng qián wǎng dōng wú yóushuō",
+        "ko": "hangboghal geos-inga ssaul geos-inga. jegallyang-eun dong-olo gaseo seoldeughaessda"
+      }
     },
     {
       "start": 149.7,
@@ -1042,7 +1402,12 @@
       "ja": "ついに",
       "en": "Finally,",
       "cn": "最终",
-      "ko": "마침내"
+      "ko": "마침내",
+      "reading": {
+        "en": "/ˈfaɪnəli/",
+        "cn": "zuì zhōng",
+        "ko": "machimnae"
+      }
     },
     {
       "start": 150.16,
@@ -1051,7 +1416,12 @@
       "ja": "孫権は剣で机の角を切り落とし、決意した",
       "en": "Sun Quan cut off a corner of the table with his sword and resolved",
       "cn": "孙权拔剑砍下桌角，决意",
-      "ko": "손권은 칼로 탁자 모서리를 베고 결심했다"
+      "ko": "손권은 칼로 탁자 모서리를 베고 결심했다",
+      "reading": {
+        "en": "/ˈsʌn ˈkwɑːn ˈkʌt ˈɔf ɐ ˈkɔɹnɚɹ ʌvðə ˈteɪbəl wɪð hɪz ˈsoɹd ænd ɹɪzˈɑːlvd/",
+        "cn": "sūn quán bá jiàn kǎn xià zhuō jiǎo， jué yì",
+        "ko": "songwon-eun kallo tagja moseolileul bego gyeolsimhaessda"
+      }
     },
     {
       "start": 152.56,
@@ -1060,7 +1430,12 @@
       "ja": "劉備と共に曹操に対抗し、周瑜に指揮を任せた",
       "en": "to fight Cao Cao with Liu Bei. Zhou Yu was given command.",
       "cn": "与刘备联合抗曹，周瑜受命统军",
-      "ko": "유비와 함께 조조에 맞서고 주유에게 지휘를 맡겼다"
+      "ko": "유비와 함께 조조에 맞서고 주유에게 지휘를 맡겼다",
+      "reading": {
+        "en": "/tə ˈfaɪt ˈkaʊ ˈkaʊ wɪð ˈlɪuː ˈbeɪ ˈʒuː ˈjuː wʌz ˈɡɪvən kəmˈænd/",
+        "cn": "yǔ liú bèi lián hé kàng cáo， zhōu yú shòu mìng tǒng jūn",
+        "ko": "yubiwa hamkke jojo-e majseogo juyuege jihwileul matgyeossda"
+      }
     },
     {
       "start": 155.44,
@@ -1069,7 +1444,12 @@
       "ja": "赤壁の夜、暗い川面を",
       "en": "On the night at Red Cliffs, across the dark river,",
       "cn": "赤壁之夜，漆黑的江面上",
-      "ko": "적벽의 밤, 어두운 강물 위로"
+      "ko": "적벽의 밤, 어두운 강물 위로",
+      "reading": {
+        "en": "/ɑːnðə ˈnaɪt æt ˈɹɛd ˈklɪfs əkɹˌɑːs ðə ˈdɑɹk ˈɹɪvɚ/",
+        "cn": "chì bì zhī yè， qī hēi de jiāng miàn shàng",
+        "ko": "jeogbyeogui bam, eoduun gangmul wilo"
+      }
     },
     {
       "start": 157.29,
@@ -1078,7 +1458,12 @@
       "ja": "小舟の一団が曹操軍へ向かった",
       "en": "a fleet of small boats approached Cao Cao's forces.",
       "cn": "一队小船驶向曹军",
-      "ko": "작은 배들이 조조군을 향해 나아갔다"
+      "ko": "작은 배들이 조조군을 향해 나아갔다",
+      "reading": {
+        "en": "/ɐ ˈfliːt ʌv ˈsmɔːl ˈboʊts ɐpɹˈoʊtʃt ˈkaʊ ˈkaʊz ˈfoɹsɪz/",
+        "cn": "yī duì xiǎo chuán shǐ xiàng cáojūn",
+        "ko": "jag-eun baedeul-i jojogun-eul hyanghae naagassda"
+      }
     },
     {
       "start": 159.23,
@@ -1087,7 +1472,12 @@
       "ja": "黄蓋は降伏の書状を送っていた。曹操は",
       "en": "Huang Gai had sent a letter of surrender. Cao Cao",
       "cn": "黄盖已送去降书，曹操",
-      "ko": "황개는 항복 서신을 보냈다. 조조는"
+      "ko": "황개는 항복 서신을 보냈다. 조조는",
+      "reading": {
+        "en": "/ˈhwɑːŋ ˈɡaɪ hæd ˈsɛnt ɐ ˈlɛɾɚɹ ʌv sɚɹˈɛndɚ ˈkaʊ ˈkaʊ/",
+        "cn": "huáng gài yǐ sòng qù jiàng shū， cáocāo",
+        "ko": "hwang-gaeneun hangbog seosin-eul bonaessda. jojoneun"
+      }
     },
     {
       "start": 161.121,
@@ -1096,7 +1486,12 @@
       "ja": "新たな将軍を迎えるつもりだった",
       "en": "thought he was about to gain another general.",
       "cn": "以为即将再得一员大将",
-      "ko": "새로운 장수를 얻게 될 줄 알았다"
+      "ko": "새로운 장수를 얻게 될 줄 알았다",
+      "reading": {
+        "en": "/ˈθɔːt hiː wʌz ɐbˌaʊt tə ˈɡeɪn ɐnˈʌðɚ ˈdʒɛnɚɹəl/",
+        "cn": "yǐ wèi jí jiāng zài dé yī yuán dà jiāng",
+        "ko": "saeloun jangsuleul eodge doel jul al-assda"
+      }
     },
     {
       "start": 162.79,
@@ -1105,7 +1500,12 @@
       "ja": "しかし船内には枯れ草と油が満載だった",
       "en": "But the boats were packed with dry grass and oil.",
       "cn": "然而船舱里装满干草和油",
-      "ko": "그러나 배 안에는 마른 풀과 기름이 가득했다"
+      "ko": "그러나 배 안에는 마른 풀과 기름이 가득했다",
+      "reading": {
+        "en": "/ˌbʌt ðə ˈboʊts wɜː ˈpækt wɪð ˈdɹaɪ ˈɡɹæs ænd ˈɔɪl/",
+        "cn": "rán ér chuán cāng lǐ zhuāng mǎn gàn cǎo hé yóu",
+        "ko": "geuleona bae an-eneun maleun pulgwa gileum-i gadeughaessda"
+      }
     },
     {
       "start": 165.406,
@@ -1114,7 +1514,12 @@
       "ja": "南東の風が吹き、船は燃え上がり",
       "en": "A southeast wind rose, and the boats caught fire,",
       "cn": "东南风起，小船燃起大火",
-      "ko": "동남풍이 불고 배들이 불타오르며"
+      "ko": "동남풍이 불고 배들이 불타오르며",
+      "reading": {
+        "en": "/ɐ ˈsaʊθiːst ˈwɪnd ˈɹoʊz ænd ðə ˈboʊts ˈkɔːt ˈfaɪɚ/",
+        "cn": "dōng nán fēng qǐ， xiǎo chuán rán qǐ dà huǒ",
+        "ko": "dongnampung-i bulgo baedeul-i bultaoleumyeo"
+      }
     },
     {
       "start": 167.846,
@@ -1123,7 +1528,12 @@
       "ja": "曹操軍の軍船へ突進した",
       "en": "rushing straight toward Cao Cao's warships,",
       "cn": "直冲曹军战船",
-      "ko": "조조군의 전함으로 돌진했다"
+      "ko": "조조군의 전함으로 돌진했다",
+      "reading": {
+        "en": "/ˈɹʌʃɪŋ ˈstɹeɪt təwˈɔɹd ˈkaʊ ˈkaʊz ˈwɔɹʃɪps/",
+        "cn": "zhí chōng cáojūn zhàn chuán",
+        "ko": "jojogun-ui jeonham-eulo doljinhaessda"
+      }
     },
     {
       "start": 169.32,
@@ -1132,7 +1542,12 @@
       "ja": "軍船は鉄の鎖でつながれていた",
       "en": "which were linked by iron chains.",
       "cn": "战船正被铁链相连",
-      "ko": "전함들은 쇠사슬로 연결되어 있었다"
+      "ko": "전함들은 쇠사슬로 연결되어 있었다",
+      "reading": {
+        "en": "/ˌwɪtʃ wɜː ˈlɪŋkt baɪ ˈaɪɚn ˈtʃeɪnz/",
+        "cn": "zhàn chuán zhèng bèi tiě liàn xiānglián",
+        "ko": "jeonhamdeul-eun soesaseullo yeongyeoldoeeo iss-eossda"
+      }
     },
     {
       "start": 170.45499999999998,
@@ -1141,7 +1556,12 @@
       "ja": "火は次々と船に燃え移り",
       "en": "Fire spread from ship to ship,",
       "cn": "火势从一艘船蔓延到另一艘",
-      "ko": "불길은 배에서 배로 번졌고"
+      "ko": "불길은 배에서 배로 번졌고",
+      "reading": {
+        "en": "/ˈfaɪɚ ˈspɹɛd fɹʌm ˈʃɪp tə ˈʃɪp/",
+        "cn": "huǒshì cóng yī sōu chuán màn yán dào lìng yī sōu",
+        "ko": "bulgileun baeeseo baelo beonjyeossgo"
+      }
     },
     {
       "start": 172.22,
@@ -1150,7 +1570,12 @@
       "ja": "川一面が赤く染まり、曹操は大敗して北へ逃れた",
       "en": "lighting the river red. Defeated, Cao Cao fled north.",
       "cn": "江面一片通红，曹操大败北逃",
-      "ko": "강물이 온통 붉게 물들고 조조는 대패해 북쪽으로 달아났다"
+      "ko": "강물이 온통 붉게 물들고 조조는 대패해 북쪽으로 달아났다",
+      "reading": {
+        "en": "/ˈlaɪɾɪŋ ðə ˈɹɪvɚ ˈɹɛd dɪfˈiːɾᵻd ˈkaʊ ˈkaʊ ˈflɛd ˈnɔɹθ/",
+        "cn": "jiāng miàn yī piàn tōng hóng， cáocāo dà bài běi táo",
+        "ko": "gangmuli ontong bulg-ge muldeulgo jojoneun daepaehae bugjjog-eulo dalanassda"
+      }
     },
     {
       "start": 175.709,
@@ -1159,7 +1584,12 @@
       "ja": "逃走中、曹操は関羽に出くわした",
       "en": "While fleeing, Cao Cao encountered Guan Yu",
       "cn": "逃亡途中，曹操恰遇关羽",
-      "ko": "도망치던 조조는 관우와 마주쳤다"
+      "ko": "도망치던 조조는 관우와 마주쳤다",
+      "reading": {
+        "en": "/ˌwaɪl ˈfliːɪŋ ˈkaʊ ˈkaʊ ɛnkˈaʊntɚd ˈɡwɑːn ˈjuː/",
+        "cn": "táo wáng tú zhōng， cáocāo qià yù guān yǔ",
+        "ko": "domangchideon jojoneun gwan-uwa majuchyeossda"
+      }
     },
     {
       "start": 178.04,
@@ -1168,7 +1598,12 @@
       "ja": "華容道で",
       "en": "on Huarong Road.",
       "cn": "在华容道上",
-      "ko": "화용도에서"
+      "ko": "화용도에서",
+      "reading": {
+        "en": "/ˌɑːn ˈhjuːɐɹˌɔŋ ˈɹoʊd/",
+        "cn": "zài huá róng dào shàng",
+        "ko": "hwayongdo-eseo"
+      }
     },
     {
       "start": 178.84,
@@ -1177,7 +1612,12 @@
       "ja": "かつて",
       "en": "Years earlier,",
       "cn": "当年",
-      "ko": "예전에"
+      "ko": "예전에",
+      "reading": {
+        "en": "/ˈjɪɹz ˈɜːlɪɚ/",
+        "cn": "dāng nián",
+        "ko": "yejeon-e"
+      }
     },
     {
       "start": 179.68,
@@ -1186,7 +1626,12 @@
       "ja": "関羽が落ちぶれた時、曹操は厚遇した",
       "en": "when Guan Yu was in trouble, Cao Cao had treated him generously.",
       "cn": "关羽落难时，曹操曾厚待他",
-      "ko": "관우가 어려움에 처했을 때 조조는 그를 후대했다"
+      "ko": "관우가 어려움에 처했을 때 조조는 그를 후대했다",
+      "reading": {
+        "en": "/ˌwɛn ˈɡwɑːn ˈjuː wʌz ɪn ˈtɹʌbəl ˈkaʊ ˈkaʊ hæd ˈtɹiːɾᵻd ˌhɪm ˈdʒɛnɚɹəsli/",
+        "cn": "guān yǔluò nán shí， cáocāo cénghòu dài tā",
+        "ko": "gwan-uga eolyeoum-e cheohaess-eul ttae jojoneun geuleul hudaehaessda"
+      }
     },
     {
       "start": 181.76,
@@ -1195,7 +1640,12 @@
       "ja": "今や刀を振り下ろせば敵を討てたが",
       "en": "Now he could end his enemy with a single stroke,",
       "cn": "如今只需挥刀便可了结敌人",
-      "ko": "이제 칼을 내리치면 적을 끝낼 수 있었지만"
+      "ko": "이제 칼을 내리치면 적을 끝낼 수 있었지만",
+      "reading": {
+        "en": "/ˈnaʊ hiː kʊd ˈɛnd hɪz ˈɛnəmi wɪð ɐ ˈsɪŋɡəl ˈstɹoʊk/",
+        "cn": "rú jīn zhǐ xū huī dāo biàn kě le jié dí rén",
+        "ko": "ije kal-eul naelichimyeon jeog-eul kkeutnael su iss-eossjiman"
+      }
     },
     {
       "start": 184.797,
@@ -1204,7 +1654,12 @@
       "ja": "関羽は馬を脇に寄せ、道を譲った",
       "en": "but Guan Yu moved his horse aside and let him pass.",
       "cn": "关羽却侧马让路",
-      "ko": "관우는 말을 옆으로 돌려 길을 내주었다"
+      "ko": "관우는 말을 옆으로 돌려 길을 내주었다",
+      "reading": {
+        "en": "/ˌbʌt ˈɡwɑːn ˈjuː ˈmuːvd hɪz ˈhɔɹs ɐsˈaɪd ænd ˈlɛt ˌhɪm ˈpæs/",
+        "cn": "guān yǔquè cè mǎ ràng lù",
+        "ko": "gwan-uneun mal-eul yeop-eulo dollyeo gileul naejueossda"
+      }
     },
     {
       "start": 187.0,
@@ -1213,7 +1668,12 @@
       "ja": "赤壁の戦いの後",
       "en": "After Red Cliffs,",
       "cn": "赤壁之战后",
-      "ko": "적벽대전 이후"
+      "ko": "적벽대전 이후",
+      "reading": {
+        "en": "/ˈæftɚ ˈɹɛd ˈklɪfs/",
+        "cn": "chì bì zhī zhàn hòu",
+        "ko": "jeogbyeogdaejeon ihu"
+      }
     },
     {
       "start": 187.75,
@@ -1222,7 +1682,12 @@
       "ja": "劉備は徐々に荊州の領地を獲得し",
       "en": "Liu Bei gradually gained territory in Jingzhou,",
       "cn": "刘备逐步夺取荆州之地",
-      "ko": "유비는 점차 형주의 영토를 얻고"
+      "ko": "유비는 점차 형주의 영토를 얻고",
+      "reading": {
+        "en": "/ˈlɪuː ˈbeɪ ˈɡɹædʒuːəli ˈɡeɪnd ˈtɛɹɪtˌoɹi ɪn ˈdʒɪŋʒuː/",
+        "cn": "liú bèi zhú bù duó qǔ jīng zhōu zhī de",
+        "ko": "yubineun jeomcha hyeongjuui yeongtoleul eodgo"
+      }
     },
     {
       "start": 189.649,
@@ -1231,7 +1696,12 @@
       "ja": "西川を取り、漢中を占領した",
       "en": "then took Xichuan and captured Hanzhong.",
       "cn": "继而夺取西川，占领汉中",
-      "ko": "서천을 얻고 한중을 점령했다"
+      "ko": "서천을 얻고 한중을 점령했다",
+      "reading": {
+        "en": "/ˈðɛn ˈtʊk ˈzɪtʃjuːən ænd ˈkæptʃɚd ˈhænʒɑːŋ/",
+        "cn": "jì ér duó qǔ xī chuān， zhàn lǐng hàn zhōng",
+        "ko": "seocheon-eul eodgo hanjung-eul jeomlyeonghaessda"
+      }
     },
     {
       "start": 191.3,
@@ -1240,7 +1710,12 @@
       "ja": "かつての草鞋売りは王を名乗るまでになった",
       "en": "The former sandal seller now proclaimed himself king.",
       "cn": "昔日卖草鞋的人如今已称王",
-      "ko": "옛 짚신 장수는 이제 왕을 칭했다"
+      "ko": "옛 짚신 장수는 이제 왕을 칭했다",
+      "reading": {
+        "en": "/ðə ˈfɔɹmɚ ˈsændəl ˈsɛlɚ ˈnaʊ pɹəklˈeɪmd hɪmsˈɛlf ˈkɪŋ/",
+        "cn": "xī rì mài cǎo xié de rén rú jīn yǐ chēng wáng",
+        "ko": "yes jipsin jangsuneun ije wang-eul chinghaessda"
+      }
     },
     {
       "start": 193.392,
@@ -1249,7 +1724,12 @@
       "ja": "しかし荊州の領地は",
       "en": "But the territory of Jingzhou",
       "cn": "然而荆州这块土地",
-      "ko": "그러나 형주라는 땅은"
+      "ko": "그러나 형주라는 땅은",
+      "reading": {
+        "en": "/ˌbʌt ðə ˈtɛɹɪtˌoɹi ʌv ˈdʒɪŋʒuː/",
+        "cn": "rán ér jīng zhōu zhè kuài tǔ de",
+        "ko": "geuleona hyeongjulaneun ttang-eun"
+      }
     },
     {
       "start": 194.38,
@@ -1258,7 +1738,12 @@
       "ja": "東呉との同盟関係に",
       "en": "also caused the alliance with Eastern Wu",
       "cn": "也使与东吴的同盟关系",
-      "ko": "동오와의 동맹 관계에"
+      "ko": "동오와의 동맹 관계에",
+      "reading": {
+        "en": "/ˈɑːlsoʊ ˈkɔːzd ðɪ ɐlˈaɪəns wɪð ˈiːstɚn ˈwuː/",
+        "cn": "yě shǐ yǔ dōng wú de tóng méng guān xì",
+        "ko": "dong-owaui dongmaeng gwangyee"
+      }
     },
     {
       "start": 195.94,
@@ -1267,7 +1752,12 @@
       "ja": "ますます亀裂を生じさせた",
       "en": "to deteriorate further.",
       "cn": "日益出现裂痕",
-      "ko": "점점 더 큰 균열을 일으켰다"
+      "ko": "점점 더 큰 균열을 일으켰다",
+      "reading": {
+        "en": "/tə dɪtˈiəɹɪɹˌeɪt ˈfɜːðɚ/",
+        "cn": "rì yì chū xiàn liè hén",
+        "ko": "jeomjeom deo keun gyun-yeol-eul il-eukyeossda"
+      }
     },
     {
       "start": 197.28,
@@ -1276,7 +1766,12 @@
       "ja": "関羽が樊城を攻めた時、呂蒙は",
       "en": "When Guan Yu attacked Fancheng, Lü Meng",
       "cn": "关羽率军攻打樊城时，吕蒙",
-      "ko": "관우가 번성을 공격할 때 여몽은"
+      "ko": "관우가 번성을 공격할 때 여몽은",
+      "reading": {
+        "en": "/ˌwɛn ˈɡwɑːn ˈjuː ɐtˈækt fæntʃˈɛŋ ˈluː ˈmɛŋ/",
+        "cn": "guān yǔlǜ jūn gōngdǎ fán chéng shí， lǚ méng",
+        "ko": "gwan-uga beonseong-eul gong-gyeoghal ttae yeomongeun"
+      }
     },
     {
       "start": 199.66,
@@ -1285,7 +1780,12 @@
       "ja": "兵を変装させた",
       "en": "had his soldiers disguise themselves",
       "cn": "命士兵假扮成",
-      "ko": "병사들을 변장시켰다"
+      "ko": "병사들을 변장시켰다",
+      "reading": {
+        "en": "/hæd hɪz ˈsoʊldʒɚz dɪsɡˈaɪz ðɛmsˈɛlvz/",
+        "cn": "mìng shì bīng jiǎ bànchéng",
+        "ko": "byeongsadeul-eul byeonjangsikyeossda"
+      }
     },
     {
       "start": 200.42000000000002,
@@ -1294,7 +1794,12 @@
       "ja": "商人に扮し、密かに川を渡って背後を襲った",
       "en": "as merchants, secretly crossing the river to attack the rear.",
       "cn": "商人，悄悄渡江偷袭后方",
-      "ko": "상인으로 꾸며 몰래 강을 건너 후방을 기습했다"
+      "ko": "상인으로 꾸며 몰래 강을 건너 후방을 기습했다",
+      "reading": {
+        "en": "/æz ˈmɜːtʃənts ˈsiːkɹətli ˈkɹɔsɪŋ ðə ˈɹɪvɚ tʊ ɐtˈæk ðə ˈɹɪɹ/",
+        "cn": "shāng rén， qiāo qiāo dù jiāng tōu xí hòu fāng",
+        "ko": "sang-in-eulo kkumyeo mollae gang-eul geonneo hubangeul giseubhaessda"
+      }
     },
     {
       "start": 202.64,
@@ -1303,7 +1808,12 @@
       "ja": "退路を失い",
       "en": "With his retreat cut off,",
       "cn": "退路被断",
-      "ko": "퇴로를 잃은"
+      "ko": "퇴로를 잃은",
+      "reading": {
+        "en": "/wɪð hɪz ɹɪtɹˈiːt ˈkʌt ˈɔf/",
+        "cn": "tuì lù bèi duàn",
+        "ko": "toeloleul ilh-eun"
+      }
     },
     {
       "start": 203.34,
@@ -1312,7 +1822,12 @@
       "ja": "関羽は麦城へ逃れたが捕らえられ、殺された",
       "en": "Guan Yu fled to Maicheng, but was captured and killed.",
       "cn": "关羽败走麦城，最终被俘杀害",
-      "ko": "관우는 맥성으로 달아났으나 붙잡혀 죽임을 당했다"
+      "ko": "관우는 맥성으로 달아났으나 붙잡혀 죽임을 당했다",
+      "reading": {
+        "en": "/ˈɡwɑːn ˈjuː ˈflɛd tə meɪtʃˈɛŋ ˌbʌt wʌz ˈkæptʃɚd ænd ˈkɪld/",
+        "cn": "guān yǔbài zǒu mài chéng， zuì zhōng bèi fú shā hài",
+        "ko": "gwan-uneun maegseong-eulo dalanasseuna butjabhyeo jug-im-eul danghaessda"
+      }
     },
     {
       "start": 205.94,
@@ -1321,7 +1836,12 @@
       "ja": "悲報は西川に届いた",
       "en": "The tragic news reached Xichuan.",
       "cn": "噩耗传至西川",
-      "ko": "비보가 서천에 전해졌다"
+      "ko": "비보가 서천에 전해졌다",
+      "reading": {
+        "en": "/ðə ˈtɹædʒɪk ˈnuːz ˈɹiːtʃt ˈzɪtʃjuːən/",
+        "cn": "è hào chuán zhì xī chuān",
+        "ko": "biboga seocheon-e jeonhaejyeossda"
+      }
     },
     {
       "start": 207.84,
@@ -1330,7 +1850,12 @@
       "ja": "北では曹操が死去し、息子の曹丕が",
       "en": "In the north Cao Cao died, and his son Cao Pi",
       "cn": "北方曹操去世，其子曹丕",
-      "ko": "북쪽에서는 조조가 죽고 아들 조비가"
+      "ko": "북쪽에서는 조조가 죽고 아들 조비가",
+      "reading": {
+        "en": "/ɪnðə ˈnɔɹθ ˈkaʊ ˈkaʊ ˈdaɪd ænd hɪz ˈsʌn ˈkaʊ ˈpaɪ/",
+        "cn": "běi fāngcáocāo qù shì， qí zǐ cáopī",
+        "ko": "bugjjog-eseoneun jojoga juggo adeul jobiga"
+      }
     },
     {
       "start": 210.0,
@@ -1339,7 +1864,12 @@
       "ja": "漢の皇帝に譲位を迫り",
       "en": "forced the Han emperor to abdicate",
       "cn": "逼迫汉帝禅位",
-      "ko": "한나라 황제에게 양위를 강요하고"
+      "ko": "한나라 황제에게 양위를 강요하고",
+      "reading": {
+        "en": "/ˈfoɹst ðə ˈhæn ˈɛmpɚɹɚ tʊ ˈæbdᵻkˌeɪt/",
+        "cn": "bī pò hàn dì chán wèi",
+        "ko": "hannala hwangjeege yang-wileul gang-yohago"
+      }
     },
     {
       "start": 211.207,
@@ -1348,7 +1878,12 @@
       "ja": "魏を建国した",
       "en": "and founded Wei.",
       "cn": "建立魏国",
-      "ko": "위나라를 세웠다"
+      "ko": "위나라를 세웠다",
+      "reading": {
+        "en": "/ænd ˈfaʊndᵻd ˈwaɪ/",
+        "cn": "jiàn lì wèi guó",
+        "ko": "winalaleul sewossda"
+      }
     },
     {
       "start": 212.02100000000002,
@@ -1357,7 +1892,12 @@
       "ja": "劉備も成都で皇帝に即位した",
       "en": "Liu Bei also became emperor in Chengdu.",
       "cn": "刘备也在成都称帝",
-      "ko": "유비도 성도에서 황제에 올랐다"
+      "ko": "유비도 성도에서 황제에 올랐다",
+      "reading": {
+        "en": "/ˈlɪuː ˈbeɪ ˈɑːlsoʊ bɪkˌeɪm ˈɛmpɚɹɚɹ ɪn ˈtʃɛnɡduː/",
+        "cn": "liú bèi yě zài chéng dōu chēng dì",
+        "ko": "yubido seongdo-eseo hwangjee ollassda"
+      }
     },
     {
       "start": 214.02,
@@ -1366,7 +1906,12 @@
       "ja": "今や",
       "en": "Now,",
       "cn": "此时",
-      "ko": "이제"
+      "ko": "이제",
+      "reading": {
+        "en": "/ˈnaʊ/",
+        "cn": "cǐ shí",
+        "ko": "ije"
+      }
     },
     {
       "start": 214.527,
@@ -1375,7 +1920,12 @@
       "ja": "孔明の大計と誓いの間で選ばねばならなかった",
       "en": "he had to choose between Kongming's grand strategy and the oath",
       "cn": "他必须在孔明的大计与誓言之间抉择",
-      "ko": "그는 공명의 대계와 맹세 사이에서 선택해야 했다"
+      "ko": "그는 공명의 대계와 맹세 사이에서 선택해야 했다",
+      "reading": {
+        "en": "/hiː hædtə ˈtʃuːz bɪtwˌiːn ˈkɑːŋəmɪŋz ˈɡɹænd ˈstɹæɾədʒi ænd ðɪ ˈoʊθ/",
+        "cn": "tā bì xū zài kǒng míng de dà jì yǔ shì yán zhī jiān jué zé",
+        "ko": "geuneun gongmyeong-ui daegyewa maengse saieseo seontaeghaeya haessda"
+      }
     },
     {
       "start": 216.96,
@@ -1384,7 +1934,12 @@
       "ja": "かつての誓いを選び、劉備は呉を攻めると決めた",
       "en": "of years past. Liu Bei decided to attack Wu.",
       "cn": "昔日的誓言。刘备决定伐吴",
-      "ko": "옛 맹세를 택한 유비는 오나라를 공격하기로 했다"
+      "ko": "옛 맹세를 택한 유비는 오나라를 공격하기로 했다",
+      "reading": {
+        "en": "/ʌv ˈjɪɹz ˈpæst ˈlɪuː ˈbeɪ ˈdᵻsaɪdᵻd tʊ ɐtˈæk ˈwuː/",
+        "cn": "xī rì de shì yán. liú bèi jué dìng fá wú",
+        "ko": "yes maengseleul taeghan yubineun onalaleul gong-gyeoghagilo haessda"
+      }
     },
     {
       "start": 219.05,
@@ -1393,7 +1948,12 @@
       "ja": "張飛は兄のための喪服を急いで用意させ",
       "en": "Zhang Fei urged his troops to prepare mourning clothes for his brother,",
       "cn": "张飞催促部下为兄长准备丧服",
-      "ko": "장비는 형을 위한 상복을 서둘러 준비시키고"
+      "ko": "장비는 형을 위한 상복을 서둘러 준비시키고",
+      "reading": {
+        "en": "/ˈʒæŋ ˈfeɪ ˈɜːdʒd hɪz ˈtɹuːps tə pɹɪpˈɛɹ ˈmoɹnɪŋ ˈkloʊðz fɔɹ hɪz ˈbɹʌðɚ/",
+        "cn": "zhāng fēi cuī cù bù xià wèi xiōng zhǎng zhǔn bèi sàng fú",
+        "ko": "jangbineun hyeong-eul wihan sangbog-eul seodulleo junbisikigo"
+      }
     },
     {
       "start": 220.99,
@@ -1402,7 +1962,12 @@
       "ja": "部下をあまりに残酷に罰したため",
       "en": "punishing his subordinates too cruelly,",
       "cn": "因责罚部下过于残酷",
-      "ko": "부하들을 지나치게 잔혹하게 벌하다가"
+      "ko": "부하들을 지나치게 잔혹하게 벌하다가",
+      "reading": {
+        "en": "/ˈpʌnɪʃɪŋ hɪz sʌbˈoɹdᵻnəts ˈtuː ˈkɹuːəli/",
+        "cn": "yīn zé fá bù xià guò yú cán kù",
+        "ko": "buhadeul-eul jinachige janhoghage beolhadaga"
+      }
     },
     {
       "start": 222.60399999999998,
@@ -1411,7 +1976,12 @@
       "ja": "夜中にその部下たちに殺された",
       "en": "and was killed by them in the night.",
       "cn": "最终夜间被部下杀害",
-      "ko": "밤중에 그 부하들에게 살해되었다"
+      "ko": "밤중에 그 부하들에게 살해되었다",
+      "reading": {
+        "en": "/ænd wʌz ˈkɪld baɪ ˌðɛm ɪnðə ˈnaɪt/",
+        "cn": "zuì zhōng yè jiān bèi bù xià shā hài",
+        "ko": "bamjung-e geu buhadeul-ege salhaedoeeossda"
+      }
     },
     {
       "start": 224.18,
@@ -1420,7 +1990,12 @@
       "ja": "桃園の三兄弟のうち",
       "en": "Of the three Peach Garden brothers,",
       "cn": "桃园三兄弟",
-      "ko": "도원결의의 세 형제 중"
+      "ko": "도원결의의 세 형제 중",
+      "reading": {
+        "en": "/ʌvðə ˈθɹiː ˈpiːtʃ ˈɡɑɹdən ˈbɹʌðɚz/",
+        "cn": "táo yuán sān xiōng dì",
+        "ko": "dowongyeol-uiui se hyeongje jung"
+      }
     },
     {
       "start": 225.416,
@@ -1429,7 +2004,12 @@
       "ja": "ただ一人が静かに出陣した",
       "en": "only one remained to set out in silence.",
       "cn": "如今只剩一人默默出征",
-      "ko": "이제 단 한 사람만 조용히 출정했다"
+      "ko": "이제 단 한 사람만 조용히 출정했다",
+      "reading": {
+        "en": "/ˈoʊnli ˈwʌn ɹɪmˈeɪnd tə ˈsɛt ˈaʊt ɪn ˈsaɪləns/",
+        "cn": "rú jīn zhǐ shèng yī rén mò mò chū zhēng",
+        "ko": "ije dan han salamman joyonghi chuljeonghaessda"
+      }
     },
     {
       "start": 227.75900000000001,
@@ -1438,7 +2018,12 @@
       "ja": "夷陵で呉の将軍陸遜は辛抱強く待った",
       "en": "At Yiling, Wu general Lu Xun waited patiently",
       "cn": "在夷陵，吴将陆逊耐心等待",
-      "ko": "이릉에서 오나라 장수 육손은 끈기 있게 기다렸다"
+      "ko": "이릉에서 오나라 장수 육손은 끈기 있게 기다렸다",
+      "reading": {
+        "en": "/æt ˈjaɪlɪŋ ˈwuː ˈdʒɛnɚɹəl ˈluː ˈzʌn ˈweɪɾᵻd ˈpeɪʃəntli/",
+        "cn": "zài yí líng， wú jiāng lù xùn nài xīn děng dài",
+        "ko": "ileung-eseo onala jangsu yugson-eun kkeungi issge gidalyeossda"
+      }
     },
     {
       "start": 230.46,
@@ -1447,7 +2032,12 @@
       "ja": "蜀軍が疲弊してから火を放った",
       "en": "until Shu's troops tired, then set fires.",
       "cn": "待蜀军疲惫后才放火",
-      "ko": "촉군이 지치자 비로소 불을 질렀다"
+      "ko": "촉군이 지치자 비로소 불을 질렀다",
+      "reading": {
+        "en": "/ʌntˈɪl ˈʃuːz ˈtɹuːps ˈtaɪɚd ˈðɛn ˈsɛt ˈfaɪɚz/",
+        "cn": "dài shǔ jūn pí bèihòu cái fànghuǒ",
+        "ko": "choggun-i jichija biloso bul-eul jilleossda"
+      }
     },
     {
       "start": 232.209,
@@ -1456,7 +2046,12 @@
       "ja": "林に連なる陣営は火の海となった",
       "en": "The camps stretching through the forest became a sea of fire.",
       "cn": "林间连绵的营寨化为火海",
-      "ko": "숲속에 이어진 진영은 불바다가 되었다"
+      "ko": "숲속에 이어진 진영은 불바다가 되었다",
+      "reading": {
+        "en": "/ðə ˈkæmps ˈstɹɛtʃɪŋ θɹuː ðə ˈfɔɹɪst bɪkˌeɪm ɐ ˈsiː ʌv ˈfaɪɚ/",
+        "cn": "lín jiān lián mián de yíng zhài huà wèi huǒhǎi",
+        "ko": "supsog-e ieojin jin-yeong-eun bulbadaga doeeossda"
+      }
     },
     {
       "start": 234.379,
@@ -1465,7 +2060,12 @@
       "ja": "かつて火攻めが劉備の大業を助けたが",
       "en": "Once, a fire attack had helped Liu Bei build his enterprise.",
       "cn": "昔日一场火攻助刘备建立基业",
-      "ko": "예전에는 화공이 유비의 대업을 도왔지만"
+      "ko": "예전에는 화공이 유비의 대업을 도왔지만",
+      "reading": {
+        "en": "/ˈwʌns ɐ ˈfaɪɚɹ ɐtˈæk hæd ˈhɛlpt ˈlɪuː ˈbeɪ ˈbɪld hɪz ˈɛntɚpɹˌaɪz/",
+        "cn": "xī rì yī chǎng huǒgōngzhù liú bèi jiàn lì jī yè",
+        "ko": "yejeon-eneun hwagong-i yubiui daeeob-eul dowassjiman"
+      }
     },
     {
       "start": 236.929,
@@ -1474,7 +2074,12 @@
       "ja": "今度は火攻めがその夢を焼き尽くした",
       "en": "Now another fire attack burned that dream to ashes.",
       "cn": "如今另一场火攻烧毁了他的梦想",
-      "ko": "이제 또 다른 화공이 그 꿈을 불태웠다"
+      "ko": "이제 또 다른 화공이 그 꿈을 불태웠다",
+      "reading": {
+        "en": "/ˈnaʊ ɐnˈʌðɚ ˈfaɪɚɹ ɐtˈæk ˈbɜːnd ðæt ˈdɹiːm tʊ ˈæʃɪz/",
+        "cn": "rú jīn lìng yī chǎng huǒgōngshāo huǐ le tā de mèng xiǎng",
+        "ko": "ije tto daleun hwagong-i geu kkum-eul bultaewossda"
+      }
     },
     {
       "start": 240.075,
@@ -1483,7 +2088,12 @@
       "ja": "白帝城で",
       "en": "At Baidicheng,",
       "cn": "在白帝城",
-      "ko": "백제성에서"
+      "ko": "백제성에서",
+      "reading": {
+        "en": "/æt ˌbeɪdɪtʃˈɛŋ/",
+        "cn": "zài báidì chéng",
+        "ko": "baegjeseong-eseo"
+      }
     },
     {
       "start": 241.08,
@@ -1492,7 +2102,12 @@
       "ja": "死の床の劉備は息子を諸葛亮に託した",
       "en": "The dying Liu Bei entrusted his son to Zhuge Liang.",
       "cn": "弥留之际，刘备将儿子托付给诸葛亮",
-      "ko": "임종을 앞둔 유비는 아들을 제갈량에게 맡겼다"
+      "ko": "임종을 앞둔 유비는 아들을 제갈량에게 맡겼다",
+      "reading": {
+        "en": "/ðə ˈdaɪɪŋ ˈlɪuː ˈbeɪ ɛntɹˈʌstᵻd hɪz ˈsʌn tə ˈʒjuːdʒ ˈljæŋ/",
+        "cn": "mí liú zhī jì， liú bèi jiāng ér zǐ tuō fù gěi zhū gé liàng",
+        "ko": "imjong-eul apdun yubineun adeul-eul jegallyang-ege matgyeossda"
+      }
     },
     {
       "start": 243.82,
@@ -1501,7 +2116,12 @@
       "ja": "息子を助けられるなら助けてほしいと言った",
       "en": "He said: If my son can be helped, help him.",
       "cn": "他说，若我儿可辅，则辅之",
-      "ko": "그는 내 아들을 도울 수 있다면 도와달라고 말했다"
+      "ko": "그는 내 아들을 도울 수 있다면 도와달라고 말했다",
+      "reading": {
+        "en": "/hiː ˈsɛd ɪf maɪ ˈsʌn kæn biː ˈhɛlpt ˈhɛlp ˌhɪm/",
+        "cn": "tā shuō， ruò wǒ ér kě fǔ， zé fǔ zhī",
+        "ko": "geuneun nae adeul-eul doul su issdamyeon dowadallago malhaessda"
+      }
     },
     {
       "start": 246.64,
@@ -1510,7 +2130,12 @@
       "ja": "才がなければ君が代わってもよい",
       "en": "If he is incapable, you may take his place.",
       "cn": "若他无才，你可自取",
-      "ko": "그가 무능하다면 그대가 대신해도 좋소"
+      "ko": "그가 무능하다면 그대가 대신해도 좋소",
+      "reading": {
+        "en": "/ɪf hiː ɪz ɪnkˈeɪpəbəl juː ˈmeɪ ˈteɪk hɪz ˈpleɪs/",
+        "cn": "ruò tā wú cái， nǐ kě zì qǔ",
+        "ko": "geuga muneunghadamyeon geudaega daesinhaedo johso"
+      }
     },
     {
       "start": 249.05,
@@ -1519,7 +2144,12 @@
       "ja": "孔明は涙を流し、死ぬまで忠義を尽くすと誓った",
       "en": "Kongming wept and vowed loyalty until death.",
       "cn": "孔明落泪，誓死尽忠",
-      "ko": "공명은 눈물을 흘리며 죽을 때까지 충성을 다하겠다고 맹세했다"
+      "ko": "공명은 눈물을 흘리며 죽을 때까지 충성을 다하겠다고 맹세했다",
+      "reading": {
+        "en": "/ˈkɑːŋəmɪŋ ˈwɛpt ænd ˈvaʊd ˈlɔɪəlɾi ʌntˈɪl ˈdɛθ/",
+        "cn": "kǒng míng luò lèi， shì sǐjǐn zhōng",
+        "ko": "gongmyeong-eun nunmuleul heullimyeo jug-eul ttaekkaji chungseong-eul dahagessdago maengsehaessda"
+      }
     },
     {
       "start": 251.684,
@@ -1528,7 +2158,12 @@
       "ja": "劉禅が即位した",
       "en": "Liu Shan succeeded to the throne.",
       "cn": "刘禅继位",
-      "ko": "유선이 왕위를 이었다"
+      "ko": "유선이 왕위를 이었다",
+      "reading": {
+        "en": "/ˈlɪuː ˈʃæn səksˈiːdᵻd tə ðə ˈθɹoʊn/",
+        "cn": "liú chán jì wèi",
+        "ko": "yuseon-i wang-wileul ieossda"
+      }
     },
     {
       "start": 252.54,
@@ -1537,7 +2172,12 @@
       "ja": "孔明は東呉との外交関係を回復し",
       "en": "Kongming restored diplomatic relations with Eastern Wu,",
       "cn": "孔明恢复与东吴的邦交",
-      "ko": "공명은 동오와 외교 관계를 회복하고"
+      "ko": "공명은 동오와 외교 관계를 회복하고",
+      "reading": {
+        "en": "/ˈkɑːŋəmɪŋ ɹɪstˈoɹd ˌdɪpləmˈæɾɪk ɹɪlˈeɪʃənz wɪð ˈiːstɚn ˈwuː/",
+        "cn": "kǒng míng huī fù yǔ dōng wú de bāng jiāo",
+        "ko": "gongmyeong-eun dong-owa oegyo gwangyeleul hoeboghago"
+      }
     },
     {
       "start": 254.66,
@@ -1546,7 +2186,12 @@
       "ja": "南方を平定した",
       "en": "pacified the south,",
       "cn": "平定南方",
-      "ko": "남방을 평정했다"
+      "ko": "남방을 평정했다",
+      "reading": {
+        "en": "/ˈpæsᵻfˌaɪd ðə ˈsaʊθ/",
+        "cn": "píng dìng nán fāng",
+        "ko": "nambangeul pyeongjeonghaessda"
+      }
     },
     {
       "start": 255.724,
@@ -1555,7 +2200,12 @@
       "ja": "そして何度も北伐を行った。敵陣では",
       "en": "and launched repeated northern expeditions. Across the front,",
       "cn": "随后多次北伐。战线另一边",
-      "ko": "이후 여러 차례 북벌에 나섰다. 전선 건너편에서"
+      "ko": "이후 여러 차례 북벌에 나섰다. 전선 건너편에서",
+      "reading": {
+        "en": "/ænd ˈlɑːntʃt ɹɪpˈiːɾᵻd ˈnɔɹðɚn ˌɛkspədˈɪʃənz əkɹˌɑːs ðə ˈfɹʌnt/",
+        "cn": "suí hòu duō cì běi fá. zhàn xiànlìng yī biān",
+        "ko": "ihu yeoleo chalye bugbeol-e naseossda. jeonseon geonneopyeon-eseo"
+      }
     },
     {
       "start": 258.02,
@@ -1564,7 +2214,12 @@
       "ja": "司馬懿は理解していた",
       "en": "Sima Yi understood",
       "cn": "司马懿明白",
-      "ko": "사마의는 알고 있었다"
+      "ko": "사마의는 알고 있었다",
+      "reading": {
+        "en": "/ˈsiːmə ji ˌʌndɚstˈʊd/",
+        "cn": "sī mǎ yìmíng bái",
+        "ko": "samauineun algo iss-eossda"
+      }
     },
     {
       "start": 259.244,
@@ -1573,7 +2228,12 @@
       "ja": "守りを固めれば時間が味方になると",
       "en": "that if he held his defenses, time would do the work for him.",
       "cn": "只要坚守，时间便会替他完成任务",
-      "ko": "굳게 수비하면 시간이 자신의 일을 대신해 줄 것임을"
+      "ko": "굳게 수비하면 시간이 자신의 일을 대신해 줄 것임을",
+      "reading": {
+        "en": "/ðæt ɪf hiː ˈhɛld hɪz dɪfˈɛnsɪz ˈtaɪm wʊd ˈduː ðə ˈwɜːk fɔɹ ˌhɪm/",
+        "cn": "zhǐ yào jiān shǒu， shí jiān biàn huì tìtā wán chéng rèn wù",
+        "ko": "gudge subihamyeon sigan-i jasin-ui il-eul daesinhae jul geos-im-eul"
+      }
     },
     {
       "start": 262.821,
@@ -1582,7 +2242,12 @@
       "ja": "234年の秋",
       "en": "In the autumn of 234,",
       "cn": "公元234年秋",
-      "ko": "234년 가을"
+      "ko": "234년 가을",
+      "reading": {
+        "en": "/ɪnðɪ ˈɔːɾʌm ʌv ˈtuːhˈʌndɹəd ˈθɜːɾi ˈfoɹ/",
+        "cn": "gōng yuán234nián qiū",
+        "ko": "234nyeon ga-eul"
+      }
     },
     {
       "start": 264.681,
@@ -1591,7 +2256,12 @@
       "ja": "五丈原の陣幕の灯火が",
       "en": "the lamp in the tent at Wuzhang Plains",
       "cn": "五丈原军帐中的灯火",
-      "ko": "오장원 군막의 등불이"
+      "ko": "오장원 군막의 등불이",
+      "reading": {
+        "en": "/ðə ˈlæmp ɪnðə ˈtɛnt æt ˈwʌʒæŋ ˈpleɪnz/",
+        "cn": "wǔ zhàng yuán jūn zhàng zhōng de dēnghuǒ",
+        "ko": "ojang-won gunmag-ui deungbul-i"
+      }
     },
     {
       "start": 266.49,
@@ -1600,7 +2270,12 @@
       "ja": "次第に消え、諸葛亮は死去した",
       "en": "gradually went out. Zhuge Liang passed away",
       "cn": "渐渐熄灭，诸葛亮去世",
-      "ko": "서서히 꺼지고 제갈량은 세상을 떠났다"
+      "ko": "서서히 꺼지고 제갈량은 세상을 떠났다",
+      "reading": {
+        "en": "/ˈɡɹædʒuːəli wɛnt ˈaʊt ˈʒjuːdʒ ˈljæŋ ˈpæst ɐwˈeɪ/",
+        "cn": "jiàn jiàn xī miè， zhū gé liàng qù shì",
+        "ko": "seoseohi kkeojigo jegallyang-eun sesang-eul tteonassda"
+      }
     },
     {
       "start": 267.98,
@@ -1609,7 +2284,12 @@
       "ja": "大志を果たせぬまま",
       "en": "with his great ambition unfulfilled.",
       "cn": "壮志未酬",
-      "ko": "큰 뜻을 이루지 못한 채"
+      "ko": "큰 뜻을 이루지 못한 채",
+      "reading": {
+        "en": "/wɪð hɪz ˈɡɹeɪt æmbˈɪʃən ʌnfʊlfˈɪld/",
+        "cn": "zhuàng zhì wèichóu",
+        "ko": "keun tteuseul iluji moshan chae"
+      }
     },
     {
       "start": 269.46,
@@ -1618,7 +2298,12 @@
       "ja": "劉備との約束を守り抜いたが",
       "en": "He had kept his promise to Liu Bei,",
       "cn": "他信守了对刘备的承诺",
-      "ko": "그는 유비와의 약속을 끝까지 지켰지만"
+      "ko": "그는 유비와의 약속을 끝까지 지켰지만",
+      "reading": {
+        "en": "/hiː hæd ˈkɛpt hɪz ˈpɹɑːmɪs tə ˈlɪuː ˈbeɪ/",
+        "cn": "tā xìn shǒu le duì liú bèi de chéngnuò",
+        "ko": "geuneun yubiwaui yagsog-eul kkeutkkaji jikyeossjiman"
+      }
     },
     {
       "start": 271.21,
@@ -1627,7 +2312,12 @@
       "ja": "時代の流れを変えることはできなかった",
       "en": "but could not turn the tide of history.",
       "cn": "却无法扭转时势",
-      "ko": "시대의 흐름을 바꿀 수는 없었다"
+      "ko": "시대의 흐름을 바꿀 수는 없었다",
+      "reading": {
+        "en": "/ˌbʌt kʊd ˌnɑːt ˈtɜːn ðə ˈtaɪd ʌv ˈhɪstɚɹi/",
+        "cn": "què wú fǎ niǔzhuǎn shí shì",
+        "ko": "sidaeui heuleum-eul bakkul suneun eobs-eossda"
+      }
     },
     {
       "start": 273.72,
@@ -1636,7 +2326,12 @@
       "ja": "その後、魏の権力は次第に司馬氏の手に落ちた",
       "en": "Afterward, power in Wei gradually passed to the Sima clan.",
       "cn": "此后魏国权力逐渐落入司马氏手中",
-      "ko": "이후 위나라의 권력은 점차 사마씨의 손에 넘어갔다"
+      "ko": "이후 위나라의 권력은 점차 사마씨의 손에 넘어갔다",
+      "reading": {
+        "en": "/ˈæftɚwɚd ˈpaʊɚɹ ɪn ˈwaɪ ˈɡɹædʒuːəli ˈpæst tə ðə ˈsiːmə ˈklæn/",
+        "cn": "cǐ hòu wèi guó quán lì zhú jiàn luò rù sī mǎ shì shǒu zhōng",
+        "ko": "ihu winalaui gwonlyeog-eun jeomcha samassiui son-e neom-eogassda"
+      }
     },
     {
       "start": 276.34000000000003,
@@ -1645,7 +2340,12 @@
       "ja": "魏軍が蜀を滅ぼし、その二年後",
       "en": "Wei destroyed Shu. Two years later,",
       "cn": "魏军灭蜀，两年后",
-      "ko": "위군이 촉을 멸망시키고 2년 뒤"
+      "ko": "위군이 촉을 멸망시키고 2년 뒤",
+      "reading": {
+        "en": "/ˈwaɪ dɪstɹˈɔɪd ˈʃuː ˈtuː ˈjɪɹz ˈleɪɾɚ/",
+        "cn": "wèi jūn mièshǔ， liǎng nián hòu",
+        "ko": "wigun-i chog-eul myeolmangsikigo 2nyeon dwi"
+      }
     },
     {
       "start": 278.1,
@@ -1654,7 +2354,12 @@
       "ja": "司馬炎は魏の皇帝に譲位を迫り",
       "en": "Sima Yan forced the Wei emperor to abdicate",
       "cn": "司马炎逼魏帝禅位",
-      "ko": "사마염은 위나라 황제에게 양위를 강요하고"
+      "ko": "사마염은 위나라 황제에게 양위를 강요하고",
+      "reading": {
+        "en": "/ˈsiːmə ˈjæn ˈfoɹst ðə ˈwaɪ ˈɛmpɚɹɚ tʊ ˈæbdᵻkˌeɪt/",
+        "cn": "sī mǎ yán bī wèi dì chán wèi",
+        "ko": "samayeom-eun winala hwangjeege yang-wileul gang-yohago"
+      }
     },
     {
       "start": 280.06,
@@ -1663,7 +2368,12 @@
       "ja": "晋を建国した",
       "en": "and founded the Jin dynasty.",
       "cn": "建立晋朝",
-      "ko": "진나라를 세웠다"
+      "ko": "진나라를 세웠다",
+      "reading": {
+        "en": "/ænd ˈfaʊndᵻd ðə ˈdʒɪn ˈdaɪnɐsti/",
+        "cn": "jiàn lì jìn cháo",
+        "ko": "jinnalaleul sewossda"
+      }
     },
     {
       "start": 281.154,
@@ -1672,7 +2382,12 @@
       "ja": "280年には東呉も降伏した",
       "en": "In 280, Eastern Wu also surrendered.",
       "cn": "到了280年，东吴也投降了",
-      "ko": "280년에는 동오도 항복했다"
+      "ko": "280년에는 동오도 항복했다",
+      "reading": {
+        "en": "/ɪn ˈtuːhˈʌndɹəd ˈeɪɾi ˈiːstɚn ˈwuː ˈɑːlsoʊ sɚɹˈɛndɚd/",
+        "cn": "dào le280nián， dōng wú yě tóu jiàng le",
+        "ko": "280nyeon-eneun dong-odo hangboghaessda"
+      }
     },
     {
       "start": 284.235,
@@ -1681,7 +2396,12 @@
       "ja": "天下はついに統一された",
       "en": "The realm was finally reunified.",
       "cn": "天下终于归于一统",
-      "ko": "천하는 마침내 하나로 통일되었다"
+      "ko": "천하는 마침내 하나로 통일되었다",
+      "reading": {
+        "en": "/ðə ˈɹɛlm wʌz ˈfaɪnəli ˌɹiːjˈuːnɪfˌaɪd/",
+        "cn": "tiān xià zhōng yú guī yú yī tǒng",
+        "ko": "cheonhaneun machimnae hanalo tong-ildoeeossda"
+      }
     },
     {
       "start": 286.175,
@@ -1690,7 +2410,12 @@
       "ja": "しかし帝位に就いた者の姓は曹でも",
       "en": "Yet the man on the throne bore neither the surname Cao,",
       "cn": "然而坐上皇位的人不姓曹",
-      "ko": "그러나 황위에 오른 사람의 성은 조씨도"
+      "ko": "그러나 황위에 오른 사람의 성은 조씨도",
+      "reading": {
+        "en": "/ˈjɛt ðə ˈmæn ɑːnðə ˈθɹoʊn ˈboɹ ˈniːðɚ ðə ˈsɜːneɪm ˈkaʊ/",
+        "cn": "rán ér zuò shàng huáng wèi de rén bù xìng cáo",
+        "ko": "geuleona hwang-wie oleun salam-ui seong-eun jossido"
+      }
     },
     {
       "start": 288.555,
@@ -1699,7 +2424,12 @@
       "ja": "劉でも孫でもなかった",
       "en": "nor Liu nor Sun.",
       "cn": "也不姓刘或孙",
-      "ko": "유씨도 손씨도 아니었다"
+      "ko": "유씨도 손씨도 아니었다",
+      "reading": {
+        "en": "/ˈnɔɹ ˈlɪuː ˈnɔɹ ˈsʌn/",
+        "cn": "yě bù xìng liú huò sūn",
+        "ko": "yussido sonssido anieossda"
+      }
     },
     {
       "start": 289.94,
@@ -1708,7 +2438,12 @@
       "ja": "桃園で杯を交わした三人について",
       "en": "As for the three who once raised their cups in the peach garden,",
       "cn": "至于曾在桃园举杯的三人",
-      "ko": "도원에서 잔을 들었던 세 사람에 대해"
+      "ko": "도원에서 잔을 들었던 세 사람에 대해",
+      "reading": {
+        "en": "/æz fɚðə ˈθɹiː ˌhuː ˈwʌns ˈɹeɪzd ðɛɹ ˈkʌps ɪnðə ˈpiːtʃ ˈɡɑɹdən/",
+        "cn": "zhì yú céngzài táo yuán jǔ bēide sān rén",
+        "ko": "dowon-eseo jan-eul deul-eossdeon se salam-e daehae"
+      }
     },
     {
       "start": 292.08,
@@ -1717,7 +2452,12 @@
       "ja": "後世の人々が覚えているのは、おそらくあの誓いだ",
       "en": "what later generations remember may be that very oath",
       "cn": "后世铭记的或许正是那句誓言",
-      "ko": "후세가 기억하는 것은 아마도 그 맹세일 것이다"
+      "ko": "후세가 기억하는 것은 아마도 그 맹세일 것이다",
+      "reading": {
+        "en": "/ˌwʌt ˈleɪɾɚ ˌdʒɛnɚɹˈeɪʃənz ɹɪmˈɛmbɚ ˈmeɪ biː ðæt ˈvɛɹi ˈoʊθ/",
+        "cn": "hòu shì míng jì de huò xǔ zhèng shìnà jù shì yán",
+        "ko": "husega gieoghaneun geos-eun amado geu maengseil geos-ida"
+      }
     },
     {
       "start": 295.355,
@@ -1726,7 +2466,12 @@
       "ja": "三人がまだ何も持っていなかった頃の",
       "en": "made when all three still had nothing.",
       "cn": "在三人尚一无所有之时",
-      "ko": "세 사람 모두 아직 아무것도 없던 시절의 맹세"
+      "ko": "세 사람 모두 아직 아무것도 없던 시절의 맹세",
+      "reading": {
+        "en": "/ˌmeɪd wɛn ˈɔːl ˈθɹiː ˈstɪl hæd ˈnʌθɪŋ/",
+        "cn": "zài sān rén shàng yī wú suǒ yǒu zhī shí",
+        "ko": "se salam modu ajig amugeosdo eobsdeon sijeol-ui maengse"
+      }
     }
   ],
   "vocabNote": "Từ vựng về chủ đề và nội dung giới thiệu của video.",
@@ -1737,14 +2482,24 @@
       "ja": "三国の物語を、登場人物と大きな転換点を通して知ろう。",
       "en": "Explore the story of the Three Kingdoms through its characters and major turning points.",
       "cn": "通过人物和重要转折，了解三国故事。",
-      "ko": "인물과 주요 전환점을 통해 삼국지 이야기를 살펴보자."
+      "ko": "인물과 주요 전환점을 통해 삼국지 이야기를 살펴보자.",
+      "reading": {
+        "en": "/ɛksplˈoɹ ðə ˈstoɹi ʌvðə ˈθɹiː ˈkɪŋdəmz θɹuː ɪts ˈkæɹɪktɚz ænd ˈmeɪdʒɚ ˈtɜːnɪŋ ˈpɔɪnts/",
+        "cn": "tōng guò rén wùhé zhòng yào zhuǎn zhé， le jiě sān guó gù shì.",
+        "ko": "inmulgwa juyo jeonhwanjeom-eul tonghae samgugji iyagileul salpyeoboja."
+      }
     },
     {
       "vi": "Suy ngẫm về tầm nhìn, lòng trung nghĩa và cách dùng người.",
       "ja": "先見性、忠義、人材の活用について考えよう。",
       "en": "Reflect on vision, loyalty and leadership.",
       "cn": "思考远见、忠义与用人之道。",
-      "ko": "통찰력, 충의와 인재 활용에 대해 생각해 보자."
+      "ko": "통찰력, 충의와 인재 활용에 대해 생각해 보자.",
+      "reading": {
+        "en": "/ɹɪflˈɛkt ˌɑːn ˈvɪʒən ˈlɔɪəlɾi ænd ˈliːdɚʃˌɪp/",
+        "cn": "sī kǎo yuǎn jiàn, zhōng yì yǔ yòngrén zhī dào.",
+        "ko": "tongchallyeog, chung-uiwa injae hwal-yong-e daehae saeng-gaghae boja."
+      }
     }
   ],
   "captionKind": "scene"
