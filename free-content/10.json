@@ -1,281 +1,582 @@
-{
-  "id": "free-10",
-  "number": 10,
-  "title": "Nhịp sống qua âm nhạc",
-  "titles": {
-    "vi": "Nhịp sống qua âm nhạc",
-    "ja": "音楽と日常の風景",
-    "en": "Everyday life through music",
-    "cn": "音乐中的日常生活",
-    "ko": "음악으로 만나는 일상"
+[
+  {
+    "time": 2.19,
+    "original": "I never expected",
+    "translation": "Chẳng ước mong",
+    "vi": "Chẳng ước mong",
+    "en": "I never expected",
+    "ja": "望んだことはなかった",
+    "cn": "从未奢望",
+    "ko": "바란 적 없었단다"
   },
-  "category": "Video âm nhạc",
-  "cover": 10,
-  "words": {
-    "ja": [
-      [
-        "動画",
-        "どうが",
-        "video",
-        "Nội dung hình ảnh động kèm hoặc không kèm âm thanh."
-      ],
-      [
-        "音楽",
-        "おんがく",
-        "âm nhạc",
-        "Nghệ thuật tổ chức âm thanh."
-      ],
-      [
-        "街",
-        "まち",
-        "thành phố",
-        "Khu vực đô thị đông người."
-      ],
-      [
-        "駅",
-        "えき",
-        "nhà ga",
-        "Nơi hành khách lên xuống tàu."
-      ],
-      [
-        "歩く",
-        "あるく",
-        "đi bộ",
-        "Di chuyển bằng chân."
-      ],
-      [
-        "人混み",
-        "ひとごみ",
-        "đám đông",
-        "Nhiều người tụ tập trong một khu vực."
-      ],
-      [
-        "旅行",
-        "りょこう",
-        "chuyến đi",
-        "Việc di chuyển đến một nơi khác."
-      ],
-      [
-        "風景",
-        "ふうけい",
-        "khung cảnh",
-        "Cảnh vật nhìn thấy ở một nơi."
-      ],
-      [
-        "映像",
-        "えいぞう",
-        "hình ảnh",
-        "Hình thể ghi lại bằng máy quay hoặc ảnh."
-      ],
-      [
-        "感じる",
-        "かんじる",
-        "cảm nhận",
-        "Điều ta hiểu hoặc cảm thấy khi trải nghiệm."
-      ]
-    ],
-    "en": [
-      [
-        "video",
-        "/ˈvɪdiəʊ/",
-        "video",
-        "Nội dung hình ảnh động kèm hoặc không kèm âm thanh."
-      ],
-      [
-        "music",
-        "/ˈmjuːzɪk/",
-        "âm nhạc",
-        "Nghệ thuật tổ chức âm thanh."
-      ],
-      [
-        "city",
-        "/ˈsɪti/",
-        "thành phố",
-        "Khu vực đô thị đông người."
-      ],
-      [
-        "station",
-        "/ˈsteɪʃən/",
-        "nhà ga",
-        "Nơi hành khách lên xuống tàu."
-      ],
-      [
-        "walk",
-        "/wɔːk/",
-        "đi bộ",
-        "Di chuyển bằng chân."
-      ],
-      [
-        "crowd",
-        "/kraʊd/",
-        "đám đông",
-        "Nhiều người tụ tập trong một khu vực."
-      ],
-      [
-        "trip",
-        "/trɪp/",
-        "chuyến đi",
-        "Việc di chuyển đến một nơi khác."
-      ],
-      [
-        "scene",
-        "/siːn/",
-        "khung cảnh",
-        "Cảnh vật nhìn thấy ở một nơi."
-      ],
-      [
-        "footage",
-        "/ˈfʊtɪdʒ/",
-        "hình ảnh",
-        "Hình thể ghi lại bằng máy quay hoặc ảnh."
-      ],
-      [
-        "feel",
-        "/fiːl/",
-        "cảm nhận",
-        "Điều ta hiểu hoặc cảm thấy khi trải nghiệm."
-      ]
-    ],
-    "cn": [
-      [
-        "视频",
-        "shìpín",
-        "video",
-        "Nội dung hình ảnh động kèm hoặc không kèm âm thanh."
-      ],
-      [
-        "音乐",
-        "yīnyuè",
-        "âm nhạc",
-        "Nghệ thuật tổ chức âm thanh."
-      ],
-      [
-        "城市",
-        "chéngshì",
-        "thành phố",
-        "Khu vực đô thị đông người."
-      ],
-      [
-        "车站",
-        "chēzhàn",
-        "nhà ga",
-        "Nơi hành khách lên xuống tàu."
-      ],
-      [
-        "步行",
-        "bùxíng",
-        "đi bộ",
-        "Di chuyển bằng chân."
-      ],
-      [
-        "人群",
-        "rénqún",
-        "đám đông",
-        "Nhiều người tụ tập trong một khu vực."
-      ],
-      [
-        "旅行",
-        "lǚxíng",
-        "chuyến đi",
-        "Việc di chuyển đến một nơi khác."
-      ],
-      [
-        "景色",
-        "jǐngsè",
-        "khung cảnh",
-        "Cảnh vật nhìn thấy ở một nơi."
-      ],
-      [
-        "画面",
-        "huàmiàn",
-        "hình ảnh",
-        "Hình thể ghi lại bằng máy quay hoặc ảnh."
-      ],
-      [
-        "感受",
-        "gǎnshòu",
-        "cảm nhận",
-        "Điều ta hiểu hoặc cảm thấy khi trải nghiệm."
-      ]
-    ],
-    "ko": [
-      [
-        "영상",
-        "yeongsang",
-        "video",
-        "Nội dung hình ảnh động kèm hoặc không kèm âm thanh."
-      ],
-      [
-        "음악",
-        "eumak",
-        "âm nhạc",
-        "Nghệ thuật tổ chức âm thanh."
-      ],
-      [
-        "도시",
-        "dosi",
-        "thành phố",
-        "Khu vực đô thị đông người."
-      ],
-      [
-        "역",
-        "yeok",
-        "nhà ga",
-        "Nơi hành khách lên xuống tàu."
-      ],
-      [
-        "걷다",
-        "geotda",
-        "đi bộ",
-        "Di chuyển bằng chân."
-      ],
-      [
-        "인파",
-        "inpa",
-        "đám đông",
-        "Nhiều người tụ tập trong một khu vực."
-      ],
-      [
-        "여행",
-        "yeohaeng",
-        "chuyến đi",
-        "Việc di chuyển đến một nơi khác."
-      ],
-      [
-        "풍경",
-        "punggyeong",
-        "khung cảnh",
-        "Cảnh vật nhìn thấy ở một nơi."
-      ],
-      [
-        "화면",
-        "hwamyeon",
-        "hình ảnh",
-        "Hình thể ghi lại bằng máy quay hoặc ảnh."
-      ],
-      [
-        "느끼다",
-        "neukkida",
-        "cảm nhận",
-        "Điều ta hiểu hoặc cảm thấy khi trải nghiệm."
-      ]
-    ]
+  {
+    "time": 5.68,
+    "original": "to be born into a life of comfort.",
+    "translation": "Sinh ra được sống trong vòng ấm êm",
+    "vi": "Sinh ra được sống trong vòng ấm êm",
+    "en": "to be born into a life of comfort.",
+    "ja": "恵まれた暮らしの中に生まれることを。",
+    "cn": "生来就能过上安逸的生活。",
+    "ko": "편안한 삶 속에 태어나기를."
   },
-  "kind": "music",
-  "media": "free-content/10.mp4",
-  "mediaType": "video",
-  "duration": "3:39",
-  "language": "vi",
-  "cues": [],
-  "vocabNote": "Từ vựng theo chủ đề học, không phải lời bài hát.",
-  "note": "Từ vựng theo chủ đề bài hát. Nhập phụ đề LRC, SRT, VTT hoặc JSON có mốc thời gian để học song ngữ theo nhạc.",
-  "rows": [
-    {
-      "vi": "Xem video âm nhạc kết hợp khung cảnh đời thường; học các từ về thành phố, hành trình và cảm nhận.",
-      "ja": "日常の風景と音楽を楽しみながら、街や旅、感覚に関する語彙を学ぼう。",
-      "en": "Watch a music video with everyday scenes and explore words about cities, travel and impressions.",
-      "cn": "观看结合日常景色的音乐视频，学习城市、旅行与感受相关的词汇。",
-      "ko": "일상 풍경과 음악을 함께 감상하며 도시, 여행, 감상에 관한 어휘를 익혀 보자."
-    }
-  ]
-}
+  {
+    "time": 9.33,
+    "original": "But remember this, my child.",
+    "translation": "Nhưng mà con hãy nhớ thêm",
+    "vi": "Nhưng mà con hãy nhớ thêm",
+    "en": "But remember this, my child.",
+    "ja": "でも、わが子よ、覚えておいて。",
+    "cn": "但是孩子，请记住。",
+    "ko": "하지만 얘야, 기억하렴."
+  },
+  {
+    "time": 14.39,
+    "original": "Poor as we are, we love you day and night.",
+    "translation": "Mẹ cha nghèo khó, ngày đêm thương mình",
+    "vi": "Mẹ cha nghèo khó, ngày đêm thương mình",
+    "en": "Poor as we are, we love you day and night.",
+    "ja": "貧しくても、父さんと母さんはいつもお前を愛している。",
+    "cn": "父母虽贫穷，却日夜疼爱你。",
+    "ko": "가난해도 부모는 밤낮으로 너를 사랑한단다."
+  },
+  {
+    "time": 18.06,
+    "original": "My child, don’t blame us",
+    "translation": "Con ơi đừng trách mẹ cha",
+    "vi": "Con ơi đừng trách mẹ cha",
+    "en": "My child, don’t blame us",
+    "ja": "わが子よ、父さんと母さんを責めないで。",
+    "cn": "孩子啊，别责怪父母。",
+    "ko": "얘야, 부모를 원망하지 마렴."
+  },
+  {
+    "time": 23.65,
+    "original": "for not giving you a life of luxury.",
+    "translation": "Không cho con được cửa nhà giàu sang",
+    "vi": "Không cho con được cửa nhà giàu sang",
+    "en": "for not giving you a life of luxury.",
+    "ja": "裕福な暮らしをさせてあげられなかったことを。",
+    "cn": "没能让你过上富裕的生活。",
+    "ko": "풍족한 삶을 주지 못했다고."
+  },
+  {
+    "time": 27.07,
+    "original": "Dad plows under the blazing sun.",
+    "translation": "Cha cày giữa buổi nắng chang",
+    "vi": "Cha cày giữa buổi nắng chang",
+    "en": "Dad plows under the blazing sun.",
+    "ja": "父さんは炎天下で畑を耕す。",
+    "cn": "父亲在烈日下耕田。",
+    "ko": "아버지는 뜨거운 햇볕 아래 밭을 간다."
+  },
+  {
+    "time": 29.85,
+    "original": "Mom carries goods to market to feed you.",
+    "translation": "Mẹ đi buôn bán, gánh hàng nuôi con",
+    "vi": "Mẹ đi buôn bán, gánh hàng nuôi con",
+    "en": "Mom carries goods to market to feed you.",
+    "ja": "母さんはお前を養うために市場で物を売る。",
+    "cn": "母亲挑着货物去卖，只为养育你。",
+    "ko": "어머니는 너를 먹여 살리려고 시장에서 물건을 판다."
+  },
+  {
+    "time": 33.65,
+    "original": "Day by day, our strength fades.",
+    "translation": "Tháng ngày sức lực hao mòn",
+    "vi": "Tháng ngày sức lực hao mòn",
+    "en": "Day by day, our strength fades.",
+    "ja": "日に日に体力が衰えていく。",
+    "cn": "日复一日，体力渐渐衰退。",
+    "ko": "날마다 기력이 쇠해 간다."
+  },
+  {
+    "time": 36.1,
+    "original": "We save the best of every meal for you.",
+    "translation": "Miếng ngon dành hết cho con mỗi ngày",
+    "vi": "Miếng ngon dành hết cho con mỗi ngày",
+    "en": "We save the best of every meal for you.",
+    "ja": "毎日、一番おいしいものをお前に残しておく。",
+    "cn": "每天都把最好吃的留给你。",
+    "ko": "매일 가장 맛있는 음식을 네게 남겨 둔다."
+  },
+  {
+    "time": 39.86,
+    "original": "Hard work has roughened Dad’s hands.",
+    "translation": "Cha làm chai sạn bàn tay",
+    "vi": "Cha làm chai sạn bàn tay",
+    "en": "Hard work has roughened Dad’s hands.",
+    "ja": "働き続けた父さんの手にはたこができた。",
+    "cn": "辛劳让父亲的双手长满老茧。",
+    "ko": "고된 노동으로 아버지의 손에는 굳은살이 박였다."
+  },
+  {
+    "time": 42.48,
+    "original": "Mom works tirelessly to keep you fed.",
+    "translation": "Mẹ lo từng bữa đêm ngày chẳng ngơi",
+    "vi": "Mẹ lo từng bữa đêm ngày chẳng ngơi",
+    "en": "Mom works tirelessly to keep you fed.",
+    "ja": "母さんはお前の食事のために昼夜休まず働く。",
+    "cn": "母亲日夜操劳，为你准备每一餐。",
+    "ko": "어머니는 네 끼니를 위해 밤낮없이 일한다."
+  },
+  {
+    "time": 46.14,
+    "original": "I remember the day you were born.",
+    "translation": "Nhớ khi con mới chào đời",
+    "vi": "Nhớ khi con mới chào đời",
+    "en": "I remember the day you were born.",
+    "ja": "お前が生まれた日のことを思い出す。",
+    "cn": "想起你刚出生的那一天。",
+    "ko": "네가 태어난 날이 생각난다."
+  },
+  {
+    "time": 51.79,
+    "original": "Mom held you and sang you to sleep.",
+    "translation": "Mẹ ôm con ngủ, à ơi canh dài",
+    "vi": "Mẹ ôm con ngủ, à ơi canh dài",
+    "en": "Mom held you and sang you to sleep.",
+    "ja": "母さんはお前を抱き、子守歌を歌って寝かせた。",
+    "cn": "母亲抱着你，唱着摇篮曲哄你入睡。",
+    "ko": "어머니는 너를 안고 자장가를 불러 재웠다."
+  },
+  {
+    "time": 55.72,
+    "original": "Dad took whatever work he could,",
+    "translation": "Cha đi làm mướn cho ai",
+    "vi": "Cha đi làm mướn cho ai",
+    "en": "Dad took whatever work he could,",
+    "ja": "父さんはどんな仕事でも引き受け、",
+    "cn": "父亲什么活儿都肯干，",
+    "ko": "아버지는 어떤 일이든 마다하지 않고,"
+  },
+  {
+    "time": 58.31,
+    "original": "saving every penny for a gift for you.",
+    "translation": "Gom từng đồng bạc mai mua quà",
+    "vi": "Gom từng đồng bạc mai mua quà",
+    "en": "saving every penny for a gift for you.",
+    "ja": "お前への贈り物のために少しずつお金を貯めた。",
+    "cn": "一分一分攒钱给你买礼物。",
+    "ko": "네 선물을 사려고 한 푼씩 모았다."
+  },
+  {
+    "time": 61.93,
+    "original": "Though we had little to our name,",
+    "translation": "Dẫu nghèo chẳng có của nhà",
+    "vi": "Dẫu nghèo chẳng có của nhà",
+    "en": "Though we had little to our name,",
+    "ja": "財産などほとんどなかったけれど、",
+    "cn": "虽然家里穷，没什么财产，",
+    "ko": "비록 가진 재산은 거의 없었지만,"
+  },
+  {
+    "time": 64.53,
+    "original": "we wanted you to have what others had.",
+    "translation": "Vẫn lo con trẻ bằng cha bằng người",
+    "vi": "Vẫn lo con trẻ bằng cha bằng người",
+    "en": "we wanted you to have what others had.",
+    "ja": "お前にはほかの子と同じものを与えたかった。",
+    "cn": "也想让你和别的孩子一样。",
+    "ko": "너도 다른 아이들처럼 누리게 해 주고 싶었다."
+  },
+  {
+    "time": 67.96,
+    "original": "Just to see you smile,",
+    "translation": "Chỉ mong con nở nụ cười",
+    "vi": "Chỉ mong con nở nụ cười",
+    "en": "Just to see you smile,",
+    "ja": "ただお前の笑顔が見たくて、",
+    "cn": "只盼你露出笑容，",
+    "ko": "그저 네 웃음을 보고 싶어서,"
+  },
+  {
+    "time": 71.13,
+    "original": "we’d endure a lifetime of hardship.",
+    "translation": "Bao nhiêu vất vả một đời cũng cam",
+    "vi": "Bao nhiêu vất vả một đời cũng cam",
+    "en": "we’d endure a lifetime of hardship.",
+    "ja": "一生の苦労も喜んで引き受ける。",
+    "cn": "一辈子的辛苦也心甘情愿。",
+    "ko": "평생의 고생도 기꺼이 감수하겠다."
+  },
+  {
+    "time": 75.51,
+    "original": "Don’t lament our poverty.",
+    "translation": "Đừng vì nghèo khó mà than",
+    "vi": "Đừng vì nghèo khó mà than",
+    "en": "Don’t lament our poverty.",
+    "ja": "貧しさを嘆かないで。",
+    "cn": "不要因贫穷而叹息。",
+    "ko": "가난하다고 한탄하지 마렴."
+  },
+  {
+    "time": 78.58,
+    "original": "Don’t be ashamed of us, my child.",
+    "translation": "Đừng chê cha mẹ cơ hàn, con ơi",
+    "vi": "Đừng chê cha mẹ cơ hàn, con ơi",
+    "en": "Don’t be ashamed of us, my child.",
+    "ja": "わが子よ、貧しい父さんと母さんを恥じないで。",
+    "cn": "孩子啊，别嫌弃贫寒的父母。",
+    "ko": "얘야, 가난한 부모를 부끄러워하지 마렴."
+  },
+  {
+    "time": 84.5,
+    "original": "We’ve worked hard all our lives",
+    "translation": "Mẹ cha vất vả một đời",
+    "vi": "Mẹ cha vất vả một đời",
+    "en": "We’ve worked hard all our lives",
+    "ja": "父さんと母さんは一生懸命働いてきた。",
+    "cn": "父母辛劳了一辈子，",
+    "ko": "부모는 평생 힘들게 일하며"
+  },
+  {
+    "time": 88.27,
+    "original": "to raise you into who you are today.",
+    "translation": "Nuôi con khôn lớn nên người hôm nay",
+    "vi": "Nuôi con khôn lớn nên người hôm nay",
+    "en": "to raise you into who you are today.",
+    "ja": "お前を今日のように立派に育てるために。",
+    "cn": "把你抚养成人，才有今天的你。",
+    "ko": "오늘의 너로 자라도록 키웠단다."
+  },
+  {
+    "time": 92.63,
+    "original": "These hands are all we own.",
+    "translation": "Gia tài là những bàn tay",
+    "vi": "Gia tài là những bàn tay",
+    "en": "These hands are all we own.",
+    "ja": "この両手だけが私たちの財産だ。",
+    "cn": "这双手就是我们全部的家当。",
+    "ko": "이 두 손이 우리가 가진 전부란다."
+  },
+  {
+    "time": 94.69,
+    "original": "Day by day, we save what we can for you.",
+    "translation": "Chắt chiu từng chút tháng ngày vì con",
+    "vi": "Chắt chiu từng chút tháng ngày vì con",
+    "en": "Day by day, we save what we can for you.",
+    "ja": "毎日、お前のために少しずつ蓄えている。",
+    "cn": "日复一日，为你一点点积攒。",
+    "ko": "날마다 너를 위해 조금씩 모은단다."
+  },
+  {
+    "time": 98.27,
+    "original": "Even when there’s little on the table,",
+    "translation": "Dẫu cho cơm chẳng đủ món",
+    "vi": "Dẫu cho cơm chẳng đủ món",
+    "en": "Even when there’s little on the table,",
+    "ja": "食卓に並ぶ料理が少なくても、",
+    "cn": "即使餐桌上的饭菜不多，",
+    "ko": "밥상에 음식이 많지 않아도,"
+  },
+  {
+    "time": 101.14,
+    "original": "our love for you still overflows.",
+    "translation": "Tình thương cha mẹ vẫn còn đầy vơi",
+    "vi": "Tình thương cha mẹ vẫn còn đầy vơi",
+    "en": "our love for you still overflows.",
+    "ja": "お前への愛はあふれている。",
+    "cn": "父母对你的爱依然满满。",
+    "ko": "너를 향한 부모의 사랑은 넘쳐흐른다."
+  },
+  {
+    "time": 104.39,
+    "original": "When you see others living in luxury,",
+    "translation": "Thấy người sung sướng giàu sang",
+    "vi": "Thấy người sung sướng giàu sang",
+    "en": "When you see others living in luxury,",
+    "ja": "裕福に暮らす人を見ても、",
+    "cn": "看到别人过着富裕的生活，",
+    "ko": "다른 사람들이 풍족하게 사는 모습을 보아도,"
+  },
+  {
+    "time": 120.66,
+    "original": "don’t blame Mom or curse your fate.",
+    "translation": "Đừng về trách mẹ, thở than phận mình",
+    "vi": "Đừng về trách mẹ, thở than phận mình",
+    "en": "don’t blame Mom or curse your fate.",
+    "ja": "母さんを責めたり、自分の運命を嘆いたりしないで。",
+    "cn": "别回家责怪母亲，抱怨自己的命运。",
+    "ko": "어머니를 원망하거나 자신의 운명을 한탄하지 마렴."
+  },
+  {
+    "time": 124.89,
+    "original": "We all earn a living in our own way.",
+    "translation": "Mỗi người một cảnh mưu sinh",
+    "vi": "Mỗi người một cảnh mưu sinh",
+    "en": "We all earn a living in our own way.",
+    "ja": "人にはそれぞれの生き方がある。",
+    "cn": "每个人都有自己的谋生方式。",
+    "ko": "사람마다 살아가는 방식이 다르단다."
+  },
+  {
+    "time": 127.71,
+    "original": "We too want our family to live well.",
+    "translation": "Mẹ cha cũng muốn gia đình ấm no",
+    "vi": "Mẹ cha cũng muốn gia đình ấm no",
+    "en": "We too want our family to live well.",
+    "ja": "私たちも家族が豊かに暮らせることを願っている。",
+    "cn": "父母也希望一家人过得温饱。",
+    "ko": "우리도 가족이 넉넉하게 살기를 바란단다."
+  },
+  {
+    "time": 131.33,
+    "original": "Poverty brings a hundred worries.",
+    "translation": "Nhà nghèo trăm nỗi âu lo",
+    "vi": "Nhà nghèo trăm nỗi âu lo",
+    "en": "Poverty brings a hundred worries.",
+    "ja": "貧しい暮らしには悩みが尽きない。",
+    "cn": "贫穷的家庭有百般忧愁。",
+    "ko": "가난한 집에는 온갖 걱정이 끊이지 않는다."
+  },
+  {
+    "time": 133.53,
+    "original": "Mom counts every penny for food and school.",
+    "translation": "Tiền ăn tiền học mẹ lo từng đồng",
+    "vi": "Tiền ăn tiền học mẹ lo từng đồng",
+    "en": "Mom counts every penny for food and school.",
+    "ja": "母さんは食費や学費のために一銭ずつやりくりする。",
+    "cn": "母亲为伙食费和学费精打细算。",
+    "ko": "어머니는 식비와 학비를 위해 한 푼씩 아낀다."
+  },
+  {
+    "time": 137.81,
+    "original": "Dad bends under the sun in the fields,",
+    "translation": "Cha phơi lưng giữa cánh đồng",
+    "vi": "Cha phơi lưng giữa cánh đồng",
+    "en": "Dad bends under the sun in the fields,",
+    "ja": "父さんは日差しの下、畑で腰をかがめ、",
+    "cn": "父亲在烈日下弯腰耕作，",
+    "ko": "아버지는 햇볕 아래 밭에서 허리를 굽히고,"
+  },
+  {
+    "time": 139.9,
+    "original": "shirt soaked in sweat, hoping you’ll succeed.",
+    "translation": "Mồ hôi thấm áo chỉ mong con thành",
+    "vi": "Mồ hôi thấm áo chỉ mong con thành",
+    "en": "shirt soaked in sweat, hoping you’ll succeed.",
+    "ja": "汗で服を濡らしながら、お前の成功を願っている。",
+    "cn": "汗水湿透衣衫，只盼你有所成就。",
+    "ko": "옷이 땀에 젖도록 일하며 네 성공을 바란다."
+  },
+  {
+    "time": 143.46,
+    "original": "Someday, when you travel far,",
+    "translation": "Mai này con bước đường xa",
+    "vi": "Mai này con bước đường xa",
+    "en": "Someday, when you travel far,",
+    "ja": "いつかお前が遠くへ旅立つとき、",
+    "cn": "将来有一天你远行，",
+    "ko": "언젠가 네가 먼 길을 떠날 때,"
+  },
+  {
+    "time": 148.62,
+    "original": "please remember the home you grew up in.",
+    "translation": "Xin đừng quên mái nhà ta thuở nào",
+    "vi": "Xin đừng quên mái nhà ta thuở nào",
+    "en": "please remember the home you grew up in.",
+    "ja": "育った家を忘れないで。",
+    "cn": "请别忘记曾经养育你的家。",
+    "ko": "네가 자란 집을 잊지 마렴."
+  },
+  {
+    "time": 152.41,
+    "original": "However high you rise,",
+    "translation": "Dẫu cho chức trọng quyền cao",
+    "vi": "Dẫu cho chức trọng quyền cao",
+    "en": "However high you rise,",
+    "ja": "どれほど高い地位に就いても、",
+    "cn": "无论你身居多高的职位，",
+    "ko": "아무리 높은 자리에 오르더라도,"
+  },
+  {
+    "time": 155.46,
+    "original": "remember what your mother went through.",
+    "translation": "Cũng đừng quên những gian lao mẹ hiền",
+    "vi": "Cũng đừng quên những gian lao mẹ hiền",
+    "en": "remember what your mother went through.",
+    "ja": "母さんの苦労を忘れないで。",
+    "cn": "也别忘了母亲曾经的辛劳。",
+    "ko": "어머니가 겪은 고생을 잊지 마렴."
+  },
+  {
+    "time": 159.12,
+    "original": "We don’t expect money from you.",
+    "translation": "Mẹ cha chẳng đợi bạc tiền",
+    "vi": "Mẹ cha chẳng đợi bạc tiền",
+    "en": "We don’t expect money from you.",
+    "ja": "父さんと母さんはお金を求めてはいない。",
+    "cn": "父母不指望你给钱。",
+    "ko": "부모는 네게 돈을 바라지 않는단다."
+  },
+  {
+    "time": 161.57,
+    "original": "We only wish you peace each day.",
+    "translation": "Chỉ mong con sống bình yên mỗi ngày",
+    "vi": "Chỉ mong con sống bình yên mỗi ngày",
+    "en": "We only wish you peace each day.",
+    "ja": "ただ毎日を穏やかに過ごしてほしい。",
+    "cn": "只愿你每天平平安安。",
+    "ko": "그저 네가 날마다 평안하기를 바란다."
+  },
+  {
+    "time": 165.39,
+    "original": "While we’re still here,",
+    "translation": "Khi còn cha mẹ hôm nay",
+    "vi": "Khi còn cha mẹ hôm nay",
+    "en": "While we’re still here,",
+    "ja": "父さんと母さんがまだ生きているうちに、",
+    "cn": "趁父母还健在，",
+    "ko": "부모가 아직 살아 있을 때,"
+  },
+  {
+    "time": 168.04,
+    "original": "come home and hold your mother’s hand.",
+    "translation": "Hãy về thăm hỏi nắm tay mẹ già",
+    "vi": "Hãy về thăm hỏi nắm tay mẹ già",
+    "en": "come home and hold your mother’s hand.",
+    "ja": "家に帰って年老いた母さんの手を握っておくれ。",
+    "cn": "回家看看，握住年迈母亲的手。",
+    "ko": "집에 돌아와 늙은 어머니의 손을 잡아 주렴."
+  },
+  {
+    "time": 173.63,
+    "original": "It’s not your parents’ fault they’re poor.",
+    "translation": "Nghèo đâu phải lỗi mẹ cha",
+    "vi": "Nghèo đâu phải lỗi mẹ cha",
+    "en": "It’s not your parents’ fault they’re poor.",
+    "ja": "貧しいことは父さんと母さんのせいではない。",
+    "cn": "贫穷并不是父母的错。",
+    "ko": "가난은 부모의 잘못이 아니란다."
+  },
+  {
+    "time": 176,
+    "original": "Who doesn’t long for a happy home?",
+    "translation": "Ai mà chẳng muốn cửa nhà ấm êm",
+    "vi": "Ai mà chẳng muốn cửa nhà ấm êm",
+    "en": "Who doesn’t long for a happy home?",
+    "ja": "誰だって温かい家庭を望んでいる。",
+    "cn": "谁不渴望一个温暖的家呢？",
+    "ko": "누구나 따뜻한 가정을 바라지 않겠니?"
+  },
+  {
+    "time": 180.16,
+    "original": "For years, we spent sleepless nights",
+    "translation": "Bao năm thức trắng từng đêm",
+    "vi": "Bao năm thức trắng từng đêm",
+    "en": "For years, we spent sleepless nights",
+    "ja": "何年も眠れない夜を過ごし、",
+    "cn": "多少年来，度过了无数不眠之夜，",
+    "ko": "수년 동안 잠 못 이루는 밤을 보내며,"
+  },
+  {
+    "time": 182.19,
+    "original": "caring for you as you grew.",
+    "translation": "Lo cho con trẻ lớn thêm từng ngày",
+    "vi": "Lo cho con trẻ lớn thêm từng ngày",
+    "en": "caring for you as you grew.",
+    "ja": "お前が成長するまで世話をしてきた。",
+    "cn": "悉心照顾你，让你一天天长大。",
+    "ko": "네가 자라도록 돌봐 왔단다."
+  },
+  {
+    "time": 185.29,
+    "original": "Remember this, my child.",
+    "translation": "Con ơi hãy nhớ điều này",
+    "vi": "Con ơi hãy nhớ điều này",
+    "en": "Remember this, my child.",
+    "ja": "わが子よ、これを覚えておいて。",
+    "cn": "孩子啊，请记住这一点。",
+    "ko": "얘야, 이것을 기억하렴."
+  },
+  {
+    "time": 188.46,
+    "original": "You can build a life with your own hands.",
+    "translation": "Đời mình còn có đôi tay dựng đời",
+    "vi": "Đời mình còn có đôi tay dựng đời",
+    "en": "You can build a life with your own hands.",
+    "ja": "自分の両手で人生を切り開ける。",
+    "cn": "你可以用自己的双手创造人生。",
+    "ko": "네 두 손으로 인생을 만들어 갈 수 있단다."
+  },
+  {
+    "time": 192.12,
+    "original": "Don’t let harsh words slip out",
+    "translation": "Đừng buông những tiếng nặng lời",
+    "vi": "Đừng buông những tiếng nặng lời",
+    "en": "Don’t let harsh words slip out",
+    "ja": "きつい言葉を口にして、",
+    "cn": "别说出伤人的重话，",
+    "ko": "모진 말을 내뱉어"
+  },
+  {
+    "time": 195.12,
+    "original": "and hurt your parents,",
+    "translation": "Làm đau cha mẹ",
+    "vi": "Làm đau cha mẹ",
+    "en": "and hurt your parents,",
+    "ja": "父さんと母さんを傷つけないで。",
+    "cn": "伤害自己的父母，",
+    "ko": "부모의 마음을 아프게 하지 마렴."
+  },
+  {
+    "time": 199.33,
+    "original": "the ones who love you.",
+    "translation": "Những người thương con",
+    "vi": "Những người thương con",
+    "en": "the ones who love you.",
+    "ja": "お前を愛している人たちなのだから。",
+    "cn": "他们是深爱你的人。",
+    "ko": "너를 사랑하는 사람들이란다."
+  },
+  {
+    "time": 204.41,
+    "original": "Our hair turns gray, our skin shows age.",
+    "translation": "Mẹ cha tóc bạc da mồi",
+    "vi": "Mẹ cha tóc bạc da mồi",
+    "en": "Our hair turns gray, our skin shows age.",
+    "ja": "父さんと母さんは白髪になり、肌にも老いが現れる。",
+    "cn": "父母已白发苍苍，皮肤也有了老年斑。",
+    "ko": "부모의 머리는 희어지고 피부에는 검버섯이 핀다."
+  },
+  {
+    "time": 206.35,
+    "original": "You’re lucky to still have us both.",
+    "translation": "Còn cha còn mẹ là đời con may",
+    "vi": "Còn cha còn mẹ là đời con may",
+    "en": "You’re lucky to still have us both.",
+    "ja": "両親が健在であることは、お前の幸せだ。",
+    "cn": "父母都健在，是你一生的幸运。",
+    "ko": "부모님 두 분이 살아 계신 것은 네게 큰 행운이다."
+  },
+  {
+    "time": 210.34,
+    "original": "Your fortune lies in your own hands.",
+    "translation": "Giàu nghèo cũng bởi đôi tay",
+    "vi": "Giàu nghèo cũng bởi đôi tay",
+    "en": "Your fortune lies in your own hands.",
+    "ja": "豊かになるかどうかは自分の両手次第だ。",
+    "cn": "贫富也取决于自己的双手。",
+    "ko": "부유함과 가난함은 네 두 손에 달려 있다."
+  },
+  {
+    "time": 213.15,
+    "original": "Don’t look down on your parents.",
+    "translation": "Đừng chê cha mẹ",
+    "vi": "Đừng chê cha mẹ",
+    "en": "Don’t look down on your parents.",
+    "ja": "父さんと母さんを見下さないで。",
+    "cn": "别嫌弃自己的父母。",
+    "ko": "부모를 업신여기지 마렴."
+  },
+  {
+    "time": 216.32,
+    "original": "It breaks their hearts.",
+    "translation": "Đắng cay lòng người",
+    "vi": "Đắng cay lòng người",
+    "en": "It breaks their hearts.",
+    "ja": "父さんと母さんの心が深く傷つくから。",
+    "cn": "那会让他们心如刀割。",
+    "ko": "부모의 마음이 무너진단다."
+  }
+]
