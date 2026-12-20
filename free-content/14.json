@@ -1,0 +1,589 @@
+{
+  "id": "free-14",
+  "number": 14,
+  "title": "Gió thu khẽ thổi",
+  "titles": {
+    "vi": "Gió thu khẽ thổi",
+    "cn": "秋风慢慢吹",
+    "ja": "そっと吹く秋風",
+    "ko": "살며시 부는 가을바람",
+    "en": "Autumn Wind, Blow Gently"
+  },
+  "category": "Tiếng Trung",
+  "cover": 14,
+  "words": {
+    "cn": [
+      [
+        "秋风",
+        "qiū fēng",
+        "gió thu",
+        "Gió thổi vào mùa thu."
+      ],
+      [
+        "漂泊",
+        "piāo bó",
+        "phiêu bạt",
+        "Sống xa quê, nay đây mai đó."
+      ],
+      [
+        "爹娘",
+        "diē niáng",
+        "cha mẹ",
+        "Cách gọi cha mẹ thân mật."
+      ],
+      [
+        "憔悴",
+        "qiáo cuì",
+        "tiều tụy",
+        "Vẻ mệt mỏi, hao gầy."
+      ]
+    ]
+  },
+  "kind": "music",
+  "media": "free-content/14.mp4",
+  "mediaType": "video",
+  "duration": "3:54",
+  "language": "cn",
+  "cues": [
+    {
+      "start": 21.8,
+      "end": 26.8,
+      "vi": "Gió thu thổi về, năm đã sắp tàn.",
+      "ja": "秋風が吹き、今年も暮れようとしている。",
+      "en": "The autumn wind blows as the year draws to a close.",
+      "cn": "秋风吹来了年末的尾",
+      "ko": "가을바람이 불어오니 한 해도 저물어 가네.",
+      "reading": {
+        "cn": "qiū fēng chuī lái le nián mò de wěi",
+        "ja": "Akikaze ga fuki, kotoshi mo kureyou to shite iru.",
+        "ko": "Gaeulbarami bureooni han haedo jeomureo gane.",
+        "en": "/ðɪ ˈɔːɾʌm wˈɪnd blˈoʊz æz ðə jˈɪɹ dɹˈɔːz tʊ ɐ klˈoʊs/"
+      }
+    },
+    {
+      "start": 26.8,
+      "end": 31.8,
+      "vi": "Chẳng hay mình lại thêm một tuổi.",
+      "ja": "いつの間にか、また一つ年を重ねた。",
+      "en": "Before I knew it, I was another year older.",
+      "cn": "不知不觉又一岁",
+      "ko": "어느새 또 한 살을 먹었네.",
+      "reading": {
+        "cn": "bù zhī bù jué yòu yí suì",
+        "ja": "Itsu no ma ni ka, mata hitotsu toshi o kasaneta.",
+        "ko": "Eoneusae tto han sareul meogeonne.",
+        "en": "/bɪfˌoːɹ aɪ nˈuː ɪt aɪ wʌz ɐnˈʌðɚ jˈɪɹ ˈoʊldɚ/"
+      }
+    },
+    {
+      "start": 31.8,
+      "end": 36.9,
+      "vi": "Người phiêu bạt bao giờ mới về nhà?",
+      "ja": "さすらう人はいつ帰るのだろう。",
+      "en": "When will the wanderer come home?",
+      "cn": "漂泊的人何时归",
+      "ko": "떠도는 이는 언제쯤 돌아올까?",
+      "reading": {
+        "cn": "piāo bó de rén hé shí guī",
+        "ja": "Sasurau hito wa itsu kaeru no darou.",
+        "ko": "Tteodoneun ineun eonjejjeum doraolkka?",
+        "en": "/wˌɛn wɪl ðə wˈɑːndɚɹɚ kˈʌm hˈoʊm/"
+      }
+    },
+    {
+      "start": 37,
+      "end": 42,
+      "vi": "Bao năm sương gió nhuộm bạc đôi mày.",
+      "ja": "幾多の苦労で眉も白くなった。",
+      "en": "Years of hardship have silvered my brows.",
+      "cn": "一身风霜染了眉",
+      "ko": "모진 세월에 눈썹도 하얗게 세었네.",
+      "reading": {
+        "cn": "yì shēn fēng shuāng rǎn le méi",
+        "ja": "Ikuta no kurou de mayu mo shiroku natta.",
+        "ko": "Mojin sewore nunsseopdo hayake seeonne.",
+        "en": "/jˈɪɹz ʌv hˈɑːɹdʃɪp hæv sˈɪlvɚd maɪ bɹˈaʊz/"
+      }
+    },
+    {
+      "start": 42,
+      "end": 47,
+      "vi": "Lá rụng bay về phía dòng nước xa xăm.",
+      "ja": "落ち葉は遠くの川へと舞っていく。",
+      "en": "Fallen leaves drift toward distant waters.",
+      "cn": "落叶飘向了远方的水",
+      "ko": "낙엽은 저 멀리 물가로 날아가네.",
+      "reading": {
+        "cn": "luò yè piāo xiàng le yuǎn fāng de shuǐ",
+        "ja": "Ochiba wa tooku no kawa e to matte iku.",
+        "ko": "Nagyeobeun jeo meolli mulgaro naragane.",
+        "en": "/fˈɔːlən lˈiːvz dɹˈɪft təwˈɔːɹd dˈɪstənt wˈɔːɾɚz/"
+      }
+    },
+    {
+      "start": 47,
+      "end": 52.1,
+      "vi": "Chuyện xưa đã qua, khó lòng tìm lại.",
+      "ja": "過ぎた日々はもう取り戻せない。",
+      "en": "Days gone by are hard to recapture.",
+      "cn": "往事一去再难追",
+      "ko": "지나간 날들은 다시 붙잡기 어렵네.",
+      "reading": {
+        "cn": "wǎng shì yí qù zài nán zhuī",
+        "ja": "Sugita hibi wa mou torimodosenai.",
+        "ko": "Jinagan naldeureun dasi butjapgi eoryeopne.",
+        "en": "/dˈeɪz ɡɔn baɪ ɑːɹ hˈɑːɹd tə ɹɪkˈæptʃɚ/"
+      }
+    },
+    {
+      "start": 52.2,
+      "end": 57.2,
+      "vi": "Suốt chặng đường có đắng cay, có cả nước mắt.",
+      "ja": "ここまで苦労も涙もあった。",
+      "en": "There have been hardships and tears along the way.",
+      "cn": "一路有苦也有泪",
+      "ko": "오는 길에 고생도 눈물도 있었지.",
+      "reading": {
+        "cn": "yí lù yǒu kǔ yě yǒu lèi",
+        "ja": "Koko made kurou mo namida mo atta.",
+        "ko": "Oneun gire gosaengdo nunmuldo isseotji.",
+        "en": "/ðɛɹ hɐvbɪn hˈɑːɹdʃɪps ænd tˈɪɹz ɐlˈɑːŋ ðə wˈeɪ/"
+      }
+    },
+    {
+      "start": 57.2,
+      "end": 62.2,
+      "vi": "Chỉ có gia đình vẫn đợi bạn trở về.",
+      "ja": "帰りを待ってくれるのは家族だけ。",
+      "en": "Only your family waits for you to come home.",
+      "cn": "唯有家人等你归",
+      "ko": "네가 돌아오길 기다리는 건 가족뿐이야.",
+      "reading": {
+        "cn": "wéi yǒu jiā rén děng nǐ guī",
+        "ja": "Kaeri o matte kureru no wa kazoku dake.",
+        "ko": "Nega doraogil gidarineun geon gajokppuniya.",
+        "en": "/ˈoʊnli jʊɹ fˈæmɪli wˈeɪts fɔːɹ juː tə kˈʌm hˈoʊm/"
+      }
+    },
+    {
+      "start": 62.2,
+      "end": 67.2,
+      "vi": "Gió thu ơi, gió thu, xin hãy thổi thật khẽ.",
+      "ja": "秋風よ、秋風よ、どうかそっと吹いておくれ。",
+      "en": "Autumn wind, dear autumn wind, blow gently.",
+      "cn": "秋风啊秋风你慢慢吹",
+      "ko": "가을바람아, 가을바람아, 살며시 불어다오.",
+      "reading": {
+        "cn": "qiū fēng a qiū fēng nǐ màn màn chuī",
+        "ja": "Akikaze yo, akikaze yo, douka sotto fuite okure.",
+        "ko": "Gaeulbarama, gaeulbarama, salmyeosi bureodao.",
+        "en": "/ˈɔːɾʌm wˈɪnd dˈɪɹ ˈɔːɾʌm wˈɪnd blˈoʊ dʒˈɛntli/"
+      }
+    },
+    {
+      "start": 67.2,
+      "end": 72.3,
+      "vi": "Hãy thổi tan bao nhọc nhằn của cha mẹ.",
+      "ja": "父と母の疲れを吹き払っておくれ。",
+      "en": "Blow away the weariness of my parents.",
+      "cn": "吹去爹娘的疲惫",
+      "ko": "부모님의 고단함을 날려다오.",
+      "reading": {
+        "cn": "chuī qù diē niáng de pí bèi",
+        "ja": "Chichi to haha no tsukare o fukiharatte okure.",
+        "ko": "Bumonimui godanhameul nallyeodao.",
+        "en": "/blˈoʊ ɐwˈeɪ ðə wˈɪɹɪnəs ʌv maɪ pˈɛɹənts/"
+      }
+    },
+    {
+      "start": 72.4,
+      "end": 77.4,
+      "vi": "Đợi khi tuyết trắng phủ đầy phố phường,",
+      "ja": "白い雪が街を覆う頃には、",
+      "en": "When snow blankets the streets,",
+      "cn": "待到白雪洒满街",
+      "ko": "하얀 눈이 거리를 뒤덮으면",
+      "reading": {
+        "cn": "dài dào bái xuě sǎ mǎn jiē",
+        "ja": "Shiroi yuki ga machi o oou koro ni wa,",
+        "ko": "Hayan nuni georireul dwideopeumyeon",
+        "en": "/wˌɛn snˈoʊ blˈæŋkɪts ðə stɹˈiːts/"
+      }
+    },
+    {
+      "start": 77.4,
+      "end": 82.5,
+      "vi": "Con nhất định sẽ về nhà bên cha mẹ.",
+      "ja": "きっと家に帰って、また二人のそばにいるよ。",
+      "en": "I’ll come home and be with you both again.",
+      "cn": "一定回家再相陪",
+      "ko": "꼭 집에 돌아가 다시 두 분 곁에 있을게요.",
+      "reading": {
+        "cn": "yí dìng huí jiā zài xiāng péi",
+        "ja": "Kitto ie ni kaette, mata futari no soba ni iru yo.",
+        "ko": "Kkok jibe doraga dasi du bun gyeote isseulgeyo.",
+        "en": "/aɪl kˈʌm hˈoʊm ænd biː wɪð juː bˈoʊθ ɐɡˈɛn/"
+      }
+    },
+    {
+      "start": 82.6,
+      "end": 87.6,
+      "vi": "Gió thu ơi, gió thu, xin hãy thổi thật khẽ.",
+      "ja": "秋風よ、秋風よ、どうかそっと吹いておくれ。",
+      "en": "Autumn wind, dear autumn wind, blow gently.",
+      "cn": "秋风啊秋风你慢慢吹",
+      "ko": "가을바람아, 가을바람아, 살며시 불어다오.",
+      "reading": {
+        "cn": "qiū fēng a qiū fēng nǐ màn màn chuī",
+        "ja": "Akikaze yo, akikaze yo, douka sotto fuite okure.",
+        "ko": "Gaeulbarama, gaeulbarama, salmyeosi bureodao.",
+        "en": "/ˈɔːɾʌm wˈɪnd dˈɪɹ ˈɔːɾʌm wˈɪnd blˈoʊ dʒˈɛntli/"
+      }
+    },
+    {
+      "start": 87.6,
+      "end": 92.5,
+      "vi": "Hãy thổi tan nỗi day dứt trong lòng con.",
+      "ja": "胸の奥の後ろめたさを吹き払っておくれ。",
+      "en": "Blow away the guilt in my heart.",
+      "cn": "吹去我心中的愧",
+      "ko": "내 마음속 미안함을 날려다오.",
+      "reading": {
+        "cn": "chuī qù wǒ xīn zhōng de kuì",
+        "ja": "Mune no oku no ushirometasa o fukiharatte okure.",
+        "ko": "Nae maeumsok mianhameul nallyeodao.",
+        "en": "/blˈoʊ ɐwˈeɪ ðə ɡˈɪlt ɪn maɪ hˈɑːɹt/"
+      }
+    },
+    {
+      "start": 92.5,
+      "end": 97.6,
+      "vi": "Năm tháng trôi qua, người càng thêm tiều tụy.",
+      "ja": "年を追うごとにやつれていく。",
+      "en": "Year after year, we grow more worn.",
+      "cn": "一年一年人憔悴",
+      "ko": "해가 갈수록 점점 더 수척해지네.",
+      "reading": {
+        "cn": "yì nián yì nián rén qiáo cuì",
+        "ja": "Toshi o ou goto ni yatsurete iku.",
+        "ko": "Haega galsurok jeomjeom deo sucheokhaejine.",
+        "en": "/jˈɪɹ ˈæftɚ jˈɪɹ wiː ɡɹˈoʊ mˈoːɹ wˈoːɹn/"
+      }
+    },
+    {
+      "start": 97.6,
+      "end": 102.7,
+      "vi": "Vì ai mà tóc cha mẹ bạc trắng?",
+      "ja": "父と母の髪は誰のために白くなったのだろう。",
+      "en": "For whose sake has my parents’ hair turned white?",
+      "cn": "爹娘的发白了为谁",
+      "ko": "누구를 위해 부모님의 머리가 하얗게 세었을까?",
+      "reading": {
+        "cn": "diē niáng de fà bái le wèi shéi",
+        "ja": "Chichi to haha no kami wa dare no tame ni shiroku natta no darou.",
+        "ko": "Nugureul wihae bumonimui meoriga hayake seeosseulkka?",
+        "en": "/fɔːɹ hˌuːz sˈeɪk hɐz maɪ pˈɛɹənts hˈɛɹ tˈɜːnd wˈaɪt/"
+      }
+    },
+    {
+      "start": 122.8,
+      "end": 127.8,
+      "vi": "Gió thu thổi về, năm đã sắp tàn.",
+      "ja": "秋風が吹き、今年も暮れようとしている。",
+      "en": "The autumn wind blows as the year draws to a close.",
+      "cn": "秋风吹来了年末的尾",
+      "ko": "가을바람이 불어오니 한 해도 저물어 가네.",
+      "reading": {
+        "cn": "qiū fēng chuī lái le nián mò de wěi",
+        "ja": "Akikaze ga fuki, kotoshi mo kureyou to shite iru.",
+        "ko": "Gaeulbarami bureooni han haedo jeomureo gane.",
+        "en": "/ðɪ ˈɔːɾʌm wˈɪnd blˈoʊz æz ðə jˈɪɹ dɹˈɔːz tʊ ɐ klˈoʊs/"
+      }
+    },
+    {
+      "start": 127.8,
+      "end": 132.9,
+      "vi": "Chẳng hay mình lại thêm một tuổi.",
+      "ja": "いつの間にか、また一つ年を重ねた。",
+      "en": "Before I knew it, I was another year older.",
+      "cn": "不知不觉又一岁",
+      "ko": "어느새 또 한 살을 먹었네.",
+      "reading": {
+        "cn": "bù zhī bù jué yòu yí suì",
+        "ja": "Itsu no ma ni ka, mata hitotsu toshi o kasaneta.",
+        "ko": "Eoneusae tto han sareul meogeonne.",
+        "en": "/bɪfˌoːɹ aɪ nˈuː ɪt aɪ wʌz ɐnˈʌðɚ jˈɪɹ ˈoʊldɚ/"
+      }
+    },
+    {
+      "start": 133,
+      "end": 138,
+      "vi": "Người phiêu bạt bao giờ mới về nhà?",
+      "ja": "さすらう人はいつ帰るのだろう。",
+      "en": "When will the wanderer come home?",
+      "cn": "漂泊的人何时归",
+      "ko": "떠도는 이는 언제쯤 돌아올까?",
+      "reading": {
+        "cn": "piāo bó de rén hé shí guī",
+        "ja": "Sasurau hito wa itsu kaeru no darou.",
+        "ko": "Tteodoneun ineun eonjejjeum doraolkka?",
+        "en": "/wˌɛn wɪl ðə wˈɑːndɚɹɚ kˈʌm hˈoʊm/"
+      }
+    },
+    {
+      "start": 138,
+      "end": 143.1,
+      "vi": "Bao năm sương gió nhuộm bạc đôi mày.",
+      "ja": "幾多の苦労で眉も白くなった。",
+      "en": "Years of hardship have silvered my brows.",
+      "cn": "一身风霜染了眉",
+      "ko": "모진 세월에 눈썹도 하얗게 세었네.",
+      "reading": {
+        "cn": "yì shēn fēng shuāng rǎn le méi",
+        "ja": "Ikuta no kurou de mayu mo shiroku natta.",
+        "ko": "Mojin sewore nunsseopdo hayake seeonne.",
+        "en": "/jˈɪɹz ʌv hˈɑːɹdʃɪp hæv sˈɪlvɚd maɪ bɹˈaʊz/"
+      }
+    },
+    {
+      "start": 143.2,
+      "end": 148.2,
+      "vi": "Lá rụng bay về phía dòng nước xa xăm.",
+      "ja": "落ち葉は遠くの川へと舞っていく。",
+      "en": "Fallen leaves drift toward distant waters.",
+      "cn": "落叶飘向了远方的水",
+      "ko": "낙엽은 저 멀리 물가로 날아가네.",
+      "reading": {
+        "cn": "luò yè piāo xiàng le yuǎn fāng de shuǐ",
+        "ja": "Ochiba wa tooku no kawa e to matte iku.",
+        "ko": "Nagyeobeun jeo meolli mulgaro naragane.",
+        "en": "/fˈɔːlən lˈiːvz dɹˈɪft təwˈɔːɹd dˈɪstənt wˈɔːɾɚz/"
+      }
+    },
+    {
+      "start": 148.2,
+      "end": 153.3,
+      "vi": "Chuyện xưa đã qua, khó lòng tìm lại.",
+      "ja": "過ぎ去った日々はもう取り戻せない。",
+      "en": "The past is gone and hard to recapture.",
+      "cn": "往事已去再难追",
+      "ko": "이미 지나간 날들은 되찾기 어렵네.",
+      "reading": {
+        "cn": "wǎng shì yǐ qù zài nán zhuī",
+        "ja": "Sugisatta hibi wa mou torimodosenai.",
+        "ko": "Imi jinagan naldeureun doechatgi eoryeopne.",
+        "en": "/ðə pˈæst ɪz ɡɔn ænd hˈɑːɹd tə ɹɪkˈæptʃɚ/"
+      }
+    },
+    {
+      "start": 153.4,
+      "end": 158.2,
+      "vi": "Suốt chặng đường có đắng cay, có cả nước mắt.",
+      "ja": "ここまで苦労も涙もあった。",
+      "en": "There have been hardships and tears along the way.",
+      "cn": "一路有苦也有泪",
+      "ko": "오는 길에 고생도 눈물도 있었지.",
+      "reading": {
+        "cn": "yí lù yǒu kǔ yě yǒu lèi",
+        "ja": "Koko made kurou mo namida mo atta.",
+        "ko": "Oneun gire gosaengdo nunmuldo isseotji.",
+        "en": "/ðɛɹ hɐvbɪn hˈɑːɹdʃɪps ænd tˈɪɹz ɐlˈɑːŋ ðə wˈeɪ/"
+      }
+    },
+    {
+      "start": 158.2,
+      "end": 163.2,
+      "vi": "Chỉ có gia đình vẫn đợi bạn trở về.",
+      "ja": "帰りを待ってくれるのは家族だけ。",
+      "en": "Only your family waits for you to come home.",
+      "cn": "唯有家人等你归",
+      "ko": "네가 돌아오길 기다리는 건 가족뿐이야.",
+      "reading": {
+        "cn": "wéi yǒu jiā rén děng nǐ guī",
+        "ja": "Kaeri o matte kureru no wa kazoku dake.",
+        "ko": "Nega doraogil gidarineun geon gajokppuniya.",
+        "en": "/ˈoʊnli jʊɹ fˈæmɪli wˈeɪts fɔːɹ juː tə kˈʌm hˈoʊm/"
+      }
+    },
+    {
+      "start": 163.2,
+      "end": 168.3,
+      "vi": "Gió thu ơi, gió thu, xin hãy thổi thật khẽ.",
+      "ja": "秋風よ、秋風よ、どうかそっと吹いておくれ。",
+      "en": "Autumn wind, dear autumn wind, blow gently.",
+      "cn": "秋风啊秋风你慢慢吹",
+      "ko": "가을바람아, 가을바람아, 살며시 불어다오.",
+      "reading": {
+        "cn": "qiū fēng a qiū fēng nǐ màn màn chuī",
+        "ja": "Akikaze yo, akikaze yo, douka sotto fuite okure.",
+        "ko": "Gaeulbarama, gaeulbarama, salmyeosi bureodao.",
+        "en": "/ˈɔːɾʌm wˈɪnd dˈɪɹ ˈɔːɾʌm wˈɪnd blˈoʊ dʒˈɛntli/"
+      }
+    },
+    {
+      "start": 168.4,
+      "end": 173.4,
+      "vi": "Hãy thổi tan bao nhọc nhằn của cha mẹ.",
+      "ja": "父と母の疲れを吹き払っておくれ。",
+      "en": "Blow away the weariness of my parents.",
+      "cn": "吹去爹娘的疲惫",
+      "ko": "부모님의 고단함을 날려다오.",
+      "reading": {
+        "cn": "chuī qù diē niáng de pí bèi",
+        "ja": "Chichi to haha no tsukare o fukiharatte okure.",
+        "ko": "Bumonimui godanhameul nallyeodao.",
+        "en": "/blˈoʊ ɐwˈeɪ ðə wˈɪɹɪnəs ʌv maɪ pˈɛɹənts/"
+      }
+    },
+    {
+      "start": 173.4,
+      "end": 178.4,
+      "vi": "Đợi khi tuyết trắng bay đầy trời,",
+      "ja": "白い雪が空いっぱいに舞う頃には、",
+      "en": "When snow fills the sky,",
+      "cn": "待到白雪洒满天",
+      "ko": "하얀 눈이 온 하늘에 흩날리면",
+      "reading": {
+        "cn": "dài dào bái xuě sǎ mǎn tiān",
+        "ja": "Shiroi yuki ga sora ippai ni mau koro ni wa,",
+        "ko": "Hayan nuni on haneure heutnallimyeon",
+        "en": "/wˌɛn snˈoʊ fˈɪlz ðə skˈaɪ/"
+      }
+    },
+    {
+      "start": 178.4,
+      "end": 183.5,
+      "vi": "Con nhất định sẽ về nhà bên cha mẹ.",
+      "ja": "きっと家に帰って、また二人のそばにいるよ。",
+      "en": "I’ll come home and be with you both again.",
+      "cn": "一定回家再相陪",
+      "ko": "꼭 집에 돌아가 다시 두 분 곁에 있을게요.",
+      "reading": {
+        "cn": "yí dìng huí jiā zài xiāng péi",
+        "ja": "Kitto ie ni kaette, mata futari no soba ni iru yo.",
+        "ko": "Kkok jibe doraga dasi du bun gyeote isseulgeyo.",
+        "en": "/aɪl kˈʌm hˈoʊm ænd biː wɪð juː bˈoʊθ ɐɡˈɛn/"
+      }
+    },
+    {
+      "start": 183.6,
+      "end": 188.4,
+      "vi": "Gió thu ơi, gió thu, xin hãy thổi thật khẽ.",
+      "ja": "秋風よ、秋風よ、どうかそっと吹いておくれ。",
+      "en": "Autumn wind, dear autumn wind, blow gently.",
+      "cn": "秋风啊秋风你慢慢吹",
+      "ko": "가을바람아, 가을바람아, 살며시 불어다오.",
+      "reading": {
+        "cn": "qiū fēng a qiū fēng nǐ màn màn chuī",
+        "ja": "Akikaze yo, akikaze yo, douka sotto fuite okure.",
+        "ko": "Gaeulbarama, gaeulbarama, salmyeosi bureodao.",
+        "en": "/ˈɔːɾʌm wˈɪnd dˈɪɹ ˈɔːɾʌm wˈɪnd blˈoʊ dʒˈɛntli/"
+      }
+    },
+    {
+      "start": 188.4,
+      "end": 193.5,
+      "vi": "Hãy thổi tan nỗi day dứt trong lòng con.",
+      "ja": "胸の奥の後ろめたさを吹き払っておくれ。",
+      "en": "Blow away the guilt in my heart.",
+      "cn": "吹去我心中的愧",
+      "ko": "내 마음속 미안함을 날려다오.",
+      "reading": {
+        "cn": "chuī qù wǒ xīn zhōng de kuì",
+        "ja": "Mune no oku no ushirometasa o fukiharatte okure.",
+        "ko": "Nae maeumsok mianhameul nallyeodao.",
+        "en": "/blˈoʊ ɐwˈeɪ ðə ɡˈɪlt ɪn maɪ hˈɑːɹt/"
+      }
+    },
+    {
+      "start": 193.6,
+      "end": 198.6,
+      "vi": "Năm tháng trôi qua, người càng thêm tiều tụy.",
+      "ja": "年を追うごとにやつれていく。",
+      "en": "Year after year, we grow more worn.",
+      "cn": "一年一年人憔悴",
+      "ko": "해가 갈수록 점점 더 수척해지네.",
+      "reading": {
+        "cn": "yì nián yì nián rén qiáo cuì",
+        "ja": "Toshi o ou goto ni yatsurete iku.",
+        "ko": "Haega galsurok jeomjeom deo sucheokhaejine.",
+        "en": "/jˈɪɹ ˈæftɚ jˈɪɹ wiː ɡɹˈoʊ mˈoːɹ wˈoːɹn/"
+      }
+    },
+    {
+      "start": 198.6,
+      "end": 203.6,
+      "vi": "Vì ai mà tóc cha mẹ bạc trắng?",
+      "ja": "父と母の髪は誰のために白くなったのだろう。",
+      "en": "For whose sake has my parents’ hair turned white?",
+      "cn": "爹娘的发白了为谁",
+      "ko": "누구를 위해 부모님의 머리가 하얗게 세었을까?",
+      "reading": {
+        "cn": "diē niáng de fà bái le wèi shéi",
+        "ja": "Chichi to haha no kami wa dare no tame ni shiroku natta no darou.",
+        "ko": "Nugureul wihae bumonimui meoriga hayake seeosseulkka?",
+        "en": "/fɔːɹ hˌuːz sˈeɪk hɐz maɪ pˈɛɹənts hˈɛɹ tˈɜːnd wˈaɪt/"
+      }
+    },
+    {
+      "start": 203.6,
+      "end": 208.7,
+      "vi": "Gió thu thổi về, năm đã sắp tàn.",
+      "ja": "秋風が吹き、今年も暮れようとしている。",
+      "en": "The autumn wind blows as the year draws to a close.",
+      "cn": "秋风吹来了年末的尾",
+      "ko": "가을바람이 불어오니 한 해도 저물어 가네.",
+      "reading": {
+        "cn": "qiū fēng chuī lái le nián mò de wěi",
+        "ja": "Akikaze ga fuki, kotoshi mo kureyou to shite iru.",
+        "ko": "Gaeulbarami bureooni han haedo jeomureo gane.",
+        "en": "/ðɪ ˈɔːɾʌm wˈɪnd blˈoʊz æz ðə jˈɪɹ dɹˈɔːz tʊ ɐ klˈoʊs/"
+      }
+    },
+    {
+      "start": 208.8,
+      "end": 213.8,
+      "vi": "Chẳng hay mình lại thêm một tuổi.",
+      "ja": "いつの間にか、また一つ年を重ねた。",
+      "en": "Before I knew it, I was another year older.",
+      "cn": "不知不觉又一岁",
+      "ko": "어느새 또 한 살을 먹었네.",
+      "reading": {
+        "cn": "bù zhī bù jué yòu yí suì",
+        "ja": "Itsu no ma ni ka, mata hitotsu toshi o kasaneta.",
+        "ko": "Eoneusae tto han sareul meogeonne.",
+        "en": "/bɪfˌoːɹ aɪ nˈuː ɪt aɪ wʌz ɐnˈʌðɚ jˈɪɹ ˈoʊldɚ/"
+      }
+    },
+    {
+      "start": 213.8,
+      "end": 218.8,
+      "vi": "Người phiêu bạt bao giờ mới về nhà?",
+      "ja": "さすらう人はいつ帰るのだろう。",
+      "en": "When will the wanderer come home?",
+      "cn": "漂泊的人何时归",
+      "ko": "떠도는 이는 언제쯤 돌아올까?",
+      "reading": {
+        "cn": "piāo bó de rén hé shí guī",
+        "ja": "Sasurau hito wa itsu kaeru no darou.",
+        "ko": "Tteodoneun ineun eonjejjeum doraolkka?",
+        "en": "/wˌɛn wɪl ðə wˈɑːndɚɹɚ kˈʌm hˈoʊm/"
+      }
+    },
+    {
+      "start": 218.8,
+      "end": 223.9,
+      "vi": "Bao năm sương gió nhuộm bạc đôi mày.",
+      "ja": "幾多の苦労で眉も白くなった。",
+      "en": "Years of hardship have silvered my brows.",
+      "cn": "一身风霜染了眉",
+      "ko": "모진 세월에 눈썹도 하얗게 세었네.",
+      "reading": {
+        "cn": "yì shēn fēng shuāng rǎn le méi",
+        "ja": "Ikuta no kurou de mayu mo shiroku natta.",
+        "ko": "Mojin sewore nunsseopdo hayake seeonne.",
+        "en": "/jˈɪɹz ʌv hˈɑːɹdʃɪp hæv sˈɪlvɚd maɪ bɹˈaʊz/"
+      }
+    }
+  ]
+}
