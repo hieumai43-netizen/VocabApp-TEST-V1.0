@@ -1,0 +1,10 @@
+VocabApp V2.1 — Community Review (bản thử nghiệm)
+1. Sao lưu D1, Worker và thư mục Pages hiện tại. Dùng môi trường test riêng nếu có thể.
+2. Cloudflare D1 > Console: chạy toàn bộ migration-v21.sql trên DB đang bind với Worker (DB). Không xóa bảng cũ.
+3. Worker: thay mã worker.mjs, giữ nguyên DB binding, FIREBASE_API_KEY, ADMIN_UID và các secret hiện có. Deploy.
+4. Pages: triển khai thư mục app mới. Firebase Authentication giữ nguyên; không cần Firestore hoặc rules mới. Đăng ký 4 tài khoản test thật, duyệt tài khoản trong Admin, vào Kiểm duyệt phụ đề và gán từng UID/email cùng tên và ngôn ngữ. Không dùng mật khẩu chung.
+5. Customer: mở bài có cues, phát đến một câu, nhấn Đề xuất sửa phụ đề, chọn ngôn ngữ và gửi. Chỉ sửa cue gốc đã có; phụ đề nhập riêng không được xuất lên thư viện. Giới hạn 20 đề xuất/ngày.
+6. Reviewer: Tài khoản > Kiểm duyệt phụ đề, nghe đoạn và xác nhận. Chỉ thấy ngôn ngữ được gán, không tự duyệt đề xuất của mình. Tiếng Việt chuyển thẳng Super Admin.
+7. Admin: Kiểm duyệt phụ đề > xác nhận cuối > Xuất JSON đã duyệt > tải từng file, sao lưu và thay đúng free-content/NN.json, deploy Pages lại. Nếu xung đột nội dung/mốc thời gian, dừng và đối chiếu thủ công. Không tự ghi file trên Pages.
+8. Kiểm thử bắt buộc: user chưa duyệt/bị khóa không gửi được; user thường không gán quyền/duyệt/xuất; reviewer khác ngôn ngữ không duyệt; admin không duyệt trước reviewer; gửi lặp bị chặn; duyệt hai lần bị chặn; xuất JSON giữ từ vựng và media; đăng xuất/đăng nhập lại; kiểm tra chức năng học/nghe/truyện/video cũ. Kiểm tra trên hai thiết bị.
+Giới hạn: chưa kiểm thử Firebase/D1 thật hoặc trình duyệt end-to-end; chưa có push cho review, chưa hỗ trợ thêm cue mới hoặc sửa thời gian, chưa có duyệt hàng loạt. Backend kiểm tra định dạng nhưng chưa đối chiếu cue với thư viện tĩnh cho tới khi xuất JSON. Danh sách quản trị giới hạn 200 đề xuất gần nhất, reviewer 100. Không có AI mới. Các tài khoản test phải tự tạo qua Firebase. Không đưa lên production trước khi test.

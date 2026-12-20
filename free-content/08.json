@@ -266,16 +266,106 @@
   "mediaType": "audio",
   "duration": "0:23",
   "language": "en",
-  "cues": [],
+  "cues": [
+    {
+      "start": 0.34,
+      "end": 3.44,
+      "vi": "Em từng là chiếc bóng bên ánh sáng của anh",
+      "ja": "君は僕の光に寄り添う影だった",
+      "en": "you were the shadow to my light",
+      "cn": "你曾是我光芒下的影子",
+      "ko": "너는 내 빛에 드리운 그림자였어"
+    },
+    {
+      "start": 3.44,
+      "end": 8.98,
+      "vi": "Em có cảm nhận được đôi ta không? Một vì sao khác",
+      "ja": "僕たちを感じていた？ もう一つの星",
+      "en": "did you feel us another star",
+      "cn": "你感受到我们的存在了吗？另一颗星",
+      "ko": "우리의 존재를 느꼈니? 또 하나의 별"
+    },
+    {
+      "start": 8.98,
+      "end": 14.145,
+      "vi": "Em dần biến mất, anh sợ mục tiêu của đôi ta khuất khỏi tầm mắt",
+      "ja": "君は消えてゆく、僕たちの目指すものが見えなくなるのが怖い",
+      "en": "you fade away afraid our aim is out of sight",
+      "cn": "你渐渐消失，我害怕我们的目标消失在视线之外",
+      "ko": "너는 점점 사라져 가고, 우리의 목표가 보이지 않게 될까 두려워"
+    },
+    {
+      "start": 14.145,
+      "end": 16.44,
+      "vi": "Anh muốn thấy đôi ta",
+      "ja": "僕たちが生きている姿を見たい",
+      "en": "Wanna see us",
+      "cn": "我想看到我们",
+      "ko": "우리의 모습을 보고 싶어"
+    },
+    {
+      "start": 18.02,
+      "end": 19.36,
+      "vi": "Vẫn sống",
+      "ja": "生きている",
+      "en": "alive",
+      "cn": "依然活着",
+      "ko": "살아 있는"
+    },
+    {
+      "start": 20.34,
+      "end": 22.68,
+      "vi": "Giờ em ở đâu?",
+      "ja": "今、君はどこにいるの？",
+      "en": "where are you now",
+      "cn": "你现在在哪里？",
+      "ko": "지금 넌 어디에 있니?"
+    }
+  ],
   "vocabNote": "Từ vựng theo chủ đề học, không phải lời bài hát.",
-  "note": "Từ vựng theo chủ đề bài hát. Nhập phụ đề LRC, SRT, VTT hoặc JSON có mốc thời gian để học song ngữ theo nhạc.",
+  "note": "Phụ đề song ngữ theo mốc thời gian từ SRT.",
   "rows": [
     {
-      "vi": "Luyện nghe đoạn nhạc tiếng Anh và làm quen với từ vựng về âm nhạc, cảm xúc và kỹ năng nghe.",
-      "ja": "英語の音楽を聴き、音楽、感情、リスニングに関する語彙に親しもう。",
-      "en": "Listen to this English music clip and explore vocabulary about music, feelings and listening.",
-      "cn": "听英文音乐片段，学习音乐、情感和听力方面的词汇。",
-      "ko": "영어 음악을 들으며 음악, 감정, 듣기에 관한 어휘를 익혀 보자."
+      "vi": "Em từng là chiếc bóng bên ánh sáng của anh",
+      "ja": "君は僕の光に寄り添う影だった",
+      "en": "you were the shadow to my light",
+      "cn": "你曾是我光芒下的影子",
+      "ko": "너는 내 빛에 드리운 그림자였어"
+    },
+    {
+      "vi": "Em có cảm nhận được đôi ta không? Một vì sao khác",
+      "ja": "僕たちを感じていた？ もう一つの星",
+      "en": "did you feel us another star",
+      "cn": "你感受到我们的存在了吗？另一颗星",
+      "ko": "우리의 존재를 느꼈니? 또 하나의 별"
+    },
+    {
+      "vi": "Em dần biến mất, anh sợ mục tiêu của đôi ta khuất khỏi tầm mắt",
+      "ja": "君は消えてゆく、僕たちの目指すものが見えなくなるのが怖い",
+      "en": "you fade away afraid our aim is out of sight",
+      "cn": "你渐渐消失，我害怕我们的目标消失在视线之外",
+      "ko": "너는 점점 사라져 가고, 우리의 목표가 보이지 않게 될까 두려워"
+    },
+    {
+      "vi": "Anh muốn thấy đôi ta",
+      "ja": "僕たちが生きている姿を見たい",
+      "en": "Wanna see us",
+      "cn": "我想看到我们",
+      "ko": "우리의 모습을 보고 싶어"
+    },
+    {
+      "vi": "Vẫn sống",
+      "ja": "生きている",
+      "en": "alive",
+      "cn": "依然活着",
+      "ko": "살아 있는"
+    },
+    {
+      "vi": "Giờ em ở đâu?",
+      "ja": "今、君はどこにいるの？",
+      "en": "where are you now",
+      "cn": "你现在在哪里？",
+      "ko": "지금 넌 어디에 있니?"
     }
   ]
 }

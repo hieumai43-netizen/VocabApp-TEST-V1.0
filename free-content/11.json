@@ -388,260 +388,1349 @@
   "language": "vi",
   "cues": [
     {
-      "start": 0,
-      "end": 12.75,
-      "vi": "Lời thề vườn đào",
-      "ja": "桃園の誓い",
-      "en": "Oath of the Peach Garden",
-      "cn": "桃园之誓",
-      "ko": "도원결의"
+      "start": 2.88,
+      "end": 4.75,
+      "vi": "nếu cùng 2 người anh em kết nghĩa",
+      "ja": "義兄弟二人と共に",
+      "en": "With two sworn brothers",
+      "cn": "如果和两位结义兄弟",
+      "ko": "의형제 두 사람과 함께"
     },
     {
-      "start": 12.75,
-      "end": 21.875,
-      "vi": "Loạn Khăn Vàng",
-      "ja": "黄巾の乱",
-      "en": "Yellow Turban Rebellion",
-      "cn": "黄巾之乱",
-      "ko": "황건적의 난"
+      "start": 4.75,
+      "end": 6.04,
+      "vi": "gây dựng được một cơ đồ",
+      "ja": "一つの大業を築いたなら",
+      "en": "you built a great enterprise,",
+      "cn": "建立了一番基业",
+      "ko": "큰 기반을 일구었다면"
     },
     {
-      "start": 21.875,
-      "end": 32.25,
-      "vi": "Ba người xa lạ",
-      "ja": "三人の見知らぬ者",
-      "en": "Three strangers",
-      "cn": "三个陌生人",
-      "ko": "세 명의 낯선 사람"
+      "start": 6.08,
+      "end": 8.54,
+      "vi": "bạn có dám đem cả cơ đồ ấy đi đánh cược",
+      "ja": "そのすべてを賭ける勇気があるだろうか",
+      "en": "would you dare risk it all",
+      "cn": "你敢拿整个基业去赌吗",
+      "ko": "그 모든 것을 걸 용기가 있을까"
     },
     {
-      "start": 32.25,
-      "end": 44,
-      "vi": "Vườn đào kết nghĩa",
-      "ja": "桃園で義兄弟となる",
-      "en": "Brotherhood in the Peach Garden",
-      "cn": "桃园结义",
-      "ko": "복숭아밭에서 의형제를 맺다"
+      "start": 8.54,
+      "end": 9.84,
+      "vi": "để báo thù Cho họ không",
+      "ja": "彼らの仇を討つために",
+      "en": "to avenge them?",
+      "cn": "只为替他们报仇",
+      "ko": "그들의 원수를 갚기 위해"
     },
     {
-      "start": 44,
-      "end": 54.25,
-      "vi": "Đổng Trác lộng quyền",
-      "ja": "董卓の専横",
-      "en": "Dong Zhuo abuses power",
-      "cn": "董卓专权",
-      "ko": "동탁의 전횡"
+      "start": 9.84,
+      "end": 12.08,
+      "vi": "đó là lựa chọn đau đớn nhất trong đời Lưu bị",
+      "ja": "それは劉備の生涯で最も苦しい選択だった",
+      "en": "It was the most painful choice of Liu Bei's life.",
+      "cn": "这是刘备一生中最痛苦的选择",
+      "ko": "그것은 유비의 생애에서 가장 고통스러운 선택이었다"
     },
     {
-      "start": 54.25,
-      "end": 63.5,
-      "vi": "Tào Tháo và Lưu Bị",
-      "ja": "曹操と劉備",
-      "en": "Cao Cao and Liu Bei",
-      "cn": "曹操与刘备",
-      "ko": "조조와 유비"
+      "start": 12.6,
+      "end": 14.41,
+      "vi": "chuyện bắt đầu vào những năm cuối đời Đông Hán",
+      "ja": "物語は後漢末期に始まる",
+      "en": "The story begins in the final years of the Eastern Han.",
+      "cn": "故事始于东汉末年",
+      "ko": "이야기는 후한 말기에 시작된다"
     },
     {
-      "start": 63.5,
-      "end": 74.25,
-      "vi": "Luận anh hùng",
-      "ja": "英雄を語る",
-      "en": "Discussing heroes",
-      "cn": "煮酒论英雄",
-      "ko": "영웅을 논하다"
+      "start": 14.41,
+      "end": 15.27,
+      "vi": "triều đình mục nát",
+      "ja": "朝廷は腐敗し",
+      "en": "The court was corrupt,",
+      "cn": "朝廷腐败",
+      "ko": "조정은 부패했고"
     },
     {
-      "start": 74.25,
-      "end": 84.375,
-      "vi": "Hai ngả đường",
-      "ja": "二つの道",
-      "en": "Two different paths",
-      "cn": "两条不同的道路",
-      "ko": "서로 다른 두 갈래 길"
+      "start": 15.27,
+      "end": 17.62,
+      "vi": "dân đói khổ quân khăn vàng nổi dậy khắp nơi",
+      "ja": "民は飢え、黄巾の乱が各地で起きた",
+      "en": "the people starved, and Yellow Turban rebels rose everywhere.",
+      "cn": "百姓饥苦，黄巾军四处起义",
+      "ko": "백성은 굶주리고 황건적이 곳곳에서 봉기했다"
     },
     {
-      "start": 84.375,
-      "end": 94.25,
-      "vi": "Trận Quan Độ",
-      "ja": "官渡の戦い",
-      "en": "Battle of Guandu",
-      "cn": "官渡之战",
-      "ko": "관도 대전"
+      "start": 17.62,
+      "end": 19.14,
+      "vi": "trước một tờ cáo thị chiêu binh",
+      "ja": "兵を募る布告の前で",
+      "en": "Before a recruitment notice,",
+      "cn": "在一张募兵告示前",
+      "ko": "모병 공고 앞에서"
     },
     {
-      "start": 94.25,
-      "end": 103.75,
-      "vi": "Ba lần đến lều tranh",
-      "ja": "三顧の礼",
-      "en": "Three visits to the thatched cottage",
-      "cn": "三顾茅庐",
-      "ko": "삼고초려"
+      "start": 19.14,
+      "end": 21.227,
+      "vi": "người bán giày cỏ tên Lưu bị đứng thở dài",
+      "ja": "草鞋売りの劉備がため息をついていた",
+      "en": "a straw sandal seller named Liu Bei sighed.",
+      "cn": "卖草鞋的刘备站着叹气",
+      "ko": "짚신 장수 유비가 한숨을 쉬고 있었다"
     },
     {
-      "start": 103.75,
-      "end": 114.875,
-      "vi": "Ngọa Long",
-      "ja": "臥龍",
-      "en": "The Sleeping Dragon",
-      "cn": "卧龙",
-      "ko": "와룡"
+      "start": 21.88,
+      "end": 23.899,
+      "vi": "một giọng nói sang sảng cất lên sau lưng",
+      "ja": "背後から力強い声が響いた",
+      "en": "A booming voice rang out behind him.",
+      "cn": "身后传来洪亮的声音",
+      "ko": "뒤에서 우렁찬 목소리가 들렸다"
     },
     {
-      "start": 114.875,
-      "end": 125.125,
-      "vi": "Kế Long Trung",
-      "ja": "隆中対",
-      "en": "The Longzhong Plan",
-      "cn": "隆中对",
-      "ko": "융중 대책"
+      "start": 23.899,
+      "end": 25.9,
+      "vi": "đại trượng phu SAO lại đứng đây than thở",
+      "ja": "大丈夫がなぜここで嘆いているのか",
+      "en": "Why does a real man stand here lamenting?",
+      "cn": "大丈夫为何在此叹息？",
+      "ko": "대장부가 어찌 여기서 탄식하는가"
     },
     {
-      "start": 125.125,
-      "end": 134.75,
-      "vi": "Chạy về phương Nam",
-      "ja": "南へ逃れる",
-      "en": "Fleeing south",
-      "cn": "南下避难",
-      "ko": "남쪽으로 피신하다"
+      "start": 25.9,
+      "end": 27.0,
+      "vi": "người ấy là Trương phi",
+      "ja": "その男は張飛だった",
+      "en": "The man was Zhang Fei.",
+      "cn": "此人正是张飞",
+      "ko": "그 사람은 장비였다"
     },
     {
-      "start": 134.75,
-      "end": 144.875,
-      "vi": "Trường Bản",
-      "ja": "長坂",
-      "en": "Changban",
-      "cn": "长坂",
-      "ko": "장판"
+      "start": 27.0,
+      "end": 29.76,
+      "vi": "rồi họ gặp quan Vũ một tráng sĩ mặt đỏ râu dài",
+      "ja": "やがて赤い顔と長いひげの豪傑、関羽に出会った",
+      "en": "They then met Guan Yu, a red-faced warrior with a long beard.",
+      "cn": "随后他们遇见了红脸长须的壮士关羽",
+      "ko": "이어서 붉은 얼굴에 긴 수염을 지닌 장수 관우를 만났다"
     },
     {
-      "start": 144.875,
-      "end": 155.5,
-      "vi": "Liên minh Tôn – Lưu",
-      "ja": "孫権と劉備の同盟",
-      "en": "The Sun–Liu alliance",
-      "cn": "孙刘联盟",
-      "ko": "손권과 유비의 동맹"
+      "start": 29.76,
+      "end": 31.601,
+      "vi": "BA người vừa gặp đã tâm đầu ý hợp",
+      "ja": "三人はすぐに意気投合した",
+      "en": "The three immediately hit it off.",
+      "cn": "三人一见如故",
+      "ko": "세 사람은 만나자마자 뜻이 통했다"
     },
     {
-      "start": 155.5,
-      "end": 165.5,
-      "vi": "Kế trá hàng",
-      "ja": "偽りの降伏",
-      "en": "The feigned surrender",
-      "cn": "诈降之计",
-      "ko": "거짓 항복의 계책"
+      "start": 32.04,
+      "end": 34.077,
+      "vi": "trong vườn đào họ thắp hương kết nghĩa",
+      "ja": "桃園で香をたき、義兄弟の契りを結んだ",
+      "en": "In a peach garden they burned incense and swore brotherhood.",
+      "cn": "他们在桃园焚香结义",
+      "ko": "복숭아밭에서 향을 피우고 의형제를 맺었다"
     },
     {
-      "start": 165.5,
-      "end": 175.875,
-      "vi": "Đại chiến Xích Bích",
-      "ja": "赤壁の戦い",
-      "en": "Battle of Red Cliffs",
-      "cn": "赤壁之战",
-      "ko": "적벽대전"
+      "start": 34.077,
+      "end": 36.71,
+      "vi": "tuy không sinh cùng ngày cùng tháng cùng năm",
+      "ja": "生まれた年、月、日は違っても",
+      "en": "Though born in different years, months and days,",
+      "cn": "虽不求同年同月同日生",
+      "ko": "비록 같은 해 같은 달 같은 날 태어나지 않았으나"
     },
     {
-      "start": 175.875,
-      "end": 187.125,
-      "vi": "Đường Hoa Dung",
-      "ja": "華容道",
-      "en": "Huarong Road",
-      "cn": "华容道",
-      "ko": "화용도"
+      "start": 36.71,
+      "end": 39.28,
+      "vi": "nhưng nguyện chết cùng năm cùng tháng cùng ngày",
+      "ja": "同じ年、月、日に死ぬことを誓った",
+      "en": "they vowed to die on the same day.",
+      "cn": "但愿同年同月同日死",
+      "ko": "같은 해 같은 달 같은 날 죽기를 맹세했다"
     },
     {
-      "start": 187.125,
-      "end": 197.5,
-      "vi": "Kinh Châu",
-      "ja": "荊州",
-      "en": "Jingzhou",
-      "cn": "荆州",
-      "ko": "형주"
+      "start": 39.28,
+      "end": 42.688,
+      "vi": "khi ấy cả BA đều tin rằng kẻ thù lớn nhất đang chờ họ",
+      "ja": "その時三人は最大の敵が待つ場所は",
+      "en": "At the time, all three believed their greatest enemy awaited them",
+      "cn": "当时三人都相信最大的敌人正等着他们",
+      "ko": "당시 세 사람은 가장 큰 적이 기다리는 곳이"
     },
     {
-      "start": 197.5,
-      "end": 207.875,
-      "vi": "Mất Kinh Châu",
-      "ja": "荊州を失う",
-      "en": "The loss of Jingzhou",
-      "cn": "失去荆州",
-      "ko": "형주를 잃다"
+      "start": 42.688,
+      "end": 43.488,
+      "vi": "ngoài chiến trường",
+      "ja": "戦場だと信じていた",
+      "en": "on the battlefield.",
+      "cn": "在战场上",
+      "ko": "전장이라고 믿었다"
     },
     {
-      "start": 207.875,
-      "end": 218.125,
-      "vi": "Ngụy và Thục",
-      "ja": "魏と蜀",
-      "en": "Wei and Shu",
-      "cn": "魏与蜀",
-      "ko": "위와 촉"
+      "start": 43.84,
+      "end": 45.28,
+      "vi": "quân khăn vàng tan kinh thành",
+      "ja": "黄巾軍が崩壊すると、都は",
+      "en": "After the Yellow Turbans dispersed, the capital",
+      "cn": "黄巾军瓦解后，京城",
+      "ko": "황건군이 무너지자 수도는"
     },
     {
-      "start": 218.125,
-      "end": 227.875,
-      "vi": "Lời thề năm cũ",
-      "ja": "かつての誓い",
-      "en": "The oath of years past",
-      "cn": "昔日的誓言",
-      "ko": "지난날의 맹세"
+      "start": 45.28,
+      "end": 46.38,
+      "vi": "lại rơi vào Tay Đổng Trác",
+      "ja": "董卓の手に落ちた",
+      "en": "fell into Dong Zhuo's hands.",
+      "cn": "又落入董卓手中",
+      "ko": "동탁의 손에 넘어갔다"
     },
     {
-      "start": 227.875,
-      "end": 240.25,
-      "vi": "Lửa Di Lăng",
-      "ja": "夷陵の炎",
-      "en": "The fires of Yiling",
-      "cn": "夷陵之火",
-      "ko": "이릉의 불길"
+      "start": 46.38,
+      "end": 49.2,
+      "vi": "hắn phế vua lập vua mặc sức lộng hành 18 lộ",
+      "ja": "彼は皇帝を廃立し、横暴を極めた。十八路の",
+      "en": "He deposed and installed emperors at will. Eighteen",
+      "cn": "他废立皇帝，肆意专权。十八路",
+      "ko": "그는 황제를 폐하고 세우며 전횡을 일삼았다. 열여덟 진영의"
     },
     {
-      "start": 240.25,
-      "end": 251.875,
-      "vi": "Thành Bạch Đế",
-      "ja": "白帝城",
-      "en": "Baidicheng",
-      "cn": "白帝城",
-      "ko": "백제성"
+      "start": 49.2,
+      "end": 50.471,
+      "vi": "chư hầu kéo đến đánh",
+      "ja": "諸侯が討伐に集まった",
+      "en": "warlords gathered to fight him.",
+      "cn": "诸侯前来讨伐",
+      "ko": "제후들이 토벌에 나섰다"
     },
     {
-      "start": 251.875,
-      "end": 263.125,
-      "vi": "Bắc phạt",
-      "ja": "北伐",
-      "en": "Northern expeditions",
-      "cn": "北伐",
-      "ko": "북벌"
+      "start": 50.471,
+      "end": 52.22,
+      "vi": "nhưng mỗi người đều có tính toán riêng",
+      "ja": "しかし各自に思惑があり",
+      "en": "But each had his own agenda,",
+      "cn": "但各怀心思",
+      "ko": "하지만 각자 속셈이 있었고"
     },
     {
-      "start": 263.125,
-      "end": 273.75,
-      "vi": "Gò Ngũ Trượng",
-      "ja": "五丈原",
-      "en": "Wuzhang Plains",
-      "cn": "五丈原",
-      "ko": "오장원"
+      "start": 52.22,
+      "end": 53.595,
+      "vi": "liên Minh nhanh chóng tan rã",
+      "ja": "連合はすぐに崩壊した",
+      "en": "and the alliance quickly fell apart.",
+      "cn": "联盟很快瓦解",
+      "ko": "연합은 곧 와해되었다"
     },
     {
-      "start": 273.75,
-      "end": 284.375,
-      "vi": "Nhà Tấn",
-      "ja": "晋王朝",
-      "en": "Jin dynasty",
-      "cn": "晋朝",
-      "ko": "진나라"
+      "start": 54.075,
+      "end": 57.12,
+      "vi": "giữa thời loạn ấy Tào Tháo đón vua hiến đế về hứa đô",
+      "ja": "乱世の中、曹操は献帝を許都に迎えた",
+      "en": "Amid the chaos, Cao Cao brought Emperor Xian to Xu.",
+      "cn": "乱世中，曹操迎汉献帝至许都",
+      "ko": "난세 속에서 조조는 헌제를 허도로 맞아들였다"
     },
     {
-      "start": 284.375,
-      "end": 300,
-      "vi": "Thiên hạ hợp nhất",
-      "ja": "天下統一",
-      "en": "The realm reunified",
-      "cn": "天下统一",
-      "ko": "천하통일"
+      "start": 57.12,
+      "end": 59.28,
+      "vi": "từ đây ông có thể nhân danh thiên tử",
+      "ja": "これにより天子の名を借りて",
+      "en": "From then on, in the emperor's name,",
+      "cn": "从此他可以借天子之名",
+      "ko": "이로써 천자의 이름으로"
+    },
+    {
+      "start": 59.28,
+      "end": 60.289,
+      "vi": "mà Ra lệnh Cho chư hầu",
+      "ja": "諸侯に命令できるようになった",
+      "en": "he could issue orders to the warlords.",
+      "cn": "号令诸侯",
+      "ko": "제후들에게 명령할 수 있었다"
+    },
+    {
+      "start": 60.289,
+      "end": 62.298,
+      "vi": "còn lưu bị hết mất thành lại phải đi ngưng",
+      "ja": "一方、劉備は城を失うたびに",
+      "en": "Meanwhile, Liu Bei kept losing cities and had to",
+      "cn": "而刘备屡次失城，只得",
+      "ko": "한편 유비는 성을 잃을 때마다"
+    },
+    {
+      "start": 62.298,
+      "end": 63.098,
+      "vi": "nhờ người khác",
+      "ja": "他人を頼らざるを得なかった",
+      "en": "seek refuge with others.",
+      "cn": "投靠他人",
+      "ko": "다른 사람에게 의지해야 했다"
+    },
+    {
+      "start": 63.315,
+      "end": 66.34,
+      "vi": "một hôm Tào Tháo mời Lưu bị uống rượu rồi bất ngờ nói",
+      "ja": "ある日曹操は劉備を酒に招き、突然言った",
+      "en": "One day Cao Cao invited Liu Bei for wine and suddenly said,",
+      "cn": "一天曹操邀刘备饮酒，突然说道",
+      "ko": "어느 날 조조는 유비를 술자리에 초대해 갑자기 말했다"
+    },
+    {
+      "start": 66.34,
+      "end": 69.28,
+      "vi": "anh hùng trong thiên hạ ngày nay chỉ có ông và ta thôi",
+      "ja": "今の天下の英雄は君と私だけだ",
+      "en": "The only heroes in the realm today are you and I.",
+      "cn": "当今天下英雄，唯有你我二人",
+      "ko": "오늘날 천하의 영웅은 그대와 나뿐이오"
+    },
+    {
+      "start": 69.28,
+      "end": 71.56,
+      "vi": "Lưu bị giật mình đánh rơi cả đũa may thay",
+      "ja": "劉備は驚いて箸を落とした。幸いにも",
+      "en": "Startled, Liu Bei dropped his chopsticks. Fortunately,",
+      "cn": "刘备大惊，筷子落地。幸好",
+      "ko": "유비는 놀라 젓가락을 떨어뜨렸다. 다행히"
+    },
+    {
+      "start": 71.56,
+      "end": 73.644,
+      "vi": "đúng lúc ấy một tiếng sấm vang lên",
+      "ja": "ちょうどその時、雷が鳴った",
+      "en": "just then thunder struck.",
+      "cn": "此时恰好响起一声惊雷",
+      "ko": "마침 그때 천둥이 울렸다"
+    },
+    {
+      "start": 74.084,
+      "end": 76.83,
+      "vi": "Lưu bị liền lấy cơ sở sấm để che giấu nỗi kinh hoàng",
+      "ja": "劉備は雷を恐れたふりをして動揺を隠した",
+      "en": "Liu Bei pretended to fear the thunder to hide his terror.",
+      "cn": "刘备便借怕雷掩饰内心的惊恐",
+      "ko": "유비는 천둥이 무서운 척하며 놀란 마음을 감췄다"
+    },
+    {
+      "start": 76.83,
+      "end": 79.18,
+      "vi": "ông hiểu Tào Tháo đã nhìn thấu trí lớn của mình",
+      "ja": "曹操に自分の大志を見抜かれたと悟った",
+      "en": "He realized Cao Cao had seen through his ambition.",
+      "cn": "他明白曹操已看透自己的雄心",
+      "ko": "그는 조조가 자신의 큰 뜻을 꿰뚫어 보았음을 깨달았다"
+    },
+    {
+      "start": 79.18,
+      "end": 81.03999999999999,
+      "vi": "ít lâu sau ông tìm cách rời đi",
+      "ja": "ほどなくして彼は去る方法を探した",
+      "en": "Soon afterward he sought a way to leave.",
+      "cn": "不久后他设法离开",
+      "ko": "얼마 후 그는 떠날 방법을 찾았다"
+    },
+    {
+      "start": 81.03999999999999,
+      "end": 82.441,
+      "vi": "2 người từng ngồi Chung bàn rượu",
+      "ja": "かつて同じ酒席にいた二人は",
+      "en": "The two who once shared a table of wine",
+      "cn": "曾经同席饮酒的两人",
+      "ko": "한때 같은 술자리에 앉았던 두 사람은"
+    },
+    {
+      "start": 82.441,
+      "end": 83.755,
+      "vi": "từ đó trở thành đối thủ",
+      "ja": "それ以来、敵同士となった",
+      "en": "became rivals from then on.",
+      "cn": "从此成为对手",
+      "ko": "그때부터 적수가 되었다"
+    },
+    {
+      "start": 84.196,
+      "end": 86.64,
+      "vi": "tại quan độ Tào Tháo dùng quân ít đánh quân nhiều",
+      "ja": "官渡で曹操は少数の兵で大軍に対抗した",
+      "en": "At Guandu, Cao Cao faced a larger army with fewer troops.",
+      "cn": "官渡之战中，曹操以少敌多",
+      "ko": "관도에서 조조는 적은 병력으로 대군에 맞섰다"
+    },
+    {
+      "start": 86.64,
+      "end": 87.679,
+      "vi": "ông bất ngờ tập kích",
+      "ja": "彼は奇襲をかけた",
+      "en": "He launched a surprise attack",
+      "cn": "他突然袭击",
+      "ko": "그는 기습을 감행했다"
+    },
+    {
+      "start": 87.679,
+      "end": 90.299,
+      "vi": "kho lương của viên Thiệu ở ô sào lương thảo cháy sạch",
+      "ja": "烏巣の袁紹の兵糧庫を焼き尽くした",
+      "en": "on Yuan Shao's supply depot at Wuchao, burning the provisions.",
+      "cn": "袁绍在乌巢的粮仓，粮草被烧光",
+      "ko": "오소에 있던 원소의 군량 창고를 불태웠다"
+    },
+    {
+      "start": 90.299,
+      "end": 91.62,
+      "vi": "đại quân viên Thiệu tan vỡ",
+      "ja": "袁紹の大軍は崩壊した",
+      "en": "Yuan Shao's great army collapsed.",
+      "cn": "袁绍大军溃败",
+      "ko": "원소의 대군은 무너졌다"
+    },
+    {
+      "start": 91.62,
+      "end": 93.523,
+      "vi": "con đường làm chủ phương Bắc đã mở Ra",
+      "ja": "北方を制する道が開かれた",
+      "en": "The way to controlling the north was open.",
+      "cn": "称霸北方的道路就此打开",
+      "ko": "북방을 장악할 길이 열렸다"
+    },
+    {
+      "start": 93.99600000000001,
+      "end": 96.382,
+      "vi": "trong khi đó lưu bị vẫn chưa có một mảnh đất",
+      "ja": "その頃、劉備にはまだ土地がなかった",
+      "en": "Meanwhile, Liu Bei still had no territory",
+      "cn": "与此同时，刘备仍没有一块土地",
+      "ko": "그 무렵 유비에게는 아직 땅이 없었다"
+    },
+    {
+      "start": 96.382,
+      "end": 97.12899999999999,
+      "vi": "đứng chân vững chắc",
+      "ja": "確かな足場となるような土地が",
+      "en": "where he could establish a firm foothold.",
+      "cn": "可以稳稳立足",
+      "ko": "안정적으로 자리 잡을 만한 땅이"
+    },
+    {
+      "start": 97.12899999999999,
+      "end": 99.16,
+      "vi": "nghe danh một người Tày ẩn cư ở Long Trung",
+      "ja": "隆中に隠居する賢人の評判を聞き",
+      "en": "Hearing of a talented recluse in Longzhong,",
+      "cn": "听闻隆中隐居着一位贤才",
+      "ko": "융중에 은거하는 인재의 명성을 듣고"
+    },
+    {
+      "start": 99.16,
+      "end": 101.5,
+      "vi": "ông cùng 2 em BA lần tìm đến lều tranh",
+      "ja": "二人の弟と三度その草庵を訪ねた",
+      "en": "he visited the thatched cottage three times with his two brothers.",
+      "cn": "他与两位义弟三顾茅庐",
+      "ko": "두 의동생과 함께 초가집을 세 번 찾아갔다"
+    },
+    {
+      "start": 101.5,
+      "end": 103.12299999999999,
+      "vi": "lần thứ BA chủ nhà đang ngủ",
+      "ja": "三度目には主人が眠っていた",
+      "en": "On the third visit, the host was asleep.",
+      "cn": "第三次到访时，主人正在睡觉",
+      "ko": "세 번째 방문 때 주인은 잠들어 있었다"
+    },
+    {
+      "start": 103.453,
+      "end": 105.68,
+      "vi": "Trương Phi nóng ruột đòi châm lửa đốt nhà",
+      "ja": "張飛はしびれを切らし、家に火をつけようとした",
+      "en": "Impatient, Zhang Fei wanted to set the house on fire.",
+      "cn": "张飞心急，嚷着要放火烧屋",
+      "ko": "장비는 조급해져 집에 불을 지르려 했다"
+    },
+    {
+      "start": 105.68,
+      "end": 107.68,
+      "vi": "Lưu bị ngăn lại rồi lặng lẽ đứng chờ",
+      "ja": "劉備は止めて静かに待った",
+      "en": "Liu Bei stopped him and waited quietly.",
+      "cn": "刘备拦住他，静静等候",
+      "ko": "유비는 그를 말리고 조용히 기다렸다"
+    },
+    {
+      "start": 107.68,
+      "end": 109.24000000000001,
+      "vi": "người khiến ông kiên nhẫn đến vậy",
+      "ja": "彼をこれほど辛抱強くさせた人物は",
+      "en": "The man who inspired such patience",
+      "cn": "让他如此耐心的人",
+      "ko": "그토록 인내하게 만든 사람은"
+    },
+    {
+      "start": 109.24000000000001,
+      "end": 110.82,
+      "vi": "là gia Cát lượng tự Khổng Minh",
+      "ja": "諸葛亮、字は孔明だった",
+      "en": "was Zhuge Liang, courtesy name Kongming.",
+      "cn": "正是诸葛亮，字孔明",
+      "ko": "제갈량, 자는 공명이었다"
+    },
+    {
+      "start": 110.82,
+      "end": 111.593,
+      "vi": "khi tỉnh giấc",
+      "ja": "目を覚ますと",
+      "en": "Upon waking,",
+      "cn": "醒来后",
+      "ko": "잠에서 깨자"
+    },
+    {
+      "start": 111.593,
+      "end": 114.24600000000001,
+      "vi": "chàng thư sinh trẻ tuổi trải bản đồ trước mặt ông",
+      "ja": "若い書生は彼の前に地図を広げた",
+      "en": "the young scholar spread a map before him.",
+      "cn": "年轻书生在他面前展开地图",
+      "ko": "젊은 선비는 그의 앞에 지도를 펼쳤다"
+    },
+    {
+      "start": 114.75999999999999,
+      "end": 117.41,
+      "vi": "phía Bắc Tào Tháo đã mạnh phía đông Tôn quyền giữ vững",
+      "ja": "北では曹操が強く、東では孫権が守っている",
+      "en": "In the north Cao Cao was powerful, while in the east Sun Quan held",
+      "cn": "北方曹操势强，东方孙权牢牢守住",
+      "ko": "북쪽에는 조조가 강성하고 동쪽에는 손권이 지키고 있는"
+    },
+    {
+      "start": 117.41,
+      "end": 118.61,
+      "vi": "Giang Đông muốn sự nghiệp",
+      "ja": "江東を。大業を成すには",
+      "en": "Jiangdong. To build an enterprise,",
+      "cn": "江东。若想成就大业",
+      "ko": "강동이 있다. 대업을 이루려면"
+    },
+    {
+      "start": 118.61,
+      "end": 120.698,
+      "vi": "trước hết hãy liên Minh với Tôn quyền rồi chiếm",
+      "ja": "まず孫権と同盟し、それから",
+      "en": "first ally with Sun Quan, then seize",
+      "cn": "先与孙权结盟，再夺取",
+      "ko": "먼저 손권과 동맹을 맺고 이어서"
+    },
+    {
+      "start": 120.698,
+      "end": 121.86,
+      "vi": "lấy kinh châu và ích Châu",
+      "ja": "荊州と益州を取るべきだ",
+      "en": "Jingzhou and Yizhou.",
+      "cn": "荆州和益州",
+      "ko": "형주와 익주를 차지해야 한다"
+    },
+    {
+      "start": 121.86,
+      "end": 124.357,
+      "vi": "ngay trong căn lều nhỏ thế chân vạt đã hiện Ra",
+      "ja": "小さな草庵で三国鼎立の構想が現れた",
+      "en": "In that little cottage, the three-way balance of power took shape.",
+      "cn": "就在小小茅庐中，三足鼎立之势浮现",
+      "ko": "작은 초가집에서 삼국 정립의 구상이 모습을 드러냈다"
+    },
+    {
+      "start": 124.88,
+      "end": 127.38,
+      "vi": "chẳng bao lâu đại quân Tào Tháo tràn xuống phía Nam",
+      "ja": "ほどなく曹操の大軍が南下した",
+      "en": "Before long, Cao Cao's army swept south.",
+      "cn": "不久曹操大军南下",
+      "ko": "얼마 지나지 않아 조조의 대군이 남하했다"
+    },
+    {
+      "start": 127.38,
+      "end": 129.86,
+      "vi": "Lưu bị dẫn Theo dân chúng chạy nạn nên đi rất chậm",
+      "ja": "劉備は避難する民を伴い、進みが遅かった",
+      "en": "Liu Bei traveled slowly with fleeing civilians.",
+      "cn": "刘备带着逃难百姓，行进缓慢",
+      "ko": "유비는 피난민을 데리고 가느라 진군이 느렸다"
+    },
+    {
+      "start": 129.86,
+      "end": 131.9,
+      "vi": "tại trường bản giữa đám người hỗn loạn",
+      "ja": "長坂の混乱の中で",
+      "en": "At Changban, amid the chaos,",
+      "cn": "在长坂的混乱人群中",
+      "ko": "장판의 혼란 속에서"
+    },
+    {
+      "start": 131.9,
+      "end": 134.13,
+      "vi": "ông lạc mất đứa con trai còn nằm trong tã",
+      "ja": "まだ乳飲み子の息子とはぐれた",
+      "en": "he lost his infant son.",
+      "cn": "他与尚在襁褓中的儿子失散",
+      "ko": "그는 아직 강보에 싸인 아들을 잃어버렸다"
+    },
+    {
+      "start": 134.489,
+      "end": 136.22,
+      "vi": "triệu vân một mình một ngựa quay lại",
+      "ja": "趙雲は単騎で引き返した",
+      "en": "Zhao Yun rode back alone,",
+      "cn": "赵云单枪匹马返回",
+      "ko": "조운은 홀로 말을 타고 돌아갔다"
+    },
+    {
+      "start": 136.22,
+      "end": 138.25,
+      "vi": "ôm được a đầu phá vòng vây phía sau",
+      "ja": "阿斗を抱き、包囲を突破した",
+      "en": "rescued A Dou and broke through the encirclement.",
+      "cn": "抱起阿斗，冲出重围",
+      "ko": "아두를 안고 포위망을 돌파했다"
+    },
+    {
+      "start": 138.25,
+      "end": 140.447,
+      "vi": "Trương Phi đứng trên cầu quát vang như sấm",
+      "ja": "張飛は橋の上で雷のように叫んだ",
+      "en": "Zhang Fei stood on the bridge and roared like thunder.",
+      "cn": "张飞立于桥上，声如惊雷",
+      "ko": "장비는 다리 위에서 천둥처럼 고함쳤다"
+    },
+    {
+      "start": 140.447,
+      "end": 142.067,
+      "vi": "quân Tào thấy bụi mù sau rừng",
+      "ja": "曹操軍は林の奥に砂ぼこりを見て",
+      "en": "Cao Cao's troops saw dust rising behind the woods",
+      "cn": "曹军看见树林后尘土飞扬",
+      "ko": "조조군은 숲 뒤로 먼지가 일어나는 것을 보고"
+    },
+    {
+      "start": 142.067,
+      "end": 144.29,
+      "vi": "ngờ có mai phục chẳng AI dám tiến lên",
+      "ja": "伏兵を疑い、誰も進めなかった",
+      "en": "and suspected an ambush; none dared advance.",
+      "cn": "疑有伏兵，无人敢上前",
+      "ko": "매복을 의심해 아무도 나아가지 못했다"
+    },
+    {
+      "start": 144.76,
+      "end": 147.28,
+      "vi": "bên Kia sông Tôn quyền cũng đứng trước một lựa chọn",
+      "ja": "川の対岸で孫権も選択を迫られていた",
+      "en": "Across the river, Sun Quan also faced a choice:",
+      "cn": "江对岸的孙权也面临抉择",
+      "ko": "강 건너 손권도 선택의 기로에 놓였다"
+    },
+    {
+      "start": 147.28,
+      "end": 149.7,
+      "vi": "hàng hay đánh gia Cát lượng sang đông mô thuyết phủ",
+      "ja": "降伏か抗戦か。諸葛亮は東呉へ説得に向かった",
+      "en": "surrender or fight. Zhuge Liang went to Eastern Wu to persuade him.",
+      "cn": "降还是战？诸葛亮前往东吴游说",
+      "ko": "항복할 것인가 싸울 것인가. 제갈량은 동오로 가서 설득했다"
+    },
+    {
+      "start": 149.7,
+      "end": 150.16,
+      "vi": "cuối cùng",
+      "ja": "ついに",
+      "en": "Finally,",
+      "cn": "最终",
+      "ko": "마침내"
+    },
+    {
+      "start": 150.16,
+      "end": 152.56,
+      "vi": "Tôn quyền rút kiếm chém xuống góc bàn quyết cùng",
+      "ja": "孫権は剣で机の角を切り落とし、決意した",
+      "en": "Sun Quan cut off a corner of the table with his sword and resolved",
+      "cn": "孙权拔剑砍下桌角，决意",
+      "ko": "손권은 칼로 탁자 모서리를 베고 결심했다"
+    },
+    {
+      "start": 152.56,
+      "end": 154.88,
+      "vi": "lưu bị trúng tào Chu du được giao quyền chỉ huy",
+      "ja": "劉備と共に曹操に対抗し、周瑜に指揮を任せた",
+      "en": "to fight Cao Cao with Liu Bei. Zhou Yu was given command.",
+      "cn": "与刘备联合抗曹，周瑜受命统军",
+      "ko": "유비와 함께 조조에 맞서고 주유에게 지휘를 맡겼다"
+    },
+    {
+      "start": 155.44,
+      "end": 157.29,
+      "vi": "đêm xích Bích trên mặt sông tối đen",
+      "ja": "赤壁の夜、暗い川面を",
+      "en": "On the night at Red Cliffs, across the dark river,",
+      "cn": "赤壁之夜，漆黑的江面上",
+      "ko": "적벽의 밤, 어두운 강물 위로"
+    },
+    {
+      "start": 157.29,
+      "end": 159.23,
+      "vi": "một đoàn thuyền nhỏ tiến về phía quân Tào",
+      "ja": "小舟の一団が曹操軍へ向かった",
+      "en": "a fleet of small boats approached Cao Cao's forces.",
+      "cn": "一队小船驶向曹军",
+      "ko": "작은 배들이 조조군을 향해 나아갔다"
+    },
+    {
+      "start": 159.23,
+      "end": 161.121,
+      "vi": "hoàng cái đã gửi thư Xin hàng Tào Tháo",
+      "ja": "黄蓋は降伏の書状を送っていた。曹操は",
+      "en": "Huang Gai had sent a letter of surrender. Cao Cao",
+      "cn": "黄盖已送去降书，曹操",
+      "ko": "황개는 항복 서신을 보냈다. 조조는"
+    },
+    {
+      "start": 161.121,
+      "end": 162.79,
+      "vi": "tưởng mình sắp đón thêm một vị tướng",
+      "ja": "新たな将軍を迎えるつもりだった",
+      "en": "thought he was about to gain another general.",
+      "cn": "以为即将再得一员大将",
+      "ko": "새로운 장수를 얻게 될 줄 알았다"
+    },
+    {
+      "start": 162.79,
+      "end": 164.89600000000002,
+      "vi": "nhưng trong khoang thuyền chất đầy cỏ khô và dầu",
+      "ja": "しかし船内には枯れ草と油が満載だった",
+      "en": "But the boats were packed with dry grass and oil.",
+      "cn": "然而船舱里装满干草和油",
+      "ko": "그러나 배 안에는 마른 풀과 기름이 가득했다"
+    },
+    {
+      "start": 165.406,
+      "end": 167.757,
+      "vi": "gió đông Nam nổi lên những con thuyền bốc cháy",
+      "ja": "南東の風が吹き、船は燃え上がり",
+      "en": "A southeast wind rose, and the boats caught fire,",
+      "cn": "东南风起，小船燃起大火",
+      "ko": "동남풍이 불고 배들이 불타오르며"
+    },
+    {
+      "start": 167.846,
+      "end": 169.32,
+      "vi": "Lao thẳng vào chiến hạm quân Tào",
+      "ja": "曹操軍の軍船へ突進した",
+      "en": "rushing straight toward Cao Cao's warships,",
+      "cn": "直冲曹军战船",
+      "ko": "조조군의 전함으로 돌진했다"
+    },
+    {
+      "start": 169.32,
+      "end": 170.45499999999998,
+      "vi": "đang mối liền bằng xích sắt",
+      "ja": "軍船は鉄の鎖でつながれていた",
+      "en": "which were linked by iron chains.",
+      "cn": "战船正被铁链相连",
+      "ko": "전함들은 쇠사슬로 연결되어 있었다"
+    },
+    {
+      "start": 170.45499999999998,
+      "end": 172.22,
+      "vi": "lửa từ thuyền này tràn sang thuyền khác",
+      "ja": "火は次々と船に燃え移り",
+      "en": "Fire spread from ship to ship,",
+      "cn": "火势从一艘船蔓延到另一艘",
+      "ko": "불길은 배에서 배로 번졌고"
+    },
+    {
+      "start": 172.22,
+      "end": 175.35399999999998,
+      "vi": "đỏ rực cả khúc sông Tào Tháo đại bại phải chạy về Bắc",
+      "ja": "川一面が赤く染まり、曹操は大敗して北へ逃れた",
+      "en": "lighting the river red. Defeated, Cao Cao fled north.",
+      "cn": "江面一片通红，曹操大败北逃",
+      "ko": "강물이 온통 붉게 물들고 조조는 대패해 북쪽으로 달아났다"
+    },
+    {
+      "start": 175.709,
+      "end": 178.04,
+      "vi": "trên đường tháo chạy Tào Tháo gặp đúng quan vũ",
+      "ja": "逃走中、曹操は関羽に出くわした",
+      "en": "While fleeing, Cao Cao encountered Guan Yu",
+      "cn": "逃亡途中，曹操恰遇关羽",
+      "ko": "도망치던 조조는 관우와 마주쳤다"
+    },
+    {
+      "start": 178.04,
+      "end": 178.84,
+      "vi": "ở đường HOA dung",
+      "ja": "華容道で",
+      "en": "on Huarong Road.",
+      "cn": "在华容道上",
+      "ko": "화용도에서"
+    },
+    {
+      "start": 178.84,
+      "end": 179.68,
+      "vi": "năm xưa khi",
+      "ja": "かつて",
+      "en": "Years earlier,",
+      "cn": "当年",
+      "ko": "예전에"
+    },
+    {
+      "start": 179.68,
+      "end": 181.76,
+      "vi": "quan vũ SA cơ Tào Tháo từng hậu đại",
+      "ja": "関羽が落ちぶれた時、曹操は厚遇した",
+      "en": "when Guan Yu was in trouble, Cao Cao had treated him generously.",
+      "cn": "关羽落难时，曹操曾厚待他",
+      "ko": "관우가 어려움에 처했을 때 조조는 그를 후대했다"
+    },
+    {
+      "start": 181.76,
+      "end": 184.797,
+      "vi": "ông giờ đây chỉ cần hạ đao là có thể kết liễu kẻ địch",
+      "ja": "今や刀を振り下ろせば敵を討てたが",
+      "en": "Now he could end his enemy with a single stroke,",
+      "cn": "如今只需挥刀便可了结敌人",
+      "ko": "이제 칼을 내리치면 적을 끝낼 수 있었지만"
+    },
+    {
+      "start": 184.797,
+      "end": 186.49,
+      "vi": "quan Vũ lại nghiêng ngựa nhường đường",
+      "ja": "関羽は馬を脇に寄せ、道を譲った",
+      "en": "but Guan Yu moved his horse aside and let him pass.",
+      "cn": "关羽却侧马让路",
+      "ko": "관우는 말을 옆으로 돌려 길을 내주었다"
+    },
+    {
+      "start": 187.0,
+      "end": 187.75,
+      "vi": "sau xích Bích",
+      "ja": "赤壁の戦いの後",
+      "en": "After Red Cliffs,",
+      "cn": "赤壁之战后",
+      "ko": "적벽대전 이후"
+    },
+    {
+      "start": 187.75,
+      "end": 189.63,
+      "vi": "Lưu bị từng bước giành đất ở kinh châu",
+      "ja": "劉備は徐々に荊州の領地を獲得し",
+      "en": "Liu Bei gradually gained territory in Jingzhou,",
+      "cn": "刘备逐步夺取荆州之地",
+      "ko": "유비는 점차 형주의 영토를 얻고"
+    },
+    {
+      "start": 189.649,
+      "end": 191.3,
+      "vi": "rồi lấy Tây xuyên chiếm Hán Trung",
+      "ja": "西川を取り、漢中を占領した",
+      "en": "then took Xichuan and captured Hanzhong.",
+      "cn": "继而夺取西川，占领汉中",
+      "ko": "서천을 얻고 한중을 점령했다"
+    },
+    {
+      "start": 191.3,
+      "end": 193.392,
+      "vi": "người bán rẫy cỏ năm nào nay đã xưng vương",
+      "ja": "かつての草鞋売りは王を名乗るまでになった",
+      "en": "The former sandal seller now proclaimed himself king.",
+      "cn": "昔日卖草鞋的人如今已称王",
+      "ko": "옛 짚신 장수는 이제 왕을 칭했다"
+    },
+    {
+      "start": 193.392,
+      "end": 194.38,
+      "vi": "nhưng mảnh đất kinh Châu",
+      "ja": "しかし荊州の領地は",
+      "en": "But the territory of Jingzhou",
+      "cn": "然而荆州这块土地",
+      "ko": "그러나 형주라는 땅은"
+    },
+    {
+      "start": 194.38,
+      "end": 195.94,
+      "vi": "cũng khiến tình đồng Minh với Đông Ngô",
+      "ja": "東呉との同盟関係に",
+      "en": "also caused the alliance with Eastern Wu",
+      "cn": "也使与东吴的同盟关系",
+      "ko": "동오와의 동맹 관계에"
+    },
+    {
+      "start": 195.94,
+      "end": 196.875,
+      "vi": "ngày càng rạn nứt",
+      "ja": "ますます亀裂を生じさせた",
+      "en": "to deteriorate further.",
+      "cn": "日益出现裂痕",
+      "ko": "점점 더 큰 균열을 일으켰다"
+    },
+    {
+      "start": 197.28,
+      "end": 199.66,
+      "vi": "khi quan vũ dẫn quân đánh phản thành lạ mông",
+      "ja": "関羽が樊城を攻めた時、呂蒙は",
+      "en": "When Guan Yu attacked Fancheng, Lü Meng",
+      "cn": "关羽率军攻打樊城时，吕蒙",
+      "ko": "관우가 번성을 공격할 때 여몽은"
+    },
+    {
+      "start": 199.66,
+      "end": 200.42000000000002,
+      "vi": "Cho quân giả làm",
+      "ja": "兵を変装させた",
+      "en": "had his soldiers disguise themselves",
+      "cn": "命士兵假扮成",
+      "ko": "병사들을 변장시켰다"
+    },
+    {
+      "start": 200.42000000000002,
+      "end": 202.64,
+      "vi": "lái buôn âm thầm vượt sông đánh úp hậu phương",
+      "ja": "商人に扮し、密かに川を渡って背後を襲った",
+      "en": "as merchants, secretly crossing the river to attack the rear.",
+      "cn": "商人，悄悄渡江偷袭后方",
+      "ko": "상인으로 꾸며 몰래 강을 건너 후방을 기습했다"
+    },
+    {
+      "start": 202.64,
+      "end": 203.34,
+      "vi": "mất đường lui",
+      "ja": "退路を失い",
+      "en": "With his retreat cut off,",
+      "cn": "退路被断",
+      "ko": "퇴로를 잃은"
+    },
+    {
+      "start": 203.34,
+      "end": 205.94,
+      "vi": "quan vũ chạy về mạch thành rồi bị bắt và bị giết",
+      "ja": "関羽は麦城へ逃れたが捕らえられ、殺された",
+      "en": "Guan Yu fled to Maicheng, but was captured and killed.",
+      "cn": "关羽败走麦城，最终被俘杀害",
+      "ko": "관우는 맥성으로 달아났으나 붙잡혀 죽임을 당했다"
+    },
+    {
+      "start": 205.94,
+      "end": 207.34,
+      "vi": "tin dữ truyền đến Tây xuyên",
+      "ja": "悲報は西川に届いた",
+      "en": "The tragic news reached Xichuan.",
+      "cn": "噩耗传至西川",
+      "ko": "비보가 서천에 전해졌다"
+    },
+    {
+      "start": 207.84,
+      "end": 210.0,
+      "vi": "ở phương Bắc Tào Tháo qua đời con là Tào phi",
+      "ja": "北では曹操が死去し、息子の曹丕が",
+      "en": "In the north Cao Cao died, and his son Cao Pi",
+      "cn": "北方曹操去世，其子曹丕",
+      "ko": "북쪽에서는 조조가 죽고 아들 조비가"
+    },
+    {
+      "start": 210.0,
+      "end": 211.192,
+      "vi": "ép vua Hán nhường ngôi",
+      "ja": "漢の皇帝に譲位を迫り",
+      "en": "forced the Han emperor to abdicate",
+      "cn": "逼迫汉帝禅位",
+      "ko": "한나라 황제에게 양위를 강요하고"
+    },
+    {
+      "start": 211.207,
+      "end": 212.02100000000002,
+      "vi": "lập Ra nước Ngụy",
+      "ja": "魏を建国した",
+      "en": "and founded Wei.",
+      "cn": "建立魏国",
+      "ko": "위나라를 세웠다"
+    },
+    {
+      "start": 212.02100000000002,
+      "end": 214.02,
+      "vi": "Lưu bị cũng lên ngôi hoàng đế tại Thành Đô",
+      "ja": "劉備も成都で皇帝に即位した",
+      "en": "Liu Bei also became emperor in Chengdu.",
+      "cn": "刘备也在成都称帝",
+      "ko": "유비도 성도에서 황제에 올랐다"
+    },
+    {
+      "start": 214.02,
+      "end": 214.527,
+      "vi": "giờ đây",
+      "ja": "今や",
+      "en": "Now,",
+      "cn": "此时",
+      "ko": "이제"
+    },
+    {
+      "start": 214.527,
+      "end": 216.96,
+      "vi": "ông phải chọn giữa đại kế của Khổng Minh và lời thề",
+      "ja": "孔明の大計と誓いの間で選ばねばならなかった",
+      "en": "he had to choose between Kongming's grand strategy and the oath",
+      "cn": "他必须在孔明的大计与誓言之间抉择",
+      "ko": "그는 공명의 대계와 맹세 사이에서 선택해야 했다"
+    },
+    {
+      "start": 216.96,
+      "end": 219.05,
+      "vi": "năm xưa hươu bị quyết đánh Ngô",
+      "ja": "かつての誓いを選び、劉備は呉を攻めると決めた",
+      "en": "of years past. Liu Bei decided to attack Wu.",
+      "cn": "昔日的誓言。刘备决定伐吴",
+      "ko": "옛 맹세를 택한 유비는 오나라를 공격하기로 했다"
+    },
+    {
+      "start": 219.05,
+      "end": 220.99,
+      "vi": "Trương Phi thúc quân chuẩn bị Tang phục Cho anh",
+      "ja": "張飛は兄のための喪服を急いで用意させ",
+      "en": "Zhang Fei urged his troops to prepare mourning clothes for his brother,",
+      "cn": "张飞催促部下为兄长准备丧服",
+      "ko": "장비는 형을 위한 상복을 서둘러 준비시키고"
+    },
+    {
+      "start": 220.99,
+      "end": 222.60399999999998,
+      "vi": "đánh phạt thuộc hạ quá tàn nhẫn",
+      "ja": "部下をあまりに残酷に罰したため",
+      "en": "punishing his subordinates too cruelly,",
+      "cn": "因责罚部下过于残酷",
+      "ko": "부하들을 지나치게 잔혹하게 벌하다가"
+    },
+    {
+      "start": 222.60399999999998,
+      "end": 224.18,
+      "vi": "rồi bị chính họ sát hại trong đêm",
+      "ja": "夜中にその部下たちに殺された",
+      "en": "and was killed by them in the night.",
+      "cn": "最终夜间被部下杀害",
+      "ko": "밤중에 그 부하들에게 살해되었다"
+    },
+    {
+      "start": 224.18,
+      "end": 225.344,
+      "vi": "BA anh em vườn đào",
+      "ja": "桃園の三兄弟のうち",
+      "en": "Of the three Peach Garden brothers,",
+      "cn": "桃园三兄弟",
+      "ko": "도원결의의 세 형제 중"
+    },
+    {
+      "start": 225.416,
+      "end": 227.344,
+      "vi": "giờ chỉ còn một người lặng lẽ lên đường",
+      "ja": "ただ一人が静かに出陣した",
+      "en": "only one remained to set out in silence.",
+      "cn": "如今只剩一人默默出征",
+      "ko": "이제 단 한 사람만 조용히 출정했다"
+    },
+    {
+      "start": 227.75900000000001,
+      "end": 230.46,
+      "vi": "ở Di lăng tướng ngô là 6 tốn kiên nhẫn chờ",
+      "ja": "夷陵で呉の将軍陸遜は辛抱強く待った",
+      "en": "At Yiling, Wu general Lu Xun waited patiently",
+      "cn": "在夷陵，吴将陆逊耐心等待",
+      "ko": "이릉에서 오나라 장수 육손은 끈기 있게 기다렸다"
+    },
+    {
+      "start": 230.46,
+      "end": 232.209,
+      "vi": "quân Thục mệt mỏi rồi mới phóng hỏa",
+      "ja": "蜀軍が疲弊してから火を放った",
+      "en": "until Shu's troops tired, then set fires.",
+      "cn": "待蜀军疲惫后才放火",
+      "ko": "촉군이 지치자 비로소 불을 질렀다"
+    },
+    {
+      "start": 232.209,
+      "end": 234.379,
+      "vi": "doanh trại nối dài giữa rừng biến thành biển lửa",
+      "ja": "林に連なる陣営は火の海となった",
+      "en": "The camps stretching through the forest became a sea of fire.",
+      "cn": "林间连绵的营寨化为火海",
+      "ko": "숲속에 이어진 진영은 불바다가 되었다"
+    },
+    {
+      "start": 234.379,
+      "end": 236.929,
+      "vi": "năm xưa một trận hỏa công giúp lưu bị dựng nghiệp",
+      "ja": "かつて火攻めが劉備の大業を助けたが",
+      "en": "Once, a fire attack had helped Liu Bei build his enterprise.",
+      "cn": "昔日一场火攻助刘备建立基业",
+      "ko": "예전에는 화공이 유비의 대업을 도왔지만"
+    },
+    {
+      "start": 236.929,
+      "end": 239.64,
+      "vi": "giờ đây một trận hỏa công thiêu rụi giấc mơ ấy",
+      "ja": "今度は火攻めがその夢を焼き尽くした",
+      "en": "Now another fire attack burned that dream to ashes.",
+      "cn": "如今另一场火攻烧毁了他的梦想",
+      "ko": "이제 또 다른 화공이 그 꿈을 불태웠다"
+    },
+    {
+      "start": 240.075,
+      "end": 241.08,
+      "vi": "tại thành Bạch đế",
+      "ja": "白帝城で",
+      "en": "At Baidicheng,",
+      "cn": "在白帝城",
+      "ko": "백제성에서"
+    },
+    {
+      "start": 241.08,
+      "end": 243.82,
+      "vi": "Lưu bị hấp hối gửi gắm con trai Cho gia Cát lượng",
+      "ja": "死の床の劉備は息子を諸葛亮に託した",
+      "en": "The dying Liu Bei entrusted his son to Zhuge Liang.",
+      "cn": "弥留之际，刘备将儿子托付给诸葛亮",
+      "ko": "임종을 앞둔 유비는 아들을 제갈량에게 맡겼다"
+    },
+    {
+      "start": 243.82,
+      "end": 246.64,
+      "vi": "ông nói nếu con ta có thể giúp được thì hãy giúp",
+      "ja": "息子を助けられるなら助けてほしいと言った",
+      "en": "He said: If my son can be helped, help him.",
+      "cn": "他说，若我儿可辅，则辅之",
+      "ko": "그는 내 아들을 도울 수 있다면 도와달라고 말했다"
+    },
+    {
+      "start": 246.64,
+      "end": 249.05,
+      "vi": "nếu nó bất tài ông có thể tự mình thay thế",
+      "ja": "才がなければ君が代わってもよい",
+      "en": "If he is incapable, you may take his place.",
+      "cn": "若他无才，你可自取",
+      "ko": "그가 무능하다면 그대가 대신해도 좋소"
+    },
+    {
+      "start": 249.05,
+      "end": 251.302,
+      "vi": "Khổng Minh rơi lệ thề tận trung đến chết",
+      "ja": "孔明は涙を流し、死ぬまで忠義を尽くすと誓った",
+      "en": "Kongming wept and vowed loyalty until death.",
+      "cn": "孔明落泪，誓死尽忠",
+      "ko": "공명은 눈물을 흘리며 죽을 때까지 충성을 다하겠다고 맹세했다"
+    },
+    {
+      "start": 251.684,
+      "end": 252.54,
+      "vi": "lưu thiện nối ngôi",
+      "ja": "劉禅が即位した",
+      "en": "Liu Shan succeeded to the throne.",
+      "cn": "刘禅继位",
+      "ko": "유선이 왕위를 이었다"
+    },
+    {
+      "start": 252.54,
+      "end": 254.66,
+      "vi": "hồng Minh nối lại tình bang giao với Đông mô",
+      "ja": "孔明は東呉との外交関係を回復し",
+      "en": "Kongming restored diplomatic relations with Eastern Wu,",
+      "cn": "孔明恢复与东吴的邦交",
+      "ko": "공명은 동오와 외교 관계를 회복하고"
+    },
+    {
+      "start": 254.66,
+      "end": 255.715,
+      "vi": "Bình Định phương Nam",
+      "ja": "南方を平定した",
+      "en": "pacified the south,",
+      "cn": "平定南方",
+      "ko": "남방을 평정했다"
+    },
+    {
+      "start": 255.724,
+      "end": 258.02,
+      "vi": "rồi nhiều lần đem quân bắt phá bên Kia chiến tuyến",
+      "ja": "そして何度も北伐を行った。敵陣では",
+      "en": "and launched repeated northern expeditions. Across the front,",
+      "cn": "随后多次北伐。战线另一边",
+      "ko": "이후 여러 차례 북벌에 나섰다. 전선 건너편에서"
+    },
+    {
+      "start": 258.02,
+      "end": 259.155,
+      "vi": "tư mã ý hiểu rằng",
+      "ja": "司馬懿は理解していた",
+      "en": "Sima Yi understood",
+      "cn": "司马懿明白",
+      "ko": "사마의는 알고 있었다"
+    },
+    {
+      "start": 259.244,
+      "end": 262.155,
+      "vi": "chỉ cần cố thủ thời gian sẽ làm thay phần việc của ông",
+      "ja": "守りを固めれば時間が味方になると",
+      "en": "that if he held his defenses, time would do the work for him.",
+      "cn": "只要坚守，时间便会替他完成任务",
+      "ko": "굳게 수비하면 시간이 자신의 일을 대신해 줄 것임을"
+    },
+    {
+      "start": 262.821,
+      "end": 264.638,
+      "vi": "mùa thu năm 234",
+      "ja": "234年の秋",
+      "en": "In the autumn of 234,",
+      "cn": "公元234年秋",
+      "ko": "234년 가을"
+    },
+    {
+      "start": 264.681,
+      "end": 266.49,
+      "vi": "ngọn đèn trong trướng ở Gò mũ trượng",
+      "ja": "五丈原の陣幕の灯火が",
+      "en": "the lamp in the tent at Wuzhang Plains",
+      "cn": "五丈原军帐中的灯火",
+      "ko": "오장원 군막의 등불이"
+    },
+    {
+      "start": 266.49,
+      "end": 267.98,
+      "vi": "dần tát gia Cát lượng qua đời",
+      "ja": "次第に消え、諸葛亮は死去した",
+      "en": "gradually went out. Zhuge Liang passed away",
+      "cn": "渐渐熄灭，诸葛亮去世",
+      "ko": "서서히 꺼지고 제갈량은 세상을 떠났다"
+    },
+    {
+      "start": 267.98,
+      "end": 269.46,
+      "vi": "giữa lúc chí lớn còn dang dở",
+      "ja": "大志を果たせぬまま",
+      "en": "with his great ambition unfulfilled.",
+      "cn": "壮志未酬",
+      "ko": "큰 뜻을 이루지 못한 채"
+    },
+    {
+      "start": 269.46,
+      "end": 271.21,
+      "vi": "ông đã giữ trọn lời hứa với Lưu bị",
+      "ja": "劉備との約束を守り抜いたが",
+      "en": "He had kept his promise to Liu Bei,",
+      "cn": "他信守了对刘备的承诺",
+      "ko": "그는 유비와의 약속을 끝까지 지켰지만"
+    },
+    {
+      "start": 271.21,
+      "end": 273.078,
+      "vi": "nhưng chẳng thể xoay chuyển được thời thế",
+      "ja": "時代の流れを変えることはできなかった",
+      "en": "but could not turn the tide of history.",
+      "cn": "却无法扭转时势",
+      "ko": "시대의 흐름을 바꿀 수는 없었다"
+    },
+    {
+      "start": 273.72,
+      "end": 276.34000000000003,
+      "vi": "từ đó quyền lực ở nước Ngụy dần rơi vào Tay họ Tư Mã",
+      "ja": "その後、魏の権力は次第に司馬氏の手に落ちた",
+      "en": "Afterward, power in Wei gradually passed to the Sima clan.",
+      "cn": "此后魏国权力逐渐落入司马氏手中",
+      "ko": "이후 위나라의 권력은 점차 사마씨의 손에 넘어갔다"
+    },
+    {
+      "start": 276.34000000000003,
+      "end": 278.1,
+      "vi": "quân Ngụy diệt thuộc 2 năm sau",
+      "ja": "魏軍が蜀を滅ぼし、その二年後",
+      "en": "Wei destroyed Shu. Two years later,",
+      "cn": "魏军灭蜀，两年后",
+      "ko": "위군이 촉을 멸망시키고 2년 뒤"
+    },
+    {
+      "start": 278.1,
+      "end": 280.06,
+      "vi": "tư mã phim ép vua ngụy nhường ngôi",
+      "ja": "司馬炎は魏の皇帝に譲位を迫り",
+      "en": "Sima Yan forced the Wei emperor to abdicate",
+      "cn": "司马炎逼魏帝禅位",
+      "ko": "사마염은 위나라 황제에게 양위를 강요하고"
+    },
+    {
+      "start": 280.06,
+      "end": 281.005,
+      "vi": "lập Ra nhà tấn",
+      "ja": "晋を建国した",
+      "en": "and founded the Jin dynasty.",
+      "cn": "建立晋朝",
+      "ko": "진나라를 세웠다"
+    },
+    {
+      "start": 281.154,
+      "end": 283.805,
+      "vi": "đến năm 280 đông mô cũng đầu hàng",
+      "ja": "280年には東呉も降伏した",
+      "en": "In 280, Eastern Wu also surrendered.",
+      "cn": "到了280年，东吴也投降了",
+      "ko": "280년에는 동오도 항복했다"
+    },
+    {
+      "start": 284.235,
+      "end": 286.103,
+      "vi": "thiên hạ cuối cùng đã về một mối",
+      "ja": "天下はついに統一された",
+      "en": "The realm was finally reunified.",
+      "cn": "天下终于归于一统",
+      "ko": "천하는 마침내 하나로 통일되었다"
+    },
+    {
+      "start": 286.175,
+      "end": 288.524,
+      "vi": "nhưng người ngồi trên ngai vàng chẳng mang họ Tào",
+      "ja": "しかし帝位に就いた者の姓は曹でも",
+      "en": "Yet the man on the throne bore neither the surname Cao,",
+      "cn": "然而坐上皇位的人不姓曹",
+      "ko": "그러나 황위에 오른 사람의 성은 조씨도"
+    },
+    {
+      "start": 288.555,
+      "end": 289.94,
+      "vi": "họ lưu hay họ tôn",
+      "ja": "劉でも孫でもなかった",
+      "en": "nor Liu nor Sun.",
+      "cn": "也不姓刘或孙",
+      "ko": "유씨도 손씨도 아니었다"
+    },
+    {
+      "start": 289.94,
+      "end": 292.08,
+      "vi": "con BA người từng nâng chén giữa vườn đào",
+      "ja": "桃園で杯を交わした三人について",
+      "en": "As for the three who once raised their cups in the peach garden,",
+      "cn": "至于曾在桃园举杯的三人",
+      "ko": "도원에서 잔을 들었던 세 사람에 대해"
+    },
+    {
+      "start": 292.08,
+      "end": 295.284,
+      "vi": "điều khiến hậu thế nhớ đến họ có lẽ lại là một lời thề",
+      "ja": "後世の人々が覚えているのは、おそらくあの誓いだ",
+      "en": "what later generations remember may be that very oath",
+      "cn": "后世铭记的或许正是那句誓言",
+      "ko": "후세가 기억하는 것은 아마도 그 맹세일 것이다"
+    },
+    {
+      "start": 295.355,
+      "end": 296.724,
+      "vi": "lúc cả BA vẫn trắng Tay",
+      "ja": "三人がまだ何も持っていなかった頃の",
+      "en": "made when all three still had nothing.",
+      "cn": "在三人尚一无所有之时",
+      "ko": "세 사람 모두 아직 아무것도 없던 시절의 맹세"
     }
   ],
   "vocabNote": "Từ vựng về chủ đề và nội dung giới thiệu của video.",
-  "note": "Phụ đề song ngữ bám theo từng phân đoạn hình ảnh; không phải bản chép nguyên văn lời thuyết minh.",
+  "note": "Phụ đề song ngữ theo mốc thời gian của file SRT; tiếng Việt giữ nguyên bản chép nguồn.",
   "rows": [
     {
       "vi": "Khám phá câu chuyện Tam Quốc qua các nhân vật và những bước ngoặt lớn.",

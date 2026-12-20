@@ -1,0 +1,4 @@
+V2.2 – Thông báo kiểm duyệt trong app
+Không cần cập nhật Worker, D1 hoặc Firebase. Giữ nguyên backend V2.1 đã deploy.
+Mở thư mục mới bằng VSCode, Ctrl+Shift+R. Đăng nhập lại Reviewer JP đã được cấp quyền và duyệt tài khoản. Nút Kiểm duyệt phụ đề ở đầu màn hình học và trong Tài khoản. Admin có số đỏ ở Kiểm duyệt phụ đề và Thông báo; nút trong Thông báo dẫn tới danh sách. Số đỏ là số công việc chưa xử lý, không phải số tin chưa đọc. Làm mới Admin, chuyển cửa sổ rồi quay lại, hoặc mở danh sách để cập nhật. Không có polling mới hoặc push mới. API danh sách cũ giới hạn 200 dòng Admin, 100 Reviewer, nên số đếm chỉ theo dữ liệu trả về.
+Test 3 tài khoản riêng: Customer gửi đề xuất ja, Reviewer JP mở app, xác nhận, Admin làm mới và phê duyệt, xuất JSON. Test Reviewer khác ngôn ngữ không thấy đề xuất. Kiểm tra chức năng cũ. Chưa kiểm thử trên Firebase/Cloudflare thực tế.

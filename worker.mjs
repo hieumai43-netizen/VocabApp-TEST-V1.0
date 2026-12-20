@@ -1,3 +1,22 @@
+async function review(req,db,{uid,admin,now},json){
+ const path=new URL(req.url).pathname, role=await db.prepare('SELECT * FROM reviewers WHERE uid=?').bind(uid).first();
+ const fail=(s,n=400)=>json({error:s},n), ok=x=>json({ok:true,...x});
+ if(path==='/review/role')return ok({role});
+ if(path==='/review/list'&&req.method==='GET'){
+ if(!admin&&!role)return fail('Không có quyền',403);
+ const rows=admin?await db.prepare('SELECT * FROM caption_reviews ORDER BY id DESC LIMIT 200').all():await db.prepare("SELECT * FROM caption_reviews WHERE lang=? AND status='pending' AND uid<>? ORDER BY id LIMIT 100").bind(role.lang,uid).all();return ok({rows:rows.results});}
+ if(path==='/review/export'&&req.method==='GET'&&admin)return ok({rows:(await db.prepare("SELECT * FROM caption_reviews WHERE status='approved' ORDER BY id").all()).results});
+ if(req.method!=='POST')return fail('Method',405);
+ const raw=await req.text();if(raw.length>12000)return fail('Quá dài',413);let b;try{b=JSON.parse(raw)}catch{return fail('JSON không hợp lệ')};if(!b||typeof b!=='object')return fail('Dữ liệu không hợp lệ');
+ if(path==='/review/assign'&&admin){if(typeof b.uid!=='string'||b.uid===uid)return fail('UID không hợp lệ');if(b.lang===''){await db.prepare('DELETE FROM reviewers WHERE uid=?').bind(b.uid).run();return ok({});}if(!['ja','en','cn','ko'].includes(b.lang)||typeof b.name!=='string'||!b.name.trim()||b.name.length>100)return fail('Thông tin không hợp lệ');if(!await db.prepare('SELECT uid FROM users WHERE uid=? AND approved=1 AND locked=0').bind(b.uid).first())return fail('Tài khoản chưa hoạt động');await db.prepare('INSERT INTO reviewers(uid,lang,name) VALUES(?,?,?) ON CONFLICT(uid) DO UPDATE SET lang=excluded.lang,name=excluded.name').bind(b.uid,b.lang,b.name.trim()).run();return ok({});}
+ if(path==='/review/submit'){
+ if(!/^free-(0[6-9]|1[0-2])$/.test(b.item)||!['vi','ja','en','cn','ko'].includes(b.lang)||!Number.isInteger(b.idx)||b.idx<0||b.idx>=5000||!Number.isFinite(b.start)||!Number.isFinite(b.end)||b.start<0||b.end<=b.start||b.end>7200||typeof b.old!=='string'||b.old.length>1800||typeof b.proposed!=='string'||!b.proposed.trim()||b.proposed.length>1800||b.old===b.proposed.trim())return fail('Đề xuất không hợp lệ');
+ const r=await db.prepare("INSERT INTO caption_reviews(uid,item,idx,lang,old,proposed,start,end,status,created) SELECT ?,?,?,?,?,?,?,?,?,? WHERE (SELECT count(*) FROM caption_reviews WHERE uid=? AND created>?)<20 AND NOT EXISTS(SELECT 1 FROM caption_reviews WHERE uid=? AND item=? AND idx=? AND lang=? AND proposed=? AND status IN ('pending','reviewed'))").bind(uid,b.item,b.idx,b.lang,b.old,b.proposed.trim(),b.start,b.end,b.lang==='vi'?'reviewed':'pending',now,uid,now-86400000,uid,b.item,b.idx,b.lang,b.proposed.trim()).run();return r.meta.changes?ok({}):fail('Trùng đề xuất hoặc hết 20 lượt/ngày',429);}
+ if(path==='/review/check'&&role&&!admin){const r=await db.prepare("UPDATE caption_reviews SET status=?,reviewer_uid=?,reviewer_name=?,reviewed=? WHERE id=? AND status='pending' AND lang=? AND uid<>? AND EXISTS(SELECT 1 FROM reviewers WHERE uid=? AND lang=caption_reviews.lang)").bind(b.accept===true?'reviewed':'rejected',uid,role.name,now,b.id,role.lang,uid,uid).run();return r.meta.changes?ok({}):fail('Không có quyền hoặc đã xử lý',409);}
+ if(path==='/review/decide'&&admin){const r=await db.prepare("UPDATE caption_reviews SET status=?,admin_uid=?,decided=? WHERE id=? AND status='reviewed'").bind(b.accept===true?'approved':'rejected',uid,now,b.id).run();return r.meta.changes?ok({}):fail('Chưa kiểm duyệt hoặc đã xử lý',409);}
+ return fail('Không có quyền',403);
+}
+
 const enc=new TextEncoder();
 const b64=v=>btoa(String.fromCharCode(...new Uint8Array(v))).replace(/=/g,'').replace(/\+/g,'-').replace(/\//g,'_');
 let oauthCache;
@@ -31,6 +50,7 @@ export default {async fetch(req,env,ctx){
  const plan=user.expires>now?user.plan:'free', day=new Date(now+7*3600000).toISOString().slice(0,10), limit=plan==='vip'?20:plan==='standard'?5:0;
  if(path==='/me')return json({ok:true,plan,admin,approved:admin||user.approved===1,expires:user.expires,limit,used:(await db.prepare('SELECT n FROM usage WHERE uid=? AND day=?').bind(uid,day).first())?.n||0,request:await db.prepare('SELECT plan,status FROM requests WHERE uid=? ORDER BY id DESC LIMIT 1').bind(uid).first()});
  if(!admin&&user.approved!==1)return json({error:'Tài khoản đang chờ xét duyệt'},403);
+ if(path.startsWith('/review/'))return await review(req,db,{uid,admin,now},json);
  if(path==='/upgrade'&&req.method==='POST'){const {plan:p}=await req.json();if(!['standard','vip'].includes(p))return json({error:'Gói không hợp lệ'},400);const rr=await db.prepare('INSERT OR IGNORE INTO requests(uid,plan,created) VALUES(?,?,?)').bind(uid,p,now).run();if(rr.meta.changes)await recordEvent(env,ctx,'upgrade:'+rr.meta.last_row_id,'upgrade',uid,now);return json({ok:true});}
  if(path.startsWith('/admin/')){if(!admin)return json({error:'Không có quyền'},403);
  if(path==='/admin/events')return json({ok:true,events:(await db.prepare('SELECT e.kind,e.created,u.email FROM admin_events e LEFT JOIN users u USING(uid) ORDER BY e.id DESC LIMIT 100').all()).results,pushConfigured:!!env.FCM_SERVICE_ACCOUNT});

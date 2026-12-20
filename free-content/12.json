@@ -388,148 +388,1264 @@
   "language": "vi",
   "cues": [
     {
-      "start": 0,
-      "end": 19.611,
-      "vi": "Từ bến Nhà Rồng — Nguyễn Tất Thành rời Sài Gòn với tên gọi Văn Ba.",
-      "ja": "ニャロン埠頭から — グエン・タット・タインはヴァン・バーの名でサイゴンを出発した。",
-      "en": "From Nhà Rồng Wharf — Nguyễn Tất Thành left Saigon under the name Văn Ba.",
-      "cn": "从龙屋码头出发——阮必成以文三之名离开西贡。",
-      "ko": "나롱 부두에서 — 응우옌 떳 타인은 반 바라는 이름으로 사이공을 떠났다."
+      "start": 2.843,
+      "end": 7.236,
+      "vi": "5/6/1911 từ bến nhà rồng ở Sài Gòn",
+      "ja": "1911年6月5日、サイゴンのニャロン埠頭から",
+      "en": "On June 5, 1911, from Nha Rong Wharf in Saigon,",
+      "cn": "1911年6月5日，从西贡龙屋码头，",
+      "ko": "1911년 6월 5일 사이공의 냐롱 부두에서"
     },
     {
-      "start": 19.611,
-      "end": 37.778,
-      "vi": "Những năm xa xứ — Qua nhiều châu lục, người phụ bếp trẻ tuổi vừa làm việc vừa học hỏi.",
-      "ja": "海外生活の日々 — 若い調理助手は大陸を巡り、働きながら学んだ。",
-      "en": "Years abroad — Across several continents, the young kitchen assistant worked and learned.",
-      "cn": "旅居海外的岁月——这位年轻的厨工走过多个大洲，边工作边学习。",
-      "ko": "타향에서 보낸 세월 — 젊은 주방 보조는 여러 대륙을 다니며 일하고 배웠다."
+      "start": 7.243,
+      "end": 8.74,
+      "vi": "một con tàu của pháp rời đến",
+      "ja": "フランスの船が出航した。",
+      "en": "a French ship set sail.",
+      "cn": "一艘法国船只启航了。",
+      "ko": "프랑스 선박 한 척이 출항했다."
     },
     {
-      "start": 37.778,
-      "end": 56,
-      "vi": "Tám điểm yêu sách — Tại Paris, một cái tên xuất hiện trên bản yêu sách gửi tới Versailles.",
-      "ja": "八項目の要求 — パリで、ヴェルサイユに送られた請願書に一つの名前が現れた。",
-      "en": "Eight demands — In Paris, a name appeared on the petition submitted to Versailles.",
-      "cn": "八项诉求——在巴黎，一份递交凡尔赛的请愿书上出现了一个名字。",
-      "ko": "여덟 가지 요구 — 파리에서 베르사유에 제출된 청원서에 한 이름이 등장했다."
+      "start": 8.74,
+      "end": 10.46,
+      "vi": "trong số những người làm việc trên tàu",
+      "ja": "船で働く人々の中に",
+      "en": "Among those working aboard",
+      "cn": "在船上工作的人中，",
+      "ko": "배에서 일하는 사람들 가운데"
     },
     {
-      "start": 56,
-      "end": 74.611,
-      "vi": "Nguyễn Ái Quốc — Từ những trang luận cương đến Đại hội Tours ở Pháp.",
-      "ja": "グエン・アイ・クオック — テーゼを読み、フランスのトゥール大会へ。",
-      "en": "Nguyễn Ái Quốc — From reading the theses to the Tours Congress in France.",
-      "cn": "阮爱国——从阅读论纲到参加法国图尔大会。",
-      "ko": "응우옌 아이 꾸옥 — 테제를 읽고 프랑스 투르 대회에 이르기까지."
+      "start": 10.46,
+      "end": 12.06,
+      "vi": "có một vụ bếp tên là Văn BA",
+      "ja": "ヴァン・バーという調理助手がいた。",
+      "en": "was a kitchen assistant named Van Ba.",
+      "cn": "有一位名叫文三的厨工。",
+      "ko": "반 바라는 주방 보조가 있었다."
     },
     {
-      "start": 74.611,
-      "end": 92.389,
-      "vi": "Người cùng khổ — Tờ báo Le Paria kể chuyện đời sống ở các thuộc địa của Pháp.",
-      "ja": "『被圧迫者』— 新聞ル・パリアはフランス植民地の暮らしを伝えた。",
-      "en": "Le Paria — The newspaper described life in France's colonies.",
-      "cn": "《被压迫者报》——报道法国殖民地的生活。",
-      "ko": "르 파리아 — 이 신문은 프랑스 식민지의 삶을 전했다."
+      "start": 12.06,
+      "end": 13.156,
+      "vi": "đó là Nguyễn Tất thành",
+      "ja": "それがグエン・タット・タインだった。",
+      "en": "He was Nguyen Tat Thanh.",
+      "cn": "他就是阮必成。",
+      "ko": "그가 바로 응우옌 떳 타인이었다."
     },
     {
-      "start": 92.389,
-      "end": 109.389,
-      "vi": "Những ngày ở Liên Xô — Tiếng nói của người nông dân thuộc địa tại các diễn đàn quốc tế.",
-      "ja": "ソ連での日々 — 国際的な場で植民地の農民の声を伝えた。",
-      "en": "Days in the Soviet Union — A voice for colonial peasants in international forums.",
-      "cn": "在苏联的日子——在国际论坛上传达殖民地农民的声音。",
-      "ko": "소련에서의 나날 — 국제 무대에서 식민지 농민의 목소리를 전했다."
+      "start": 13.163,
+      "end": 15.396,
+      "vi": "chàng trai 21 tuổi quê ở Nghệ An",
+      "ja": "ゲアン省出身の21歳の青年で、",
+      "en": "a 21-year-old from Nghe An Province,",
+      "cn": "一位来自乂安省的21岁青年，",
+      "ko": "응에안성 출신의 21세 청년으로,"
     },
     {
-      "start": 109.389,
-      "end": 127,
-      "vi": "Lớp học ở Quảng Châu — Từ những bài giảng cho thanh niên đến cuốn Đường Kách mệnh.",
-      "ja": "広州での授業 — 青年への講義から『革命の道』へ。",
-      "en": "Classes in Guangzhou — From lectures for young people to The Revolutionary Path.",
-      "cn": "广州的课堂——从面向青年的讲课到《革命之路》。",
-      "ko": "광저우의 교실 — 청년들을 위한 강의에서 《혁명의 길》까지."
+      "start": 15.443,
+      "end": 17.976,
+      "vi": "người sau này được đồng bào Việt Nam gọi bằng 2 tiếng",
+      "ja": "後にベトナムの人々からこう呼ばれる。",
+      "en": "whom the Vietnamese people would later call",
+      "cn": "后来越南人民亲切地称他为",
+      "ko": "훗날 베트남 국민은 그를 이렇게 불렀다."
     },
     {
-      "start": 127,
-      "end": 145.778,
-      "vi": "Hội nghị tại Hương Cảng — Đầu năm 1930, Đảng Cộng sản Việt Nam ra đời.",
-      "ja": "香港での会議 — 1930年初め、ベトナム共産党が誕生した。",
-      "en": "The Hong Kong conference — In early 1930, the Communist Party of Vietnam was founded.",
-      "cn": "香港会议——1930年初，越南共产党成立。",
-      "ko": "홍콩 회의 — 1930년 초 베트남 공산당이 창당되었다."
+      "start": 18.003,
+      "end": 18.803,
+      "vi": "Bác Hồ",
+      "ja": "ホーおじさん。",
+      "en": "Uncle Ho.",
+      "cn": "胡伯伯。",
+      "ko": "호 아저씨."
     },
     {
-      "start": 145.778,
-      "end": 164,
-      "vi": "Trở về Pác Bó — Sau gần ba mươi năm xa quê, Nguyễn Ái Quốc trở về Cao Bằng.",
-      "ja": "パクボーへの帰還 — 約30年の海外生活を経て、グエン・アイ・クオックはカオバンに戻った。",
-      "en": "Return to Pác Bó — After nearly thirty years abroad, Nguyễn Ái Quốc returned to Cao Bằng.",
-      "cn": "返回北坡——离乡近三十年后，阮爱国回到了高平。",
-      "ko": "팍보로의 귀환 — 약 30년간의 타향 생활 끝에 응우옌 아이 꾸옥은 까오방으로 돌아왔다."
+      "start": 19.457,
+      "end": 21.501,
+      "vi": "chuyến tàu ấy đưa Nguyễn Tất thành đến nước Pháp",
+      "ja": "その船は彼をフランスへ運んだ。",
+      "en": "The ship took Nguyen Tat Thanh to France.",
+      "cn": "这艘船将阮必成带到了法国。",
+      "ko": "그 배는 응우옌 떳 타인을 프랑스로 데려갔다."
     },
     {
-      "start": 164,
-      "end": 183.389,
-      "vi": "Nhật ký trong tù — Những vần thơ chữ Hán ra đời trong các nhà lao ở Quảng Tây.",
-      "ja": "獄中日記 — 広西の監獄で漢詩が生まれた。",
-      "en": "Prison Diary — Poems in Classical Chinese were written in prisons in Guangxi.",
-      "cn": "《狱中日记》——汉诗诞生于广西的监狱中。",
-      "ko": "옥중일기 — 광시의 감옥에서 한시가 탄생했다."
+      "start": 21.501,
+      "end": 23.16,
+      "vi": "nhưng phải gần 35 sau",
+      "ja": "しかし、それから約30年を経て",
+      "en": "But nearly thirty years would pass",
+      "cn": "然而，直到近三十年后，",
+      "ko": "그러나 약 30년이 지나서야"
     },
     {
-      "start": 183.389,
-      "end": 202,
-      "vi": "Mùa thu Tân Trào — Từ căn cứ ở Tuyên Quang đến cuộc Tổng khởi nghĩa tháng Tám.",
-      "ja": "タンチャオの秋 — トゥエンクアンの拠点から八月総蜂起へ。",
-      "en": "Autumn in Tân Trào — From the base in Tuyên Quang to the August General Uprising.",
-      "cn": "新潮的秋天——从宣光根据地到八月总起义。",
-      "ko": "떤짜오의 가을 — 뚜옌꽝의 근거지에서 8월 총봉기까지."
+      "start": 23.16,
+      "end": 25.4,
+      "vi": "người thanh niên ấy mới đặt chân trở lại quê hương",
+      "ja": "青年は再び祖国の土を踏んだ。",
+      "en": "before the young man set foot in his homeland again.",
+      "cn": "这位青年才再次踏上祖国的土地。",
+      "ko": "그 청년은 다시 조국 땅을 밟았다."
     },
     {
-      "start": 202,
-      "end": 220.611,
-      "vi": "Ngày Độc lập — Chủ tịch Hồ Chí Minh đọc Tuyên ngôn Độc lập tại Quảng trường Ba Đình.",
-      "ja": "独立の日 — ホー・チ・ミン主席はバーディン広場で独立宣言を読み上げた。",
-      "en": "Independence Day — President Hồ Chí Minh read the Declaration of Independence in Ba Đình Square.",
-      "cn": "独立日——胡志明主席在巴亭广场宣读独立宣言。",
-      "ko": "독립의 날 — 호찌민 주석은 바딘 광장에서 독립선언문을 낭독했다."
+      "start": 25.4,
+      "end": 26.76,
+      "vi": "trong những năm đầu xa xứ",
+      "ja": "海外生活の初期には、",
+      "en": "In his early years abroad,",
+      "cn": "在旅居海外的最初几年，",
+      "ko": "해외 생활 초기에는"
     },
     {
-      "start": 220.611,
-      "end": 238.778,
-      "vi": "Những lớp bình dân — Chống đói, xóa mù chữ và tổ chức cuộc tổng tuyển cử đầu tiên.",
-      "ja": "大衆教育の教室 — 飢餓対策、識字教育、初の総選挙が進められた。",
-      "en": "Popular education classes — Fighting hunger, improving literacy and organizing the first general election.",
-      "cn": "大众教育课堂——抗击饥荒、扫除文盲并组织首次大选。",
-      "ko": "대중 교육 교실 — 기아 퇴치, 문맹 퇴치와 첫 총선이 추진되었다."
+      "start": 26.76,
+      "end": 28.8,
+      "vi": "anh đi qua nhiều bến cảng ở châu Phi",
+      "ja": "アフリカの多くの港を巡り、",
+      "en": "he passed through many African ports,",
+      "cn": "他走过非洲的许多港口，",
+      "ko": "아프리카의 여러 항구를 거쳐"
     },
     {
-      "start": 238.778,
-      "end": 258.222,
-      "vi": "Chín năm kháng chiến — Từ chiến khu Việt Bắc đến chiến thắng Điện Biên Phủ và Hiệp định Genève.",
-      "ja": "九年間の抗戦 — ヴィエットバックの根拠地からディエンビエンフーの勝利とジュネーヴ協定へ。",
-      "en": "Nine years of resistance — From the Việt Bắc base to the victory at Điện Biên Phủ and the Geneva Accords.",
-      "cn": "九年抗战——从越北根据地到奠边府胜利及日内瓦协议。",
-      "ko": "9년간의 항전 — 비엣박 근거지에서 디엔비엔푸 승리와 제네바 협정까지."
+      "start": 28.8,
+      "end": 31.3,
+      "vi": "Châu Mỹ và châu Âu làm việc để kiếm sống",
+      "ja": "南北アメリカやヨーロッパでも働いて生計を立てた。",
+      "en": "working for a living in the Americas and Europe.",
+      "cn": "并在美洲和欧洲工作谋生。",
+      "ko": "아메리카와 유럽에서도 일하며 생계를 유지했다."
     },
     {
-      "start": 258.222,
-      "end": 277.611,
-      "vi": "Nhà sàn bên ao cá — Giữa lòng Hà Nội, Bác vẫn mong một ngày trở lại miền Nam.",
-      "ja": "池のそばの高床式の家 — ハノイの中心で、ホー主席は南部に戻る日を願い続けた。",
-      "en": "The stilt house by the fishpond — In the heart of Hanoi, Hồ Chí Minh still hoped to return to the South one day.",
-      "cn": "鱼塘旁的高脚屋——在河内市中心，胡志明仍盼望有一天重返南方。",
-      "ko": "연못가의 고상 가옥 — 하노이 한복판에서 호찌민은 언젠가 남부에 돌아가기를 바랐다."
+      "start": 31.3,
+      "end": 33.84,
+      "vi": "anh có dịp nhìn thấy cuộc đời của những người Lao động",
+      "ja": "労働者の暮らしを目にする機会があった。",
+      "en": "He had opportunities to observe workers' lives,",
+      "cn": "他有机会看到劳动者的生活，",
+      "ko": "그는 노동자들의 삶을 볼 기회가 있었다."
     },
     {
-      "start": 277.611,
-      "end": 300,
-      "vi": "Những lời để lại — Bác qua đời ở Hà Nội, tròn 24 năm sau ngày đọc Tuyên ngôn Độc lập.",
-      "ja": "遺された言葉 — 独立宣言を読み上げてちょうど24年後、ホー主席はハノイで亡くなった。",
-      "en": "Words left behind — Hồ Chí Minh died in Hanoi exactly 24 years after reading the Declaration of Independence.",
-      "cn": "留下的话语——宣读独立宣言整整24年后，胡志明在河内逝世。",
-      "ko": "남겨진 말 — 독립선언문을 낭독한 지 정확히 24년 뒤 호찌민은 하노이에서 세상을 떠났다."
+      "start": 33.84,
+      "end": 35.04,
+      "vi": "cả ở các nước thuộc điện",
+      "ja": "植民地の国々でも、",
+      "en": "both in colonized countries",
+      "cn": "无论是在殖民地国家，",
+      "ko": "식민지 국가에서도"
+    },
+    {
+      "start": 35.04,
+      "end": 36.922,
+      "vi": "lẫn ngay trên đất nước đi chiếm thuộc điện",
+      "ja": "植民地を支配する国々でも。",
+      "en": "and in the colonial powers themselves.",
+      "cn": "还是在殖民统治国家本土。",
+      "ko": "식민지를 지배하는 국가에서도 그랬다."
+    },
+    {
+      "start": 37.803,
+      "end": 39.84,
+      "vi": "Chiến tranh thế giới thứ nhất kết thúc tại pháp",
+      "ja": "第一次世界大戦が終わり、フランスでは",
+      "en": "When World War I ended, in France,",
+      "cn": "第一次世界大战结束后，在法国，",
+      "ko": "제1차 세계대전이 끝난 뒤 프랑스에서는"
+    },
+    {
+      "start": 39.84,
+      "end": 40.69,
+      "vi": "các nước thắng trận",
+      "ja": "戦勝国が",
+      "en": "the victorious powers",
+      "cn": "战胜国",
+      "ko": "승전국들이"
+    },
+    {
+      "start": 40.69,
+      "end": 41.56,
+      "vi": "học ở Big xây",
+      "ja": "ヴェルサイユに集まった。",
+      "en": "met at Versailles",
+      "cn": "在凡尔赛举行会议，",
+      "ko": "베르사유에 모였다."
+    },
+    {
+      "start": 41.56,
+      "end": 43.64,
+      "vi": "để bàn về trật tự thế giới sau chiến tranh",
+      "ja": "戦後の世界秩序を話し合うためだった。",
+      "en": "to discuss the postwar world order.",
+      "cn": "讨论战后的世界秩序。",
+      "ko": "전후 세계 질서를 논의하기 위해서였다."
+    },
+    {
+      "start": 43.64,
+      "end": 44.88,
+      "vi": "giữa những cuộc thương lượng ấy",
+      "ja": "その交渉のさなか、",
+      "en": "Amid those negotiations,",
+      "cn": "在这些谈判期间，",
+      "ko": "그러한 협상이 진행되는 가운데"
+    },
+    {
+      "start": 44.88,
+      "end": 47.26,
+      "vi": "vào 6/1919",
+      "ja": "1919年6月、",
+      "en": "in June 1919,",
+      "cn": "1919年6月，",
+      "ko": "1919년 6월,"
+    },
+    {
+      "start": 47.26,
+      "end": 49.8,
+      "vi": "một văn bản chỉ có 8 điểm được gửi tới hội nghị",
+      "ja": "わずか八項目の文書が会議に提出された。",
+      "en": "an eight-point document was submitted to the conference.",
+      "cn": "一份仅有八项内容的文件被提交给会议。",
+      "ko": "단 여덟 항목의 문서가 회의에 제출되었다."
+    },
+    {
+      "start": 49.8,
+      "end": 51.82,
+      "vi": "đó là bản yêu sách của nhân dân An Nam",
+      "ja": "それは「安南人民の要求書」だった。",
+      "en": "It was the Demands of the Annamite People.",
+      "cn": "那就是《安南人民的要求书》。",
+      "ko": "그것은 안남 인민의 요구서였다."
+    },
+    {
+      "start": 51.82,
+      "end": 52.38,
+      "vi": "người đứng tên",
+      "ja": "署名した人物は",
+      "en": "The signatory,",
+      "cn": "署名者",
+      "ko": "서명한 사람은"
+    },
+    {
+      "start": 52.38,
+      "end": 54.3,
+      "vi": "thay mặt nhóm người Việt yêu nước tại pháp",
+      "ja": "フランス在住のベトナム愛国者を代表する",
+      "en": "representing Vietnamese patriots in France,",
+      "cn": "代表在法国的越南爱国人士，",
+      "ko": "프랑스에 있는 베트남 애국자들을 대표한"
+    },
+    {
+      "start": 54.3,
+      "end": 55.116,
+      "vi": "là Nguyễn Ái Quốc",
+      "ja": "グエン・アイ・クオックだった。",
+      "en": "was Nguyen Ai Quoc.",
+      "cn": "正是阮爱国。",
+      "ko": "응우옌 아이 꾸옥이었다."
+    },
+    {
+      "start": 55.963,
+      "end": 58.14,
+      "vi": "bản yêu sách đề nghị những quyền cụ thể",
+      "ja": "要求書は具体的な権利を求めた。",
+      "en": "The petition demanded specific rights,",
+      "cn": "要求书提出了具体的权利诉求，",
+      "ko": "요구서는 구체적인 권리를 요구했다."
+    },
+    {
+      "start": 58.14,
+      "end": 59.14,
+      "vi": "như quyền tự do",
+      "ja": "例えば自由の権利、",
+      "en": "such as freedom",
+      "cn": "例如自由权，",
+      "ko": "예를 들어 자유권,"
+    },
+    {
+      "start": 59.14,
+      "end": 61.42,
+      "vi": "báo chí quyền hội học và quyền được học hành",
+      "ja": "報道・結社の自由と教育を受ける権利である。",
+      "en": "of the press and association, and the right to education.",
+      "cn": "新闻自由、结社自由和受教育权。",
+      "ko": "언론과 결사의 자유, 교육받을 권리였다."
+    },
+    {
+      "start": 61.42,
+      "end": 63.29,
+      "vi": "các đề nghị ấy không được hội nghị chấp nhận",
+      "ja": "これらの要求は会議で受け入れられなかった。",
+      "en": "The conference did not accept these demands.",
+      "cn": "这些要求未被会议接受。",
+      "ko": "이러한 요구는 회의에서 받아들여지지 않았다."
+    },
+    {
+      "start": 63.29,
+      "end": 64.76,
+      "vi": "Nguyễn Ái Quốc tiếp tục tìm đường giành",
+      "ja": "彼は引き続き道を探した。",
+      "en": "Nguyen Ai Quoc continued seeking a way",
+      "cn": "阮爱国继续探索道路，",
+      "ko": "응우옌 아이 꾸옥은 계속 길을 모색했다."
+    },
+    {
+      "start": 64.76,
+      "end": 65.64,
+      "vi": "độc lập Cho Việt Nam",
+      "ja": "ベトナムの独立を勝ち取るために。",
+      "en": "to win independence for Vietnam.",
+      "cn": "以争取越南的独立。",
+      "ko": "베트남의 독립을 쟁취하기 위해서였다."
+    },
+    {
+      "start": 65.64,
+      "end": 67.68,
+      "vi": "năm sau ông đọc luận cương của Lenin",
+      "ja": "翌年、彼はレーニンのテーゼを読んだ。",
+      "en": "The following year, he read Lenin's theses",
+      "cn": "次年，他阅读了列宁的论纲，",
+      "ko": "이듬해 그는 레닌의 테제를 읽었다."
+    },
+    {
+      "start": 67.68,
+      "end": 69.217,
+      "vi": "về vấn đề dân tộc và thuộc địa",
+      "ja": "民族・植民地問題に関するものだった。",
+      "en": "on national and colonial questions.",
+      "cn": "内容涉及民族和殖民地问题。",
+      "ko": "민족 및 식민지 문제에 관한 것이었다."
+    },
+    {
+      "start": 69.217,
+      "end": 71.44,
+      "vi": "cuối năm ấy tại đại hội ở thành phố tour",
+      "ja": "その年末、トゥール大会で",
+      "en": "At the Tours Congress at the end of that year,",
+      "cn": "同年年底，在图尔大会上，",
+      "ko": "그해 말 투르 대회에서"
+    },
+    {
+      "start": 71.44,
+      "end": 73.556,
+      "vi": "ông tham gia sáng lập Đảng Cộng sản pháp",
+      "ja": "フランス共産党の創立に参加した。",
+      "en": "he helped found the French Communist Party.",
+      "cn": "他参与创建法国共产党。",
+      "ko": "그는 프랑스 공산당 창립에 참여했다."
+    },
+    {
+      "start": 74.32,
+      "end": 77.319,
+      "vi": "ở Paris Nguyễn Ái Quốc có thêm một công việc làm báo",
+      "ja": "パリでは新聞の仕事も始めた。",
+      "en": "In Paris, Nguyen Ai Quoc also took up journalism.",
+      "cn": "在巴黎，阮爱国还从事新闻工作。",
+      "ko": "파리에서 응우옌 아이 꾸옥은 언론 활동도 시작했다."
+    },
+    {
+      "start": 77.4,
+      "end": 79.2,
+      "vi": "cùng những người đến từ các thuộc địa khác",
+      "ja": "他の植民地出身者とともに、",
+      "en": "Together with people from other colonies,",
+      "cn": "他与来自其他殖民地的人一起，",
+      "ko": "다른 식민지 출신 사람들과 함께"
+    },
+    {
+      "start": 79.2,
+      "end": 80.86,
+      "vi": "ông Cho Ra đời tờ người cùng khổ",
+      "ja": "新聞『ル・パリア』を創刊した。",
+      "en": "he founded the newspaper Le Paria.",
+      "cn": "创办了《被压迫者报》。",
+      "ko": "신문 《르 파리아》를 창간했다."
+    },
+    {
+      "start": 80.86,
+      "end": 82.639,
+      "vi": "ông viết bài vẽ tranh châm biếm",
+      "ja": "記事を書き、風刺画を描き、",
+      "en": "He wrote articles and drew satirical cartoons,",
+      "cn": "他撰写文章、绘制讽刺漫画，",
+      "ko": "기사를 쓰고 풍자화를 그렸으며"
+    },
+    {
+      "start": 82.68,
+      "end": 84.659,
+      "vi": "rồi còn tham gia đưa báo đến Tay bạn",
+      "ja": "新聞を読者の手に届ける活動にも",
+      "en": "and also helped deliver the newspaper to",
+      "cn": "还参与将报纸送到",
+      "ko": "신문을 독자들에게 전달하는 일에도"
+    },
+    {
+      "start": 84.659,
+      "end": 86.019,
+      "vi": "đọc những chuyện về Xu thuế",
+      "ja": "参加した。税金についての話や",
+      "en": "readers. Stories about taxation,",
+      "cn": "读者手中。有关赋税、",
+      "ko": "참여했다. 세금에 관한 이야기와"
+    },
+    {
+      "start": 86.04,
+      "end": 87.98,
+      "vi": "Lao dịch và nhà tù ở các xứ thuộc địa",
+      "ja": "植民地での強制労働や監獄の話が",
+      "en": "forced labor and prisons in the colonies",
+      "cn": "殖民地劳役和监狱的故事，",
+      "ko": "식민지의 강제 노동과 감옥 이야기가"
+    },
+    {
+      "start": 87.98,
+      "end": 88.62,
+      "vi": "qua từng trang",
+      "ja": "一ページ一ページを通して",
+      "en": "through the pages",
+      "cn": "通过一页页",
+      "ko": "신문의 한 장 한 장을 통해"
+    },
+    {
+      "start": 88.62,
+      "end": 91.319,
+      "vi": "báo đã đến với độc giả ngay giữa thủ đô nước Pháp",
+      "ja": "フランスの首都の読者に届いた。",
+      "en": "reached readers in the French capital.",
+      "cn": "报纸传到了法国首都的读者手中。",
+      "ko": "프랑스 수도의 독자들에게 전해졌다."
+    },
+    {
+      "start": 92.128,
+      "end": 96.2,
+      "vi": "6/1923 Nguyễn Ái Quốc rời phát sang Liên Xô",
+      "ja": "1923年6月、彼はフランスからソ連へ渡った。",
+      "en": "In June 1923, Nguyen Ai Quoc left France for the Soviet Union.",
+      "cn": "1923年6月，阮爱国离开法国前往苏联。",
+      "ko": "1923년 6월 응우옌 아이 꾸옥은 프랑스를 떠나 소련으로 갔다."
+    },
+    {
+      "start": 96.2,
+      "end": 98.22,
+      "vi": "tại mát sofa ông dự những hội nghị",
+      "ja": "モスクワで会議に出席した。",
+      "en": "In Moscow, he attended conferences",
+      "cn": "在莫斯科，他参加了会议，",
+      "ko": "모스크바에서 그는 회의에 참석했다."
+    },
+    {
+      "start": 98.22,
+      "end": 99.38,
+      "vi": "có đại biểu từ nhiều nước",
+      "ja": "多くの国の代表が参加していた。",
+      "en": "with delegates from many countries.",
+      "cn": "有许多国家的代表出席。",
+      "ko": "여러 나라의 대표들이 참석했다."
+    },
+    {
+      "start": 99.38,
+      "end": 101.02,
+      "vi": "một trong những điều ông thường nhắc đến",
+      "ja": "彼がよく取り上げた問題の一つは",
+      "en": "One issue he often raised",
+      "cn": "他经常提到的问题之一",
+      "ko": "그가 자주 언급한 문제 중 하나는"
+    },
+    {
+      "start": 101.02,
+      "end": 103.12,
+      "vi": "là cuộc sống của người nông dân ở các thuộc địa",
+      "ja": "植民地の農民の暮らしだった。",
+      "en": "was the lives of peasants in the colonies.",
+      "cn": "是殖民地农民的生活。",
+      "ko": "식민지 농민들의 삶이었다."
+    },
+    {
+      "start": 103.12,
+      "end": 104.54,
+      "vi": "từ những diễn đàn quốc tế ấy",
+      "ja": "こうした国際的な場を通じて、",
+      "en": "Through these international forums,",
+      "cn": "通过这些国际论坛，",
+      "ko": "이러한 국제 무대를 통해"
+    },
+    {
+      "start": 104.54,
+      "end": 106.64,
+      "vi": "ông tìm cách đưa vấn đề độc lập của Việt Nam",
+      "ja": "ベトナムの独立問題を",
+      "en": "he sought to bring Vietnam's independence issue",
+      "cn": "他努力让越南独立问题",
+      "ko": "그는 베트남의 독립 문제를"
+    },
+    {
+      "start": 106.64,
+      "end": 108.231,
+      "vi": "đến gần hơn với bạn bè thế giới",
+      "ja": "世界の人々に広く知ってもらおうとした。",
+      "en": "closer to people around the world.",
+      "cn": "得到世界各国朋友的更多关注。",
+      "ko": "세계 사람들에게 더 널리 알리고자 했다."
+    },
+    {
+      "start": 109.14,
+      "end": 112.02,
+      "vi": "cuối năm sau ông đến Quảng Châu miền Nam Trung Quốc",
+      "ja": "翌年末、中国南部の広州に到着した。",
+      "en": "Late the following year, he arrived in Guangzhou, southern China.",
+      "cn": "次年年底，他来到中国南部的广州。",
+      "ko": "이듬해 말 그는 중국 남부 광저우에 도착했다."
+    },
+    {
+      "start": 112.02,
+      "end": 114.3,
+      "vi": "ở đây công việc của ông lại giống một người thầy",
+      "ja": "ここでは教師のような仕事をした。",
+      "en": "Here, his work resembled that of a teacher.",
+      "cn": "在这里，他的工作又像一位老师。",
+      "ko": "이곳에서 그의 일은 교사의 역할과 비슷했다."
+    },
+    {
+      "start": 114.3,
+      "end": 116.16,
+      "vi": "ông mở lớp Cho những thanh niên từ Việt Nam",
+      "ja": "ベトナムから来た青年たちのために教室を開き、",
+      "en": "He opened classes for young people from Vietnam,",
+      "cn": "他为来自越南的青年开办学习班，",
+      "ko": "베트남에서 온 청년들을 위해 강좌를 열고"
+    },
+    {
+      "start": 116.16,
+      "end": 117.32,
+      "vi": "sang lập hội Việt Nam",
+      "ja": "ベトナム青年革命同志会を",
+      "en": "founded the Vietnamese Revolutionary",
+      "cn": "创立了越南",
+      "ko": "베트남 혁명 청년회를"
+    },
+    {
+      "start": 117.32,
+      "end": 119.36,
+      "vi": "cách mạng thanh niên và sáng lập báo thanh niên",
+      "ja": "結成し、新聞『青年』を創刊した。",
+      "en": "Youth League and established the Thanh Nien newspaper.",
+      "cn": "革命青年会，并创办《青年报》。",
+      "ko": "창립하고 《청년》 신문을 창간했다."
+    },
+    {
+      "start": 119.36,
+      "end": 120.78,
+      "vi": "những bài giảng trong lớp về sau",
+      "ja": "授業での講義は後に",
+      "en": "His classroom lectures were later",
+      "cn": "课堂上的讲稿后来",
+      "ko": "수업에서 한 강의는 훗날"
+    },
+    {
+      "start": 120.78,
+      "end": 121.94,
+      "vi": "được tập hợp thành cún đường",
+      "ja": "一冊の本にまとめられた。",
+      "en": "compiled into the book",
+      "cn": "汇编成书，",
+      "ko": "한 권의 책으로 정리되었다."
+    },
+    {
+      "start": 121.94,
+      "end": 123.04,
+      "vi": "cách mấy con các học viên",
+      "ja": "『革命の道』である。受講生たちは",
+      "en": "The Revolutionary Path. His students",
+      "cn": "即《革命之路》。学员们",
+      "ko": "《혁명의 길》이었다. 수강생들은"
+    },
+    {
+      "start": 123.04,
+      "end": 126.039,
+      "vi": "lần lượt trở về nước gây dựng cơ sở ở nhiều địa phương",
+      "ja": "次々に帰国し、各地で活動基盤を築いた。",
+      "en": "returned home one by one to establish local networks.",
+      "cn": "陆续回国，在各地建立组织基础。",
+      "ko": "차례로 귀국해 여러 지역에 활동 기반을 마련했다."
+    },
+    {
+      "start": 126.961,
+      "end": 129.54,
+      "vi": "đầu 1930 tại Hương Cảng",
+      "ja": "1930年初め、香港で",
+      "en": "In early 1930, in Hong Kong,",
+      "cn": "1930年初，在香港，",
+      "ko": "1930년 초 홍콩에서"
+    },
+    {
+      "start": 129.54,
+      "end": 130.92,
+      "vi": "Nguyễn Ái Quốc chủ trì hội nghị",
+      "ja": "グエン・アイ・クオックは会議を主宰し、",
+      "en": "Nguyen Ai Quoc chaired a conference",
+      "cn": "阮爱国主持会议，",
+      "ko": "응우옌 아이 꾸옥은 회의를 주재하여"
+    },
+    {
+      "start": 130.92,
+      "end": 132.358,
+      "vi": "hợp nhất các tổ chức cộng sản",
+      "ja": "共産主義組織を統合して",
+      "en": "to unify communist organizations",
+      "cn": "合并各共产主义组织，",
+      "ko": "공산주의 조직들을 통합하고"
+    },
+    {
+      "start": 132.361,
+      "end": 133.84,
+      "vi": "thành lập Đảng Cộng sản Việt Nam",
+      "ja": "ベトナム共産党を結成した。",
+      "en": "and establish the Communist Party of Vietnam.",
+      "cn": "成立越南共产党。",
+      "ko": "베트남 공산당을 창당했다."
+    },
+    {
+      "start": 133.84,
+      "end": 136.6,
+      "vi": "chỉ hơn một năm sau ông bị chính quyền anh bắt tại đây",
+      "ja": "わずか一年余り後、現地の英国当局に逮捕された。",
+      "en": "Just over a year later, British authorities arrested him there.",
+      "cn": "仅一年多后，他在那里被英国当局逮捕。",
+      "ko": "불과 1년여 뒤 그는 현지 영국 당국에 체포되었다."
+    },
+    {
+      "start": 136.6,
+      "end": 137.94,
+      "vi": "sau khi được trả tự do",
+      "ja": "釈放された後、",
+      "en": "After his release,",
+      "cn": "获释后，",
+      "ko": "석방된 후"
+    },
+    {
+      "start": 137.94,
+      "end": 140.26,
+      "vi": "ông lại sang Liên Xô rồi trở về Trung Quốc",
+      "ja": "再びソ連へ渡り、その後中国に戻った。",
+      "en": "he went back to the Soviet Union and then returned to China.",
+      "cn": "他再次前往苏联，随后返回中国。",
+      "ko": "그는 다시 소련으로 갔다가 중국으로 돌아왔다."
+    },
+    {
+      "start": 140.26,
+      "end": 142.42,
+      "vi": "đến đầu 1941",
+      "ja": "1941年初めになって、",
+      "en": "In early 1941,",
+      "cn": "直到1941年初，",
+      "ko": "1941년 초에 이르러"
+    },
+    {
+      "start": 142.42,
+      "end": 144.798,
+      "vi": "hành trình trở về quê hương mới thực sự khép lại",
+      "ja": "祖国への帰還の旅がようやく完結した。",
+      "en": "his long journey home finally came to an end.",
+      "cn": "归国的漫长旅程才终于结束。",
+      "ko": "조국으로 돌아가는 긴 여정이 마침내 끝났다."
+    },
+    {
+      "start": 145.596,
+      "end": 148.96,
+      "vi": "28/1 Nguyễn Ái Quốc vượt qua biên giới ở Cao Bằng",
+      "ja": "1月28日、カオバンで国境を越えた。",
+      "en": "On January 28, Nguyen Ai Quoc crossed the border in Cao Bang.",
+      "cn": "1月28日，阮爱国在高平越过边境。",
+      "ko": "1월 28일 응우옌 아이 꾸옥은 까오방에서 국경을 넘었다."
+    },
+    {
+      "start": 148.96,
+      "end": 151.64,
+      "vi": "lần Ra đi ông xuống tàu giữa bến cảng Sài Gòn",
+      "ja": "出国の日、サイゴンの港で船に乗った彼は、",
+      "en": "When he left, he boarded a ship in Saigon harbor.",
+      "cn": "离国时，他在西贡港登船。",
+      "ko": "떠날 때 그는 사이공 항구에서 배에 올랐다."
+    },
+    {
+      "start": 151.64,
+      "end": 154.64,
+      "vi": "ngày trở về ông đi bộ giữa núi rừng phía Bắc ở các bó",
+      "ja": "帰国の日、北部パクボーの山林を歩いた。",
+      "en": "On his return, he walked through the northern mountains of Pac Bo.",
+      "cn": "归国时，他徒步穿过北部北坡的山林。",
+      "ko": "돌아오는 날에는 북부 팍보의 산림을 걸었다."
+    },
+    {
+      "start": 154.64,
+      "end": 157.479,
+      "vi": "có thời gian ông sống trong hang làm việc bên bờ suối",
+      "ja": "一時期、洞窟に住み、渓流のほとりで働いた。",
+      "en": "For a time, he lived in a cave and worked beside a stream.",
+      "cn": "他曾住在山洞里，在溪边工作。",
+      "ko": "한동안 동굴에서 살며 시냇가에서 일했다."
+    },
+    {
+      "start": 157.479,
+      "end": 159.452,
+      "vi": "tháng năm năm ấy ông chủ trì hội nghị",
+      "ja": "その年の5月、彼は会議を主宰し、",
+      "en": "In May that year, he chaired a conference",
+      "cn": "同年5月，他主持会议，",
+      "ko": "그해 5월 그는 회의를 주재하여"
+    },
+    {
+      "start": 159.452,
+      "end": 161.049,
+      "vi": "đặt nhiệm vụ giải phóng dân tộc",
+      "ja": "民族解放の任務を",
+      "en": "that made national liberation",
+      "cn": "将民族解放任务",
+      "ko": "민족 해방 과제를"
+    },
+    {
+      "start": 161.049,
+      "end": 163.003,
+      "vi": "lên hàng đầu mặt trận Việt Minh Ra đời",
+      "ja": "最優先とした。ベトミンが誕生した。",
+      "en": "the top priority. The Viet Minh was founded.",
+      "cn": "置于首位，越盟由此成立。",
+      "ko": "최우선으로 삼았다. 베트민이 결성되었다."
+    },
+    {
+      "start": 163.841,
+      "end": 167.28,
+      "vi": "8/1942 với tên gọi Hồ Chí Minh",
+      "ja": "1942年8月、ホー・チ・ミンの名で",
+      "en": "In August 1942, under the name Ho Chi Minh,",
+      "cn": "1942年8月，他以胡志明之名，",
+      "ko": "1942년 8월 호찌민이라는 이름으로"
+    },
+    {
+      "start": 167.28,
+      "end": 168.24,
+      "vi": "ông sang Trung Quốc",
+      "ja": "中国へ渡った。",
+      "en": "he traveled to China",
+      "cn": "前往中国，",
+      "ko": "중국으로 갔다."
+    },
+    {
+      "start": 168.24,
+      "end": 170.378,
+      "vi": "tìm sự ủng hộ Cho cuộc đấu tranh giành độc lập",
+      "ja": "独立闘争への支援を求めるためだった。",
+      "en": "to seek support for the independence struggle.",
+      "cn": "寻求对独立斗争的支持。",
+      "ko": "독립 투쟁에 대한 지원을 구하기 위해서였다."
+    },
+    {
+      "start": 170.378,
+      "end": 172.76,
+      "vi": "nhưng vừa qua biên giới chưa bao lâu ông bị bắt",
+      "ja": "しかし国境を越えて間もなく逮捕された。",
+      "en": "But he was arrested shortly after crossing the border.",
+      "cn": "然而越过边境不久，他就被捕了。",
+      "ko": "그러나 국경을 넘은 지 얼마 되지 않아 체포되었다."
+    },
+    {
+      "start": 172.76,
+      "end": 175.2,
+      "vi": "hơn một năm bị giải qua nhiều nhà Lao ở Quảng Tây",
+      "ja": "一年以上、広西の各地の監獄を転々とさせられた。",
+      "en": "For over a year, he was transferred among prisons in Guangxi.",
+      "cn": "一年多来，他被辗转押送至广西各地监狱。",
+      "ko": "1년 넘게 광시의 여러 감옥으로 이송되었다."
+    },
+    {
+      "start": 175.2,
+      "end": 177.41,
+      "vi": "ông viết thơ bằng chữ Hán trong tập nhật ký",
+      "ja": "彼は漢詩を書き、『獄中日記』に",
+      "en": "He wrote poems in Classical Chinese in his",
+      "cn": "他用汉文写诗，收入《狱中",
+      "ko": "그는 한문으로 시를 써서 《옥중"
+    },
+    {
+      "start": 177.41,
+      "end": 179.5,
+      "vi": "trong tù bên cạnh cái đói cái rét",
+      "ja": "まとめた。飢えや寒さの中にも",
+      "en": "Prison Diary. Amid hunger and cold,",
+      "cn": "日记》。在饥寒交迫之中，",
+      "ko": "일기》에 담았다. 굶주림과 추위 속에서도"
+    },
+    {
+      "start": 179.5,
+      "end": 182.458,
+      "vi": "vẫn có ánh trăng cánh chim và cả tiếng chày giã gạo",
+      "ja": "月光や鳥の翼、米をつく音があった。",
+      "en": "there were still moonlight, birds' wings and the sound of pounding rice.",
+      "cn": "仍有月光、鸟翼和舂米声。",
+      "ko": "달빛과 새의 날갯짓, 쌀을 찧는 소리가 있었다."
+    },
+    {
+      "start": 183.203,
+      "end": 184.156,
+      "vi": "trở lại Việt Nam",
+      "ja": "ベトナムに戻った後、",
+      "en": "After returning to Vietnam,",
+      "cn": "返回越南后，",
+      "ko": "베트남으로 돌아온 뒤"
+    },
+    {
+      "start": 184.163,
+      "end": 184.8,
+      "vi": "Hồ Chí Minh",
+      "ja": "ホー・チ・ミンは",
+      "en": "Ho Chi Minh",
+      "cn": "胡志明",
+      "ko": "호찌민은"
+    },
+    {
+      "start": 184.8,
+      "end": 186.73,
+      "vi": "cùng các đồng sự chuẩn bị Cho cuộc khởi nghĩa",
+      "ja": "同志たちとともに蜂起を準備した。",
+      "en": "and his colleagues prepared for the uprising.",
+      "cn": "与同事们一起筹备起义。",
+      "ko": "동지들과 함께 봉기를 준비했다."
+    },
+    {
+      "start": 186.73,
+      "end": 189.89,
+      "vi": "mùa hè 1945 Tân trào một vùng",
+      "ja": "1945年夏、タンチャオという",
+      "en": "In the summer of 1945, Tan Trao,",
+      "cn": "1945年夏，新潮这个",
+      "ko": "1945년 여름 떤짜오라는"
+    },
+    {
+      "start": 189.89,
+      "end": 191.078,
+      "vi": "rừng núi ở Tuyên Quang",
+      "ja": "トゥエンクアン省の山林地帯が",
+      "en": "a mountainous area in Tuyen Quang,",
+      "cn": "位于宣光省的山区，",
+      "ko": "뚜옌꽝성의 산림 지역은"
+    },
+    {
+      "start": 191.203,
+      "end": 192.88,
+      "vi": "trở thành nơi quyết định nhiều việc hệ trọng",
+      "ja": "多くの重大な決定の場となった。",
+      "en": "became the site of many crucial decisions.",
+      "cn": "成为作出许多重大决定的地方。",
+      "ko": "여러 중대한 결정이 이루어지는 장소가 되었다."
+    },
+    {
+      "start": 192.88,
+      "end": 195.34,
+      "vi": "khi Nhật Bản đầu hàng đồng Minh thời cơ đã đến",
+      "ja": "日本が連合国に降伏し、好機が訪れた。",
+      "en": "When Japan surrendered to the Allies, the opportunity arrived.",
+      "cn": "日本向盟军投降，时机已经到来。",
+      "ko": "일본이 연합국에 항복하자 기회가 찾아왔다."
+    },
+    {
+      "start": 195.34,
+      "end": 197.396,
+      "vi": "từ Hà Nội đến Huế rồi Sài Gòn",
+      "ja": "ハノイからフエ、そしてサイゴンまで、",
+      "en": "From Hanoi to Hue and then Saigon,",
+      "cn": "从河内到顺化，再到西贡，",
+      "ko": "하노이에서 후에, 그리고 사이공까지"
+    },
+    {
+      "start": 197.443,
+      "end": 198.798,
+      "vi": "chỉ trong những ngày tháng 8",
+      "ja": "わずか八月の数日間で、",
+      "en": "in just a few days in August,",
+      "cn": "仅在八月的短短几天内，",
+      "ko": "8월의 불과 며칠 사이에"
+    },
+    {
+      "start": 198.843,
+      "end": 201.116,
+      "vi": "chính quyền lần lượt về Tay lực lượng cách mạng",
+      "ja": "政権は次々に革命勢力の手に渡った。",
+      "en": "power passed successively into the hands of revolutionary forces.",
+      "cn": "政权陆续转入革命力量手中。",
+      "ko": "정권은 차례로 혁명 세력의 손에 넘어갔다."
+    },
+    {
+      "start": 201.88,
+      "end": 204.87,
+      "vi": "ở Hà Nội trong căn nhà số 48 phố hàng ngang",
+      "ja": "ハノイのハンガン通り48番地の家で、",
+      "en": "In a house at 48 Hang Ngang Street in Hanoi,",
+      "cn": "在河内横街48号的房子里，",
+      "ko": "하노이 항응앙 거리 48번지의 집에서"
+    },
+    {
+      "start": 204.87,
+      "end": 207.0,
+      "vi": "Hồ Chí Minh soạn thảo bản tuyên ngôn độc lập",
+      "ja": "ホー・チ・ミンは独立宣言を起草した。",
+      "en": "Ho Chi Minh drafted the Declaration of Independence.",
+      "cn": "胡志明起草了《独立宣言》。",
+      "ko": "호찌민은 독립선언문을 작성했다."
+    },
+    {
+      "start": 207.0,
+      "end": 209.839,
+      "vi": "2/9/1945",
+      "ja": "1945年9月2日、",
+      "en": "On September 2, 1945,",
+      "cn": "1945年9月2日，",
+      "ko": "1945년 9월 2일,"
+    },
+    {
+      "start": 209.88,
+      "end": 212.02,
+      "vi": "trước đông đảo đồng bào tại quảng trường Ba Đình",
+      "ja": "バーディン広場に集まった大勢の国民を前に、",
+      "en": "before a large crowd in Ba Dinh Square,",
+      "cn": "在巴亭广场众多同胞面前，",
+      "ko": "바딘 광장에 모인 수많은 국민 앞에서"
+    },
+    {
+      "start": 212.02,
+      "end": 214.819,
+      "vi": "ông đọc bản tuyên ngôn khai sinh nước Việt Nam Dân chủ",
+      "ja": "ベトナム民主共和国の誕生を告げる宣言を",
+      "en": "he read the declaration establishing the Democratic",
+      "cn": "他宣读了宣告越南民主",
+      "ko": "그는 베트남 민주 공화국의 탄생을 알리는"
+    },
+    {
+      "start": 214.819,
+      "end": 216.759,
+      "vi": "Cộng hòa 34 năm đã trôi qua",
+      "ja": "読み上げた。34年が過ぎていた。",
+      "en": "Republic of Vietnam. Thirty-four years had passed",
+      "cn": "共和国成立的宣言。三十四年过去了，",
+      "ko": "선언문을 낭독했다. 34년이 흘렀다."
+    },
+    {
+      "start": 216.76,
+      "end": 219.559,
+      "vi": "kể từ ngày người phụ bếp trẻ tuổi rời bến nhà rồng",
+      "ja": "若い調理助手がニャロン埠頭を離れてから。",
+      "en": "since the young kitchen assistant left Nha Rong Wharf.",
+      "cn": "自那位年轻厨工离开龙屋码头以来。",
+      "ko": "젊은 주방 보조가 냐롱 부두를 떠난 이후로."
+    },
+    {
+      "start": 220.402,
+      "end": 221.26,
+      "vi": "mấy hôm sau",
+      "ja": "数日後、",
+      "en": "A few days later,",
+      "cn": "几天后，",
+      "ko": "며칠 후,"
+    },
+    {
+      "start": 221.26,
+      "end": 223.677,
+      "vi": "trong phiên học đầu tiên của chính phủ lâm thời",
+      "ja": "臨時政府の最初の会議で、",
+      "en": "at the first meeting of the provisional government,",
+      "cn": "在临时政府的首次会议上，",
+      "ko": "임시 정부의 첫 회의에서"
+    },
+    {
+      "start": 223.682,
+      "end": 225.97,
+      "vi": "chủ tịch Hồ Chí Minh nêu Ra những việc cấp bách",
+      "ja": "ホー・チ・ミン主席は緊急課題を示した。",
+      "en": "President Ho Chi Minh outlined urgent tasks:",
+      "cn": "胡志明主席提出了紧迫任务：",
+      "ko": "호찌민 주석은 긴급 과제를 제시했다."
+    },
+    {
+      "start": 225.97,
+      "end": 227.517,
+      "vi": "làm SAO để dân có cơm ăn",
+      "ja": "国民が食べられるようにするにはどうするか。",
+      "en": "How to ensure people had enough to eat,",
+      "cn": "如何让人民有饭吃，",
+      "ko": "국민이 먹을 것을 확보하려면 어떻게 해야 하는가."
+    },
+    {
+      "start": 227.642,
+      "end": 229.91,
+      "vi": "làm SAO để hàng triệu người biết đọc biết viết",
+      "ja": "何百万人もの人が読み書きできるようにするには。",
+      "en": "and how to teach millions to read and write.",
+      "cn": "如何让数百万人学会读写。",
+      "ko": "수백만 명이 읽고 쓸 수 있게 하려면 어떻게 해야 하는가."
+    },
+    {
+      "start": 229.91,
+      "end": 231.44,
+      "vi": "phong trào bình dân học vụ LAN rộng",
+      "ja": "大衆識字運動が広がった。",
+      "en": "The mass literacy campaign spread.",
+      "cn": "大众扫盲运动广泛开展。",
+      "ko": "대중 문맹 퇴치 운동이 확산되었다."
+    },
+    {
+      "start": 231.44,
+      "end": 232.76,
+      "vi": "người biết chữ dạy người chưa biết",
+      "ja": "読み書きのできる人ができない人に教えた。",
+      "en": "Those who could read taught those who could not.",
+      "cn": "识字的人教不识字的人。",
+      "ko": "글을 아는 사람이 모르는 사람을 가르쳤다."
+    },
+    {
+      "start": 232.76,
+      "end": 236.33,
+      "vi": "đầu 1946 người dân cả nước đi bỏ phiếu",
+      "ja": "1946年初め、全国の人々が投票した。",
+      "en": "In early 1946, people across the country voted",
+      "cn": "1946年初，全国人民参加投票，",
+      "ko": "1946년 초 전국의 국민이 투표했다."
+    },
+    {
+      "start": 236.33,
+      "end": 237.757,
+      "vi": "trong cuộc tổng tuyển cử đầu tiên",
+      "ja": "初の総選挙だった。",
+      "en": "in the first general election.",
+      "cn": "这是首次全国大选。",
+      "ko": "첫 총선이었다."
+    },
+    {
+      "start": 238.678,
+      "end": 241.1,
+      "vi": "những nỗ lực đàm phán với pháp không giữ được hòa bình",
+      "ja": "フランスとの交渉努力も平和を維持できなかった。",
+      "en": "Negotiations with France failed to preserve peace.",
+      "cn": "与法国的谈判努力未能维持和平。",
+      "ko": "프랑스와의 협상 노력에도 평화를 유지하지 못했다."
+    },
+    {
+      "start": 241.1,
+      "end": 245.339,
+      "vi": "12/1946 chủ tịch Hồ Chí Minh Ra lời kêu gọi",
+      "ja": "1946年12月、ホー・チ・ミン主席は呼びかけた。",
+      "en": "In December 1946, President Ho Chi Minh issued a call",
+      "cn": "1946年12月，胡志明主席发出号召，",
+      "ko": "1946년 12월 호찌민 주석은 호소문을 발표했다."
+    },
+    {
+      "start": 245.339,
+      "end": 246.26,
+      "vi": "toàn quốc kháng chiến",
+      "ja": "全国的な抗戦を。",
+      "en": "for nationwide resistance.",
+      "cn": "开展全国抗战。",
+      "ko": "전국적인 항전을 촉구했다."
+    },
+    {
+      "start": 246.26,
+      "end": 247.4,
+      "vi": "từ chiến khu Việt Bắc",
+      "ja": "ヴィエットバックの根拠地から、",
+      "en": "From the Viet Bac resistance base,",
+      "cn": "从越北抗战根据地，",
+      "ko": "비엣박 항전 근거지에서"
+    },
+    {
+      "start": 247.4,
+      "end": 248.64,
+      "vi": "ông cùng Trung ương lãnh đạo",
+      "ja": "彼は党中央とともに指導した。",
+      "en": "he and the central leadership directed",
+      "cn": "他与中央领导层共同领导",
+      "ko": "그는 중앙 지도부와 함께 이끌었다."
+    },
+    {
+      "start": 248.64,
+      "end": 250.58,
+      "vi": "cuộc kháng chiến kéo dài gần chín năm",
+      "ja": "約九年間続いた抗戦を。",
+      "en": "the resistance that lasted nearly nine years.",
+      "cn": "持续近九年的抗战。",
+      "ko": "거의 9년간 이어진 항전을."
+    },
+    {
+      "start": 250.58,
+      "end": 253.14,
+      "vi": "sau chiến thắng Điện Biên Phủ và hiệp định the never",
+      "ja": "ディエンビエンフーの勝利とジュネーヴ協定の後、",
+      "en": "After the victory at Dien Bien Phu and the Geneva Accords",
+      "cn": "奠边府胜利和日内瓦协议之后，",
+      "ko": "디엔비엔푸 승리와 제네바 협정 이후"
+    },
+    {
+      "start": 253.14,
+      "end": 257.082,
+      "vi": "1954 đất nước tạm thời bị chia cắt ở 2 miền",
+      "ja": "1954年、国は一時的に南北に分断された。",
+      "en": "in 1954, the country was temporarily divided into two regions.",
+      "cn": "1954年，国家暂时被分为南北两部分。",
+      "ko": "1954년 국가는 일시적으로 남북으로 분단되었다."
+    },
+    {
+      "start": 257.918,
+      "end": 258.82,
+      "vi": "trở về Hà Nội",
+      "ja": "ハノイに戻り、",
+      "en": "Back in Hanoi,",
+      "cn": "回到河内后，",
+      "ko": "하노이로 돌아온 뒤"
+    },
+    {
+      "start": 258.82,
+      "end": 260.8,
+      "vi": "từ 1958",
+      "ja": "1958年から、",
+      "en": "from 1958 onward,",
+      "cn": "从1958年起，",
+      "ko": "1958년부터"
+    },
+    {
+      "start": 260.838,
+      "end": 263.82,
+      "vi": "bác sống và làm việc trong căn nhà sàn nhỏ bên ao cá",
+      "ja": "池のそばの小さな高床式の家で暮らし、働いた。",
+      "en": "Uncle Ho lived and worked in a small stilt house by a fishpond",
+      "cn": "胡伯伯在鱼塘旁的一座小高脚屋里生活和工作，",
+      "ko": "호 아저씨는 연못 옆 작은 고상 가옥에서 생활하고 일했다."
+    },
+    {
+      "start": 263.82,
+      "end": 264.9,
+      "vi": "ở khu phủ chủ tịch",
+      "ja": "主席府の敷地内にあった。",
+      "en": "on the Presidential Palace grounds.",
+      "cn": "位于主席府院内。",
+      "ko": "주석궁 구역 안에 있었다."
+    },
+    {
+      "start": 264.9,
+      "end": 267.86,
+      "vi": "những năm ấy miền Bắc khôi phục kinh tế sau chiến tranh",
+      "ja": "当時、北部は戦後の経済復興を進めていた。",
+      "en": "In those years, the North rebuilt its economy after the war.",
+      "cn": "那些年，北方正在恢复战后经济。",
+      "ko": "그 시기 북부는 전후 경제를 복구하고 있었다."
+    },
+    {
+      "start": 267.86,
+      "end": 269.979,
+      "vi": "ở miền Nam chiến sự ngày càng ác liệt",
+      "ja": "南部では戦闘がますます激しくなった。",
+      "en": "In the South, fighting grew increasingly intense.",
+      "cn": "南方的战事日益激烈。",
+      "ko": "남부에서는 전투가 점점 격렬해졌다."
+    },
+    {
+      "start": 269.979,
+      "end": 270.729,
+      "vi": "trong những lần gặp",
+      "ja": "面会の際、",
+      "en": "When meeting",
+      "cn": "在会见",
+      "ko": "만남의 자리에서"
+    },
+    {
+      "start": 270.729,
+      "end": 272.8,
+      "vi": "các đoàn đại biểu miền Nam Ra thăm miền Bắc",
+      "ja": "北部を訪れた南部の代表団に、",
+      "en": "delegations from the South visiting the North,",
+      "cn": "到北方访问的南方代表团时，",
+      "ko": "북부를 방문한 남부 대표단에게"
+    },
+    {
+      "start": 272.8,
+      "end": 274.16,
+      "vi": "bác thường hỏi chuyện quê nhà",
+      "ja": "故郷の様子をよく尋ねた。",
+      "en": "he often asked about their homeland.",
+      "cn": "他常常询问家乡的情况。",
+      "ko": "그는 고향 소식을 자주 물었다."
+    },
+    {
+      "start": 274.16,
+      "end": 276.601,
+      "vi": "ước nguyện được trở lại thăm miền Nam vẫn còn dang dở",
+      "ja": "南部を再訪する願いはかなわなかった。",
+      "en": "His wish to visit the South again remained unfulfilled.",
+      "cn": "重访南方的愿望始终未能实现。",
+      "ko": "남부를 다시 방문하려는 소망은 이루어지지 않았다."
+    },
+    {
+      "start": 277.443,
+      "end": 281.31,
+      "vi": "từ 5/1965 bác bắt đầu viết di chúc",
+      "ja": "1965年5月から遺書を書き始めた。",
+      "en": "In May 1965, he began writing his testament.",
+      "cn": "1965年5月起，他开始撰写遗嘱。",
+      "ko": "1965년 5월부터 그는 유언장을 쓰기 시작했다."
+    },
+    {
+      "start": 281.31,
+      "end": 283.66,
+      "vi": "những năm sau bác đọc lại và sửa từng phần",
+      "ja": "その後も毎年読み返し、部分ごとに修正した。",
+      "en": "In subsequent years, he reread and revised its sections.",
+      "cn": "此后几年，他反复阅读并逐段修改。",
+      "ko": "이후 몇 년 동안 다시 읽고 각 부분을 수정했다."
+    },
+    {
+      "start": 283.66,
+      "end": 284.62,
+      "vi": "trong những trang viết ấy",
+      "ja": "その文章には、",
+      "en": "In those pages,",
+      "cn": "在这些文字中，",
+      "ko": "그 글에는"
+    },
+    {
+      "start": 284.62,
+      "end": 287.116,
+      "vi": "có lời dặn chăm lo Cho người dân sau chiến tranh",
+      "ja": "戦後の国民の生活を大切にするようにとの言葉や",
+      "en": "he urged care for the people after the war",
+      "cn": "他嘱咐战后要关心人民生活，",
+      "ko": "전쟁 이후 국민을 돌보라는 당부와"
+    },
+    {
+      "start": 287.123,
+      "end": 288.476,
+      "vi": "và bồi dưỡng thế hệ trẻ",
+      "ja": "若い世代を育成するようにとの言葉があった。",
+      "en": "and the nurturing of younger generations.",
+      "cn": "并培养年轻一代。",
+      "ko": "젊은 세대를 육성하라는 당부가 담겼다."
+    },
+    {
+      "start": 288.8,
+      "end": 293.02,
+      "vi": "2/9/1969 bác qua đời tại Hà Nội",
+      "ja": "1969年9月2日、ハノイで亡くなった。",
+      "en": "On September 2, 1969, he died in Hanoi,",
+      "cn": "1969年9月2日，他在河内逝世，",
+      "ko": "1969년 9월 2일 그는 하노이에서 세상을 떠났다."
+    },
+    {
+      "start": 293.02,
+      "end": 294.54,
+      "vi": "đúng 24 năm sau ngày",
+      "ja": "ちょうど24年前のその日、",
+      "en": "exactly twenty-four years after the day",
+      "cn": "恰好是在二十四年前的那一天之后，",
+      "ko": "정확히 24년 전 그날 이후였다."
+    },
+    {
+      "start": 294.54,
+      "end": 296.924,
+      "vi": "bác đọc tuyên ngôn độc lập ở quảng trường Ba Đình",
+      "ja": "バーディン広場で独立宣言を読み上げていた。",
+      "en": "he read the Declaration of Independence in Ba Dinh Square.",
+      "cn": "他曾在巴亭广场宣读《独立宣言》。",
+      "ko": "그는 바딘 광장에서 독립선언문을 낭독했다."
     }
   ],
   "vocabNote": "Từ vựng về chủ đề và nội dung giới thiệu của video.",

@@ -266,9 +266,550 @@
   "mediaType": "audio",
   "duration": "3:43",
   "language": "ko",
-  "cues": [],
+  "cues": [
+    {
+      "start": 3.438,
+      "end": 7.26,
+      "vi": "Chạm vào những chàng trai khác [không rõ]",
+      "ja": "ほかの少年たちに触れる［不明］",
+      "en": "touching other boys who is their God",
+      "cn": "触碰其他男孩［不清楚］",
+      "ko": "다른 소년들에게 닿다 [불명확]"
+    },
+    {
+      "start": 7.26,
+      "end": 9.9,
+      "vi": "Chạm vào… một giấc mơ như thế",
+      "ja": "触れる…そんな夢",
+      "en": "touching eh such a dream",
+      "cn": "触碰……这样的梦",
+      "ko": "닿다… 그런 꿈"
+    },
+    {
+      "start": 9.9,
+      "end": 13.87,
+      "vi": "Anh không thể kìm nén khi em ở ngoài [không rõ]",
+      "ja": "君が外にいると抑えられない［不明］",
+      "en": "I can't hold it when you're out this hole",
+      "cn": "你在外面时我无法克制［不清楚］",
+      "ko": "네가 밖에 있을 때 참을 수 없어 [불명확]"
+    },
+    {
+      "start": 13.87,
+      "end": 15.701,
+      "vi": "Ôi, ôi, ôi",
+      "ja": "ああ、ああ、ああ",
+      "en": "it's so ho ho ho",
+      "cn": "哦，哦，哦",
+      "ko": "오, 오, 오"
+    },
+    {
+      "start": 16.628,
+      "end": 18.618,
+      "vi": "Không thể mơ về Romeo ấy",
+      "ja": "あのロミオの夢を見られない",
+      "en": "can't dream of that Romeo",
+      "cn": "无法梦见那个罗密欧",
+      "ko": "그 로미오를 꿈꿀 수 없어"
+    },
+    {
+      "start": 18.618,
+      "end": 22.54,
+      "vi": "Vòng tròn, vòng tròn… [không rõ]",
+      "ja": "円、円…［不明］",
+      "en": "Circle circle oh dear eh more",
+      "cn": "圆圈，圆圈……［不清楚］",
+      "ko": "원, 원… [불명확]"
+    },
+    {
+      "start": 22.54,
+      "end": 27.16,
+      "vi": "Anh không biết em có thời gian [không rõ]",
+      "ja": "君に時間があるとは知らなかった［不明］",
+      "en": "or didn't know you got time as we moved and saw",
+      "cn": "不知道你有时间［不清楚］",
+      "ko": "네게 시간이 있는 줄 몰랐어 [불명확]"
+    },
+    {
+      "start": 27.16,
+      "end": 29.38,
+      "vi": "Dù vậy anh đã đi rồi",
+      "ja": "それでも僕は去った",
+      "en": "I'm gone though",
+      "cn": "不过我已经离开了",
+      "ko": "그래도 난 떠났어"
+    },
+    {
+      "start": 29.8,
+      "end": 35.3,
+      "vi": "Giờ là lúc ghi nhớ",
+      "ja": "今こそ心に留める時",
+      "en": "now it's time I'm here to keep in mind",
+      "cn": "现在是铭记的时候",
+      "ko": "이제 마음에 새길 때야"
+    },
+    {
+      "start": 35.3,
+      "end": 39.86,
+      "vi": "Xin đừng để anh khóc",
+      "ja": "どうか僕を泣かせないで",
+      "en": "and soul don't let me cry",
+      "cn": "请别让我哭",
+      "ko": "제발 날 울리지 마"
+    },
+    {
+      "start": 42.008,
+      "end": 43.728,
+      "vi": "Đừng nói anh là kẻ ngốc",
+      "ja": "僕を愚か者だと言わないで",
+      "en": "don't tell me I'm such a fool",
+      "cn": "别说我是个傻瓜",
+      "ko": "나를 바보라고 하지 마"
+    },
+    {
+      "start": 43.728,
+      "end": 45.692,
+      "vi": "Đừng… [không rõ]",
+      "ja": "やめて…［不明］",
+      "en": "don't carry your body none",
+      "cn": "别……［不清楚］",
+      "ko": "하지 마… [불명확]"
+    },
+    {
+      "start": 62.08,
+      "end": 63.48,
+      "vi": "[Không rõ lời – cần đối chiếu]",
+      "ja": "［歌詞不明・要確認］",
+      "en": "how would he's in Got Kids with having none",
+      "cn": "［歌词不清，待核对］",
+      "ko": "[가사 불명확 – 확인 필요]"
+    },
+    {
+      "start": 63.48,
+      "end": 65.14,
+      "vi": "[Không rõ lời – cần đối chiếu]",
+      "ja": "［歌詞不明・要確認］",
+      "en": "they cast him a tool in Devil's Own",
+      "cn": "［歌词不清，待核对］",
+      "ko": "[가사 불명확 – 확인 필요]"
+    },
+    {
+      "start": 65.14,
+      "end": 66.6,
+      "vi": "Họ cần một chút… [không rõ]",
+      "ja": "彼らには少し必要だ…［不明］",
+      "en": "they need a little and I'm nice",
+      "cn": "他们需要一点……［不清楚］",
+      "ko": "그들에게 조금 필요해… [불명확]"
+    },
+    {
+      "start": 66.6,
+      "end": 68.16,
+      "vi": "Giọng nói của em… [không rõ]",
+      "ja": "君の声…［不明］",
+      "en": "so on this it comes to your voice",
+      "cn": "你的声音……［不清楚］",
+      "ko": "너의 목소리… [불명확]"
+    },
+    {
+      "start": 68.16,
+      "end": 72.128,
+      "vi": "Anh sẽ không để em… [không rõ]",
+      "ja": "君を…させない［不明］",
+      "en": "so I'll never let you be without you anymore",
+      "cn": "我不会让你……［不清楚］",
+      "ko": "널… 두지 않을 거야 [불명확]"
+    },
+    {
+      "start": 72.128,
+      "end": 74.0,
+      "vi": "Có hay không… [không rõ]",
+      "ja": "はいかいいえか…［不明］",
+      "en": "sing God can't do more than yes or no",
+      "cn": "是或不是……［不清楚］",
+      "ko": "예 또는 아니오… [불명확]"
+    },
+    {
+      "start": 74.0,
+      "end": 78.893,
+      "vi": "Cô ấy nói không… anh sẽ mất em [không rõ]",
+      "ja": "彼女は嫌だと言った…君を失う［不明］",
+      "en": "she said no I'm gonna lose you be without you anymore",
+      "cn": "她说不……我会失去你［不清楚］",
+      "ko": "그녀는 아니라고 했어… 널 잃겠지 [불명확]"
+    },
+    {
+      "start": 79.126,
+      "end": 82.846,
+      "vi": "Gần hơn một chút… vòng tròn",
+      "ja": "もう少し近くに…円",
+      "en": "just a little closer in circle circle",
+      "cn": "再靠近一点……圆圈",
+      "ko": "조금 더 가까이… 원"
+    },
+    {
+      "start": 82.846,
+      "end": 85.46,
+      "vi": "Anh đã nói… [không rõ]",
+      "ja": "僕は言った…［不明］",
+      "en": "I said hey since your day",
+      "cn": "我说过……［不清楚］",
+      "ko": "난 말했어… [불명확]"
+    },
+    {
+      "start": 85.46,
+      "end": 88.768,
+      "vi": "Anh không thể kìm nén khi em đi ra ngoài",
+      "ja": "君が外に出ると抑えられない",
+      "en": "and I can't hold it when you're out",
+      "cn": "你出去时我无法克制",
+      "ko": "네가 밖에 나가면 참을 수 없어"
+    },
+    {
+      "start": 88.768,
+      "end": 90.855,
+      "vi": "Có một khoảng trống trong nỗi buồn",
+      "ja": "悲しみの中に空洞がある",
+      "en": "there's hole in sorrow",
+      "cn": "悲伤中有一个空洞",
+      "ko": "슬픔 속에 빈자리가 있어"
+    },
+    {
+      "start": 92.29,
+      "end": 95.43,
+      "vi": "[Không rõ lời – cần đối chiếu]",
+      "ja": "［歌詞不明・要確認］",
+      "en": "catching up to call me your circle",
+      "cn": "［歌词不清，待核对］",
+      "ko": "[가사 불명확 – 확인 필요]"
+    },
+    {
+      "start": 97.8,
+      "end": 102.228,
+      "vi": "Anh không biết em đã dành thời gian [không rõ]",
+      "ja": "君が時間を割いたとは知らなかった［不明］",
+      "en": "more I didn't know you gave time has it all played",
+      "cn": "不知道你付出了时间［不清楚］",
+      "ko": "네가 시간을 내준 줄 몰랐어 [불명확]"
+    },
+    {
+      "start": 102.228,
+      "end": 104.963,
+      "vi": "Dù vậy anh đã đi rồi",
+      "ja": "それでも僕は去った",
+      "en": "so I'm gone though",
+      "cn": "不过我已经离开了",
+      "ko": "그래도 난 떠났어"
+    },
+    {
+      "start": 105.393,
+      "end": 111.08,
+      "vi": "Giờ thật khó khăn… [không rõ]",
+      "ja": "今はつらい…［不明］",
+      "en": "now it's hard I can't they keep my mind",
+      "cn": "现在很难……［不清楚］",
+      "ko": "지금은 힘들어… [불명확]"
+    },
+    {
+      "start": 111.08,
+      "end": 115.506,
+      "vi": "Xin đừng để anh khóc",
+      "ja": "どうか僕を泣かせないで",
+      "en": "so don't let me cry",
+      "cn": "请别让我哭",
+      "ko": "제발 날 울리지 마"
+    },
+    {
+      "start": 117.4,
+      "end": 119.24,
+      "vi": "[Không rõ lời – cần đối chiếu]",
+      "ja": "［歌詞不明・要確認］",
+      "en": "that cattle to that cash to be damn young",
+      "cn": "［歌词不清，待核对］",
+      "ko": "[가사 불명확 – 확인 필요]"
+    },
+    {
+      "start": 119.24,
+      "end": 121.0,
+      "vi": "[Không rõ lời – cần đối chiếu]",
+      "ja": "［歌詞不明・要確認］",
+      "en": "can I look nice I still be damn young",
+      "cn": "［歌词不清，待核对］",
+      "ko": "[가사 불명확 – 확인 필요]"
+    },
+    {
+      "start": 121.0,
+      "end": 122.784,
+      "vi": "[Không rõ lời – cần đối chiếu]",
+      "ja": "［歌詞不明・要確認］",
+      "en": "don't have to get high my GUI hang",
+      "cn": "［歌词不清，待核对］",
+      "ko": "[가사 불명확 – 확인 필요]"
+    },
+    {
+      "start": 122.784,
+      "end": 124.38,
+      "vi": "[Không rõ lời – cần đối chiếu]",
+      "ja": "［歌詞不明・要確認］",
+      "en": "don't get don't leave so we damn young",
+      "cn": "［歌词不清，待核对］",
+      "ko": "[가사 불명확 – 확인 필요]"
+    },
+    {
+      "start": 124.38,
+      "end": 125.54,
+      "vi": "[Không rõ lời – cần đối chiếu]",
+      "ja": "［歌詞不明・要確認］",
+      "en": "no time we don't get high",
+      "cn": "［歌词不清，待核对］",
+      "ko": "[가사 불명확 – 확인 필요]"
+    },
+    {
+      "start": 125.54,
+      "end": 127.82,
+      "vi": "[Không rõ lời – cần đối chiếu]",
+      "ja": "［歌詞不明・要確認］",
+      "en": "go talk whack and it's so we damn need to",
+      "cn": "［歌词不清，待核对］",
+      "ko": "[가사 불명확 – 확인 필요]"
+    },
+    {
+      "start": 127.82,
+      "end": 129.09,
+      "vi": "[Không rõ lời – cần đối chiếu]",
+      "ja": "［歌詞不明・要確認］",
+      "en": "get worse than I'm good at all",
+      "cn": "［歌词不清，待核对］",
+      "ko": "[가사 불명확 – 확인 필요]"
+    },
+    {
+      "start": 129.09,
+      "end": 131.069,
+      "vi": "[Không rõ lời – cần đối chiếu]",
+      "ja": "［歌詞不明・要確認］",
+      "en": "passing there get you watching Damian",
+      "cn": "［歌词不清，待核对］",
+      "ko": "[가사 불명확 – 확인 필요]"
+    },
+    {
+      "start": 131.069,
+      "end": 132.66,
+      "vi": "[Không rõ lời – cần đối chiếu]",
+      "ja": "［歌詞不明・要確認］",
+      "en": "passing the niggas I'm east on track",
+      "cn": "［歌词不清，待核对］",
+      "ko": "[가사 불명확 – 확인 필요]"
+    },
+    {
+      "start": 132.66,
+      "end": 134.657,
+      "vi": "[Không rõ lời – cần đối chiếu]",
+      "ja": "［歌詞不明・要確認］",
+      "en": "they don't know chatting get nigga no yeah",
+      "cn": "［歌词不清，待核对］",
+      "ko": "[가사 불명확 – 확인 필요]"
+    },
+    {
+      "start": 134.657,
+      "end": 135.94,
+      "vi": "[Không rõ lời – cần đối chiếu]",
+      "ja": "［歌詞不明・要確認］",
+      "en": "biggie man pimping them know we here",
+      "cn": "［歌词不清，待核对］",
+      "ko": "[가사 불명확 – 확인 필요]"
+    },
+    {
+      "start": 135.94,
+      "end": 136.74,
+      "vi": "[Không rõ lời – cần đối chiếu]",
+      "ja": "［歌詞不明・要確認］",
+      "en": "sell cash like a click",
+      "cn": "［歌词不清，待核对］",
+      "ko": "[가사 불명확 – 확인 필요]"
+    },
+    {
+      "start": 136.74,
+      "end": 137.967,
+      "vi": "[Không rõ lời – cần đối chiếu]",
+      "ja": "［歌詞不明・要確認］",
+      "en": "get nigga and peanut",
+      "cn": "［歌词不清，待核对］",
+      "ko": "[가사 불명확 – 확인 필요]"
+    },
+    {
+      "start": 137.967,
+      "end": 139.477,
+      "vi": "[Không rõ lời – cần đối chiếu]",
+      "ja": "［歌詞不明・要確認］",
+      "en": "mother ran will last if I could dinner",
+      "cn": "［歌词不清，待核对］",
+      "ko": "[가사 불명확 – 확인 필요]"
+    },
+    {
+      "start": 139.477,
+      "end": 140.709,
+      "vi": "[Không rõ lời – cần đối chiếu]",
+      "ja": "［歌詞不明・要確認］",
+      "en": "jam a diamond til I should go",
+      "cn": "［歌词不清，待核对］",
+      "ko": "[가사 불명확 – 확인 필요]"
+    },
+    {
+      "start": 140.709,
+      "end": 143.32,
+      "vi": "[Không rõ lời – cần đối chiếu]",
+      "ja": "［歌詞不明・要確認］",
+      "en": "now I'm tapping on it no time to budget a cogal",
+      "cn": "［歌词不清，待核对］",
+      "ko": "[가사 불명확 – 확인 필요]"
+    },
+    {
+      "start": 143.32,
+      "end": 147.749,
+      "vi": "Anh không thể thiếu em nữa",
+      "ja": "もう君なしではいられない",
+      "en": "I'm tapping on this I can't be without you anymore",
+      "cn": "我再也不能没有你",
+      "ko": "이제 너 없이는 안 돼"
+    },
+    {
+      "start": 147.749,
+      "end": 149.74,
+      "vi": "Anh không thể nữa… [không rõ]",
+      "ja": "もうできない…［不明］",
+      "en": "sing I can't no more to get some nerves",
+      "cn": "我再也不能……［不清楚］",
+      "ko": "더는 못 해… [불명확]"
+    },
+    {
+      "start": 149.74,
+      "end": 154.394,
+      "vi": "Cô ấy nói… [không rõ]",
+      "ja": "彼女は言った…［不明］",
+      "en": "she said won't you be without you anymore",
+      "cn": "她说……［不清楚］",
+      "ko": "그녀는 말했어… [불명확]"
+    },
+    {
+      "start": 154.729,
+      "end": 157.809,
+      "vi": "Gần hơn một chút… vòng tròn",
+      "ja": "もう少し近くに…円",
+      "en": "there's a little closer in circle",
+      "cn": "再靠近一点……圆圈",
+      "ko": "조금 더 가까이… 원"
+    },
+    {
+      "start": 157.809,
+      "end": 163.234,
+      "vi": "Có một điều nhỏ bé anh không thể kìm nén",
+      "ja": "抑えきれない小さなことがある",
+      "en": "there's a little thing I can't hold in",
+      "cn": "有件小事我无法克制",
+      "ko": "참을 수 없는 작은 것이 있어"
+    },
+    {
+      "start": 163.465,
+      "end": 166.514,
+      "vi": "[Không rõ lời – cần đối chiếu]",
+      "ja": "［歌詞不明・要確認］",
+      "en": "when your mouth is on your soul",
+      "cn": "［歌词不清，待核对］",
+      "ko": "[가사 불명확 – 확인 필요]"
+    },
+    {
+      "start": 167.889,
+      "end": 171.054,
+      "vi": "[Không rõ lời – cần đối chiếu]",
+      "ja": "［歌詞不明・要確認］",
+      "en": "can't seem to take all of me your circle",
+      "cn": "［歌词不清，待核对］",
+      "ko": "[가사 불명확 – 확인 필요]"
+    },
+    {
+      "start": 171.84,
+      "end": 176.105,
+      "vi": "Ôm anh… trong đêm một lần nữa [không rõ]",
+      "ja": "もう一度夜に僕を抱く…［不明］",
+      "en": "holding me models in the night again",
+      "cn": "再次在夜里抱着我……［不清楚］",
+      "ko": "다시 밤에 날 안아 줘… [불명확]"
+    },
+    {
+      "start": 176.105,
+      "end": 181.034,
+      "vi": "Bao nhiêu nước mắt… [không rõ]",
+      "ja": "たくさんの涙…［不明］",
+      "en": "so much in my tears on now you're my human",
+      "cn": "多少眼泪……［不清楚］",
+      "ko": "수많은 눈물… [불명확]"
+    },
+    {
+      "start": 181.265,
+      "end": 184.314,
+      "vi": "[Không rõ lời – cần đối chiếu]",
+      "ja": "［歌詞不明・要確認］",
+      "en": "I took the world for each other",
+      "cn": "［歌词不清，待核对］",
+      "ko": "[가사 불명확 – 확인 필요]"
+    },
+    {
+      "start": 186.88,
+      "end": 190.881,
+      "vi": "Chúng ta khóc… [không rõ]",
+      "ja": "僕たちは泣く…［不明］",
+      "en": "we cry you look so key that each other",
+      "cn": "我们哭泣……［不清楚］",
+      "ko": "우리는 울어… [불명확]"
+    },
+    {
+      "start": 191.294,
+      "end": 194.04,
+      "vi": "Cần thay đổi thế giới",
+      "ja": "世界を変える必要がある",
+      "en": "that's the need to change the world",
+      "cn": "需要改变世界",
+      "ko": "세상을 바꿀 필요가 있어"
+    },
+    {
+      "start": 194.04,
+      "end": 197.861,
+      "vi": "Đừng nói lời tạm biệt",
+      "ja": "さよならを言わないで",
+      "en": "don't say goodbye",
+      "cn": "别说再见",
+      "ko": "작별 인사를 하지 마"
+    },
+    {
+      "start": 209.48,
+      "end": 210.28,
+      "vi": "Ôi",
+      "ja": "ああ",
+      "en": "oh",
+      "cn": "哦",
+      "ko": "오"
+    },
+    {
+      "start": 212.76,
+      "end": 214.58,
+      "vi": "Ôi, ôi",
+      "ja": "ああ、ああ",
+      "en": "oh oh",
+      "cn": "哦，哦",
+      "ko": "오, 오"
+    },
+    {
+      "start": 216.88,
+      "end": 217.68,
+      "vi": "Ôi",
+      "ja": "ああ",
+      "en": "oh",
+      "cn": "哦",
+      "ko": "오"
+    }
+  ],
   "vocabNote": "Từ vựng theo chủ đề học, không phải lời bài hát.",
-  "note": "Từ vựng theo chủ đề bài hát. Nhập phụ đề LRC, SRT, VTT hoặc JSON có mốc thời gian để học song ngữ theo nhạc.",
+  "note": "Bản thử nghiệm: tiếng Anh là kết quả nhận dạng SRT chưa xác minh, các ngôn ngữ khác dịch theo nội dung nhận dạng nếu có thể hiểu; đoạn không rõ được đánh dấu. Không phải lời bài hát chính thức.",
   "artist": "Mad Clown & Kim Na Young",
   "rows": [
     {
