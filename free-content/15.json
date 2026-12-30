@@ -1,0 +1,1568 @@
+{
+  "id": "free-15",
+  "number": 15,
+  "title": "Ngô Quyền và chiến thắng Bạch Đằng năm 938",
+  "titles": {
+    "vi": "Ngô Quyền và chiến thắng Bạch Đằng năm 938",
+    "cn": "吴权与938年白藤江大捷",
+    "ja": "呉権と938年の白藤江の勝利",
+    "ko": "응오꾸옌과 938년 백등강 전투의 승리",
+    "en": "Ngo Quyen and the Victory at Bach Dang in 938"
+  },
+  "category": "Lịch sử",
+  "cover": 15,
+  "words": {
+    "ja": [
+      [
+        "歴史",
+        "れきし",
+        "Lịch sử",
+        "Chỉ lịch sử nói chung hoặc môn học; kết hợp với động từ học, nghiên cứu, ghi lại."
+      ],
+      [
+        "勝利",
+        "しょうり",
+        "Chiến thắng",
+        "Danh từ chỉ kết quả thắng lợi; ghi nhớ cả cụm động từ đi với danh từ này."
+      ],
+      [
+        "独立",
+        "どくりつ",
+        "Độc lập",
+        "Chỉ tình trạng không phụ thuộc, dùng trong lịch sử, chính trị và đời sống cá nhân."
+      ],
+      [
+        "運命",
+        "うんめい",
+        "Vận mệnh",
+        "Chỉ số phận hoặc hướng đi lâu dài; thường đi với động từ gánh vác, nắm giữ."
+      ],
+      [
+        "祖先",
+        "そせん",
+        "Tổ tiên",
+        "Những người thuộc thế hệ trước; khác với cha mẹ hay ông bà theo nghĩa cụ thể."
+      ],
+      [
+        "自治",
+        "じち",
+        "Tự chủ",
+        "Quyền tự quyết, tự điều hành; khác với độc lập hoàn toàn về mặt chính trị."
+      ],
+      [
+        "願い",
+        "ねがい",
+        "Khát vọng / mong ước",
+        "Khao khát hướng về một điều có giá trị; có thể dùng cho mục tiêu học tập."
+      ],
+      [
+        "時代",
+        "じだい",
+        "Thời đại",
+        "Một giai đoạn lịch sử hoặc giai đoạn phát triển dài; không phải một thời điểm cụ thể."
+      ],
+      [
+        "立ち上がる",
+        "たちあがる",
+        "Đứng lên",
+        "Vươn dậy sau khó khăn hoặc chủ động hành động; có thể dùng nghĩa bóng."
+      ],
+      [
+        "危機",
+        "きき",
+        "Khủng hoảng / nguy cơ",
+        "Tình thế nghiêm trọng có nguy cơ gây hậu quả; khác với một vấn đề thường ngày."
+      ],
+      [
+        "有能",
+        "ゆうのう",
+        "Tài năng / năng lực",
+        "Chỉ người có khả năng nổi bật hoặc đáp ứng tốt yêu cầu công việc."
+      ],
+      [
+        "戦略",
+        "せんりゃく",
+        "Chiến lược",
+        "Kế hoạch tổng thể để đạt mục tiêu; khác với một thao tác hay giải pháp đơn lẻ."
+      ],
+      [
+        "勇気",
+        "ゆうき",
+        "Dũng khí",
+        "Khả năng hành động dù sợ hãi; trường hợp thực tế: dũng cảm đề xuất thay đổi."
+      ],
+      [
+        "意志",
+        "いし",
+        "Ý chí",
+        "Quyết tâm bên trong duy trì hành động; đừng nhầm với ý kiến hay dự định ngắn hạn."
+      ],
+      [
+        "知恵",
+        "ちえ",
+        "Trí tuệ",
+        "Khả năng suy xét và vận dụng kinh nghiệm, không chỉ kiến thức lý thuyết."
+      ],
+      [
+        "団結",
+        "だんけつ",
+        "Đoàn kết",
+        "Sự hợp tác, gắn bó giữa nhiều người cùng mục tiêu; hữu ích trong công việc nhóm."
+      ],
+      [
+        "祖国",
+        "そこく",
+        "Quê hương / tổ quốc",
+        "Nơi ta thuộc về, gắn bó; từ có sắc thái trang trọng hơn từ nhà ở."
+      ],
+      [
+        "創意",
+        "そうい",
+        "Sáng tạo",
+        "Khả năng tạo cách làm mới, đặc biệt hữu ích trong cải tiến kỹ thuật."
+      ],
+      [
+        "不屈",
+        "ふくつ",
+        "Kiên cường / bất khuất",
+        "Khả năng không gục ngã khi gặp khó khăn; biểu hiện tính bền bỉ."
+      ],
+      [
+        "大敗",
+        "たいはい",
+        "Thất bại",
+        "Kết quả không thành công; nghĩa nặng nhẹ tùy từ, có thể dùng trong thi đấu."
+      ],
+      [
+        "自由",
+        "じゆう",
+        "Tự do",
+        "Trạng thái có quyền tự quyết hoặc không bị ràng buộc; thường đi với theo đuổi."
+      ],
+      [
+        "現実",
+        "げんじつ",
+        "Thành hiện thực",
+        "Điều thực sự xảy ra, đối lập với ước mơ hoặc giả định."
+      ],
+      [
+        "受け継ぐ",
+        "うけつぐ",
+        "Kế thừa",
+        "Tiếp nhận, tiếp nối kinh nghiệm, kỹ thuật hoặc truyền thống từ người đi trước."
+      ],
+      [
+        "基盤",
+        "きばん",
+        "Nền tảng",
+        "Cơ sở vững chắc để phát triển về sau; nghĩa bóng trong đào tạo và kỹ thuật."
+      ],
+      [
+        "功績",
+        "こうせき",
+        "Công lao / đóng góp",
+        "Đóng góp có ý nghĩa, đáng ghi nhận; sắc thái trang trọng trong lịch sử."
+      ],
+      [
+        "犠牲",
+        "ぎせい",
+        "Hy sinh",
+        "Chấp nhận mất lợi ích hoặc chịu thiệt vì mục tiêu lớn hơn."
+      ],
+      [
+        "成し遂げる",
+        "なしとげる",
+        "Đạt thành quả",
+        "Hoàn thành việc khó hoặc đạt mục tiêu; chú ý kết hợp với danh từ chỉ thành tựu."
+      ],
+      [
+        "守る",
+        "まもる",
+        "Bảo vệ",
+        "Giữ gìn hoặc bảo vệ điều có giá trị; một số ngôn ngữ còn dùng nghĩa giữ lời hứa."
+      ],
+      [
+        "屈服",
+        "くっぷく",
+        "Không khuất phục",
+        "Chịu thua trước sức ép. Khi diễn đạt ý không khuất phục, dùng cấu trúc phủ định."
+      ],
+      [
+        "伝統",
+        "でんとう",
+        "Di sản / truyền thống",
+        "Điều được lưu truyền qua thế hệ; có thể là phong tục, kỹ thuật hoặc giá trị."
+      ]
+    ],
+    "en": [
+      [
+        "history",
+        "/ˈhɪstəri/",
+        "Lịch sử",
+        "Chỉ lịch sử nói chung hoặc môn học; kết hợp với động từ học, nghiên cứu, ghi lại."
+      ],
+      [
+        "victory",
+        "/ˈvɪktəri/",
+        "Chiến thắng",
+        "Danh từ chỉ kết quả thắng lợi; ghi nhớ cả cụm động từ đi với danh từ này."
+      ],
+      [
+        "independence",
+        "/ˌɪndɪˈpendəns/",
+        "Độc lập",
+        "Chỉ tình trạng không phụ thuộc, dùng trong lịch sử, chính trị và đời sống cá nhân."
+      ],
+      [
+        "destiny",
+        "/ˈdestəni/",
+        "Vận mệnh",
+        "Chỉ số phận hoặc hướng đi lâu dài; thường đi với động từ gánh vác, nắm giữ."
+      ],
+      [
+        "ancestor",
+        "/ˈænsestər/",
+        "Tổ tiên",
+        "Những người thuộc thế hệ trước; khác với cha mẹ hay ông bà theo nghĩa cụ thể."
+      ],
+      [
+        "self-rule",
+        "/ˌself ˈruːl/",
+        "Tự chủ",
+        "Quyền tự quyết, tự điều hành; khác với độc lập hoàn toàn về mặt chính trị."
+      ],
+      [
+        "desire",
+        "/dɪˈzaɪər/",
+        "Khát vọng / mong ước",
+        "Khao khát hướng về một điều có giá trị; có thể dùng cho mục tiêu học tập."
+      ],
+      [
+        "era",
+        "/ˈɪrə/",
+        "Thời đại",
+        "Một giai đoạn lịch sử hoặc giai đoạn phát triển dài; không phải một thời điểm cụ thể."
+      ],
+      [
+        "rise",
+        "/raɪz/",
+        "Đứng lên",
+        "Vươn dậy sau khó khăn hoặc chủ động hành động; có thể dùng nghĩa bóng."
+      ],
+      [
+        "crisis",
+        "/ˈkraɪsɪs/",
+        "Khủng hoảng / nguy cơ",
+        "Tình thế nghiêm trọng có nguy cơ gây hậu quả; khác với một vấn đề thường ngày."
+      ],
+      [
+        "gifted",
+        "/ˈɡɪftɪd/",
+        "Tài năng / năng lực",
+        "Chỉ người có khả năng nổi bật hoặc đáp ứng tốt yêu cầu công việc."
+      ],
+      [
+        "strategy",
+        "/ˈstrætədʒi/",
+        "Chiến lược",
+        "Kế hoạch tổng thể để đạt mục tiêu; khác với một thao tác hay giải pháp đơn lẻ."
+      ],
+      [
+        "courage",
+        "/ˈkɜːrɪdʒ/",
+        "Dũng khí",
+        "Khả năng hành động dù sợ hãi; trường hợp thực tế: dũng cảm đề xuất thay đổi."
+      ],
+      [
+        "will",
+        "/wɪl/",
+        "Ý chí",
+        "Quyết tâm bên trong duy trì hành động; đừng nhầm với ý kiến hay dự định ngắn hạn."
+      ],
+      [
+        "wisdom",
+        "/ˈwɪzdəm/",
+        "Trí tuệ",
+        "Khả năng suy xét và vận dụng kinh nghiệm, không chỉ kiến thức lý thuyết."
+      ],
+      [
+        "unity",
+        "/ˈjuːnəti/",
+        "Đoàn kết",
+        "Sự hợp tác, gắn bó giữa nhiều người cùng mục tiêu; hữu ích trong công việc nhóm."
+      ],
+      [
+        "homeland",
+        "/ˈhoʊmlænd/",
+        "Quê hương / tổ quốc",
+        "Nơi ta thuộc về, gắn bó; từ có sắc thái trang trọng hơn từ nhà ở."
+      ],
+      [
+        "ingenious",
+        "/ɪnˈdʒiːniəs/",
+        "Sáng tạo",
+        "Khả năng tạo cách làm mới, đặc biệt hữu ích trong cải tiến kỹ thuật."
+      ],
+      [
+        "resilience",
+        "/rɪˈzɪliəns/",
+        "Kiên cường / bất khuất",
+        "Khả năng không gục ngã khi gặp khó khăn; biểu hiện tính bền bỉ."
+      ],
+      [
+        "defeat",
+        "/dɪˈfiːt/",
+        "Thất bại",
+        "Kết quả không thành công; nghĩa nặng nhẹ tùy từ, có thể dùng trong thi đấu."
+      ],
+      [
+        "freedom",
+        "/ˈfriːdəm/",
+        "Tự do",
+        "Trạng thái có quyền tự quyết hoặc không bị ràng buộc; thường đi với theo đuổi."
+      ],
+      [
+        "reality",
+        "/riˈæləti/",
+        "Thành hiện thực",
+        "Điều thực sự xảy ra, đối lập với ước mơ hoặc giả định."
+      ],
+      [
+        "inherit",
+        "/ɪnˈherɪt/",
+        "Kế thừa",
+        "Tiếp nhận, tiếp nối kinh nghiệm, kỹ thuật hoặc truyền thống từ người đi trước."
+      ],
+      [
+        "foundation",
+        "/faʊnˈdeɪʃən/",
+        "Nền tảng",
+        "Cơ sở vững chắc để phát triển về sau; nghĩa bóng trong đào tạo và kỹ thuật."
+      ],
+      [
+        "contribution",
+        "/ˌkɑːntrɪˈbjuːʃən/",
+        "Công lao / đóng góp",
+        "Đóng góp có ý nghĩa, đáng ghi nhận; sắc thái trang trọng trong lịch sử."
+      ],
+      [
+        "sacrifice",
+        "/ˈsækrɪfaɪs/",
+        "Hy sinh",
+        "Chấp nhận mất lợi ích hoặc chịu thiệt vì mục tiêu lớn hơn."
+      ],
+      [
+        "accomplish",
+        "/əˈkɑːmplɪʃ/",
+        "Đạt thành quả",
+        "Hoàn thành việc khó hoặc đạt mục tiêu; chú ý kết hợp với danh từ chỉ thành tựu."
+      ],
+      [
+        "protect",
+        "/prəˈtekt/",
+        "Bảo vệ",
+        "Giữ gìn hoặc bảo vệ điều có giá trị; một số ngôn ngữ còn dùng nghĩa giữ lời hứa."
+      ],
+      [
+        "surrender",
+        "/səˈrendər/",
+        "Không khuất phục",
+        "Chịu thua trước sức ép. Khi diễn đạt ý không khuất phục, dùng cấu trúc phủ định."
+      ],
+      [
+        "tradition",
+        "/trəˈdɪʃən/",
+        "Di sản / truyền thống",
+        "Điều được lưu truyền qua thế hệ; có thể là phong tục, kỹ thuật hoặc giá trị."
+      ]
+    ],
+    "cn": [
+      [
+        "历史",
+        "lìshǐ",
+        "Lịch sử",
+        "Chỉ lịch sử nói chung hoặc môn học; kết hợp với động từ học, nghiên cứu, ghi lại."
+      ],
+      [
+        "胜利",
+        "shènglì",
+        "Chiến thắng",
+        "Danh từ chỉ kết quả thắng lợi; ghi nhớ cả cụm động từ đi với danh từ này."
+      ],
+      [
+        "独立",
+        "dúlì",
+        "Độc lập",
+        "Chỉ tình trạng không phụ thuộc, dùng trong lịch sử, chính trị và đời sống cá nhân."
+      ],
+      [
+        "命运",
+        "mìngyùn",
+        "Vận mệnh",
+        "Chỉ số phận hoặc hướng đi lâu dài; thường đi với động từ gánh vác, nắm giữ."
+      ],
+      [
+        "祖先",
+        "zǔxiān",
+        "Tổ tiên",
+        "Những người thuộc thế hệ trước; khác với cha mẹ hay ông bà theo nghĩa cụ thể."
+      ],
+      [
+        "自主权",
+        "zìzhǔquán",
+        "Tự chủ",
+        "Quyền tự quyết, tự điều hành; khác với độc lập hoàn toàn về mặt chính trị."
+      ],
+      [
+        "渴望",
+        "kěwàng",
+        "Khát vọng / mong ước",
+        "Khao khát hướng về một điều có giá trị; có thể dùng cho mục tiêu học tập."
+      ],
+      [
+        "时代",
+        "shídài",
+        "Thời đại",
+        "Một giai đoạn lịch sử hoặc giai đoạn phát triển dài; không phải một thời điểm cụ thể."
+      ],
+      [
+        "奋起",
+        "fènqǐ",
+        "Đứng lên",
+        "Vươn dậy sau khó khăn hoặc chủ động hành động; có thể dùng nghĩa bóng."
+      ],
+      [
+        "危机",
+        "wēijī",
+        "Khủng hoảng / nguy cơ",
+        "Tình thế nghiêm trọng có nguy cơ gây hậu quả; khác với một vấn đề thường ngày."
+      ],
+      [
+        "杰出",
+        "jiéchū",
+        "Tài năng / năng lực",
+        "Chỉ người có khả năng nổi bật hoặc đáp ứng tốt yêu cầu công việc."
+      ],
+      [
+        "战略",
+        "zhànlüè",
+        "Chiến lược",
+        "Kế hoạch tổng thể để đạt mục tiêu; khác với một thao tác hay giải pháp đơn lẻ."
+      ],
+      [
+        "勇气",
+        "yǒngqì",
+        "Dũng khí",
+        "Khả năng hành động dù sợ hãi; trường hợp thực tế: dũng cảm đề xuất thay đổi."
+      ],
+      [
+        "意志",
+        "yìzhì",
+        "Ý chí",
+        "Quyết tâm bên trong duy trì hành động; đừng nhầm với ý kiến hay dự định ngắn hạn."
+      ],
+      [
+        "智慧",
+        "zhìhuì",
+        "Trí tuệ",
+        "Khả năng suy xét và vận dụng kinh nghiệm, không chỉ kiến thức lý thuyết."
+      ],
+      [
+        "团结",
+        "tuánjié",
+        "Đoàn kết",
+        "Sự hợp tác, gắn bó giữa nhiều người cùng mục tiêu; hữu ích trong công việc nhóm."
+      ],
+      [
+        "家园",
+        "jiāyuán",
+        "Quê hương / tổ quốc",
+        "Nơi ta thuộc về, gắn bó; từ có sắc thái trang trọng hơn từ nhà ở."
+      ],
+      [
+        "创意",
+        "chuàngyì",
+        "Sáng tạo",
+        "Khả năng tạo cách làm mới, đặc biệt hữu ích trong cải tiến kỹ thuật."
+      ],
+      [
+        "顽强",
+        "wánqiáng",
+        "Kiên cường / bất khuất",
+        "Khả năng không gục ngã khi gặp khó khăn; biểu hiện tính bền bỉ."
+      ],
+      [
+        "惨败",
+        "cǎnbài",
+        "Thất bại",
+        "Kết quả không thành công; nghĩa nặng nhẹ tùy từ, có thể dùng trong thi đấu."
+      ],
+      [
+        "自由",
+        "zìyóu",
+        "Tự do",
+        "Trạng thái có quyền tự quyết hoặc không bị ràng buộc; thường đi với theo đuổi."
+      ],
+      [
+        "现实",
+        "xiànshí",
+        "Thành hiện thực",
+        "Điều thực sự xảy ra, đối lập với ước mơ hoặc giả định."
+      ],
+      [
+        "继承",
+        "jìchéng",
+        "Kế thừa",
+        "Tiếp nhận, tiếp nối kinh nghiệm, kỹ thuật hoặc truyền thống từ người đi trước."
+      ],
+      [
+        "基础",
+        "jīchǔ",
+        "Nền tảng",
+        "Cơ sở vững chắc để phát triển về sau; nghĩa bóng trong đào tạo và kỹ thuật."
+      ],
+      [
+        "功绩",
+        "gōngjì",
+        "Công lao / đóng góp",
+        "Đóng góp có ý nghĩa, đáng ghi nhận; sắc thái trang trọng trong lịch sử."
+      ],
+      [
+        "牺牲",
+        "xīshēng",
+        "Hy sinh",
+        "Chấp nhận mất lợi ích hoặc chịu thiệt vì mục tiêu lớn hơn."
+      ],
+      [
+        "功绩",
+        "gōngjì",
+        "Đạt thành quả",
+        "Hoàn thành việc khó hoặc đạt mục tiêu; chú ý kết hợp với danh từ chỉ thành tựu."
+      ],
+      [
+        "保卫",
+        "bǎowèi",
+        "Bảo vệ",
+        "Giữ gìn hoặc bảo vệ điều có giá trị; một số ngôn ngữ còn dùng nghĩa giữ lời hứa."
+      ],
+      [
+        "屈服",
+        "qūfú",
+        "Không khuất phục",
+        "Chịu thua trước sức ép. Khi diễn đạt ý không khuất phục, dùng cấu trúc phủ định."
+      ],
+      [
+        "传统",
+        "chuántǒng",
+        "Di sản / truyền thống",
+        "Điều được lưu truyền qua thế hệ; có thể là phong tục, kỹ thuật hoặc giá trị."
+      ]
+    ],
+    "ko": [
+      [
+        "역사",
+        "yeoksa",
+        "Lịch sử",
+        "Chỉ lịch sử nói chung hoặc môn học; kết hợp với động từ học, nghiên cứu, ghi lại."
+      ],
+      [
+        "승리",
+        "seungni",
+        "Chiến thắng",
+        "Danh từ chỉ kết quả thắng lợi; ghi nhớ cả cụm động từ đi với danh từ này."
+      ],
+      [
+        "독립",
+        "dongnip",
+        "Độc lập",
+        "Chỉ tình trạng không phụ thuộc, dùng trong lịch sử, chính trị và đời sống cá nhân."
+      ],
+      [
+        "운명",
+        "unmyeong",
+        "Vận mệnh",
+        "Chỉ số phận hoặc hướng đi lâu dài; thường đi với động từ gánh vác, nắm giữ."
+      ],
+      [
+        "선조",
+        "seonjo",
+        "Tổ tiên",
+        "Những người thuộc thế hệ trước; khác với cha mẹ hay ông bà theo nghĩa cụ thể."
+      ],
+      [
+        "자주권",
+        "jajugwon",
+        "Tự chủ",
+        "Quyền tự quyết, tự điều hành; khác với độc lập hoàn toàn về mặt chính trị."
+      ],
+      [
+        "열망",
+        "yeolmang",
+        "Khát vọng / mong ước",
+        "Khao khát hướng về một điều có giá trị; có thể dùng cho mục tiêu học tập."
+      ],
+      [
+        "시대",
+        "sidae",
+        "Thời đại",
+        "Một giai đoạn lịch sử hoặc giai đoạn phát triển dài; không phải một thời điểm cụ thể."
+      ],
+      [
+        "일어서다",
+        "ireoseoda",
+        "Đứng lên",
+        "Vươn dậy sau khó khăn hoặc chủ động hành động; có thể dùng nghĩa bóng."
+      ],
+      [
+        "위기",
+        "wigi",
+        "Khủng hoảng / nguy cơ",
+        "Tình thế nghiêm trọng có nguy cơ gây hậu quả; khác với một vấn đề thường ngày."
+      ],
+      [
+        "유능하다",
+        "yuneunghada",
+        "Tài năng / năng lực",
+        "Chỉ người có khả năng nổi bật hoặc đáp ứng tốt yêu cầu công việc."
+      ],
+      [
+        "전략",
+        "jeollyak",
+        "Chiến lược",
+        "Kế hoạch tổng thể để đạt mục tiêu; khác với một thao tác hay giải pháp đơn lẻ."
+      ],
+      [
+        "용기",
+        "yonggi",
+        "Dũng khí",
+        "Khả năng hành động dù sợ hãi; trường hợp thực tế: dũng cảm đề xuất thay đổi."
+      ],
+      [
+        "의지",
+        "uiji",
+        "Ý chí",
+        "Quyết tâm bên trong duy trì hành động; đừng nhầm với ý kiến hay dự định ngắn hạn."
+      ],
+      [
+        "지혜",
+        "jihye",
+        "Trí tuệ",
+        "Khả năng suy xét và vận dụng kinh nghiệm, không chỉ kiến thức lý thuyết."
+      ],
+      [
+        "단결",
+        "dangyeol",
+        "Đoàn kết",
+        "Sự hợp tác, gắn bó giữa nhiều người cùng mục tiêu; hữu ích trong công việc nhóm."
+      ],
+      [
+        "조국",
+        "joguk",
+        "Quê hương / tổ quốc",
+        "Nơi ta thuộc về, gắn bó; từ có sắc thái trang trọng hơn từ nhà ở."
+      ],
+      [
+        "창의적",
+        "changuijeok",
+        "Sáng tạo",
+        "Khả năng tạo cách làm mới, đặc biệt hữu ích trong cải tiến kỹ thuật."
+      ],
+      [
+        "굳건하다",
+        "gutgeonhada",
+        "Kiên cường / bất khuất",
+        "Khả năng không gục ngã khi gặp khó khăn; biểu hiện tính bền bỉ."
+      ],
+      [
+        "패하다",
+        "paehada",
+        "Thất bại",
+        "Kết quả không thành công; nghĩa nặng nhẹ tùy từ, có thể dùng trong thi đấu."
+      ],
+      [
+        "자유",
+        "jayu",
+        "Tự do",
+        "Trạng thái có quyền tự quyết hoặc không bị ràng buộc; thường đi với theo đuổi."
+      ],
+      [
+        "현실",
+        "hyeonsil",
+        "Thành hiện thực",
+        "Điều thực sự xảy ra, đối lập với ước mơ hoặc giả định."
+      ],
+      [
+        "잇다",
+        "itda",
+        "Kế thừa",
+        "Tiếp nhận, tiếp nối kinh nghiệm, kỹ thuật hoặc truyền thống từ người đi trước."
+      ],
+      [
+        "토대",
+        "todae",
+        "Nền tảng",
+        "Cơ sở vững chắc để phát triển về sau; nghĩa bóng trong đào tạo và kỹ thuật."
+      ],
+      [
+        "공적",
+        "gongjeok",
+        "Công lao / đóng góp",
+        "Đóng góp có ý nghĩa, đáng ghi nhận; sắc thái trang trọng trong lịch sử."
+      ],
+      [
+        "희생",
+        "huisaeng",
+        "Hy sinh",
+        "Chấp nhận mất lợi ích hoặc chịu thiệt vì mục tiêu lớn hơn."
+      ],
+      [
+        "이루다",
+        "iruda",
+        "Đạt thành quả",
+        "Hoàn thành việc khó hoặc đạt mục tiêu; chú ý kết hợp với danh từ chỉ thành tựu."
+      ],
+      [
+        "지키다",
+        "jikida",
+        "Bảo vệ",
+        "Giữ gìn hoặc bảo vệ điều có giá trị; một số ngôn ngữ còn dùng nghĩa giữ lời hứa."
+      ],
+      [
+        "굴복",
+        "gulbok",
+        "Không khuất phục",
+        "Chịu thua trước sức ép. Khi diễn đạt ý không khuất phục, dùng cấu trúc phủ định."
+      ],
+      [
+        "전통",
+        "jeontong",
+        "Di sản / truyền thống",
+        "Điều được lưu truyền qua thế hệ; có thể là phong tục, kỹ thuật hoặc giá trị."
+      ]
+    ],
+    "vi": [
+      [
+        "Lịch sử",
+        "",
+        "Chỉ lịch sử nói chung hoặc môn học; kết hợp với động từ học, nghiên cứu, ghi lại.",
+        "Chỉ lịch sử nói chung hoặc môn học; kết hợp với động từ học, nghiên cứu, ghi lại."
+      ],
+      [
+        "Chiến thắng",
+        "",
+        "Danh từ chỉ kết quả thắng lợi; ghi nhớ cả cụm động từ đi với danh từ này.",
+        "Danh từ chỉ kết quả thắng lợi; ghi nhớ cả cụm động từ đi với danh từ này."
+      ],
+      [
+        "Độc lập",
+        "",
+        "Chỉ tình trạng không phụ thuộc, dùng trong lịch sử, chính trị và đời sống cá nhân.",
+        "Chỉ tình trạng không phụ thuộc, dùng trong lịch sử, chính trị và đời sống cá nhân."
+      ],
+      [
+        "Vận mệnh",
+        "",
+        "Chỉ số phận hoặc hướng đi lâu dài; thường đi với động từ gánh vác, nắm giữ.",
+        "Chỉ số phận hoặc hướng đi lâu dài; thường đi với động từ gánh vác, nắm giữ."
+      ],
+      [
+        "Tổ tiên",
+        "",
+        "Những người thuộc thế hệ trước; khác với cha mẹ hay ông bà theo nghĩa cụ thể.",
+        "Những người thuộc thế hệ trước; khác với cha mẹ hay ông bà theo nghĩa cụ thể."
+      ],
+      [
+        "Tự chủ",
+        "",
+        "Quyền tự quyết, tự điều hành; khác với độc lập hoàn toàn về mặt chính trị.",
+        "Quyền tự quyết, tự điều hành; khác với độc lập hoàn toàn về mặt chính trị."
+      ],
+      [
+        "Khát vọng",
+        "",
+        "Khao khát hướng về một điều có giá trị; có thể dùng cho mục tiêu học tập.",
+        "Khao khát hướng về một điều có giá trị; có thể dùng cho mục tiêu học tập."
+      ],
+      [
+        "Thời đại",
+        "",
+        "Một giai đoạn lịch sử hoặc giai đoạn phát triển dài; không phải một thời điểm cụ thể.",
+        "Một giai đoạn lịch sử hoặc giai đoạn phát triển dài; không phải một thời điểm cụ thể."
+      ],
+      [
+        "Đứng lên",
+        "",
+        "Vươn dậy sau khó khăn hoặc chủ động hành động; có thể dùng nghĩa bóng.",
+        "Vươn dậy sau khó khăn hoặc chủ động hành động; có thể dùng nghĩa bóng."
+      ],
+      [
+        "Khủng hoảng",
+        "",
+        "Tình thế nghiêm trọng có nguy cơ gây hậu quả; khác với một vấn đề thường ngày.",
+        "Tình thế nghiêm trọng có nguy cơ gây hậu quả; khác với một vấn đề thường ngày."
+      ],
+      [
+        "Tài năng",
+        "",
+        "Chỉ người có khả năng nổi bật hoặc đáp ứng tốt yêu cầu công việc.",
+        "Chỉ người có khả năng nổi bật hoặc đáp ứng tốt yêu cầu công việc."
+      ],
+      [
+        "Chiến lược",
+        "",
+        "Kế hoạch tổng thể để đạt mục tiêu; khác với một thao tác hay giải pháp đơn lẻ.",
+        "Kế hoạch tổng thể để đạt mục tiêu; khác với một thao tác hay giải pháp đơn lẻ."
+      ],
+      [
+        "Dũng khí",
+        "",
+        "Khả năng hành động dù sợ hãi; trường hợp thực tế: dũng cảm đề xuất thay đổi.",
+        "Khả năng hành động dù sợ hãi; trường hợp thực tế: dũng cảm đề xuất thay đổi."
+      ],
+      [
+        "Ý chí",
+        "",
+        "Quyết tâm bên trong duy trì hành động; đừng nhầm với ý kiến hay dự định ngắn hạn.",
+        "Quyết tâm bên trong duy trì hành động; đừng nhầm với ý kiến hay dự định ngắn hạn."
+      ],
+      [
+        "Trí tuệ",
+        "",
+        "Khả năng suy xét và vận dụng kinh nghiệm, không chỉ kiến thức lý thuyết.",
+        "Khả năng suy xét và vận dụng kinh nghiệm, không chỉ kiến thức lý thuyết."
+      ],
+      [
+        "Đoàn kết",
+        "",
+        "Sự hợp tác, gắn bó giữa nhiều người cùng mục tiêu; hữu ích trong công việc nhóm.",
+        "Sự hợp tác, gắn bó giữa nhiều người cùng mục tiêu; hữu ích trong công việc nhóm."
+      ],
+      [
+        "Quê hương",
+        "",
+        "Nơi ta thuộc về, gắn bó; từ có sắc thái trang trọng hơn từ nhà ở.",
+        "Nơi ta thuộc về, gắn bó; từ có sắc thái trang trọng hơn từ nhà ở."
+      ],
+      [
+        "Sáng tạo",
+        "",
+        "Khả năng tạo cách làm mới, đặc biệt hữu ích trong cải tiến kỹ thuật.",
+        "Khả năng tạo cách làm mới, đặc biệt hữu ích trong cải tiến kỹ thuật."
+      ],
+      [
+        "Kiên cường",
+        "",
+        "Khả năng không gục ngã khi gặp khó khăn; biểu hiện tính bền bỉ.",
+        "Khả năng không gục ngã khi gặp khó khăn; biểu hiện tính bền bỉ."
+      ],
+      [
+        "Thất bại",
+        "",
+        "Kết quả không thành công; nghĩa nặng nhẹ tùy từ, có thể dùng trong thi đấu.",
+        "Kết quả không thành công; nghĩa nặng nhẹ tùy từ, có thể dùng trong thi đấu."
+      ],
+      [
+        "Tự do",
+        "",
+        "Trạng thái có quyền tự quyết hoặc không bị ràng buộc; thường đi với theo đuổi.",
+        "Trạng thái có quyền tự quyết hoặc không bị ràng buộc; thường đi với theo đuổi."
+      ],
+      [
+        "Thành hiện thực",
+        "",
+        "Điều thực sự xảy ra, đối lập với ước mơ hoặc giả định.",
+        "Điều thực sự xảy ra, đối lập với ước mơ hoặc giả định."
+      ],
+      [
+        "Kế thừa",
+        "",
+        "Tiếp nhận, tiếp nối kinh nghiệm, kỹ thuật hoặc truyền thống từ người đi trước.",
+        "Tiếp nhận, tiếp nối kinh nghiệm, kỹ thuật hoặc truyền thống từ người đi trước."
+      ],
+      [
+        "Nền tảng",
+        "",
+        "Cơ sở vững chắc để phát triển về sau; nghĩa bóng trong đào tạo và kỹ thuật.",
+        "Cơ sở vững chắc để phát triển về sau; nghĩa bóng trong đào tạo và kỹ thuật."
+      ],
+      [
+        "Công lao",
+        "",
+        "Đóng góp có ý nghĩa, đáng ghi nhận; sắc thái trang trọng trong lịch sử.",
+        "Đóng góp có ý nghĩa, đáng ghi nhận; sắc thái trang trọng trong lịch sử."
+      ],
+      [
+        "Hy sinh",
+        "",
+        "Chấp nhận mất lợi ích hoặc chịu thiệt vì mục tiêu lớn hơn.",
+        "Chấp nhận mất lợi ích hoặc chịu thiệt vì mục tiêu lớn hơn."
+      ],
+      [
+        "Đạt thành quả",
+        "",
+        "Hoàn thành việc khó hoặc đạt mục tiêu; chú ý kết hợp với danh từ chỉ thành tựu.",
+        "Hoàn thành việc khó hoặc đạt mục tiêu; chú ý kết hợp với danh từ chỉ thành tựu."
+      ],
+      [
+        "Bảo vệ",
+        "",
+        "Giữ gìn hoặc bảo vệ điều có giá trị; một số ngôn ngữ còn dùng nghĩa giữ lời hứa.",
+        "Giữ gìn hoặc bảo vệ điều có giá trị; một số ngôn ngữ còn dùng nghĩa giữ lời hứa."
+      ],
+      [
+        "Không khuất phục",
+        "",
+        "Chịu thua trước sức ép. Khi diễn đạt ý không khuất phục, dùng cấu trúc phủ định.",
+        "Chịu thua trước sức ép. Khi diễn đạt ý không khuất phục, dùng cấu trúc phủ định."
+      ],
+      [
+        "Di sản",
+        "",
+        "Điều được lưu truyền qua thế hệ; có thể là phong tục, kỹ thuật hoặc giá trị.",
+        "Điều được lưu truyền qua thế hệ; có thể là phong tục, kỹ thuật hoặc giá trị."
+      ]
+    ]
+  },
+  "kind": "review",
+  "media": "https://youtu.be/3HF998OC-S4",
+  "mediaType": "youtube",
+  "duration": "5:41",
+  "language": "vi",
+  "cues": [
+    {
+      "start": 0.0,
+      "end": 3.026,
+      "vi": "NGÔ QUYỀN – BẠCH ĐẰNG GIANG, BẢN HÙNG CA NGÀN NĂM",
+      "ja": "ゴー・クエン――バクダン江、千年の英雄譚。",
+      "en": "Ngô Quyền – the Bạch Đằng River, an immortal epic.",
+      "cn": "吴权——白藤江，千年的英雄史诗。",
+      "ko": "응오꾸옌과 백당강, 천 년의 영웅 서사시.",
+      "reading": {
+        "ja": "Gō Kuen — Bakudan-kō, sennen no eiyūtan.",
+        "cn": "wú quán——bái téng jiāng， qiān nián de yīng xióng shǐ shī.",
+        "ko": "eungokkuyengwa baekdanggang, cheon nyeonui yeongung seosasi."
+      }
+    },
+    {
+      "start": 3.026,
+      "end": 13.133,
+      "vi": "Có những dòng sông lặng lẽ trôi qua năm tháng, bồi đắp phù sa, nuôi dưỡng những làng quê. Nhưng cũng có những dòng sông mang trong mình vận mệnh của cả một dân tộc.",
+      "ja": "時の流れとともに静かに流れ、肥沃な土を運び、村々を育む川があります。しかし、一つの民族の運命を背負う川もあります。",
+      "en": "Some rivers flow quietly through the ages, depositing fertile soil and nourishing villages. But some carry the destiny of an entire nation.",
+      "cn": "有些河流静静流过岁月，带来肥沃的泥沙，滋养村庄。然而，也有一些河流承载着整个民族的命运。",
+      "ko": "세월을 따라 조용히 흐르며 비옥한 흙을 쌓고 마을을 키우는 강이 있습니다. 그러나 한 민족의 운명을 품은 강도 있습니다.",
+      "reading": {
+        "ja": "Toki no nagare to tomo ni shizuka ni nagare, hiyoku na tsuchi o hakobi, muramura o hagukumu kawa ga arimasu. Shikashi, hitotsu no minzoku no unmei o seou kawa mo arimasu.",
+        "cn": "yǒu xiē hé liú jìng jìng liú guò suì yuè， dài lái féi wò de ní shā， zī yǎng cūn zhuāng. rán ér， yě yǒu yī xiē hé liú chéng zài zhe zhěng gè mín zú de mìng yùn.",
+        "ko": "seworeul ttara joyonghi heureumyeo biokhan heulgeul ssatgo maeureul kiuneun gangi itseumnida. geureona han minjogui unmyeongeul pumeun gangdo itseumnida."
+      }
+    },
+    {
+      "start": 13.133,
+      "end": 15.701,
+      "vi": "Bạch Đằng là một dòng sông như thế!",
+      "ja": "バクダン江は、まさにそのような川です。",
+      "en": "The Bạch Đằng River is such a river!",
+      "cn": "白藤江就是这样一条河流！",
+      "ko": "백당강이 바로 그런 강입니다!",
+      "reading": {
+        "ja": "Bakudan-kō wa, masa ni sono yō na kawa desu.",
+        "cn": "bái téng jiāng jiù shì zhè yàng yī tiáo hé liú！",
+        "ko": "baekdanggangi baro geureon gangimnida!"
+      }
+    },
+    {
+      "start": 15.701,
+      "end": 28.26,
+      "vi": "Hơn một nghìn năm về trước, nơi sóng nước mênh mông hòa cùng biển cả, cha ông ta đã viết nên một trang sử hào hùng, khép lại những tháng năm dài đằng đẵng của thời Bắc thuộc, mở ra một kỷ nguyên độc lập cho dân tộc Việt Nam.",
+      "ja": "千年以上前、広大な水面が海と交わる地で、祖先は輝かしい歴史を刻みました。長い北属時代に終止符を打ち、ベトナム民族の独立の時代を切り開いたのです。",
+      "en": "More than a thousand years ago, where vast waters met the sea, our ancestors wrote a glorious chapter of history, ending the long period of northern domination and opening an era of Vietnamese independence.",
+      "cn": "一千多年前，在辽阔水域与大海交汇的地方，祖先谱写了辉煌的历史篇章，结束了漫长的北属时期，开启了越南民族独立的新纪元。",
+      "ko": "천여 년 전, 광활한 물길이 바다와 만나는 곳에서 선조들은 영광스러운 역사를 썼습니다. 긴 북속 시대를 끝내고 베트남 민족의 독립 시대를 열었습니다.",
+      "reading": {
+        "ja": "Sennen ijō mae, kōdai na suimen ga umi to majiwaru chi de, sosen wa kagayakashii rekishi o kizamimashita. Nagai hokuzoku jidai ni shūshifu o uchi, Betonamu minzoku no dokuritsu no jidai o kirihiraita no desu.",
+        "cn": "yī qiān duō nián qián， zài liáo kuò shuǐ yù yǔ dà hǎi jiāo huì de de fāng， zǔ xiān pǔ xiě le huī huáng de lì shǐ piān zhāng， jié shù le màn zhǎng de běi shǔ shí qī， kāi qǐ le yuè nán mín zú dú lì de xīn jì yuán.",
+        "ko": "cheonyeo nyeon jeon, gwanghwalhan mulgiri badawa mannaneun goseseo seonjodeureun yeonggwangseureoun yeoksareul sseotseumnida. gin buksok sidaereul kkeunnaego beteunam minjogui dokrip sidaereul yeoreotseumnida."
+      }
+    },
+    {
+      "start": 28.26,
+      "end": 32.209,
+      "vi": "Và người làm nên kỳ tích ấy, chính là Ngô Quyền.",
+      "ja": "その偉業を成し遂げたのが、ゴー・クエンです。",
+      "en": "The man who accomplished that great feat was Ngô Quyền.",
+      "cn": "创造这一伟大功绩的人，正是吴权。",
+      "ko": "그 위업을 이룬 사람이 바로 응오꾸옌입니다.",
+      "reading": {
+        "ja": "Sono igyō o nashitogeta no ga, Gō Kuen desu.",
+        "cn": "chuàng zào zhè yī wěi dà gōng jì de rén， zhèng shì wú quán.",
+        "ko": "geu wieobeul irun sarami baro eungokkuyenimnida."
+      }
+    },
+    {
+      "start": 32.209,
+      "end": 43.981,
+      "vi": "Ngược dòng lịch sử, trở về những năm đầu thế kỷ thứ mười. Trải qua hơn một nghìn năm dưới ách đô hộ của các triều đại phương Bắc, biết bao thế hệ người Việt đã đứng lên đấu tranh giành lại quyền tự chủ.",
+      "ja": "歴史をさかのぼり、十世紀初頭に戻りましょう。北方の王朝による千年以上の支配を経て、ベトナムの幾世代もの人々が自治を取り戻すため立ち上がりました。",
+      "en": "Let us travel back to the beginning of the tenth century. After more than a thousand years of rule by northern dynasties, generation after generation of Vietnamese rose to reclaim self-rule.",
+      "cn": "让我们回到十世纪初。经历北方王朝一千多年的统治，一代又一代越南人民奋起争取自主权。",
+      "ko": "역사를 거슬러 10세기 초로 돌아가 봅시다. 북방 왕조의 천여 년 지배를 겪으며 베트남의 여러 세대가 자주권을 되찾기 위해 일어섰습니다.",
+      "reading": {
+        "ja": "Rekishi o sakanobori, jisseiki shotō ni modorimashō. Hoppō no ōchō ni yoru sennen ijō no shihai o hete, Betonamu no ikusedai mo no hitobito ga jichi o torimodosu tame tachiagarimashita.",
+        "cn": "ràng wǒ men huí dào shí shì jì chū. jīng lì běi fāng wáng cháo yī qiān duō nián de tǒng zhì， yī dài yòu yī dài yuè nán rén mín fèn qǐ zhēng qǔ zì zhǔ quán.",
+        "ko": "yeoksareul geoseulleo 10segi choro doraga bopsida. bukbang wangjoui cheonyeo nyeon jibaereul gyeokkeumyeo beteunamui yeoreo sedaega jajugwoneul doechatgi wihae ireoseotseumnida."
+      }
+    },
+    {
+      "start": 43.981,
+      "end": 57.468,
+      "vi": "Từ Hai Bà Trưng, Bà Triệu, Lý Bí, Mai Thúc Loan đến Phùng Hưng, lớp người này ngã xuống, lớp người khác lại đứng lên. Máu đã đổ, nước mắt đã rơi, nhưng khát vọng độc lập chưa bao giờ lụi tắt.",
+      "ja": "チュン姉妹、バ・チエウ、リー・ビー、マイ・トゥック・ロアン、フン・フン。ある世代が倒れれば、次の世代が立ち上がりました。血も涙も流れましたが、独立への願いは消えませんでした。",
+      "en": "From the Trưng sisters, Lady Triệu, Lý Bí and Mai Thúc Loan to Phùng Hưng, when one generation fell, another rose. Blood and tears were shed, but the desire for independence never faded.",
+      "cn": "从征氏姐妹、赵妪、李贲、梅叔鸾到冯兴，一代人倒下，另一代人站起来。鲜血和泪水流淌，独立的渴望却从未熄灭。",
+      "ko": "쯩 자매, 바찌에우, 리비, 마이툭로안, 풍흥에 이르기까지 한 세대가 쓰러지면 다음 세대가 일어섰습니다. 피와 눈물이 흘렀지만 독립에 대한 열망은 꺼지지 않았습니다.",
+      "reading": {
+        "ja": "Chun shimai, Ba Chieu, Rī Bī, Mai Tukku Roan, Fun Fun. Aru sedai ga taorereba, tsugi no sedai ga tachiagarimashita. Chi mo namida mo nagaremashita ga, dokuritsu e no negai wa kiemasen deshita.",
+        "cn": "cóng zhēng shì jiě mèi, zhào yù, lǐ bēn, méi shū luán dào féng xìng， yī dài rén dào xià， lìng yī dài rén zhàn qǐ lái. xiān xuè hé lèi shuǐ liú tǎng， dú lì de kě wàng què cóng wèi xī miè.",
+        "ko": "jjeung jamae, bajjieu, ribi, maitukroan, pungheunge ireugikkaji han sedaega sseureojimyeon daeum sedaega ireoseotseumnida. piwa nunmuri heulleotjiman dokribe daehan yeolmangeun kkeojiji anhatseumnida."
+      }
+    },
+    {
+      "start": 57.468,
+      "end": 66.918,
+      "vi": "Năm 931, Dương Đình Nghệ đánh đuổi quân Nam Hán, giành lại quyền tự chủ cho đất nước. Những tưởng từ đây, nhân dân sẽ được hưởng những tháng ngày yên bình.",
+      "ja": "九三一年、ズオン・ディン・ゲは南漢軍を追い払い、自治を取り戻しました。これで人々は平穏に暮らせると思われました。",
+      "en": "In 931, Dương Đình Nghệ drove out the Southern Han forces and regained self-rule. It seemed that the people could finally enjoy peace.",
+      "cn": "931年，杨廷艺击退南汉军队，夺回自主权。人们以为从此可以过上安宁的生活。",
+      "ko": "931년, 즈엉딘응에는 남한의 군대를 물리치고 자주권을 되찾았습니다. 이제 백성들은 평온한 나날을 누릴 수 있을 것 같았습니다.",
+      "reading": {
+        "ja": "Kyūhyaku sanjū ichinen, Zuon Din Ge wa Nankan-gun o oiharai, jichi o torimodoshimashita. Kore de hitobito wa heion ni kuraseru to omowaremashita.",
+        "cn": "931nián， yáng tíng yì jī tuì nán hàn jūn duì， duó huí zì zhǔ quán. rén men yǐ wèi cóng cǐ kě yǐ guò shàng ān níng de shēng huó.",
+        "ko": "931nyeon, jeueongdineungeneun namhanui gundaereul mullichigo jajugwoneul doechajatseumnida. ije baekseongdeureun pyeongonhan nanareul nuril su isseul geot gatatseumnida."
+      }
+    },
+    {
+      "start": 66.918,
+      "end": 70.289,
+      "vi": "Thế nhưng, sóng gió lại nổi lên.",
+      "ja": "しかし、再び波乱が起こりました。",
+      "en": "But turmoil arose again.",
+      "cn": "然而，风波再起。",
+      "ko": "그러나 또다시 풍파가 일었습니다.",
+      "reading": {
+        "ja": "Shikashi, futatabi haran ga okorimashita.",
+        "cn": "rán ér， fēng bō zài qǐ.",
+        "ko": "geureona ttodasi pungpaga ireotseumnida."
+      }
+    },
+    {
+      "start": 70.289,
+      "end": 80.545,
+      "vi": "Năm 937, Kiều Công Tiễn sát hại Dương Đình Nghệ để cướp quyền. Vì lo sợ bị trừng phạt, hắn cầu viện nhà Nam Hán, đặt vận mệnh đất nước vào tay ngoại bang.",
+      "ja": "九三七年、キエウ・コン・ティエンは権力を奪うためズオン・ディン・ゲを殺害しました。処罰を恐れ、南漢に援軍を求め、国の運命を外国の手に委ねました。",
+      "en": "In 937, Kiều Công Tiễn murdered Dương Đình Nghệ to seize power. Fearing punishment, he sought help from Southern Han, placing the country's fate in foreign hands.",
+      "cn": "937年，矫公羡为了夺权杀害杨廷艺。他害怕受到惩罚，便向南汉求援，将国家命运交到外敌手中。",
+      "ko": "937년, 끼에우꽁띠엔은 권력을 빼앗기 위해 즈엉딘응에를 살해했습니다. 처벌이 두려워 남한에 지원을 요청하며 나라의 운명을 외세의 손에 맡겼습니다.",
+      "reading": {
+        "ja": "Kyūhyaku sanjū shichinen, Kieu Kon Tien wa kenryoku o ubau tame Zuon Din Ge o satsugai shimashita. Shobatsu o osore, Nankan ni engun o motome, kuni no unmei o gaikoku no te ni yudanemashita.",
+        "cn": "937nián， jiǎo gōng xiàn wèi le duó quán shā hài yáng tíng yì. tā hài pà shòu dào chéng fá， biàn xiàng nán hàn qiú yuán， jiāng guó jiā mìng yùn jiāo dào wài dí shǒu zhōng.",
+        "ko": "937nyeon, kkieukkongttieneun gwonryeogeul ppaeatgi wihae jeueongdineungereul salhaehaetseumnida. cheobeori duryeowo namhane jiwoneul yocheonghamyeo naraui unmyeongeul oeseui sone matgyeotseumnida."
+      }
+    },
+    {
+      "start": 80.545,
+      "end": 85.335,
+      "vi": "Một lần nữa, giang sơn đứng trước nguy cơ rơi vào cảnh mất nước.",
+      "ja": "国は再び存亡の危機に直面しました。",
+      "en": "Once again, the country faced the threat of losing its independence.",
+      "cn": "国家再次面临亡国的危机。",
+      "ko": "나라는 다시 한번 국권을 잃을 위기에 직면했습니다.",
+      "reading": {
+        "ja": "Kuni wa futatabi sonbō no kiki ni chokumen shimashita.",
+        "cn": "guó jiā zài cì miàn lín wáng guó de wēi jī.",
+        "ko": "naraneun dasi hanbeon gukgwoneul ilheul wigie jingmyeonhaetseumnida."
+      }
+    },
+    {
+      "start": 85.335,
+      "end": 90.621,
+      "vi": "Giữa thời khắc đầy biến động ấy, từ vùng đất Ái Châu, một vị tướng tài ba đã đứng lên gánh vác vận mệnh non sông.",
+      "ja": "激動の時代、アイチャウの地から一人の有能な将軍が立ち上がり、祖国の運命を担いました。",
+      "en": "In this turbulent moment, a gifted general from Ái Châu rose to shoulder the destiny of the nation.",
+      "cn": "在这个动荡的时刻，一位来自爱州的杰出将领挺身而出，肩负起国家的命运。",
+      "ko": "격동의 시기에 아이쩌우 땅에서 유능한 장군 한 명이 일어나 조국의 운명을 짊어졌습니다.",
+      "reading": {
+        "ja": "Gekidō no jidai, Aichau no chi kara hitori no yūnō na shōgun ga tachiagari, sokoku no unmei o ninaimashita.",
+        "cn": "zài zhè gè dòng dàng de shí kè， yī wèi lái zì ài zhōu de jié chū jiāng lǐng tǐng shēn ér chū， jiān fù qǐ guó jiā de mìng yùn.",
+        "ko": "gyeokdongui sigie aijjeou ttangeseo yuneunghan janggun han myeongi ireona jogugui unmyeongeul jilmeojyeotseumnida."
+      }
+    },
+    {
+      "start": 90.621,
+      "end": 108.756,
+      "vi": "Ông là Ngô Quyền, sinh năm 897, quê ở làng Đường Lâm, thuộc vùng Sơn Tây, Hà Nội ngày nay. Là một vị tướng dưới quyền, đồng thời là con rể của Dương Đình Nghệ, ông nổi tiếng với tài thao lược, lòng quả cảm và ý chí bảo vệ nền tự chủ của dân tộc.",
+      "ja": "彼こそゴー・クエンです。八九七年に生まれ、現在のハノイ市ソンタイにあるドゥオンラムの出身でした。ズオン・ディン・ゲの部将であり娘婿でもあった彼は、戦略、勇気、民族の自治を守る意志で知られていました。",
+      "en": "He was Ngô Quyền, born in 897 in Đường Lâm, in present-day Sơn Tây, Hanoi. A general under Dương Đình Nghệ and his son-in-law, he was renowned for strategic skill, courage and the will to defend national autonomy.",
+      "cn": "他就是吴权，生于897年，家乡在今天河内市山西地区的唐林村。作为杨廷艺麾下的将领和女婿，他以谋略、勇气和捍卫民族自主的意志而闻名。",
+      "ko": "그는 897년 오늘날 하노이 선떠이의 드엉럼에서 태어난 응오꾸옌입니다. 즈엉딘응에의 부하 장군이자 사위였으며, 뛰어난 지략과 용기, 민족의 자주권을 지키려는 의지로 유명했습니다.",
+      "reading": {
+        "ja": "Kare koso Gō Kuen desu. Happyaku kyūjū shichinen ni umare, genzai no Hanoi-shi Sontai ni aru Duonramu no shusshin deshita. Zuon Din Ge no bushō de ari musumemuko demo atta kare wa, senryaku, yūki, minzoku no jichi o mamoru ishi de shirarete imashita.",
+        "cn": "tā jiù shì wú quán， shēng yú897nián， jiā xiāng zài jīn tiān hé nèi shì shān xī de qū de táng lín cūn. zuò wèi yáng tíng yì huī xià de jiāng lǐng hé nǚ xù， tā yǐ móu lüè, yǒng qì hé hàn wèi mín zú zì zhǔ de yì zhì ér wén míng.",
+        "ko": "geuneun 897nyeon oneulnal hanoi seontteoiui deueongreomeseo taeeonan eungokkuyenimnida. jeueongdineungeui buha janggunija sawiyeosseumyeo, ttwieonan jiryakgwa yonggi, minjogui jajugwoneul jikiryeoneun uijiro yumyeonghaetseumnida."
+      }
+    },
+    {
+      "start": 108.756,
+      "end": 117.979,
+      "vi": "Năm 938, Ngô Quyền đem quân ra Bắc, trừng trị Kiều Công Tiễn, dẹp bỏ mối họa trong nước. Nhưng hiểm nguy vẫn chưa qua.",
+      "ja": "九三八年、ゴー・クエンは北に進み、キエウ・コン・ティエンを討ち、国内の脅威を取り除きました。しかし、危機はまだ去っていませんでした。",
+      "en": "In 938, Ngô Quyền marched north, punished Kiều Công Tiễn and removed the internal threat. But the danger was not yet over.",
+      "cn": "938年，吴权率军北上，惩处矫公羡，消除国内祸患。然而，危险尚未过去。",
+      "ko": "938년, 응오꾸옌은 북쪽으로 진군하여 끼에우꽁띠엔을 처벌하고 내부의 위협을 없앴습니다. 그러나 위험은 아직 끝나지 않았습니다.",
+      "reading": {
+        "ja": "Kyūhyaku sanjū hachinen, Gō Kuen wa kita ni susumi, Kieu Kon Tien o uchi, kokunai no kyōi o torinozokimashita. Shikashi, kiki wa mada satte imasen deshita.",
+        "cn": "938nián， wú quán lǜ jūn běi shàng， chéng chù jiǎo gōng xiàn， xiāo chú guó nèi huò huàn. rán ér， wēi xiǎn shàng wèi guò qù.",
+        "ko": "938nyeon, eungokkuyeneun bukjjogeuro jingunhayeo kkieukkongttieneul cheobeolhago naebuui wihyeobeul eobsaetseumnida. geureona wiheomeun ajik kkeunnaji anhatseumnida."
+      }
+    },
+    {
+      "start": 117.979,
+      "end": 130.576,
+      "vi": "Vua Nam Hán đã sai con trai là Lưu Hoằng Tháo thống lĩnh một lực lượng thủy quân lớn sang xâm lược nước ta, với tham vọng khôi phục quyền thống trị trên vùng đất mà tổ tiên người Việt đã phải đánh đổi biết bao xương máu mới giành lại được.",
+      "ja": "南漢の王は息子の劉弘操に大規模な水軍を率いさせ、ベトナムへ侵攻させました。祖先が大きな犠牲を払って取り戻した土地を再び支配しようとしたのです。",
+      "en": "The ruler of Southern Han sent his son Liu Hongcao with a large naval force to invade, hoping to recover control of the land that the Vietnamese ancestors had won back at great sacrifice.",
+      "cn": "南汉君主派儿子刘弘操率领大批水军入侵，企图恢复对越南祖先历经无数牺牲才夺回的土地的统治。",
+      "ko": "남한의 군주는 아들 유홍조에게 대규모 수군을 이끌고 침략하게 했습니다. 베트남 선조들이 수많은 희생 끝에 되찾은 땅을 다시 지배하려는 야망이었습니다.",
+      "reading": {
+        "ja": "Nankan no ō wa musuko no Ryū Kōsō ni daikibo na suigun o hiikisase, Betonamu e shinkō sasemashita. Sosen ga ōkina gisei o haratte torimodoshita tochi o futatabi shihai shiyō to shita no desu.",
+        "cn": "nán hàn jūn zhǔ pài ér zǐ liú hóng cāo lǜ lǐng dà pī shuǐ jūn rù qīn， qǐ tú huī fù duì yuè nán zǔ xiān lì jīng wú shù xī shēng cái duó huí de tǔ de de tǒng zhì.",
+        "ko": "namhanui gunjuneun adeul yuhongjoege daegyumo suguneul ikkeulgo chimryakhage haetseumnida. beteunam seonjodeuri sumanheun huisaeng kkeute doechajeun ttangeul dasi jibaeharyeoneun yamangieotseumnida."
+      }
+    },
+    {
+      "start": 130.576,
+      "end": 135.371,
+      "vi": "Trước sức mạnh của quân xâm lược, Ngô Quyền không hề nao núng.",
+      "ja": "侵略軍の力を前にしても、ゴー・クエンはひるみませんでした。",
+      "en": "Facing the invading force, Ngô Quyền did not falter.",
+      "cn": "面对侵略军的强大力量，吴权毫不动摇。",
+      "ko": "침략군의 힘 앞에서도 응오꾸옌은 흔들리지 않았습니다.",
+      "reading": {
+        "ja": "Shinryakugun no chikara o mae ni shite mo, Gō Kuen wa hirumimasen deshita.",
+        "cn": "miàn duì qīn lüè jūn de qiáng dà lì liàng， wú quán háo bù dòng yáo.",
+        "ko": "chimryakgunui him apeseodo eungokkuyeneun heundeulliji anhatseumnida."
+      }
+    },
+    {
+      "start": 135.371,
+      "end": 145.21,
+      "vi": "Ông hiểu rằng sức mạnh của một dân tộc không chỉ nằm ở số lượng binh lính, mà còn nằm ở trí tuệ của người cầm quân, sự đồng lòng của nhân dân và ý chí bảo vệ quê hương.",
+      "ja": "民族の力は兵士の数だけでなく、指揮官の知恵、人々の団結、祖国を守る意志にあることを彼は理解していました。",
+      "en": "He understood that a nation's strength lies not only in troop numbers, but also in its leader's wisdom, people's unity, and determination to protect their homeland.",
+      "cn": "他明白，一个民族的力量不仅在于兵力的多少，还在于指挥者的智慧、人民的团结以及保卫家园的意志。",
+      "ko": "그는 민족의 힘이 병사의 수뿐 아니라 지휘관의 지혜, 국민의 단결과 조국을 지키려는 의지에 있다는 것을 알았습니다.",
+      "reading": {
+        "ja": "Minzoku no chikara wa heishi no kazu dake de naku, shikikan no chie, hitobito no danketsu, sokoku o mamoru ishi ni aru koto o kare wa rikai shite imashita.",
+        "cn": "tā míng bái， yī gè mín zú de lì liàng bù jǐn zài yú bīng lì de duō shǎo， hái zài yú zhǐ huī zhě de zhì huì, rén mín de tuán jié yǐ jí bǎo wèi jiā yuán de yì zhì.",
+        "ko": "geuneun minjogui himi byeongsaui suppun anira jihwigwanui jihye, gungminui dangyeolgwa jogugeul jikiryeoneun uijie itdaneun geoseul aratseumnida."
+      }
+    },
+    {
+      "start": 145.21,
+      "end": 159.261,
+      "vi": "Ngô Quyền đã lựa chọn sông Bạch Đằng làm nơi quyết chiến. Bằng sự am hiểu địa thế sông nước và quy luật của thiên nhiên, ông xây dựng một thế trận đầy sáng tạo, biến những điều tưởng chừng bình dị của quê hương thành sức mạnh bảo vệ đất nước.",
+      "ja": "ゴー・クエンはバクダン江を決戦の地に選びました。川の地形と自然の法則を熟知し、創意に富む構えを築き、故郷の身近なものを国を守る力へと変えました。",
+      "en": "Ngô Quyền chose the Bạch Đằng River for the decisive battle. His understanding of the waterways and nature helped him create an ingenious strategy, turning familiar resources of his homeland into strength for national defense.",
+      "cn": "吴权选择白藤江作为决战之地。凭借对水域地形和自然规律的了解，他制定了富有创意的战略，将家乡平凡的事物化为保卫国家的力量。",
+      "ko": "응오꾸옌은 백당강을 결전의 장소로 선택했습니다. 수역의 지형과 자연의 법칙을 잘 이해하여 창의적인 전략을 세우고 고향의 평범한 자원을 나라를 지키는 힘으로 바꾸었습니다.",
+      "reading": {
+        "ja": "Gō Kuen wa Bakudan-kō o kessen no chi ni erabimashita. Kawa no chikei to shizen no hōsoku o jukuchi shi, sōi ni tomu kamae o kizuki, kokyō no mijika na mono o kuni o mamoru chikara e to kaemashita.",
+        "cn": "wú quán xuǎn zé bái téng jiāng zuò wèi jué zhàn zhī de. píng jiè duì shuǐ yù de xíng hé zì rán guī lǜ de le jiě， tā zhì dìng le fù yǒu chuàng yì de zhàn lüè， jiāng jiā xiāng píng fán de shì wù huà wèi bǎo wèi guó jiā de lì liàng.",
+        "ko": "eungokkuyeneun baekdanggangeul gyeoljeonui jangsoro seontaekhaetseumnida. suyeogui jihyeonggwa jayeonui beopchigeul jal ihaehayeo changuijeogin jeonryageul seugo gohyangui pyeongbeomhan jawoneul narareul jikineun himeuro bakkueotseumnida."
+      }
+    },
+    {
+      "start": 159.261,
+      "end": 173.753,
+      "vi": "Trong cuộc chiến ấy, không chỉ có những người lính mang trên mình trọng trách giữ nước. Đằng sau họ còn là sức lực của nhân dân, là niềm hy vọng của những người mẹ, người vợ, là khát vọng về một ngày con cháu được lớn lên trên mảnh đất tự do.",
+      "ja": "戦ったのは国を守る使命を担った兵士だけではありません。その背後には人々の支え、母や妻たちの希望、子孫が自由な土地で成長する日への願いがありました。",
+      "en": "The struggle involved more than the soldiers entrusted with defending the country. Behind them stood the people, the hopes of mothers and wives, and the dream that their children would grow up on free land.",
+      "cn": "这场斗争中，肩负保家卫国重任的不只是士兵。他们背后还有人民的支持、母亲与妻子们的希望，以及子孙能在自由土地上成长的渴望。",
+      "ko": "그 싸움에는 나라를 지키는 임무를 맡은 병사들만 있었던 것이 아닙니다. 그 뒤에는 국민의 힘, 어머니와 아내들의 희망, 자녀들이 자유로운 땅에서 자라기를 바라는 열망이 있었습니다.",
+      "reading": {
+        "ja": "Tatakatta no wa kuni o mamoru shimei o ninatta heishi dake de wa arimasen. Sono haigo ni wa hitobito no sasae, haha ya tsuma-tachi no kibō, shison ga jiyū na tochi de seichō suru hi e no negai ga arimashita.",
+        "cn": "zhè chǎng dòu zhēng zhōng， jiān fù bǎo jiā wèi guó zhòng rèn de bù zhǐ shì shì bīng. tā men bèi hòu hái yǒu rén mín de zhī chí, mǔ qīn yǔ qī zǐ men de xī wàng， yǐ jí zǐ sūn néng zài zì yóu tǔ de shàng chéng zhǎng de kě wàng.",
+        "ko": "geu ssaumeneun narareul jikineun immureul mateun byeongsadeulman isseotdeon geosi animnida. geu dwieneun gungminui him, eomeoniwa anaedeurui huimang, janyeodeuri jayuroun ttangeseo jaragireul baraneun yeolmangi isseotseumnida."
+      }
+    },
+    {
+      "start": 173.753,
+      "end": 177.244,
+      "vi": "Mùa đông năm 938.",
+      "ja": "九三八年の冬。",
+      "en": "The winter of 938.",
+      "cn": "938年冬天。",
+      "ko": "938년 겨울.",
+      "reading": {
+        "ja": "Kyūhyaku sanjū hachinen no fuyu.",
+        "cn": "938nián dōng tiān.",
+        "ko": "938nyeon gyeoul."
+      }
+    },
+    {
+      "start": 177.244,
+      "end": 184.238,
+      "vi": "Bạch Đằng không còn là dòng sông bình yên của những ngày thường. Nơi đây trở thành chiến trường quyết định tương lai của cả một dân tộc.",
+      "ja": "バクダン江はもはや普段の静かな川ではありませんでした。民族全体の未来を決める戦場となったのです。",
+      "en": "Bạch Đằng was no longer its usual peaceful river. It became a battlefield that would decide an entire nation's future.",
+      "cn": "白藤江不再像往日那样平静。这里成为决定整个民族未来的战场。",
+      "ko": "백당강은 더 이상 평소처럼 고요한 강이 아니었습니다. 온 민족의 미래를 결정할 전쟁터가 되었습니다.",
+      "reading": {
+        "ja": "Bakudan-kō wa mohaya fudan no shizuka na kawa de wa arimasen deshita. Minzoku zentai no mirai o kimeru senjō to natta no desu.",
+        "cn": "bái téng jiāng bù zài xiàng wǎng rì nà yàng píng jìng. zhè lǐ chéng wèi jué dìng zhěng gè mín zú wèi lái de zhàn chǎng.",
+        "ko": "baekdanggangeun deo isang pyeongsocheoreom goyohan gangi anieotseumnida. on minjogui miraereul gyeoljeonghal jeonjaengteoga doeeotseumnida."
+      }
+    },
+    {
+      "start": 184.238,
+      "end": 188.122,
+      "vi": "Một bên là đạo quân xâm lược với tham vọng thôn tính đất nước.",
+      "ja": "一方には、国を併合しようとする侵略軍がいました。",
+      "en": "On one side stood an invading army intent on conquering the country.",
+      "cn": "一方是妄图吞并国家的侵略军。",
+      "ko": "한쪽에는 나라를 집어삼키려는 야망을 가진 침략군이 있었습니다.",
+      "reading": {
+        "ja": "Ippō ni wa, kuni o heigō shiyō to suru shinryakugun ga imashita.",
+        "cn": "yī fāng shì wàng tú tūn bìng guó jiā de qīn lüè jūn.",
+        "ko": "hanjjogeneun narareul jibeosamkiryeoneun yamangeul gajin chimryakguni isseotseumnida."
+      }
+    },
+    {
+      "start": 188.122,
+      "end": 192.819,
+      "vi": "Một bên là những con người đang chiến đấu để bảo vệ từng tấc đất quê hương.",
+      "ja": "もう一方には、祖国の一寸の土地も守ろうと戦う人々がいました。",
+      "en": "On the other stood people fighting to protect every inch of their homeland.",
+      "cn": "另一方是为保卫家乡每一寸土地而战的人们。",
+      "ko": "다른 한쪽에는 조국의 한 치 땅이라도 지키기 위해 싸우는 사람들이 있었습니다.",
+      "reading": {
+        "ja": "Mō ippō ni wa, sokoku no issun no tochi mo mamorō to tatakau hitobito ga imashita.",
+        "cn": "lìng yī fāng shì wèi bǎo wèi jiā xiāng měi yī cùn tǔ de ér zhàn de rén men.",
+        "ko": "dareun hanjjogeneun jogugui han chi ttangirado jikigi wihae ssauneun saramdeuri isseotseumnida."
+      }
+    },
+    {
+      "start": 192.819,
+      "end": 203.876,
+      "vi": "Giữa mênh mông sóng nước, cuộc thủy chiến diễn ra vô cùng quyết liệt. Tiếng trống trận, tiếng quân reo như hòa cùng tiếng gió, tiếng sóng, tạo nên một bản hùng ca vang vọng giữa đất trời.",
+      "ja": "広大な水面で激しい水上戦が繰り広げられました。太鼓と歓声が風や波の音に重なり、天地に響き渡る英雄譚となりました。",
+      "en": "A fierce naval battle unfolded amid the vast waters. Drums and battle cries seemed to merge with the wind and waves, forming an epic that echoed across the land and sky.",
+      "cn": "辽阔的水面上，激烈的水战展开。战鼓与呐喊仿佛与风声、浪声融为一体，化为回荡于天地之间的英雄史诗。",
+      "ko": "광활한 물 위에서 치열한 수전이 벌어졌습니다. 북소리와 함성이 바람과 파도 소리와 어우러져 하늘과 땅에 울려 퍼지는 영웅의 서사시가 되었습니다.",
+      "reading": {
+        "ja": "Kōdai na suimen de hageshii suijōsen ga kurihirogeraremashita. Taiko to kansei ga kaze ya nami no oto ni kasanari, tenchi ni hibikiwataru eiyūtan to narimashita.",
+        "cn": "liáo kuò de shuǐ miàn shàng， jī liè de shuǐ zhàn zhǎn kāi. zhàn gǔ yǔ nà hǎn fǎng fú yǔ fēng shēng, làng shēng róng wèi yī tǐ， huà wèi huí dàng yú tiān de zhī jiān de yīng xióng shǐ shī.",
+        "ko": "gwanghwalhan mul wieseo chiyeolhan sujeoni beoreojyeotseumnida. buksoriwa hamseongi baramgwa pado soriwa eoureojyeo haneulgwa ttange ullyeo peojineun yeongungui seosasiga doeeotseumnida."
+      }
+    },
+    {
+      "start": 203.876,
+      "end": 215.813,
+      "vi": "Bằng tài thao lược của Ngô Quyền và tinh thần chiến đấu kiên cường của quân dân ta, đạo quân Nam Hán đã phải chịu thất bại nặng nề. Lưu Hoằng Tháo tử trận. Vua Nam Hán buộc phải từ bỏ cuộc xâm lược.",
+      "ja": "ゴー・クエンの戦略と軍民の不屈の精神により、南漢軍は大敗しました。劉弘操は戦死し、南漢の王は侵攻を断念せざるを得ませんでした。",
+      "en": "Through Ngô Quyền's strategic leadership and the people's resilience, Southern Han suffered a severe defeat. Liu Hongcao died in battle, and the ruler had to abandon the invasion.",
+      "cn": "凭借吴权的谋略以及军民顽强的精神，南汉军队遭到惨败。刘弘操战死，南汉君主不得不放弃入侵。",
+      "ko": "응오꾸옌의 지략과 군민의 굳건한 정신으로 남한군은 크게 패했습니다. 유홍조는 전사했고 남한의 군주는 침략을 포기해야 했습니다.",
+      "reading": {
+        "ja": "Gō Kuen no senryaku to gunmin no fukutsu no seishin ni yori, Nankan-gun wa taihai shimashita. Ryū Kōsō wa senshi shi, Nankan no ō wa shinkō o dannen sezaru o emasen deshita.",
+        "cn": "píng jiè wú quán de móu lüè yǐ jí jūn mín wán qiáng de jīng shén， nán hàn jūn duì zāo dào cǎn bài. liú hóng cāo zhàn sǐ， nán hàn jūn zhǔ bù dé bù fàng qì rù qīn.",
+        "ko": "eungokkuyenui jiryakgwa gunminui gutgeonhan jeongsineuro namhanguneun keuge paehaetseumnida. yuhongjoneun jeonsahaetgo namhanui gunjuneun chimryageul pogihaeya haetseumnida."
+      }
+    },
+    {
+      "start": 215.813,
+      "end": 217.612,
+      "vi": "Bạch Đằng đại thắng!",
+      "ja": "バクダン江の大勝利です！",
+      "en": "Bạch Đằng was victorious!",
+      "cn": "白藤江大捷！",
+      "ko": "백당강의 대승리였습니다!",
+      "reading": {
+        "ja": "Bakudan-kō no daishōri desu!",
+        "cn": "bái téng jiāng dà jié！",
+        "ko": "baekdanggangui daeseungriyeotseumnida!"
+      }
+    },
+    {
+      "start": 217.612,
+      "end": 223.671,
+      "vi": "Nhưng điều làm nên sự vĩ đại của chiến thắng ấy không chỉ là việc đánh bại một đạo quân hùng mạnh.",
+      "ja": "しかし、この勝利の偉大さは、強大な軍隊を打ち破ったことだけではありません。",
+      "en": "Yet the greatness of this victory was not merely in defeating a powerful army.",
+      "cn": "然而，这场胜利的伟大之处，并不仅仅在于打败了一支强大的军队。",
+      "ko": "그러나 이 승리의 위대함은 강대한 군대를 물리쳤다는 데만 있지 않습니다.",
+      "reading": {
+        "ja": "Shikashi, kono shōri no idaisa wa, kyōdai na guntai o uchiyabutta koto dake de wa arimasen.",
+        "cn": "rán ér， zhè chǎng shèng lì de wěi dà zhī chù， bìng bù jǐn jǐn zài yú dǎ bài le yī zhī qiáng dà de jūn duì.",
+        "ko": "geureona i seungriui widaehameun gangdaehan gundaereul mullichyeotdaneun deman itji anseumnida."
+      }
+    },
+    {
+      "start": 223.671,
+      "end": 232.893,
+      "vi": "Đó còn là chiến thắng của trí tuệ trước sức mạnh, của lòng đoàn kết trước tham vọng xâm lăng, của khát vọng tự do trước những thế lực muốn khuất phục một dân tộc.",
+      "ja": "それは力に対する知恵の勝利であり、侵略の野望に対する団結の勝利であり、民族を屈服させようとする勢力に対する自由への願いの勝利でした。",
+      "en": "It was a victory of wisdom over force, unity over invasion, and the longing for freedom over those who sought to subjugate a nation.",
+      "cn": "它更是智慧战胜强权、团结战胜侵略野心、自由的渴望战胜企图奴役一个民族的势力的胜利。",
+      "ko": "그것은 힘에 대한 지혜의 승리, 침략 야욕에 대한 단결의 승리, 민족을 굴복시키려는 세력에 대한 자유의 열망의 승리였습니다.",
+      "reading": {
+        "ja": "Sore wa chikara ni taisuru chie no shōri de ari, shinryaku no yabō ni taisuru danketsu no shōri de ari, minzoku o kuppuku saseyō to suru seiryoku ni taisuru jiyū e no negai no shōri deshita.",
+        "cn": "tā gèng shì zhì huì zhàn shèng qiáng quán, tuán jié zhàn shèng qīn lüè yě xīn, zì yóu de kě wàng zhàn shèng qǐ tú nú yì yī gè mín zú de shì lì de shèng lì.",
+        "ko": "geugeoseun hime daehan jihyeui seungri, chimryak yayoge daehan dangyeorui seungri, minjogeul gulboksikiryeoneun seryeoge daehan jayuui yeolmangui seungriyeotseumnida."
+      }
+    },
+    {
+      "start": 232.893,
+      "end": 240.321,
+      "vi": "Hơn một nghìn năm Bắc thuộc, biết bao thế hệ đã sinh ra và mất đi mà chưa được chứng kiến một đất nước hoàn toàn độc lập.",
+      "ja": "千年以上の北属時代、多くの世代が完全な独立を目にすることなく生まれ、世を去りました。",
+      "en": "Throughout the long period of northern domination, many generations were born and died without seeing a fully independent country.",
+      "cn": "一千多年的北属时期，无数世代出生、离世，却未曾见到一个完全独立的国家。",
+      "ko": "천여 년의 북속 시대 동안 수많은 세대가 완전한 독립국을 보지 못한 채 태어나 세상을 떠났습니다.",
+      "reading": {
+        "ja": "Sennen ijō no hokuzoku jidai, ōku no sedai ga kanzen na dokuritsu o me ni suru koto naku umare, yo o sarimashita.",
+        "cn": "yī qiān duō nián de běi shǔ shí qī， wú shù shì dài chū shēng, lí shì， què wèi céng jiàn dào yī gè wán quán dú lì de guó jiā.",
+        "ko": "cheonyeo nyeonui buksok sidae dongan sumanheun sedaega wanjeonhan dokripgugeul boji mothan chae taeeona sesangeul tteonatseumnida."
+      }
+    },
+    {
+      "start": 240.321,
+      "end": 246.349,
+      "vi": "Đến ngày hôm ấy, khát vọng của bao thế hệ cha ông đã trở thành hiện thực.",
+      "ja": "その日、幾世代もの祖先の願いが現実となりました。",
+      "en": "On that day, the dream of generations of ancestors became reality.",
+      "cn": "就在那一天，祖先们世世代代的梦想终于成为现实。",
+      "ko": "그날 여러 세대 선조들의 열망이 현실이 되었습니다.",
+      "reading": {
+        "ja": "Sono hi, ikusedai mo no sosen no negai ga genjitsu to narimashita.",
+        "cn": "jiù zài nà yī tiān， zǔ xiān men shì shì dài dài de mèng xiǎng zhōng yú chéng wèi xiàn shí.",
+        "ko": "geunal yeoreo sedae seonjodeurui yeolmangi hyeonsiri doeeotseumnida."
+      }
+    },
+    {
+      "start": 246.349,
+      "end": 258.246,
+      "vi": "Năm 939, Ngô Quyền lên ngôi vua, chọn Cổ Loa làm kinh đô. Việc trở về kinh đô xưa của nước Âu Lạc không chỉ mang ý nghĩa chính trị, mà còn thể hiện sự tiếp nối truyền thống dựng nước của tổ tiên.",
+      "ja": "九三九年、ゴー・クエンは王位に就き、コーロアを都に定めました。アウラックの古都に戻ることは政治的な意味だけでなく、祖先の建国の伝統を受け継ぐことでもありました。",
+      "en": "In 939, Ngô Quyền took the throne and chose Cổ Loa as his capital. Returning to the ancient capital of Âu Lạc was politically meaningful and continued the ancestors' tradition of nation-building.",
+      "cn": "939年，吴权登基称王，定都古螺。重返瓯雒古都不仅具有政治意义，也体现了对祖先建国传统的继承。",
+      "ko": "939년, 응오꾸옌은 왕위에 올라 꼬로아를 수도로 정했습니다. 어울락의 옛 수도로 돌아간 것은 정치적 의미뿐 아니라 선조들의 건국 전통을 잇는 일이었습니다.",
+      "reading": {
+        "ja": "Kyūhyaku sanjū kyūnen, Gō Kuen wa ōi ni tsuki, Kōroa o miyako ni sadamemashita. Aurakku no koto ni modoru koto wa seijiteki na imi dake de naku, sosen no kenkoku no dentō o uketsugu koto demo arimashita.",
+        "cn": "939nián， wú quán dēng jī chēng wáng， dìng dōu gǔ luó. zhòng fǎn ōu luò gǔ dōu bù jǐn jù yǒu zhèng zhì yì yì， yě tǐ xiàn le duì zǔ xiān jiàn guó chuán tǒng de jì chéng.",
+        "ko": "939nyeon, eungokkuyeneun wangwie olla kkoroareul sudoro jeonghaetseumnida. eoullagui yet sudoro doragan geoseun jeongchijeok uimippun anira seonjodeurui geonguk jeontongeul inneun irieotseumnida."
+      }
+    },
+    {
+      "start": 258.246,
+      "end": 260.624,
+      "vi": "Một trang sử cũ khép lại.",
+      "ja": "古い歴史の一ページが閉じました。",
+      "en": "An old chapter of history closed.",
+      "cn": "旧的历史篇章合上了。",
+      "ko": "오래된 역사의 한 장이 닫혔습니다.",
+      "reading": {
+        "ja": "Furui rekishi no ichi pēji ga tojimashita.",
+        "cn": "jiù de lì shǐ piān zhāng hé shàng le.",
+        "ko": "oraedoen yeoksaui han jangi dathyeotseumnida."
+      }
+    },
+    {
+      "start": 260.624,
+      "end": 262.708,
+      "vi": "Một kỷ nguyên mới bắt đầu.",
+      "ja": "新しい時代が始まりました。",
+      "en": "A new era began.",
+      "cn": "一个新的时代开始了。",
+      "ko": "새로운 시대가 시작되었습니다.",
+      "reading": {
+        "ja": "Atarashii jidai ga hajimarimashita.",
+        "cn": "yī gè xīn de shí dài kāi shǐ le.",
+        "ko": "saeroun sidaega sijakdoeeotseumnida."
+      }
+    },
+    {
+      "start": 262.708,
+      "end": 271.859,
+      "vi": "Từ nền móng ấy, các triều đại Đinh, Tiền Lê, Lý, Trần lần lượt dựng xây và bảo vệ giang sơn, đưa dân tộc bước vào những thời kỳ phát triển rực rỡ.",
+      "ja": "この基盤の上に、ディン朝、前黎朝、李朝、陳朝が次々と国を築き、守り、民族を輝かしい発展の時代へ導きました。",
+      "en": "On that foundation, the Đinh, Early Lê, Lý and Trần dynasties built and defended the country, leading the nation into flourishing periods of development.",
+      "cn": "在这一基础上，丁朝、前黎朝、李朝、陈朝相继建设并保卫国家，推动民族走向辉煌的发展时期。",
+      "ko": "그 토대 위에서 딘 왕조, 전 레 왕조, 리 왕조, 쩐 왕조가 차례로 나라를 건설하고 지키며 민족을 눈부신 발전의 시대로 이끌었습니다.",
+      "reading": {
+        "ja": "Kono kiban no ue ni, Din-chō, Zen Rei-chō, Ri-chō, Chin-chō ga tsugitsugi to kuni o kizuki, mamori, minzoku o kagayakashii hatten no jidai e michibikimashita.",
+        "cn": "zài zhè yī jī chǔ shàng， dīng cháo, qián lí cháo, lǐ cháo, chén cháo xiāng jì jiàn shè bìng bǎo wèi guó jiā， tuī dòng mín zú zǒu xiàng huī huáng de fā zhǎn shí qī.",
+        "ko": "geu todae wieseo din wangjo, jeon re wangjo, ri wangjo, jjeon wangjoga charyero narareul geonseolhago jikimyeo minjogeul nunbusin baljeonui sidaero ikkeureotseumnida."
+      }
+    },
+    {
+      "start": 271.859,
+      "end": 274.405,
+      "vi": "Hơn một nghìn năm đã trôi qua.",
+      "ja": "千年以上が過ぎました。",
+      "en": "More than a thousand years have passed.",
+      "cn": "一千多年过去了。",
+      "ko": "천여 년이 흘렀습니다.",
+      "reading": {
+        "ja": "Sennen ijō ga sugimashita.",
+        "cn": "yī qiān duō nián guò qù le.",
+        "ko": "cheonyeo nyeoni heulleotseumnida."
+      }
+    },
+    {
+      "start": 274.405,
+      "end": 284.572,
+      "vi": "Những con thuyền năm ấy không còn nữa. Những người anh hùng năm ấy cũng đã trở về với đất mẹ. Tiếng trống trận đã lắng xuống giữa dòng chảy vô tận của thời gian.",
+      "ja": "当時の船はもうありません。英雄たちも母なる大地に帰りました。太鼓の音は果てしない時の流れの中で静まりました。",
+      "en": "The boats of that time are gone. The heroes have returned to Mother Earth. The drums have faded in the endless flow of time.",
+      "cn": "当年的战船已不复存在，英雄们也回归大地。战鼓声在无尽的时间长河中渐渐沉寂。",
+      "ko": "그때의 배들은 이제 없습니다. 영웅들도 어머니의 대지로 돌아갔습니다. 북소리는 끝없는 시간의 흐름 속에서 잦아들었습니다.",
+      "reading": {
+        "ja": "Tōji no fune wa mō arimasen. Eiyū-tachi mo haha naru daichi ni kaerimashita. Taiko no oto wa hateshinai toki no nagare no naka de shizumarimashita.",
+        "cn": "dāng nián de zhàn chuán yǐ bù fù cún zài， yīng xióng men yě huí guī dà de. zhàn gǔ shēng zài wú jǐn de shí jiān zhǎng hé zhōng jiàn jiàn chén jì.",
+        "ko": "geuttaeui baedeureun ije eopseumnida. yeongungdeuldo eomeoniui daejiro doragatseumnida. buksorineun kkeuteomneun siganui heureum sogeseo jajadeureotseumnida."
+      }
+    },
+    {
+      "start": 284.572,
+      "end": 286.796,
+      "vi": "Nhưng Bạch Đằng vẫn còn đó.",
+      "ja": "しかし、バクダン江は今もそこにあります。",
+      "en": "But Bạch Đằng remains.",
+      "cn": "然而，白藤江依然在那里。",
+      "ko": "그러나 백당강은 여전히 그곳에 있습니다.",
+      "reading": {
+        "ja": "Shikashi, Bakudan-kō wa ima mo soko ni arimasu.",
+        "cn": "rán ér， bái téng jiāng yī rán zài nà lǐ.",
+        "ko": "geureona baekdanggangeun yeojeonhi geugose itseumnida."
+      }
+    },
+    {
+      "start": 286.796,
+      "end": 296.394,
+      "vi": "Dòng sông vẫn chảy, vẫn mang phù sa về với biển lớn, như mang theo câu chuyện bất tử về một dân tộc nhỏ bé nhưng chưa bao giờ chịu khuất phục trước ngoại bang.",
+      "ja": "川は今も流れ、肥沃な土を海へ運びます。それは、小さくても決して外敵に屈しなかった民族の不滅の物語を運ぶかのようです。",
+      "en": "The river still flows, carrying fertile soil to the sea, as if carrying the immortal story of a small nation that never surrendered to foreign invaders.",
+      "cn": "河水依旧流淌，将沃土带向大海，仿佛也带着一个虽小却从未向外敌屈服的民族的不朽故事。",
+      "ko": "강은 여전히 흐르며 비옥한 흙을 바다로 실어 나릅니다. 작지만 외세에 결코 굴복하지 않았던 민족의 불멸의 이야기를 전하는 듯합니다.",
+      "reading": {
+        "ja": "Kawa wa ima mo nagare, hiyoku na tsuchi o umi e hakobimasu. Sore wa, chiisakute mo kesshite gaiteki ni kushinakatta minzoku no fumetsu no monogatari o hakobu ka no yō desu.",
+        "cn": "hé shuǐ yī jiù liú tǎng， jiāng wò tǔ dài xiàng dà hǎi， fǎng fú yě dài zhe yī gè suī xiǎo què cóng wèi xiàng wài dí qū fú de mín zú de bù xiǔ gù shì.",
+        "ko": "gangeun yeojeonhi heureumyeo biokhan heulgeul badaro sireo nareumnida. jakjiman oesee gyeolko gulbokhaji anhatdeon minjogui bulmyeorui iyagireul jeonhaneun deuthamnida."
+      }
+    },
+    {
+      "start": 296.394,
+      "end": 305.251,
+      "vi": "Lịch sử có thể phủ bụi lên những dấu chân người xưa, nhưng không thể xóa nhòa công lao của những người đã dành cả cuộc đời để gìn giữ non sông.",
+      "ja": "歴史は昔の人々の足跡を覆い隠すことはあっても、祖国を守るため人生を捧げた人々の功績を消すことはできません。",
+      "en": "History may cover the footprints of the past with dust, but it cannot erase the contributions of those who devoted their lives to protecting their country.",
+      "cn": "历史或许会让古人的足迹蒙上尘埃，却无法抹去那些毕生守护国家的人们的功绩。",
+      "ko": "역사는 옛사람들의 발자취를 먼지로 덮을 수는 있어도 나라를 지키는 데 평생을 바친 사람들의 공적을 지울 수는 없습니다.",
+      "reading": {
+        "ja": "Rekishi wa mukashi no hitobito no ashiato o ooikakusu koto wa atte mo, sokoku o mamoru tame jinsei o sasageta hitobito no kōseki o kesu koto wa dekimasen.",
+        "cn": "lì shǐ huò xǔ huì ràng gǔ rén de zú jì méng shàng chén āi， què wú fǎ mǒ qù nà xiē bì shēng shǒu hù guó jiā de rén men de gōng jì.",
+        "ko": "yeoksaneun yetsaramdeurui baljachwireul meonjiro deopeul suneun isseodo narareul jikineun de pyeongsaengeul bachin saramdeurui gongjeogeul jiul suneun eopseumnida."
+      }
+    },
+    {
+      "start": 305.251,
+      "end": 311.144,
+      "vi": "Ngô Quyền đã đi xa, nhưng tên tuổi của ông vẫn sống mãi trong trái tim bao thế hệ người Việt.",
+      "ja": "ゴー・クエンは遠く去りましたが、その名はベトナムの幾世代もの人々の心に生き続けています。",
+      "en": "Ngô Quyền is long gone, but his name lives on in the hearts of generations of Vietnamese people.",
+      "cn": "吴权已远去，但他的名字永远活在一代又一代越南人民的心中。",
+      "ko": "응오꾸옌은 오래전 떠났지만 그의 이름은 베트남 여러 세대의 마음속에 살아 있습니다.",
+      "reading": {
+        "ja": "Gō Kuen wa tōku sarimashita ga, sono na wa Betonamu no ikusedai mo no hitobito no kokoro ni ikitsuzukete imasu.",
+        "cn": "wú quán yǐ yuǎn qù， dàn tā de míng zì yǒng yuǎn huó zài yī dài yòu yī dài yuè nán rén mín de xīn zhōng.",
+        "ko": "eungokkuyeneun oraejeon tteonatjiman geuui ireumeun beteunam yeoreo sedaeui maeumsoge sara itseumnida."
+      }
+    },
+    {
+      "start": 311.144,
+      "end": 323.161,
+      "vi": "Để mỗi chúng ta hôm nay, dù sinh sống nơi quê nhà hay bôn ba nơi đất khách, đều nhớ rằng nền độc lập mà mình đang được hưởng đã được đánh đổi bằng biết bao mồ hôi, nước mắt và xương máu của cha ông.",
+      "ja": "今日、故郷に暮らしていても、異国で懸命に生きていても、私たちが享受する独立は祖先の汗と涙、血の犠牲によって得られたものだと忘れてはなりません。",
+      "en": "Today, whether we live at home or struggle to build a life abroad, let us remember that the independence we enjoy was won through the sweat, tears and sacrifices of our ancestors.",
+      "cn": "今天，无论我们生活在故乡还是漂泊异国，都要铭记：我们享有的独立是祖先以无数汗水、泪水和鲜血换来的。",
+      "ko": "오늘날 고향에서 살든 타국에서 힘겹게 살아가든, 우리가 누리는 독립은 선조들의 수많은 땀과 눈물, 희생을 통해 얻어진 것임을 기억해야 합니다.",
+      "reading": {
+        "ja": "Kyō, kokyō ni kurashite ite mo, ikoku de kenmei ni ikite ite mo, watashitachi ga kyōju suru dokuritsu wa sosen no ase to namida, chi no gisei ni yotte erareta mono da to wasurete wa narimasen.",
+        "cn": "jīn tiān， wú lùn wǒ men shēng huó zài gù xiāng hái shì piào pō yì guó， dōu yào míng jì： wǒ men xiǎng yǒu de dú lì shì zǔ xiān yǐ wú shù hàn shuǐ, lèi shuǐ hé xiān xuè huàn lái de.",
+        "ko": "oneulnal gohyangeseo saldeun tagugeseo himgyeopge saragadeun, uriga nurineun dokribeun seonjodeurui sumanheun ttamgwa nunmul, huisaengeul tonghae eodeojin geosimeul gieokhaeya hamnida."
+      }
+    },
+    {
+      "start": 323.161,
+      "end": 326.302,
+      "vi": "Bởi độc lập không phải là món quà của lịch sử.",
+      "ja": "独立は歴史からの贈り物ではないからです。",
+      "en": "For independence is not a gift from history.",
+      "cn": "因为独立不是历史的馈赠。",
+      "ko": "독립은 역사가 준 선물이 아니기 때문입니다.",
+      "reading": {
+        "ja": "Dokuritsu wa rekishi kara no okurimono de wa nai kara desu.",
+        "cn": "yīn wèi dú lì bù shì lì shǐ de kuì zèng.",
+        "ko": "dokribeun yeoksaga jun seonmuri anigi ttaemunimnida."
+      }
+    },
+    {
+      "start": 326.302,
+      "end": 332.497,
+      "vi": "Độc lập là thành quả của lòng quả cảm, của sự hy sinh và của ý chí không bao giờ chịu khuất phục.",
+      "ja": "独立とは勇気と犠牲、決して屈服しない意志がもたらした成果なのです。",
+      "en": "Independence is the fruit of courage, sacrifice and a will that refuses to surrender.",
+      "cn": "独立是勇气、牺牲以及永不屈服的意志结出的成果。",
+      "ko": "독립은 용기와 희생, 결코 굴복하지 않는 의지가 맺은 결실입니다.",
+      "reading": {
+        "ja": "Dokuritsu to wa yūki to gisei, kesshite kuppuku shinai ishi ga motarashita seika na no desu.",
+        "cn": "dú lì shì yǒng qì, xī shēng yǐ jí yǒng bù qū fú de yì zhì jié chū de chéng guǒ.",
+        "ko": "dokribeun yonggiwa huisaeng, gyeolko gulbokhaji anneun uijiga maejeun gyeolsirimnida."
+      }
+    },
+    {
+      "start": 332.497,
+      "end": 335.969,
+      "vi": "Ngô Quyền – vị anh hùng mở đường cho kỷ nguyên độc lập.",
+      "ja": "ゴー・クエン――独立の時代への道を切り開いた英雄。",
+      "en": "Ngô Quyền – the hero who opened the way to an era of independence.",
+      "cn": "吴权——开辟独立时代道路的英雄。",
+      "ko": "응오꾸옌, 독립 시대의 길을 연 영웅.",
+      "reading": {
+        "ja": "Gō Kuen — dokuritsu no jidai e no michi o kirihiraita eiyū.",
+        "cn": "wú quán——kāi pì dú lì shí dài dào lù de yīng xióng.",
+        "ko": "eungokkuyen, dokrip sidaeui gireul yeon yeongung."
+      }
+    },
+    {
+      "start": 335.969,
+      "end": 340.848,
+      "vi": "Bạch Đằng năm 938 – bản hùng ca bất tử của dân tộc Việt Nam!",
+      "ja": "九三八年のバクダン江――ベトナム民族の不滅の英雄譚！",
+      "en": "Bạch Đằng in 938 – the immortal epic of the Vietnamese nation!",
+      "cn": "938年白藤江——越南民族不朽的英雄史诗！",
+      "ko": "938년 백당강, 베트남 민족의 불멸의 영웅 서사시!",
+      "reading": {
+        "ja": "Kyūhyaku sanjū hachinen no Bakudan-kō — Betonamu minzoku no fumetsu no eiyūtan!",
+        "cn": "938nián bái téng jiāng——yuè nán mín zú bù xiǔ de yīng xióng shǐ shī！",
+        "ko": "938nyeon baekdanggang, beteunam minjogui bulmyeorui yeongung seosasi!"
+      }
+    }
+  ],
+  "youtubeId": "3HF998OC-S4",
+  "durationSeconds": 340.848,
+  "coverImage": "free-content/15.webp",
+  "lessonFile": "free-content/15-learning.json",
+  "note": "Thuyết minh gốc Vocab Stories, dịch 5 ngôn ngữ. Mốc theo khoảng nghỉ âm thanh (bản kiểm thử), có thể chỉnh đồng bộ. Phiên âm tiếng Anh toàn câu chưa biên soạn; có IPA từ vựng và nút nghe câu. Pinyin / romanization là bản tham khảo cần kiểm duyệt."
+}

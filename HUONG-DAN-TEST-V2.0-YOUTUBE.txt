@@ -1,0 +1,83 @@
+VOCABAPP TEST V2.0 — BÀI 15 / VOCAB STORIES
+Ngày cập nhật: 30/12/2026
+
+1. CÀI ĐẶT BẢN NÀY (BẢN CẬP NHẬT, KHÔNG PHẢI APP ĐỘC LẬP)
+- Sao lưu thư mục 261230_VocabApp-TEST-V1.0 đang dùng.
+- Giải nén ZIP này ngay VÀO thư mục đó (nơi có index.html, worker.mjs, free-content).
+  Chọn ghi đè các tệp trùng tên. Không giải nén thành một thư mục con lồng bên trong.
+- Các bài 01–14, tài khoản, Firebase, config.js, dữ liệu từ vựng và cơ chế xét duyệt
+  giữ nguyên từ bản gốc. ZIP không chứa video/nhạc cũ, cũng không đổi config.js.
+- free-content/15.mp4 không còn được sử dụng. Có thể giữ ở ngoài thư mục triển khai
+  sau khi sao lưu để giảm dung lượng. KHÔNG xóa các video khác.
+- Triển khai lại Cloudflare Pages theo quy trình cũ (nếu dùng Git: commit/push bản cập nhật).
+- Nếu muốn kiểm chứng gia sư VIP thật hoặc gửi duyệt phụ đề bài 13–15, cập nhật
+  Worker bằng worker.mjs trong ZIP, giữ nguyên biến/mã khóa/D1 hiện có.
+  Không cần migration D1 mới; dùng lại bảng usage và caption_reviews.
+  Nếu chưa cập nhật Worker, học liệu, sổ tay và xuất tài liệu vẫn dùng được;
+  AI mới và duyệt phụ đề bài 15 chưa hoạt động trên Worker cũ.
+- Không cần tải lên lại video 15. Trình phát chính thức của YouTube dùng video ID:
+  3HF998OC-S4 (https://youtu.be/3HF998OC-S4).
+- Trong YouTube Studio, video có thể Không công khai hoặc Công khai và phải cho
+  phép nhúng. Nếu không phát trong App, thử đường dẫn "Mở video gốc" và kiểm tra
+  quyền nhúng. Không tải hoặc phát video từ máy chủ của App.
+- Sau khi triển khai, tải lại trang (Ctrl+F5) để tránh cache JS cũ.
+
+2. KỊCH BẢN KIỂM THỬ
+Admin đăng nhập -> Preview FREE / STANDARD / VIP (dùng tài khoản hiện có).
+Mở Âm nhạc & video -> Video kể chuyện -> bài 15 (đặt đầu danh sách).
+FREE:
+  * Phát video YouTube; thử đổi Nhật, Anh, Trung, Hàn, Việt.
+  * Phụ đề học tập hiện bên dưới video; có nút phiên âm, nghe câu.
+  * Mọi video và phụ đề đều miễn phí, không có giới hạn lượt xem YouTube.
+  * 5 bảng từ vựng mẫu: bài 06, 07, 08, 09, 15; các bài khác hiện thông báo học liệu
+    khi mở tab Từ vựng, KHÔNG khóa phát video.
+  * Bài 15: 30 từ/cụm từ mỗi ngôn ngữ, 8 mẫu ngữ pháp mỗi ngoại ngữ (2 tiếng Việt).
+    Xem nghĩa toàn bộ bảng mẫu, giải thích sâu 3 mục đầu/từng tab, 3 câu quiz.
+  * Lưu 5 mục thử vào Sổ tay; mục thứ 6 bị chặn. Không xuất Excel/PDF.
+STANDARD:
+  * Toàn bộ bảng từ vựng HIỆN CÓ ở các bài video. Chỉ bài 15 có bộ học liệu mới:
+    giải thích sâu, ví dụ ứng dụng, 10 câu luyện tập, sổ tay không giới hạn theo gói
+    (vẫn phụ thuộc bộ nhớ trình duyệt), xuất cả bài Excel/PDF và sổ tay.
+  * Excel .xlsx thật, 6 sheet: Từ vựng, Ngữ pháp, Câu song ngữ, Bài tập, Đáp án, Sổ tay.
+  * PDF .pdf gồm từ, ngữ pháp, bài tập, đáp án, sổ tay nếu có. PDF dạng trang ảnh
+    để dùng font hệ thống và hiển thị đa ngôn ngữ; không tìm kiếm/chọn text.
+  * Vào Kho của tôi -> Sổ tay kiến thức: ghi chú, nghe từ, xóa, xuất.
+VIP:
+  * Mọi quyền Standard + gia sư AI trong bài 15.
+  * Preview chỉ mô phỏng quyền dùng, KHÔNG tự gọi AI thật. Muốn thử thật hãy cấp gói VIP
+    cho tài khoản khách kiểm thử, bật AI_LIVE=true, GEMINI_API_KEY trên Worker.
+  * Hạn mức 20 lượt AI/ngày dùng chung với các tính năng AI cũ; Worker kiểm tra
+    quyền gói và UID trên server. Lỗi gọi Gemini hoàn lại lượt.
+  * Không có thanh toán online tự động; dùng cơ chế gửi yêu cầu nâng cấp/duyệt hiện có.
+SỔ TAY:
+  * Lưu theo UID trong localStorage trên thiết bị; preview tách theo gói.
+  * Bản kiểm chứng chưa đồng bộ nhiều thiết bị. Hạ gói vẫn đọc sổ đã lưu,
+    nhưng không xuất tài liệu hoặc lưu thêm quá mức Free.
+  * Học liệu đóng gói JSON công khai trên Pages: chặn ở UI chỉ phù hợp thử nghiệm.
+    Trước khi thu tiền thật, cần đưa học liệu trả phí và kiểm soát quyền tải lên Worker
+    hoặc lưu trữ riêng, bổ sung đồng bộ sổ tay và mua gói phù hợp từng nền tảng.
+
+3. KIỂM TRA ĐÃ THỰC HIỆN
+- Đọc mã nguồn bản gốc và cập nhật tại đúng vị trí; kiểm tra cú pháp JS/Worker.
+- Xác nhận 45 đoạn phụ đề x 5 ngôn ngữ, đủ 150 mục từ và 34 cấu trúc, mốc
+  thời gian tăng dần, đích video đúng ID người dùng.
+- Kiểm tra logic 5 bài Free, quyền Standard/VIP; giả lập Worker:
+  chặn Free/Standard, VIP gọi được, giới hạn 20, hoàn lượt lỗi, AI chưa bật không trừ lượt.
+- Chạy bộ mã xuất XLSX/PDF bằng môi trường Node + canvas và mở tệp mẫu bằng
+  openpyxl/PyMuPDF, kiểm tra trang PDF Nhật–Việt. Chưa xác nhận download qua
+  trình duyệt thực vì Chromium trong môi trường hiện tại không khởi động được.
+- Chưa kiểm thử live YouTube, Firebase, Cloudflare, Gemini, iOS/Android trên
+  thiết bị thật; hãy dùng checklist mục 2. Chưa phát hành chính thức.
+- Thời điểm phụ đề ước tính từ các khoảng nghỉ âm thanh; cần đối chiếu video
+  thực tế và chỉnh lệch trong "Phụ đề & đồng bộ" (giới hạn ±30 giây).
+  Phiên âm pinyin và romanization Hàn là bản tham khảo; cần người kiểm duyệt.
+  IPA toàn câu tiếng Anh chưa có; có IPA từ vựng, phát âm bằng TTS thiết bị.
+  Không tạo năm track giọng lồng tiếng riêng.
+- Video YouTube công khai/không công khai không có nghĩa là miễn mọi nghĩa vụ bản quyền.
+  Khi phát hành thương mại, chỉ dùng nội dung có quyền sử dụng và tiếp tục rà soát
+  chính sách YouTube, cửa hàng ứng dụng. Gói thu phí cho học liệu độc lập, không cho phát video.
+
+4. FILE THAY ĐỔI
+index.html, free-library.js, videos.js, commercial.js, membership.js, worker.mjs,
+youtube-player.js, lesson-export.js, lesson-study.js, lesson-study.css,
+free-content/15.json, free-content/15-learning.json, free-content/15.webp.

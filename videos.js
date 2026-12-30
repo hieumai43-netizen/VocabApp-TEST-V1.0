@@ -8,6 +8,7 @@ function read(){try{return JSON.parse(localStorage.getItem(key())||'[]')}catch{r
 function write(items){try{localStorage.setItem(key(),JSON.stringify(items));return true}catch{$('videoStatus').textContent='Không lưu được trên thiết bị.';return false}}
 function normalize(raw){let u;try{u=new URL(raw.trim())}catch{return ''}if(u.protocol!=='https:'||!['facebook.com','www.facebook.com','m.facebook.com','web.facebook.com','fb.watch'].includes(u.hostname)||u.username||u.password||u.port)return '';return u.href}
 function close(){
+  const mounted=$('videoMode');mounted._freeLibraryDispose?.();mounted._freeLibraryDispose=null;
   $('modeLinks').classList.remove('active');
   $('videoMode').querySelectorAll('video,audio').forEach(v=>{v.pause();v.removeAttribute('src');v.load()});
   personalAdapter=null;const root=$('videoMode');root.classList.add('hidden');root.replaceChildren();$('modeVideo').classList.remove('active');current=''}
