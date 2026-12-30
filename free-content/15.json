@@ -955,6 +955,50 @@
         "ja": "Toki no nagare to tomo ni shizuka ni nagare, hiyoku na tsuchi o hakobi, muramura o hagukumu kawa ga arimasu. Shikashi, hitotsu no minzoku no unmei o seou kawa mo arimasu.",
         "cn": "yǒu xiē hé liú jìng jìng liú guò suì yuè， dài lái féi wò de ní shā， zī yǎng cūn zhuāng. rán ér， yě yǒu yī xiē hé liú chéng zài zhe zhěng gè mín zú de mìng yùn.",
         "ko": "seworeul ttara joyonghi heureumyeo biokhan heulgeul ssatgo maeureul kiuneun gangi itseumnida. geureona han minjogui unmyeongeul pumeun gangdo itseumnida."
+      },
+      "focus": {
+        "source": {
+          "vi": "Có những dòng sông lặng lẽ trôi qua năm tháng, bồi đắp phù sa, nuôi dưỡng những làng quê. Nhưng cũng có những dòng sông mang trong mình vận mệnh của cả một dân tộc.",
+          "ja": "時の流れとともに静かに流れ、肥沃な土を運び、村々を育む川があります。しかし、一つの民族の運命を背負う川もあります。",
+          "en": "Some rivers flow quietly through the ages, depositing fertile soil and nourishing villages. But some carry the destiny of an entire nation.",
+          "cn": "有些河流静静流过岁月，带来肥沃的泥沙，滋养村庄。然而，也有一些河流承载着整个民族的命运。",
+          "ko": "세월을 따라 조용히 흐르며 비옥한 흙을 쌓고 마을을 키우는 강이 있습니다. 그러나 한 민족의 운명을 품은 강도 있습니다.",
+          "reading": {
+            "ja": "Toki no nagare to tomo ni shizuka ni nagare, hiyoku na tsuchi o hakobi, muramura o hagukumu kawa ga arimasu. Shikashi, hitotsu no minzoku no unmei o seou kawa mo arimasu.",
+            "cn": "yǒu xiē hé liú jìng jìng liú guò suì yuè， dài lái féi wò de ní shā， zī yǎng cūn zhuāng. rán ér， yě yǒu yī xiē hé liú chéng zài zhe zhěng gè mín zú de mìng yùn.",
+            "ko": "seworeul ttara joyonghi heureumyeo biokhan heulgeul ssatgo maeureul kiuneun gangi itseumnida. geureona han minjogui unmyeongeul pumeun gangdo itseumnida."
+          }
+        },
+        "parts": [
+          {
+            "vi": "Có những dòng sông lặng lẽ trôi qua năm tháng, bồi đắp phù sa, nuôi dưỡng những làng quê.",
+            "ja": "時の流れとともに静かに流れ、肥沃な土を運び、村々を育む川があります。",
+            "en": "Some rivers flow quietly through the ages, depositing fertile soil and nourishing villages.",
+            "cn": "有些河流静静流过岁月，带来肥沃的泥沙，滋养村庄。",
+            "ko": "세월을 따라 조용히 흐르며 비옥한 흙을 쌓고 마을을 키우는 강이 있습니다.",
+            "start": 3.026,
+            "end": 8.639,
+            "reading": {
+              "ja": "Toki no nagare to tomo ni shizuka ni nagare, hiyoku na tsuchi o hakobi, muramura o hagukumu kawa ga arimasu.",
+              "cn": "yǒu xiē hé liú jìng jìng liú guò suì yuè， dài lái féi wò de ní shā， zī yǎng cūn zhuāng.",
+              "ko": "seworeul ttara joyonghi heureumyeo biokhan heulgeul ssatgo maeureul kiuneun gangi itseumnida."
+            }
+          },
+          {
+            "vi": "Nhưng cũng có những dòng sông mang trong mình vận mệnh của cả một dân tộc.",
+            "ja": "しかし、一つの民族の運命を背負う川もあります。",
+            "en": "But some carry the destiny of an entire nation.",
+            "cn": "然而，也有一些河流承载着整个民族的命运。",
+            "ko": "그러나 한 민족의 운명을 품은 강도 있습니다.",
+            "start": 8.639,
+            "end": 13.133,
+            "reading": {
+              "ja": "Shikashi, hitotsu no minzoku no unmei o seou kawa mo arimasu.",
+              "cn": "rán ér， yě yǒu yī xiē hé liú chéng zài zhe zhěng gè mín zú de mìng yùn.",
+              "ko": "geureona han minjogui unmyeongeul pumeun gangdo itseumnida."
+            }
+          }
+        ]
       }
     },
     {
@@ -983,6 +1027,50 @@
         "ja": "Sennen ijō mae, kōdai na suimen ga umi to majiwaru chi de, sosen wa kagayakashii rekishi o kizamimashita. Nagai hokuzoku jidai ni shūshifu o uchi, Betonamu minzoku no dokuritsu no jidai o kirihiraita no desu.",
         "cn": "yī qiān duō nián qián， zài liáo kuò shuǐ yù yǔ dà hǎi jiāo huì de de fāng， zǔ xiān pǔ xiě le huī huáng de lì shǐ piān zhāng， jié shù le màn zhǎng de běi shǔ shí qī， kāi qǐ le yuè nán mín zú dú lì de xīn jì yuán.",
         "ko": "cheonyeo nyeon jeon, gwanghwalhan mulgiri badawa mannaneun goseseo seonjodeureun yeonggwangseureoun yeoksareul sseotseumnida. gin buksok sidaereul kkeunnaego beteunam minjogui dokrip sidaereul yeoreotseumnida."
+      },
+      "focus": {
+        "source": {
+          "vi": "Hơn một nghìn năm về trước, nơi sóng nước mênh mông hòa cùng biển cả, cha ông ta đã viết nên một trang sử hào hùng, khép lại những tháng năm dài đằng đẵng của thời Bắc thuộc, mở ra một kỷ nguyên độc lập cho dân tộc Việt Nam.",
+          "ja": "千年以上前、広大な水面が海と交わる地で、祖先は輝かしい歴史を刻みました。長い北属時代に終止符を打ち、ベトナム民族の独立の時代を切り開いたのです。",
+          "en": "More than a thousand years ago, where vast waters met the sea, our ancestors wrote a glorious chapter of history, ending the long period of northern domination and opening an era of Vietnamese independence.",
+          "cn": "一千多年前，在辽阔水域与大海交汇的地方，祖先谱写了辉煌的历史篇章，结束了漫长的北属时期，开启了越南民族独立的新纪元。",
+          "ko": "천여 년 전, 광활한 물길이 바다와 만나는 곳에서 선조들은 영광스러운 역사를 썼습니다. 긴 북속 시대를 끝내고 베트남 민족의 독립 시대를 열었습니다.",
+          "reading": {
+            "ja": "Sennen ijō mae, kōdai na suimen ga umi to majiwaru chi de, sosen wa kagayakashii rekishi o kizamimashita. Nagai hokuzoku jidai ni shūshifu o uchi, Betonamu minzoku no dokuritsu no jidai o kirihiraita no desu.",
+            "cn": "yī qiān duō nián qián， zài liáo kuò shuǐ yù yǔ dà hǎi jiāo huì de de fāng， zǔ xiān pǔ xiě le huī huáng de lì shǐ piān zhāng， jié shù le màn zhǎng de běi shǔ shí qī， kāi qǐ le yuè nán mín zú dú lì de xīn jì yuán.",
+            "ko": "cheonyeo nyeon jeon, gwanghwalhan mulgiri badawa mannaneun goseseo seonjodeureun yeonggwangseureoun yeoksareul sseotseumnida. gin buksok sidaereul kkeunnaego beteunam minjogui dokrip sidaereul yeoreotseumnida."
+          }
+        },
+        "parts": [
+          {
+            "vi": "Hơn một nghìn năm về trước, nơi sóng nước mênh mông hòa cùng biển cả, cha ông ta đã viết nên một trang sử hào hùng,",
+            "ja": "千年以上前、広大な水面が海と交わる地で、祖先は輝かしい歴史を刻みました。",
+            "en": "More than a thousand years ago, where vast waters met the sea, our ancestors wrote a glorious chapter of history.",
+            "cn": "一千多年前，在辽阔水域与大海交汇的地方，祖先谱写了辉煌的历史篇章。",
+            "ko": "천여 년 전, 광활한 물길이 바다와 만나는 곳에서 선조들은 영광스러운 역사를 썼습니다.",
+            "start": 15.701,
+            "end": 22.669,
+            "reading": {
+              "ja": "Sennen ijō mae, kōdai na suimen ga umi to majiwaru chi de, sosen wa kagayakashii rekishi o kizamimashita.",
+              "cn": "yī qiān duō nián qián， zài liáo kuò shuǐ yù yǔ dà hǎi jiāo huì de de fāng， zǔ xiān pǔ xiě le huī huáng de lì shǐ piān zhāng.",
+              "ko": "cheonyeo nyeon jeon, gwanghwalhan mulgiri badawa mannaneun goseseo seonjodeureun yeonggwangseureoun yeoksareul sseotseumnida."
+            }
+          },
+          {
+            "vi": "khép lại những tháng năm dài đằng đẵng của thời Bắc thuộc, mở ra một kỷ nguyên độc lập cho dân tộc Việt Nam.",
+            "ja": "長い北属時代に終止符を打ち、ベトナム民族の独立の時代を切り開いたのです。",
+            "en": "That ended the long period of northern domination and opened an era of Vietnamese independence.",
+            "cn": "这结束了漫长的北属时期，开启了越南民族独立的新纪元。",
+            "ko": "긴 북속 시대를 끝내고 베트남 민족의 독립 시대를 열었습니다.",
+            "start": 22.669,
+            "end": 28.26,
+            "reading": {
+              "ja": "Nagai hokuzoku jidai ni shūshifu o uchi, Betonamu minzoku no dokuritsu no jidai o kirihiraita no desu.",
+              "cn": "zhè jié shù le màn zhǎng de běi shǔ shí qī， kāi qǐ le yuè nán mín zú dú lì de xīn jì yuán.",
+              "ko": "gin buksok sidaereul kkeunnaego beteunam minjogui dokrip sidaereul yeoreotseumnida."
+            }
+          }
+        ]
       }
     },
     {
@@ -1011,6 +1099,50 @@
         "ja": "Rekishi o sakanobori, jisseiki shotō ni modorimashō. Hoppō no ōchō ni yoru sennen ijō no shihai o hete, Betonamu no ikusedai mo no hitobito ga jichi o torimodosu tame tachiagarimashita.",
         "cn": "ràng wǒ men huí dào shí shì jì chū. jīng lì běi fāng wáng cháo yī qiān duō nián de tǒng zhì， yī dài yòu yī dài yuè nán rén mín fèn qǐ zhēng qǔ zì zhǔ quán.",
         "ko": "yeoksareul geoseulleo 10segi choro doraga bopsida. bukbang wangjoui cheonyeo nyeon jibaereul gyeokkeumyeo beteunamui yeoreo sedaega jajugwoneul doechatgi wihae ireoseotseumnida."
+      },
+      "focus": {
+        "source": {
+          "vi": "Ngược dòng lịch sử, trở về những năm đầu thế kỷ thứ mười. Trải qua hơn một nghìn năm dưới ách đô hộ của các triều đại phương Bắc, biết bao thế hệ người Việt đã đứng lên đấu tranh giành lại quyền tự chủ.",
+          "ja": "歴史をさかのぼり、十世紀初頭に戻りましょう。北方の王朝による千年以上の支配を経て、ベトナムの幾世代もの人々が自治を取り戻すため立ち上がりました。",
+          "en": "Let us travel back to the beginning of the tenth century. After more than a thousand years of rule by northern dynasties, generation after generation of Vietnamese rose to reclaim self-rule.",
+          "cn": "让我们回到十世纪初。经历北方王朝一千多年的统治，一代又一代越南人民奋起争取自主权。",
+          "ko": "역사를 거슬러 10세기 초로 돌아가 봅시다. 북방 왕조의 천여 년 지배를 겪으며 베트남의 여러 세대가 자주권을 되찾기 위해 일어섰습니다.",
+          "reading": {
+            "ja": "Rekishi o sakanobori, jisseiki shotō ni modorimashō. Hoppō no ōchō ni yoru sennen ijō no shihai o hete, Betonamu no ikusedai mo no hitobito ga jichi o torimodosu tame tachiagarimashita.",
+            "cn": "ràng wǒ men huí dào shí shì jì chū. jīng lì běi fāng wáng cháo yī qiān duō nián de tǒng zhì， yī dài yòu yī dài yuè nán rén mín fèn qǐ zhēng qǔ zì zhǔ quán.",
+            "ko": "yeoksareul geoseulleo 10segi choro doraga bopsida. bukbang wangjoui cheonyeo nyeon jibaereul gyeokkeumyeo beteunamui yeoreo sedaega jajugwoneul doechatgi wihae ireoseotseumnida."
+          }
+        },
+        "parts": [
+          {
+            "vi": "Ngược dòng lịch sử, trở về những năm đầu thế kỷ thứ mười.",
+            "ja": "歴史をさかのぼり、十世紀初頭に戻りましょう。",
+            "en": "Let us travel back to the beginning of the tenth century.",
+            "cn": "让我们回到十世纪初。",
+            "ko": "역사를 거슬러 10세기 초로 돌아가 봅시다.",
+            "start": 32.209,
+            "end": 35.92,
+            "reading": {
+              "ja": "Rekishi o sakanobori, jisseiki shotō ni modorimashō.",
+              "cn": "ràng wǒ men huí dào shí shì jì chū.",
+              "ko": "yeoksareul geoseulleo 10segi choro doraga bopsida."
+            }
+          },
+          {
+            "vi": "Trải qua hơn một nghìn năm dưới ách đô hộ của các triều đại phương Bắc, biết bao thế hệ người Việt đã đứng lên đấu tranh giành lại quyền tự chủ.",
+            "ja": "北方の王朝による千年以上の支配を経て、ベトナムの幾世代もの人々が自治を取り戻すため立ち上がりました。",
+            "en": "After more than a thousand years of rule by northern dynasties, generation after generation of Vietnamese rose to reclaim self-rule.",
+            "cn": "经历北方王朝一千多年的统治，一代又一代越南人民奋起争取自主权。",
+            "ko": "북방 왕조의 천여 년 지배를 겪으며 베트남의 여러 세대가 자주권을 되찾기 위해 일어섰습니다.",
+            "start": 35.92,
+            "end": 43.981,
+            "reading": {
+              "ja": "Hoppō no ōchō ni yoru sennen ijō no shihai o hete, Betonamu no ikusedai mo no hitobito ga jichi o torimodosu tame tachiagarimashita.",
+              "cn": "jīng lì běi fāng wáng cháo yī qiān duō nián de tǒng zhì， yī dài yòu yī dài yuè nán rén mín fèn qǐ zhēng qǔ zì zhǔ quán.",
+              "ko": "bukbang wangjoui cheonyeo nyeon jibaereul gyeokkeumyeo beteunamui yeoreo sedaega jajugwoneul doechatgi wihae ireoseotseumnida."
+            }
+          }
+        ]
       }
     },
     {
@@ -1025,6 +1157,50 @@
         "ja": "Chun shimai, Ba Chieu, Rī Bī, Mai Tukku Roan, Fun Fun. Aru sedai ga taorereba, tsugi no sedai ga tachiagarimashita. Chi mo namida mo nagaremashita ga, dokuritsu e no negai wa kiemasen deshita.",
         "cn": "cóng zhēng shì jiě mèi, zhào yù, lǐ bēn, méi shū luán dào féng xìng， yī dài rén dào xià， lìng yī dài rén zhàn qǐ lái. xiān xuè hé lèi shuǐ liú tǎng， dú lì de kě wàng què cóng wèi xī miè.",
         "ko": "jjeung jamae, bajjieu, ribi, maitukroan, pungheunge ireugikkaji han sedaega sseureojimyeon daeum sedaega ireoseotseumnida. piwa nunmuri heulleotjiman dokribe daehan yeolmangeun kkeojiji anhatseumnida."
+      },
+      "focus": {
+        "source": {
+          "vi": "Từ Hai Bà Trưng, Bà Triệu, Lý Bí, Mai Thúc Loan đến Phùng Hưng, lớp người này ngã xuống, lớp người khác lại đứng lên. Máu đã đổ, nước mắt đã rơi, nhưng khát vọng độc lập chưa bao giờ lụi tắt.",
+          "ja": "チュン姉妹、バ・チエウ、リー・ビー、マイ・トゥック・ロアン、フン・フン。ある世代が倒れれば、次の世代が立ち上がりました。血も涙も流れましたが、独立への願いは消えませんでした。",
+          "en": "From the Trưng sisters, Lady Triệu, Lý Bí and Mai Thúc Loan to Phùng Hưng, when one generation fell, another rose. Blood and tears were shed, but the desire for independence never faded.",
+          "cn": "从征氏姐妹、赵妪、李贲、梅叔鸾到冯兴，一代人倒下，另一代人站起来。鲜血和泪水流淌，独立的渴望却从未熄灭。",
+          "ko": "쯩 자매, 바찌에우, 리비, 마이툭로안, 풍흥에 이르기까지 한 세대가 쓰러지면 다음 세대가 일어섰습니다. 피와 눈물이 흘렀지만 독립에 대한 열망은 꺼지지 않았습니다.",
+          "reading": {
+            "ja": "Chun shimai, Ba Chieu, Rī Bī, Mai Tukku Roan, Fun Fun. Aru sedai ga taorereba, tsugi no sedai ga tachiagarimashita. Chi mo namida mo nagaremashita ga, dokuritsu e no negai wa kiemasen deshita.",
+            "cn": "cóng zhēng shì jiě mèi, zhào yù, lǐ bēn, méi shū luán dào féng xìng， yī dài rén dào xià， lìng yī dài rén zhàn qǐ lái. xiān xuè hé lèi shuǐ liú tǎng， dú lì de kě wàng què cóng wèi xī miè.",
+            "ko": "jjeung jamae, bajjieu, ribi, maitukroan, pungheunge ireugikkaji han sedaega sseureojimyeon daeum sedaega ireoseotseumnida. piwa nunmuri heulleotjiman dokribe daehan yeolmangeun kkeojiji anhatseumnida."
+          }
+        },
+        "parts": [
+          {
+            "vi": "Từ Hai Bà Trưng, Bà Triệu, Lý Bí, Mai Thúc Loan đến Phùng Hưng, lớp người này ngã xuống, lớp người khác lại đứng lên.",
+            "ja": "チュン姉妹、バ・チエウ、リー・ビー、マイ・トゥック・ロアン、フン・フンに至るまで、ある世代が倒れれば、次の世代が立ち上がりました。",
+            "en": "From the Trưng sisters, Lady Triệu, Lý Bí and Mai Thúc Loan to Phùng Hưng, when one generation fell, another rose.",
+            "cn": "从征氏姐妹、赵妪、李贲、梅叔鸾到冯兴，一代人倒下，另一代人站起来。",
+            "ko": "쯩 자매, 바찌에우, 리비, 마이툭로안, 풍흥에 이르기까지 한 세대가 쓰러지면 다음 세대가 일어섰습니다.",
+            "start": 43.981,
+            "end": 51.09,
+            "reading": {
+              "ja": "Chun shimai, Ba Chieu, Rī Bī, Mai Tukku Roan, Fun Fun ni itaru made, aru sedai ga taorereba, tsugi no sedai ga tachiagarimashita.",
+              "cn": "cóng zhēng shì jiě mèi, zhào yù, lǐ bēn, méi shū luán dào féng xìng， yī dài rén dào xià， lìng yī dài rén zhàn qǐ lái.",
+              "ko": "jjeung jamae, bajjieu, ribi, maitukroan, pungheunge ireugikkaji han sedaega sseureojimyeon daeum sedaega ireoseotseumnida."
+            }
+          },
+          {
+            "vi": "Máu đã đổ, nước mắt đã rơi, nhưng khát vọng độc lập chưa bao giờ lụi tắt.",
+            "ja": "血も涙も流れましたが、独立への願いは消えませんでした。",
+            "en": "Blood and tears were shed, but the desire for independence never faded.",
+            "cn": "鲜血和泪水流淌，独立的渴望却从未熄灭。",
+            "ko": "피와 눈물이 흘렀지만 독립에 대한 열망은 꺼지지 않았습니다.",
+            "start": 51.09,
+            "end": 57.468,
+            "reading": {
+              "ja": "Chi mo namida mo nagaremashita ga, dokuritsu e no negai wa kiemasen deshita.",
+              "cn": "xiān xuè hé lèi shuǐ liú tǎng， dú lì de kě wàng què cóng wèi xī miè.",
+              "ko": "piwa nunmuri heulleotjiman dokribe daehan yeolmangeun kkeojiji anhatseumnida."
+            }
+          }
+        ]
       }
     },
     {
@@ -1039,6 +1215,50 @@
         "ja": "Kyūhyaku sanjū ichinen, Zuon Din Ge wa Nankan-gun o oiharai, jichi o torimodoshimashita. Kore de hitobito wa heion ni kuraseru to omowaremashita.",
         "cn": "931nián， yáng tíng yì jī tuì nán hàn jūn duì， duó huí zì zhǔ quán. rén men yǐ wèi cóng cǐ kě yǐ guò shàng ān níng de shēng huó.",
         "ko": "931nyeon, jeueongdineungeneun namhanui gundaereul mullichigo jajugwoneul doechajatseumnida. ije baekseongdeureun pyeongonhan nanareul nuril su isseul geot gatatseumnida."
+      },
+      "focus": {
+        "source": {
+          "vi": "Năm 931, Dương Đình Nghệ đánh đuổi quân Nam Hán, giành lại quyền tự chủ cho đất nước. Những tưởng từ đây, nhân dân sẽ được hưởng những tháng ngày yên bình.",
+          "ja": "九三一年、ズオン・ディン・ゲは南漢軍を追い払い、自治を取り戻しました。これで人々は平穏に暮らせると思われました。",
+          "en": "In 931, Dương Đình Nghệ drove out the Southern Han forces and regained self-rule. It seemed that the people could finally enjoy peace.",
+          "cn": "931年，杨廷艺击退南汉军队，夺回自主权。人们以为从此可以过上安宁的生活。",
+          "ko": "931년, 즈엉딘응에는 남한의 군대를 물리치고 자주권을 되찾았습니다. 이제 백성들은 평온한 나날을 누릴 수 있을 것 같았습니다.",
+          "reading": {
+            "ja": "Kyūhyaku sanjū ichinen, Zuon Din Ge wa Nankan-gun o oiharai, jichi o torimodoshimashita. Kore de hitobito wa heion ni kuraseru to omowaremashita.",
+            "cn": "931nián， yáng tíng yì jī tuì nán hàn jūn duì， duó huí zì zhǔ quán. rén men yǐ wèi cóng cǐ kě yǐ guò shàng ān níng de shēng huó.",
+            "ko": "931nyeon, jeueongdineungeneun namhanui gundaereul mullichigo jajugwoneul doechajatseumnida. ije baekseongdeureun pyeongonhan nanareul nuril su isseul geot gatatseumnida."
+          }
+        },
+        "parts": [
+          {
+            "vi": "Năm 931, Dương Đình Nghệ đánh đuổi quân Nam Hán, giành lại quyền tự chủ cho đất nước.",
+            "ja": "九三一年、ズオン・ディン・ゲは南漢軍を追い払い、自治を取り戻しました。",
+            "en": "In 931, Dương Đình Nghệ drove out the Southern Han forces and regained self-rule.",
+            "cn": "931年，杨廷艺击退南汉军队，夺回自主权。",
+            "ko": "931년, 즈엉딘응에는 남한의 군대를 물리치고 자주권을 되찾았습니다.",
+            "start": 57.468,
+            "end": 63.209,
+            "reading": {
+              "ja": "Kyūhyaku sanjū ichinen, Zuon Din Ge wa Nankan-gun o oiharai, jichi o torimodoshimashita.",
+              "cn": "931nián， yáng tíng yì jī tuì nán hàn jūn duì， duó huí zì zhǔ quán.",
+              "ko": "931nyeon, jeueongdineungeneun namhanui gundaereul mullichigo jajugwoneul doechajatseumnida."
+            }
+          },
+          {
+            "vi": "Những tưởng từ đây, nhân dân sẽ được hưởng những tháng ngày yên bình.",
+            "ja": "これで人々は平穏に暮らせると思われました。",
+            "en": "It seemed that the people could finally enjoy peace.",
+            "cn": "人们以为从此可以过上安宁的生活。",
+            "ko": "이제 백성들은 평온한 나날을 누릴 수 있을 것 같았습니다.",
+            "start": 63.209,
+            "end": 66.918,
+            "reading": {
+              "ja": "Kore de hitobito wa heion ni kuraseru to omowaremashita.",
+              "cn": "rén men yǐ wèi cóng cǐ kě yǐ guò shàng ān níng de shēng huó.",
+              "ko": "ije baekseongdeureun pyeongonhan nanareul nuril su isseul geot gatatseumnida."
+            }
+          }
+        ]
       }
     },
     {
@@ -1067,6 +1287,50 @@
         "ja": "Kyūhyaku sanjū shichinen, Kieu Kon Tien wa kenryoku o ubau tame Zuon Din Ge o satsugai shimashita. Shobatsu o osore, Nankan ni engun o motome, kuni no unmei o gaikoku no te ni yudanemashita.",
         "cn": "937nián， jiǎo gōng xiàn wèi le duó quán shā hài yáng tíng yì. tā hài pà shòu dào chéng fá， biàn xiàng nán hàn qiú yuán， jiāng guó jiā mìng yùn jiāo dào wài dí shǒu zhōng.",
         "ko": "937nyeon, kkieukkongttieneun gwonryeogeul ppaeatgi wihae jeueongdineungereul salhaehaetseumnida. cheobeori duryeowo namhane jiwoneul yocheonghamyeo naraui unmyeongeul oeseui sone matgyeotseumnida."
+      },
+      "focus": {
+        "source": {
+          "vi": "Năm 937, Kiều Công Tiễn sát hại Dương Đình Nghệ để cướp quyền. Vì lo sợ bị trừng phạt, hắn cầu viện nhà Nam Hán, đặt vận mệnh đất nước vào tay ngoại bang.",
+          "ja": "九三七年、キエウ・コン・ティエンは権力を奪うためズオン・ディン・ゲを殺害しました。処罰を恐れ、南漢に援軍を求め、国の運命を外国の手に委ねました。",
+          "en": "In 937, Kiều Công Tiễn murdered Dương Đình Nghệ to seize power. Fearing punishment, he sought help from Southern Han, placing the country's fate in foreign hands.",
+          "cn": "937年，矫公羡为了夺权杀害杨廷艺。他害怕受到惩罚，便向南汉求援，将国家命运交到外敌手中。",
+          "ko": "937년, 끼에우꽁띠엔은 권력을 빼앗기 위해 즈엉딘응에를 살해했습니다. 처벌이 두려워 남한에 지원을 요청하며 나라의 운명을 외세의 손에 맡겼습니다.",
+          "reading": {
+            "ja": "Kyūhyaku sanjū shichinen, Kieu Kon Tien wa kenryoku o ubau tame Zuon Din Ge o satsugai shimashita. Shobatsu o osore, Nankan ni engun o motome, kuni no unmei o gaikoku no te ni yudanemashita.",
+            "cn": "937nián， jiǎo gōng xiàn wèi le duó quán shā hài yáng tíng yì. tā hài pà shòu dào chéng fá， biàn xiàng nán hàn qiú yuán， jiāng guó jiā mìng yùn jiāo dào wài dí shǒu zhōng.",
+            "ko": "937nyeon, kkieukkongttieneun gwonryeogeul ppaeatgi wihae jeueongdineungereul salhaehaetseumnida. cheobeori duryeowo namhane jiwoneul yocheonghamyeo naraui unmyeongeul oeseui sone matgyeotseumnida."
+          }
+        },
+        "parts": [
+          {
+            "vi": "Năm 937, Kiều Công Tiễn sát hại Dương Đình Nghệ để cướp quyền.",
+            "ja": "九三七年、キエウ・コン・ティエンは権力を奪うためズオン・ディン・ゲを殺害しました。",
+            "en": "In 937, Kiều Công Tiễn murdered Dương Đình Nghệ to seize power.",
+            "cn": "937年，矫公羡为了夺权杀害杨廷艺。",
+            "ko": "937년, 끼에우꽁띠엔은 권력을 빼앗기 위해 즈엉딘응에를 살해했습니다.",
+            "start": 70.289,
+            "end": 75.075,
+            "reading": {
+              "ja": "Kyūhyaku sanjū shichinen, Kieu Kon Tien wa kenryoku o ubau tame Zuon Din Ge o satsugai shimashita.",
+              "cn": "937nián， jiǎo gōng xiàn wèi le duó quán shā hài yáng tíng yì.",
+              "ko": "937nyeon, kkieukkongttieneun gwonryeogeul ppaeatgi wihae jeueongdineungereul salhaehaetseumnida."
+            }
+          },
+          {
+            "vi": "Vì lo sợ bị trừng phạt, hắn cầu viện nhà Nam Hán, đặt vận mệnh đất nước vào tay ngoại bang.",
+            "ja": "処罰を恐れ、南漢に援軍を求め、国の運命を外国の手に委ねました。",
+            "en": "Fearing punishment, he sought help from Southern Han, placing the country's fate in foreign hands.",
+            "cn": "他害怕受到惩罚，便向南汉求援，将国家命运交到外敌手中。",
+            "ko": "처벌이 두려워 남한에 지원을 요청하며 나라의 운명을 외세의 손에 맡겼습니다.",
+            "start": 75.075,
+            "end": 80.545,
+            "reading": {
+              "ja": "Shobatsu o osore, Nankan ni engun o motome, kuni no unmei o gaikoku no te ni yudanemashita.",
+              "cn": "tā hài pà shòu dào chéng fá， biàn xiàng nán hàn qiú yuán， jiāng guó jiā mìng yùn jiāo dào wài dí shǒu zhōng.",
+              "ko": "cheobeori duryeowo namhane jiwoneul yocheonghamyeo naraui unmyeongeul oeseui sone matgyeotseumnida."
+            }
+          }
+        ]
       }
     },
     {
@@ -1109,6 +1373,50 @@
         "ja": "Kare koso Gō Kuen desu. Happyaku kyūjū shichinen ni umare, genzai no Hanoi-shi Sontai ni aru Duonramu no shusshin deshita. Zuon Din Ge no bushō de ari musumemuko demo atta kare wa, senryaku, yūki, minzoku no jichi o mamoru ishi de shirarete imashita.",
         "cn": "tā jiù shì wú quán， shēng yú897nián， jiā xiāng zài jīn tiān hé nèi shì shān xī de qū de táng lín cūn. zuò wèi yáng tíng yì huī xià de jiāng lǐng hé nǚ xù， tā yǐ móu lüè, yǒng qì hé hàn wèi mín zú zì zhǔ de yì zhì ér wén míng.",
         "ko": "geuneun 897nyeon oneulnal hanoi seontteoiui deueongreomeseo taeeonan eungokkuyenimnida. jeueongdineungeui buha janggunija sawiyeosseumyeo, ttwieonan jiryakgwa yonggi, minjogui jajugwoneul jikiryeoneun uijiro yumyeonghaetseumnida."
+      },
+      "focus": {
+        "source": {
+          "vi": "Ông là Ngô Quyền, sinh năm 897, quê ở làng Đường Lâm, thuộc vùng Sơn Tây, Hà Nội ngày nay. Là một vị tướng dưới quyền, đồng thời là con rể của Dương Đình Nghệ, ông nổi tiếng với tài thao lược, lòng quả cảm và ý chí bảo vệ nền tự chủ của dân tộc.",
+          "ja": "彼こそゴー・クエンです。八九七年に生まれ、現在のハノイ市ソンタイにあるドゥオンラムの出身でした。ズオン・ディン・ゲの部将であり娘婿でもあった彼は、戦略、勇気、民族の自治を守る意志で知られていました。",
+          "en": "He was Ngô Quyền, born in 897 in Đường Lâm, in present-day Sơn Tây, Hanoi. A general under Dương Đình Nghệ and his son-in-law, he was renowned for strategic skill, courage and the will to defend national autonomy.",
+          "cn": "他就是吴权，生于897年，家乡在今天河内市山西地区的唐林村。作为杨廷艺麾下的将领和女婿，他以谋略、勇气和捍卫民族自主的意志而闻名。",
+          "ko": "그는 897년 오늘날 하노이 선떠이의 드엉럼에서 태어난 응오꾸옌입니다. 즈엉딘응에의 부하 장군이자 사위였으며, 뛰어난 지략과 용기, 민족의 자주권을 지키려는 의지로 유명했습니다.",
+          "reading": {
+            "ja": "Kare koso Gō Kuen desu. Happyaku kyūjū shichinen ni umare, genzai no Hanoi-shi Sontai ni aru Duonramu no shusshin deshita. Zuon Din Ge no bushō de ari musumemuko demo atta kare wa, senryaku, yūki, minzoku no jichi o mamoru ishi de shirarete imashita.",
+            "cn": "tā jiù shì wú quán， shēng yú897nián， jiā xiāng zài jīn tiān hé nèi shì shān xī de qū de táng lín cūn. zuò wèi yáng tíng yì huī xià de jiāng lǐng hé nǚ xù， tā yǐ móu lüè, yǒng qì hé hàn wèi mín zú zì zhǔ de yì zhì ér wén míng.",
+            "ko": "geuneun 897nyeon oneulnal hanoi seontteoiui deueongreomeseo taeeonan eungokkuyenimnida. jeueongdineungeui buha janggunija sawiyeosseumyeo, ttwieonan jiryakgwa yonggi, minjogui jajugwoneul jikiryeoneun uijiro yumyeonghaetseumnida."
+          }
+        },
+        "parts": [
+          {
+            "vi": "Ông là Ngô Quyền, sinh năm 897, quê ở làng Đường Lâm, thuộc vùng Sơn Tây, Hà Nội ngày nay.",
+            "ja": "ゴー・クエンは八九七年に生まれ、現在のハノイ市ソンタイにあるドゥオンラムの出身でした。",
+            "en": "He was Ngô Quyền, born in 897 in Đường Lâm, in present-day Sơn Tây, Hanoi.",
+            "cn": "他就是吴权，生于897年，家乡在今天河内市山西地区的唐林村。",
+            "ko": "그는 897년 오늘날 하노이 선떠이의 드엉럼에서 태어난 응오꾸옌입니다.",
+            "start": 90.621,
+            "end": 98.921,
+            "reading": {
+              "ja": "Gō Kuen wa happyaku kyūjū shichinen ni umare, genzai no Hanoi-shi Sontai ni aru Duonramu no shusshin deshita.",
+              "cn": "tā jiù shì wú quán， shēng yú897nián， jiā xiāng zài jīn tiān hé nèi shì shān xī de qū de táng lín cūn.",
+              "ko": "geuneun 897nyeon oneulnal hanoi seontteoiui deueongreomeseo taeeonan eungokkuyenimnida."
+            }
+          },
+          {
+            "vi": "Là một vị tướng dưới quyền, đồng thời là con rể của Dương Đình Nghệ, ông nổi tiếng với tài thao lược, lòng quả cảm và ý chí bảo vệ nền tự chủ của dân tộc.",
+            "ja": "ズオン・ディン・ゲの部将であり娘婿でもあった彼は、戦略、勇気、民族の自治を守る意志で知られていました。",
+            "en": "A general under Dương Đình Nghệ and his son-in-law, he was renowned for strategic skill, courage and the will to defend national autonomy.",
+            "cn": "作为杨廷艺麾下的将领和女婿，他以谋略、勇气和捍卫民族自主的意志而闻名。",
+            "ko": "즈엉딘응에의 부하 장군이자 사위였으며, 뛰어난 지략과 용기, 민족의 자주권을 지키려는 의지로 유명했습니다.",
+            "start": 98.921,
+            "end": 108.756,
+            "reading": {
+              "ja": "Zuon Din Ge no bushō de ari musumemuko demo atta kare wa, senryaku, yūki, minzoku no jichi o mamoru ishi de shirarete imashita.",
+              "cn": "zuò wèi yáng tíng yì huī xià de jiāng lǐng hé nǚ xù， tā yǐ móu lüè, yǒng qì hé hàn wèi mín zú zì zhǔ de yì zhì ér wén míng.",
+              "ko": "jeueongdineungeui buha janggunija sawiyeosseumyeo, ttwieonan jiryakgwa yonggi, minjogui jajugwoneul jikiryeoneun uijiro yumyeonghaetseumnida."
+            }
+          }
+        ]
       }
     },
     {
@@ -1123,6 +1431,50 @@
         "ja": "Kyūhyaku sanjū hachinen, Gō Kuen wa kita ni susumi, Kieu Kon Tien o uchi, kokunai no kyōi o torinozokimashita. Shikashi, kiki wa mada satte imasen deshita.",
         "cn": "938nián， wú quán lǜ jūn běi shàng， chéng chù jiǎo gōng xiàn， xiāo chú guó nèi huò huàn. rán ér， wēi xiǎn shàng wèi guò qù.",
         "ko": "938nyeon, eungokkuyeneun bukjjogeuro jingunhayeo kkieukkongttieneul cheobeolhago naebuui wihyeobeul eobsaetseumnida. geureona wiheomeun ajik kkeunnaji anhatseumnida."
+      },
+      "focus": {
+        "source": {
+          "vi": "Năm 938, Ngô Quyền đem quân ra Bắc, trừng trị Kiều Công Tiễn, dẹp bỏ mối họa trong nước. Nhưng hiểm nguy vẫn chưa qua.",
+          "ja": "九三八年、ゴー・クエンは北に進み、キエウ・コン・ティエンを討ち、国内の脅威を取り除きました。しかし、危機はまだ去っていませんでした。",
+          "en": "In 938, Ngô Quyền marched north, punished Kiều Công Tiễn and removed the internal threat. But the danger was not yet over.",
+          "cn": "938年，吴权率军北上，惩处矫公羡，消除国内祸患。然而，危险尚未过去。",
+          "ko": "938년, 응오꾸옌은 북쪽으로 진군하여 끼에우꽁띠엔을 처벌하고 내부의 위협을 없앴습니다. 그러나 위험은 아직 끝나지 않았습니다.",
+          "reading": {
+            "ja": "Kyūhyaku sanjū hachinen, Gō Kuen wa kita ni susumi, Kieu Kon Tien o uchi, kokunai no kyōi o torinozokimashita. Shikashi, kiki wa mada satte imasen deshita.",
+            "cn": "938nián， wú quán lǜ jūn běi shàng， chéng chù jiǎo gōng xiàn， xiāo chú guó nèi huò huàn. rán ér， wēi xiǎn shàng wèi guò qù.",
+            "ko": "938nyeon, eungokkuyeneun bukjjogeuro jingunhayeo kkieukkongttieneul cheobeolhago naebuui wihyeobeul eobsaetseumnida. geureona wiheomeun ajik kkeunnaji anhatseumnida."
+          }
+        },
+        "parts": [
+          {
+            "vi": "Năm 938, Ngô Quyền đem quân ra Bắc, trừng trị Kiều Công Tiễn, dẹp bỏ mối họa trong nước.",
+            "ja": "九三八年、ゴー・クエンは北に進み、キエウ・コン・ティエンを討ち、国内の脅威を取り除きました。",
+            "en": "In 938, Ngô Quyền marched north, punished Kiều Công Tiễn and removed the internal threat.",
+            "cn": "938年，吴权率军北上，惩处矫公羡，消除国内祸患。",
+            "ko": "938년, 응오꾸옌은 북쪽으로 진군하여 끼에우꽁띠엔을 처벌하고 내부의 위협을 없앴습니다.",
+            "start": 108.756,
+            "end": 115.755,
+            "reading": {
+              "ja": "Kyūhyaku sanjū hachinen, Gō Kuen wa kita ni susumi, Kieu Kon Tien o uchi, kokunai no kyōi o torinozokimashita.",
+              "cn": "938nián， wú quán lǜ jūn běi shàng， chéng chù jiǎo gōng xiàn， xiāo chú guó nèi huò huàn.",
+              "ko": "938nyeon, eungokkuyeneun bukjjogeuro jingunhayeo kkieukkongttieneul cheobeolhago naebuui wihyeobeul eobsaetseumnida."
+            }
+          },
+          {
+            "vi": "Nhưng hiểm nguy vẫn chưa qua.",
+            "ja": "しかし、危機はまだ去っていませんでした。",
+            "en": "But the danger was not yet over.",
+            "cn": "然而，危险尚未过去。",
+            "ko": "그러나 위험은 아직 끝나지 않았습니다.",
+            "start": 115.755,
+            "end": 117.979,
+            "reading": {
+              "ja": "Shikashi, kiki wa mada satte imasen deshita.",
+              "cn": "rán ér， wēi xiǎn shàng wèi guò qù.",
+              "ko": "geureona wiheomeun ajik kkeunnaji anhatseumnida."
+            }
+          }
+        ]
       }
     },
     {
@@ -1137,6 +1489,50 @@
         "ja": "Nankan no ō wa musuko no Ryū Kōsō ni daikibo na suigun o hiikisase, Betonamu e shinkō sasemashita. Sosen ga ōkina gisei o haratte torimodoshita tochi o futatabi shihai shiyō to shita no desu.",
         "cn": "nán hàn jūn zhǔ pài ér zǐ liú hóng cāo lǜ lǐng dà pī shuǐ jūn rù qīn， qǐ tú huī fù duì yuè nán zǔ xiān lì jīng wú shù xī shēng cái duó huí de tǔ de de tǒng zhì.",
         "ko": "namhanui gunjuneun adeul yuhongjoege daegyumo suguneul ikkeulgo chimryakhage haetseumnida. beteunam seonjodeuri sumanheun huisaeng kkeute doechajeun ttangeul dasi jibaeharyeoneun yamangieotseumnida."
+      },
+      "focus": {
+        "source": {
+          "vi": "Vua Nam Hán đã sai con trai là Lưu Hoằng Tháo thống lĩnh một lực lượng thủy quân lớn sang xâm lược nước ta, với tham vọng khôi phục quyền thống trị trên vùng đất mà tổ tiên người Việt đã phải đánh đổi biết bao xương máu mới giành lại được.",
+          "ja": "南漢の王は息子の劉弘操に大規模な水軍を率いさせ、ベトナムへ侵攻させました。祖先が大きな犠牲を払って取り戻した土地を再び支配しようとしたのです。",
+          "en": "The ruler of Southern Han sent his son Liu Hongcao with a large naval force to invade, hoping to recover control of the land that the Vietnamese ancestors had won back at great sacrifice.",
+          "cn": "南汉君主派儿子刘弘操率领大批水军入侵，企图恢复对越南祖先历经无数牺牲才夺回的土地的统治。",
+          "ko": "남한의 군주는 아들 유홍조에게 대규모 수군을 이끌고 침략하게 했습니다. 베트남 선조들이 수많은 희생 끝에 되찾은 땅을 다시 지배하려는 야망이었습니다.",
+          "reading": {
+            "ja": "Nankan no ō wa musuko no Ryū Kōsō ni daikibo na suigun o hiikisase, Betonamu e shinkō sasemashita. Sosen ga ōkina gisei o haratte torimodoshita tochi o futatabi shihai shiyō to shita no desu.",
+            "cn": "nán hàn jūn zhǔ pài ér zǐ liú hóng cāo lǜ lǐng dà pī shuǐ jūn rù qīn， qǐ tú huī fù duì yuè nán zǔ xiān lì jīng wú shù xī shēng cái duó huí de tǔ de de tǒng zhì.",
+            "ko": "namhanui gunjuneun adeul yuhongjoege daegyumo suguneul ikkeulgo chimryakhage haetseumnida. beteunam seonjodeuri sumanheun huisaeng kkeute doechajeun ttangeul dasi jibaeharyeoneun yamangieotseumnida."
+          }
+        },
+        "parts": [
+          {
+            "vi": "Vua Nam Hán đã sai con trai là Lưu Hoằng Tháo thống lĩnh một lực lượng thủy quân lớn sang xâm lược nước ta,",
+            "ja": "南漢の王は息子の劉弘操に大規模な水軍を率いさせ、ベトナムへ侵攻させました。",
+            "en": "The ruler of Southern Han sent his son Liu Hongcao with a large naval force to invade.",
+            "cn": "南汉君主派儿子刘弘操率领大批水军入侵。",
+            "ko": "남한의 군주는 아들 유홍조에게 대규모 수군을 이끌고 침략하게 했습니다.",
+            "start": 117.979,
+            "end": 125.45,
+            "reading": {
+              "ja": "Nankan no ō wa musuko no Ryū Kōsō ni daikibo na suigun o hiikisase, Betonamu e shinkō sasemashita.",
+              "cn": "nán hàn jūn zhǔ pài ér zǐ liú hóng cāo lǜ lǐng dà pī shuǐ jūn rù qīn.",
+              "ko": "namhanui gunjuneun adeul yuhongjoege daegyumo suguneul ikkeulgo chimryakhage haetseumnida."
+            }
+          },
+          {
+            "vi": "với tham vọng khôi phục quyền thống trị trên vùng đất mà tổ tiên người Việt đã phải đánh đổi biết bao xương máu mới giành lại được.",
+            "ja": "祖先が大きな犠牲を払って取り戻した土地を再び支配しようとしたのです。",
+            "en": "His ambition was to recover control of the land that the Vietnamese ancestors had won back at great sacrifice.",
+            "cn": "其企图是恢复对越南祖先历经无数牺牲才夺回的土地的统治。",
+            "ko": "베트남 선조들이 수많은 희생 끝에 되찾은 땅을 다시 지배하려는 야망이었습니다.",
+            "start": 125.45,
+            "end": 130.576,
+            "reading": {
+              "ja": "Sosen ga ōkina gisei o haratte torimodoshita tochi o futatabi shihai shiyō to shita no desu.",
+              "cn": "qí qǐ tú shì huī fù duì yuè nán zǔ xiān lì jīng wú shù xī shēng cái duó huí de tǔ de de tǒng zhì.",
+              "ko": "beteunam seonjodeuri sumanheun huisaeng kkeute doechajeun ttangeul dasi jibaeharyeoneun yamangieotseumnida."
+            }
+          }
+        ]
       }
     },
     {
@@ -1179,6 +1575,50 @@
         "ja": "Gō Kuen wa Bakudan-kō o kessen no chi ni erabimashita. Kawa no chikei to shizen no hōsoku o jukuchi shi, sōi ni tomu kamae o kizuki, kokyō no mijika na mono o kuni o mamoru chikara e to kaemashita.",
         "cn": "wú quán xuǎn zé bái téng jiāng zuò wèi jué zhàn zhī de. píng jiè duì shuǐ yù de xíng hé zì rán guī lǜ de le jiě， tā zhì dìng le fù yǒu chuàng yì de zhàn lüè， jiāng jiā xiāng píng fán de shì wù huà wèi bǎo wèi guó jiā de lì liàng.",
         "ko": "eungokkuyeneun baekdanggangeul gyeoljeonui jangsoro seontaekhaetseumnida. suyeogui jihyeonggwa jayeonui beopchigeul jal ihaehayeo changuijeogin jeonryageul seugo gohyangui pyeongbeomhan jawoneul narareul jikineun himeuro bakkueotseumnida."
+      },
+      "focus": {
+        "source": {
+          "vi": "Ngô Quyền đã lựa chọn sông Bạch Đằng làm nơi quyết chiến. Bằng sự am hiểu địa thế sông nước và quy luật của thiên nhiên, ông xây dựng một thế trận đầy sáng tạo, biến những điều tưởng chừng bình dị của quê hương thành sức mạnh bảo vệ đất nước.",
+          "ja": "ゴー・クエンはバクダン江を決戦の地に選びました。川の地形と自然の法則を熟知し、創意に富む構えを築き、故郷の身近なものを国を守る力へと変えました。",
+          "en": "Ngô Quyền chose the Bạch Đằng River for the decisive battle. His understanding of the waterways and nature helped him create an ingenious strategy, turning familiar resources of his homeland into strength for national defense.",
+          "cn": "吴权选择白藤江作为决战之地。凭借对水域地形和自然规律的了解，他制定了富有创意的战略，将家乡平凡的事物化为保卫国家的力量。",
+          "ko": "응오꾸옌은 백당강을 결전의 장소로 선택했습니다. 수역의 지형과 자연의 법칙을 잘 이해하여 창의적인 전략을 세우고 고향의 평범한 자원을 나라를 지키는 힘으로 바꾸었습니다.",
+          "reading": {
+            "ja": "Gō Kuen wa Bakudan-kō o kessen no chi ni erabimashita. Kawa no chikei to shizen no hōsoku o jukuchi shi, sōi ni tomu kamae o kizuki, kokyō no mijika na mono o kuni o mamoru chikara e to kaemashita.",
+            "cn": "wú quán xuǎn zé bái téng jiāng zuò wèi jué zhàn zhī de. píng jiè duì shuǐ yù de xíng hé zì rán guī lǜ de le jiě， tā zhì dìng le fù yǒu chuàng yì de zhàn lüè， jiāng jiā xiāng píng fán de shì wù huà wèi bǎo wèi guó jiā de lì liàng.",
+            "ko": "eungokkuyeneun baekdanggangeul gyeoljeonui jangsoro seontaekhaetseumnida. suyeogui jihyeonggwa jayeonui beopchigeul jal ihaehayeo changuijeogin jeonryageul seugo gohyangui pyeongbeomhan jawoneul narareul jikineun himeuro bakkueotseumnida."
+          }
+        },
+        "parts": [
+          {
+            "vi": "Ngô Quyền đã lựa chọn sông Bạch Đằng làm nơi quyết chiến.",
+            "ja": "ゴー・クエンはバクダン江を決戦の地に選びました。",
+            "en": "Ngô Quyền chose the Bạch Đằng River for the decisive battle.",
+            "cn": "吴权选择白藤江作为决战之地。",
+            "ko": "응오꾸옌은 백당강을 결전의 장소로 선택했습니다.",
+            "start": 145.21,
+            "end": 148.741,
+            "reading": {
+              "ja": "Gō Kuen wa Bakudan-kō o kessen no chi ni erabimashita.",
+              "cn": "wú quán xuǎn zé bái téng jiāng zuò wèi jué zhàn zhī de.",
+              "ko": "eungokkuyeneun baekdanggangeul gyeoljeonui jangsoro seontaekhaetseumnida."
+            }
+          },
+          {
+            "vi": "Bằng sự am hiểu địa thế sông nước và quy luật của thiên nhiên, ông xây dựng một thế trận đầy sáng tạo, biến những điều tưởng chừng bình dị của quê hương thành sức mạnh bảo vệ đất nước.",
+            "ja": "川の地形と自然の法則を熟知し、創意に富む構えを築き、故郷の身近なものを国を守る力へと変えました。",
+            "en": "His understanding of the waterways and nature helped him create an ingenious strategy, turning familiar resources of his homeland into strength for national defense.",
+            "cn": "凭借对水域地形和自然规律的了解，他制定了富有创意的战略，将家乡平凡的事物化为保卫国家的力量。",
+            "ko": "수역의 지형과 자연의 법칙을 잘 이해하여 창의적인 전략을 세우고 고향의 평범한 자원을 나라를 지키는 힘으로 바꾸었습니다.",
+            "start": 148.741,
+            "end": 159.261,
+            "reading": {
+              "ja": "Kawa no chikei to shizen no hōsoku o jukuchi shi, sōi ni tomu kamae o kizuki, kokyō no mijika na mono o kuni o mamoru chikara e to kaemashita.",
+              "cn": "píng jiè duì shuǐ yù de xíng hé zì rán guī lǜ de le jiě， tā zhì dìng le fù yǒu chuàng yì de zhàn lüè， jiāng jiā xiāng píng fán de shì wù huà wèi bǎo wèi guó jiā de lì liàng.",
+              "ko": "suyeogui jihyeonggwa jayeonui beopchigeul jal ihaehayeo changuijeogin jeonryageul seugo gohyangui pyeongbeomhan jawoneul narareul jikineun himeuro bakkueotseumnida."
+            }
+          }
+        ]
       }
     },
     {
@@ -1193,6 +1633,50 @@
         "ja": "Tatakatta no wa kuni o mamoru shimei o ninatta heishi dake de wa arimasen. Sono haigo ni wa hitobito no sasae, haha ya tsuma-tachi no kibō, shison ga jiyū na tochi de seichō suru hi e no negai ga arimashita.",
         "cn": "zhè chǎng dòu zhēng zhōng， jiān fù bǎo jiā wèi guó zhòng rèn de bù zhǐ shì shì bīng. tā men bèi hòu hái yǒu rén mín de zhī chí, mǔ qīn yǔ qī zǐ men de xī wàng， yǐ jí zǐ sūn néng zài zì yóu tǔ de shàng chéng zhǎng de kě wàng.",
         "ko": "geu ssaumeneun narareul jikineun immureul mateun byeongsadeulman isseotdeon geosi animnida. geu dwieneun gungminui him, eomeoniwa anaedeurui huimang, janyeodeuri jayuroun ttangeseo jaragireul baraneun yeolmangi isseotseumnida."
+      },
+      "focus": {
+        "source": {
+          "vi": "Trong cuộc chiến ấy, không chỉ có những người lính mang trên mình trọng trách giữ nước. Đằng sau họ còn là sức lực của nhân dân, là niềm hy vọng của những người mẹ, người vợ, là khát vọng về một ngày con cháu được lớn lên trên mảnh đất tự do.",
+          "ja": "戦ったのは国を守る使命を担った兵士だけではありません。その背後には人々の支え、母や妻たちの希望、子孫が自由な土地で成長する日への願いがありました。",
+          "en": "The struggle involved more than the soldiers entrusted with defending the country. Behind them stood the people, the hopes of mothers and wives, and the dream that their children would grow up on free land.",
+          "cn": "这场斗争中，肩负保家卫国重任的不只是士兵。他们背后还有人民的支持、母亲与妻子们的希望，以及子孙能在自由土地上成长的渴望。",
+          "ko": "그 싸움에는 나라를 지키는 임무를 맡은 병사들만 있었던 것이 아닙니다. 그 뒤에는 국민의 힘, 어머니와 아내들의 희망, 자녀들이 자유로운 땅에서 자라기를 바라는 열망이 있었습니다.",
+          "reading": {
+            "ja": "Tatakatta no wa kuni o mamoru shimei o ninatta heishi dake de wa arimasen. Sono haigo ni wa hitobito no sasae, haha ya tsuma-tachi no kibō, shison ga jiyū na tochi de seichō suru hi e no negai ga arimashita.",
+            "cn": "zhè chǎng dòu zhēng zhōng， jiān fù bǎo jiā wèi guó zhòng rèn de bù zhǐ shì shì bīng. tā men bèi hòu hái yǒu rén mín de zhī chí, mǔ qīn yǔ qī zǐ men de xī wàng， yǐ jí zǐ sūn néng zài zì yóu tǔ de shàng chéng zhǎng de kě wàng.",
+            "ko": "geu ssaumeneun narareul jikineun immureul mateun byeongsadeulman isseotdeon geosi animnida. geu dwieneun gungminui him, eomeoniwa anaedeurui huimang, janyeodeuri jayuroun ttangeseo jaragireul baraneun yeolmangi isseotseumnida."
+          }
+        },
+        "parts": [
+          {
+            "vi": "Trong cuộc chiến ấy, không chỉ có những người lính mang trên mình trọng trách giữ nước.",
+            "ja": "戦ったのは国を守る使命を担った兵士だけではありません。",
+            "en": "The struggle involved more than the soldiers entrusted with defending the country.",
+            "cn": "这场斗争中，肩负保家卫国重任的不只是士兵。",
+            "ko": "그 싸움에는 나라를 지키는 임무를 맡은 병사들만 있었던 것이 아닙니다.",
+            "start": 159.261,
+            "end": 164.114,
+            "reading": {
+              "ja": "Tatakatta no wa kuni o mamoru shimei o ninatta heishi dake de wa arimasen.",
+              "cn": "zhè chǎng dòu zhēng zhōng， jiān fù bǎo jiā wèi guó zhòng rèn de bù zhǐ shì shì bīng.",
+              "ko": "geu ssaumeneun narareul jikineun immureul mateun byeongsadeulman isseotdeon geosi animnida."
+            }
+          },
+          {
+            "vi": "Đằng sau họ còn là sức lực của nhân dân, là niềm hy vọng của những người mẹ, người vợ, là khát vọng về một ngày con cháu được lớn lên trên mảnh đất tự do.",
+            "ja": "その背後には人々の支え、母や妻たちの希望、子孫が自由な土地で成長する日への願いがありました。",
+            "en": "Behind them stood the people, the hopes of mothers and wives, and the dream that their children would grow up on free land.",
+            "cn": "他们背后还有人民的支持、母亲与妻子们的希望，以及子孙能在自由土地上成长的渴望。",
+            "ko": "그 뒤에는 국민의 힘, 어머니와 아내들의 희망, 자녀들이 자유로운 땅에서 자라기를 바라는 열망이 있었습니다.",
+            "start": 164.114,
+            "end": 173.753,
+            "reading": {
+              "ja": "Sono haigo ni wa hitobito no sasae, haha ya tsuma-tachi no kibō, shison ga jiyū na tochi de seichō suru hi e no negai ga arimashita.",
+              "cn": "tā men bèi hòu hái yǒu rén mín de zhī chí, mǔ qīn yǔ qī zǐ men de xī wàng， yǐ jí zǐ sūn néng zài zì yóu tǔ de shàng chéng zhǎng de kě wàng.",
+              "ko": "geu dwieneun gungminui him, eomeoniwa anaedeurui huimang, janyeodeuri jayuroun ttangeseo jaragireul baraneun yeolmangi isseotseumnida."
+            }
+          }
+        ]
       }
     },
     {
@@ -1221,6 +1705,50 @@
         "ja": "Bakudan-kō wa mohaya fudan no shizuka na kawa de wa arimasen deshita. Minzoku zentai no mirai o kimeru senjō to natta no desu.",
         "cn": "bái téng jiāng bù zài xiàng wǎng rì nà yàng píng jìng. zhè lǐ chéng wèi jué dìng zhěng gè mín zú wèi lái de zhàn chǎng.",
         "ko": "baekdanggangeun deo isang pyeongsocheoreom goyohan gangi anieotseumnida. on minjogui miraereul gyeoljeonghal jeonjaengteoga doeeotseumnida."
+      },
+      "focus": {
+        "source": {
+          "vi": "Bạch Đằng không còn là dòng sông bình yên của những ngày thường. Nơi đây trở thành chiến trường quyết định tương lai của cả một dân tộc.",
+          "ja": "バクダン江はもはや普段の静かな川ではありませんでした。民族全体の未来を決める戦場となったのです。",
+          "en": "Bạch Đằng was no longer its usual peaceful river. It became a battlefield that would decide an entire nation's future.",
+          "cn": "白藤江不再像往日那样平静。这里成为决定整个民族未来的战场。",
+          "ko": "백당강은 더 이상 평소처럼 고요한 강이 아니었습니다. 온 민족의 미래를 결정할 전쟁터가 되었습니다.",
+          "reading": {
+            "ja": "Bakudan-kō wa mohaya fudan no shizuka na kawa de wa arimasen deshita. Minzoku zentai no mirai o kimeru senjō to natta no desu.",
+            "cn": "bái téng jiāng bù zài xiàng wǎng rì nà yàng píng jìng. zhè lǐ chéng wèi jué dìng zhěng gè mín zú wèi lái de zhàn chǎng.",
+            "ko": "baekdanggangeun deo isang pyeongsocheoreom goyohan gangi anieotseumnida. on minjogui miraereul gyeoljeonghal jeonjaengteoga doeeotseumnida."
+          }
+        },
+        "parts": [
+          {
+            "vi": "Bạch Đằng không còn là dòng sông bình yên của những ngày thường.",
+            "ja": "バクダン江はもはや普段の静かな川ではありませんでした。",
+            "en": "Bạch Đằng was no longer its usual peaceful river.",
+            "cn": "白藤江不再像往日那样平静。",
+            "ko": "백당강은 더 이상 평소처럼 고요한 강이 아니었습니다.",
+            "start": 177.244,
+            "end": 180.045,
+            "reading": {
+              "ja": "Bakudan-kō wa mohaya fudan no shizuka na kawa de wa arimasen deshita.",
+              "cn": "bái téng jiāng bù zài xiàng wǎng rì nà yàng píng jìng.",
+              "ko": "baekdanggangeun deo isang pyeongsocheoreom goyohan gangi anieotseumnida."
+            }
+          },
+          {
+            "vi": "Nơi đây trở thành chiến trường quyết định tương lai của cả một dân tộc.",
+            "ja": "民族全体の未来を決める戦場となったのです。",
+            "en": "It became a battlefield that would decide an entire nation's future.",
+            "cn": "这里成为决定整个民族未来的战场。",
+            "ko": "온 민족의 미래를 결정할 전쟁터가 되었습니다.",
+            "start": 180.045,
+            "end": 184.238,
+            "reading": {
+              "ja": "Minzoku zentai no mirai o kimeru senjō to natta no desu.",
+              "cn": "zhè lǐ chéng wèi jué dìng zhěng gè mín zú wèi lái de zhàn chǎng.",
+              "ko": "on minjogui miraereul gyeoljeonghal jeonjaengteoga doeeotseumnida."
+            }
+          }
+        ]
       }
     },
     {
@@ -1263,6 +1791,50 @@
         "ja": "Kōdai na suimen de hageshii suijōsen ga kurihirogeraremashita. Taiko to kansei ga kaze ya nami no oto ni kasanari, tenchi ni hibikiwataru eiyūtan to narimashita.",
         "cn": "liáo kuò de shuǐ miàn shàng， jī liè de shuǐ zhàn zhǎn kāi. zhàn gǔ yǔ nà hǎn fǎng fú yǔ fēng shēng, làng shēng róng wèi yī tǐ， huà wèi huí dàng yú tiān de zhī jiān de yīng xióng shǐ shī.",
         "ko": "gwanghwalhan mul wieseo chiyeolhan sujeoni beoreojyeotseumnida. buksoriwa hamseongi baramgwa pado soriwa eoureojyeo haneulgwa ttange ullyeo peojineun yeongungui seosasiga doeeotseumnida."
+      },
+      "focus": {
+        "source": {
+          "vi": "Giữa mênh mông sóng nước, cuộc thủy chiến diễn ra vô cùng quyết liệt. Tiếng trống trận, tiếng quân reo như hòa cùng tiếng gió, tiếng sóng, tạo nên một bản hùng ca vang vọng giữa đất trời.",
+          "ja": "広大な水面で激しい水上戦が繰り広げられました。太鼓と歓声が風や波の音に重なり、天地に響き渡る英雄譚となりました。",
+          "en": "A fierce naval battle unfolded amid the vast waters. Drums and battle cries seemed to merge with the wind and waves, forming an epic that echoed across the land and sky.",
+          "cn": "辽阔的水面上，激烈的水战展开。战鼓与呐喊仿佛与风声、浪声融为一体，化为回荡于天地之间的英雄史诗。",
+          "ko": "광활한 물 위에서 치열한 수전이 벌어졌습니다. 북소리와 함성이 바람과 파도 소리와 어우러져 하늘과 땅에 울려 퍼지는 영웅의 서사시가 되었습니다.",
+          "reading": {
+            "ja": "Kōdai na suimen de hageshii suijōsen ga kurihirogeraremashita. Taiko to kansei ga kaze ya nami no oto ni kasanari, tenchi ni hibikiwataru eiyūtan to narimashita.",
+            "cn": "liáo kuò de shuǐ miàn shàng， jī liè de shuǐ zhàn zhǎn kāi. zhàn gǔ yǔ nà hǎn fǎng fú yǔ fēng shēng, làng shēng róng wèi yī tǐ， huà wèi huí dàng yú tiān de zhī jiān de yīng xióng shǐ shī.",
+            "ko": "gwanghwalhan mul wieseo chiyeolhan sujeoni beoreojyeotseumnida. buksoriwa hamseongi baramgwa pado soriwa eoureojyeo haneulgwa ttange ullyeo peojineun yeongungui seosasiga doeeotseumnida."
+          }
+        },
+        "parts": [
+          {
+            "vi": "Giữa mênh mông sóng nước, cuộc thủy chiến diễn ra vô cùng quyết liệt.",
+            "ja": "広大な水面で激しい水上戦が繰り広げられました。",
+            "en": "A fierce naval battle unfolded amid the vast waters.",
+            "cn": "辽阔的水面上，激烈的水战展开。",
+            "ko": "광활한 물 위에서 치열한 수전이 벌어졌습니다.",
+            "start": 192.819,
+            "end": 196.834,
+            "reading": {
+              "ja": "Kōdai na suimen de hageshii suijōsen ga kurihirogeraremashita.",
+              "cn": "liáo kuò de shuǐ miàn shàng， jī liè de shuǐ zhàn zhǎn kāi.",
+              "ko": "gwanghwalhan mul wieseo chiyeolhan sujeoni beoreojyeotseumnida."
+            }
+          },
+          {
+            "vi": "Tiếng trống trận, tiếng quân reo như hòa cùng tiếng gió, tiếng sóng, tạo nên một bản hùng ca vang vọng giữa đất trời.",
+            "ja": "太鼓と歓声が風や波の音に重なり、天地に響き渡る英雄譚となりました。",
+            "en": "Drums and battle cries seemed to merge with the wind and waves, forming an epic that echoed across the land and sky.",
+            "cn": "战鼓与呐喊仿佛与风声、浪声融为一体，化为回荡于天地之间的英雄史诗。",
+            "ko": "북소리와 함성이 바람과 파도 소리와 어우러져 하늘과 땅에 울려 퍼지는 영웅의 서사시가 되었습니다.",
+            "start": 196.834,
+            "end": 203.876,
+            "reading": {
+              "ja": "Taiko to kansei ga kaze ya nami no oto ni kasanari, tenchi ni hibikiwataru eiyūtan to narimashita.",
+              "cn": "zhàn gǔ yǔ nà hǎn fǎng fú yǔ fēng shēng, làng shēng róng wèi yī tǐ， huà wèi huí dàng yú tiān de zhī jiān de yīng xióng shǐ shī.",
+              "ko": "buksoriwa hamseongi baramgwa pado soriwa eoureojyeo haneulgwa ttange ullyeo peojineun yeongungui seosasiga doeeotseumnida."
+            }
+          }
+        ]
       }
     },
     {
@@ -1277,6 +1849,64 @@
         "ja": "Gō Kuen no senryaku to gunmin no fukutsu no seishin ni yori, Nankan-gun wa taihai shimashita. Ryū Kōsō wa senshi shi, Nankan no ō wa shinkō o dannen sezaru o emasen deshita.",
         "cn": "píng jiè wú quán de móu lüè yǐ jí jūn mín wán qiáng de jīng shén， nán hàn jūn duì zāo dào cǎn bài. liú hóng cāo zhàn sǐ， nán hàn jūn zhǔ bù dé bù fàng qì rù qīn.",
         "ko": "eungokkuyenui jiryakgwa gunminui gutgeonhan jeongsineuro namhanguneun keuge paehaetseumnida. yuhongjoneun jeonsahaetgo namhanui gunjuneun chimryageul pogihaeya haetseumnida."
+      },
+      "focus": {
+        "source": {
+          "vi": "Bằng tài thao lược của Ngô Quyền và tinh thần chiến đấu kiên cường của quân dân ta, đạo quân Nam Hán đã phải chịu thất bại nặng nề. Lưu Hoằng Tháo tử trận. Vua Nam Hán buộc phải từ bỏ cuộc xâm lược.",
+          "ja": "ゴー・クエンの戦略と軍民の不屈の精神により、南漢軍は大敗しました。劉弘操は戦死し、南漢の王は侵攻を断念せざるを得ませんでした。",
+          "en": "Through Ngô Quyền's strategic leadership and the people's resilience, Southern Han suffered a severe defeat. Liu Hongcao died in battle, and the ruler had to abandon the invasion.",
+          "cn": "凭借吴权的谋略以及军民顽强的精神，南汉军队遭到惨败。刘弘操战死，南汉君主不得不放弃入侵。",
+          "ko": "응오꾸옌의 지략과 군민의 굳건한 정신으로 남한군은 크게 패했습니다. 유홍조는 전사했고 남한의 군주는 침략을 포기해야 했습니다.",
+          "reading": {
+            "ja": "Gō Kuen no senryaku to gunmin no fukutsu no seishin ni yori, Nankan-gun wa taihai shimashita. Ryū Kōsō wa senshi shi, Nankan no ō wa shinkō o dannen sezaru o emasen deshita.",
+            "cn": "píng jiè wú quán de móu lüè yǐ jí jūn mín wán qiáng de jīng shén， nán hàn jūn duì zāo dào cǎn bài. liú hóng cāo zhàn sǐ， nán hàn jūn zhǔ bù dé bù fàng qì rù qīn.",
+            "ko": "eungokkuyenui jiryakgwa gunminui gutgeonhan jeongsineuro namhanguneun keuge paehaetseumnida. yuhongjoneun jeonsahaetgo namhanui gunjuneun chimryageul pogihaeya haetseumnida."
+          }
+        },
+        "parts": [
+          {
+            "vi": "Bằng tài thao lược của Ngô Quyền và tinh thần chiến đấu kiên cường của quân dân ta, đạo quân Nam Hán đã phải chịu thất bại nặng nề.",
+            "ja": "ゴー・クエンの戦略と軍民の不屈の精神により、南漢軍は大敗しました。",
+            "en": "Through Ngô Quyền's strategic leadership and the people's resilience, Southern Han suffered a severe defeat.",
+            "cn": "凭借吴权的谋略以及军民顽强的精神，南汉军队遭到惨败。",
+            "ko": "응오꾸옌의 지략과 군민의 굳건한 정신으로 남한군은 크게 패했습니다.",
+            "start": 203.876,
+            "end": 211.598,
+            "reading": {
+              "ja": "Gō Kuen no senryaku to gunmin no fukutsu no seishin ni yori, Nankan-gun wa taihai shimashita.",
+              "cn": "píng jiè wú quán de móu lüè yǐ jí jūn mín wán qiáng de jīng shén， nán hàn jūn duì zāo dào cǎn bài.",
+              "ko": "eungokkuyenui jiryakgwa gunminui gutgeonhan jeongsineuro namhanguneun keuge paehaetseumnida."
+            }
+          },
+          {
+            "vi": "Lưu Hoằng Tháo tử trận.",
+            "ja": "劉弘操は戦死しました。",
+            "en": "Liu Hongcao died in battle.",
+            "cn": "刘弘操战死。",
+            "ko": "유홍조는 전사했습니다.",
+            "start": 211.598,
+            "end": 213.153,
+            "reading": {
+              "ja": "Ryū Kōsō wa senshi shimashita.",
+              "cn": "liú hóng cāo zhàn sǐ.",
+              "ko": "yuhongjoneun jeonsahaetseumnida."
+            }
+          },
+          {
+            "vi": "Vua Nam Hán buộc phải từ bỏ cuộc xâm lược.",
+            "ja": "南漢の王は侵攻を断念せざるを得ませんでした。",
+            "en": "The ruler had to abandon the invasion.",
+            "cn": "南汉君主不得不放弃入侵。",
+            "ko": "남한의 군주는 침략을 포기해야 했습니다.",
+            "start": 213.153,
+            "end": 215.813,
+            "reading": {
+              "ja": "Nankan no ō wa shinkō o dannen sezaru o emasen deshita.",
+              "cn": "nán hàn jūn zhǔ bù dé bù fàng qì rù qīn.",
+              "ko": "namhanui gunjuneun chimryageul pogihaeya haetseumnida."
+            }
+          }
+        ]
       }
     },
     {
@@ -1361,6 +1991,50 @@
         "ja": "Kyūhyaku sanjū kyūnen, Gō Kuen wa ōi ni tsuki, Kōroa o miyako ni sadamemashita. Aurakku no koto ni modoru koto wa seijiteki na imi dake de naku, sosen no kenkoku no dentō o uketsugu koto demo arimashita.",
         "cn": "939nián， wú quán dēng jī chēng wáng， dìng dōu gǔ luó. zhòng fǎn ōu luò gǔ dōu bù jǐn jù yǒu zhèng zhì yì yì， yě tǐ xiàn le duì zǔ xiān jiàn guó chuán tǒng de jì chéng.",
         "ko": "939nyeon, eungokkuyeneun wangwie olla kkoroareul sudoro jeonghaetseumnida. eoullagui yet sudoro doragan geoseun jeongchijeok uimippun anira seonjodeurui geonguk jeontongeul inneun irieotseumnida."
+      },
+      "focus": {
+        "source": {
+          "vi": "Năm 939, Ngô Quyền lên ngôi vua, chọn Cổ Loa làm kinh đô. Việc trở về kinh đô xưa của nước Âu Lạc không chỉ mang ý nghĩa chính trị, mà còn thể hiện sự tiếp nối truyền thống dựng nước của tổ tiên.",
+          "ja": "九三九年、ゴー・クエンは王位に就き、コーロアを都に定めました。アウラックの古都に戻ることは政治的な意味だけでなく、祖先の建国の伝統を受け継ぐことでもありました。",
+          "en": "In 939, Ngô Quyền took the throne and chose Cổ Loa as his capital. Returning to the ancient capital of Âu Lạc was politically meaningful and continued the ancestors' tradition of nation-building.",
+          "cn": "939年，吴权登基称王，定都古螺。重返瓯雒古都不仅具有政治意义，也体现了对祖先建国传统的继承。",
+          "ko": "939년, 응오꾸옌은 왕위에 올라 꼬로아를 수도로 정했습니다. 어울락의 옛 수도로 돌아간 것은 정치적 의미뿐 아니라 선조들의 건국 전통을 잇는 일이었습니다.",
+          "reading": {
+            "ja": "Kyūhyaku sanjū kyūnen, Gō Kuen wa ōi ni tsuki, Kōroa o miyako ni sadamemashita. Aurakku no koto ni modoru koto wa seijiteki na imi dake de naku, sosen no kenkoku no dentō o uketsugu koto demo arimashita.",
+            "cn": "939nián， wú quán dēng jī chēng wáng， dìng dōu gǔ luó. zhòng fǎn ōu luò gǔ dōu bù jǐn jù yǒu zhèng zhì yì yì， yě tǐ xiàn le duì zǔ xiān jiàn guó chuán tǒng de jì chéng.",
+            "ko": "939nyeon, eungokkuyeneun wangwie olla kkoroareul sudoro jeonghaetseumnida. eoullagui yet sudoro doragan geoseun jeongchijeok uimippun anira seonjodeurui geonguk jeontongeul inneun irieotseumnida."
+          }
+        },
+        "parts": [
+          {
+            "vi": "Năm 939, Ngô Quyền lên ngôi vua, chọn Cổ Loa làm kinh đô.",
+            "ja": "九三九年、ゴー・クエンは王位に就き、コーロアを都に定めました。",
+            "en": "In 939, Ngô Quyền took the throne and chose Cổ Loa as his capital.",
+            "cn": "939年，吴权登基称王，定都古螺。",
+            "ko": "939년, 응오꾸옌은 왕위에 올라 꼬로아를 수도로 정했습니다.",
+            "start": 246.349,
+            "end": 249.731,
+            "reading": {
+              "ja": "Kyūhyaku sanjū kyūnen, Gō Kuen wa ōi ni tsuki, Kōroa o miyako ni sadamemashita.",
+              "cn": "939nián， wú quán dēng jī chēng wáng， dìng dōu gǔ luó.",
+              "ko": "939nyeon, eungokkuyeneun wangwie olla kkoroareul sudoro jeonghaetseumnida."
+            }
+          },
+          {
+            "vi": "Việc trở về kinh đô xưa của nước Âu Lạc không chỉ mang ý nghĩa chính trị, mà còn thể hiện sự tiếp nối truyền thống dựng nước của tổ tiên.",
+            "ja": "アウラックの古都に戻ることは政治的な意味だけでなく、祖先の建国の伝統を受け継ぐことでもありました。",
+            "en": "Returning to the ancient capital of Âu Lạc was politically meaningful and continued the ancestors' tradition of nation-building.",
+            "cn": "重返瓯雒古都不仅具有政治意义，也体现了对祖先建国传统的继承。",
+            "ko": "어울락의 옛 수도로 돌아간 것은 정치적 의미뿐 아니라 선조들의 건국 전통을 잇는 일이었습니다.",
+            "start": 249.731,
+            "end": 258.246,
+            "reading": {
+              "ja": "Aurakku no koto ni modoru koto wa seijiteki na imi dake de naku, sosen no kenkoku no dentō o uketsugu koto demo arimashita.",
+              "cn": "zhòng fǎn ōu luò gǔ dōu bù jǐn jù yǒu zhèng zhì yì yì， yě tǐ xiàn le duì zǔ xiān jiàn guó chuán tǒng de jì chéng.",
+              "ko": "eoullagui yet sudoro doragan geoseun jeongchijeok uimippun anira seonjodeurui geonguk jeontongeul inneun irieotseumnida."
+            }
+          }
+        ]
       }
     },
     {
@@ -1431,6 +2105,64 @@
         "ja": "Tōji no fune wa mō arimasen. Eiyū-tachi mo haha naru daichi ni kaerimashita. Taiko no oto wa hateshinai toki no nagare no naka de shizumarimashita.",
         "cn": "dāng nián de zhàn chuán yǐ bù fù cún zài， yīng xióng men yě huí guī dà de. zhàn gǔ shēng zài wú jǐn de shí jiān zhǎng hé zhōng jiàn jiàn chén jì.",
         "ko": "geuttaeui baedeureun ije eopseumnida. yeongungdeuldo eomeoniui daejiro doragatseumnida. buksorineun kkeuteomneun siganui heureum sogeseo jajadeureotseumnida."
+      },
+      "focus": {
+        "source": {
+          "vi": "Những con thuyền năm ấy không còn nữa. Những người anh hùng năm ấy cũng đã trở về với đất mẹ. Tiếng trống trận đã lắng xuống giữa dòng chảy vô tận của thời gian.",
+          "ja": "当時の船はもうありません。英雄たちも母なる大地に帰りました。太鼓の音は果てしない時の流れの中で静まりました。",
+          "en": "The boats of that time are gone. The heroes have returned to Mother Earth. The drums have faded in the endless flow of time.",
+          "cn": "当年的战船已不复存在，英雄们也回归大地。战鼓声在无尽的时间长河中渐渐沉寂。",
+          "ko": "그때의 배들은 이제 없습니다. 영웅들도 어머니의 대지로 돌아갔습니다. 북소리는 끝없는 시간의 흐름 속에서 잦아들었습니다.",
+          "reading": {
+            "ja": "Tōji no fune wa mō arimasen. Eiyū-tachi mo haha naru daichi ni kaerimashita. Taiko no oto wa hateshinai toki no nagare no naka de shizumarimashita.",
+            "cn": "dāng nián de zhàn chuán yǐ bù fù cún zài， yīng xióng men yě huí guī dà de. zhàn gǔ shēng zài wú jǐn de shí jiān zhǎng hé zhōng jiàn jiàn chén jì.",
+            "ko": "geuttaeui baedeureun ije eopseumnida. yeongungdeuldo eomeoniui daejiro doragatseumnida. buksorineun kkeuteomneun siganui heureum sogeseo jajadeureotseumnida."
+          }
+        },
+        "parts": [
+          {
+            "vi": "Những con thuyền năm ấy không còn nữa.",
+            "ja": "当時の船はもうありません。",
+            "en": "The boats of that time are gone.",
+            "cn": "当年的战船已不复存在。",
+            "ko": "그때의 배들은 이제 없습니다.",
+            "start": 274.405,
+            "end": 277.08,
+            "reading": {
+              "ja": "Tōji no fune wa mō arimasen.",
+              "cn": "dāng nián de zhàn chuán yǐ bù fù cún zài.",
+              "ko": "geuttaeui baedeureun ije eopseumnida."
+            }
+          },
+          {
+            "vi": "Những người anh hùng năm ấy cũng đã trở về với đất mẹ.",
+            "ja": "英雄たちも母なる大地に帰りました。",
+            "en": "The heroes have returned to Mother Earth.",
+            "cn": "英雄们也回归大地。",
+            "ko": "영웅들도 어머니의 대지로 돌아갔습니다.",
+            "start": 277.08,
+            "end": 280.507,
+            "reading": {
+              "ja": "Eiyū-tachi mo haha naru daichi ni kaerimashita.",
+              "cn": "yīng xióng men yě huí guī dà de.",
+              "ko": "yeongungdeuldo eomeoniui daejiro doragatseumnida."
+            }
+          },
+          {
+            "vi": "Tiếng trống trận đã lắng xuống giữa dòng chảy vô tận của thời gian.",
+            "ja": "太鼓の音は果てしない時の流れの中で静まりました。",
+            "en": "The drums have faded in the endless flow of time.",
+            "cn": "战鼓声在无尽的时间长河中渐渐沉寂。",
+            "ko": "북소리는 끝없는 시간의 흐름 속에서 잦아들었습니다.",
+            "start": 280.507,
+            "end": 284.572,
+            "reading": {
+              "ja": "Taiko no oto wa hateshinai toki no nagare no naka de shizumarimashita.",
+              "cn": "zhàn gǔ shēng zài wú jǐn de shí jiān zhǎng hé zhōng jiàn jiàn chén jì.",
+              "ko": "buksorineun kkeuteomneun siganui heureum sogeseo jajadeureotseumnida."
+            }
+          }
+        ]
       }
     },
     {
@@ -1459,6 +2191,50 @@
         "ja": "Kawa wa ima mo nagare, hiyoku na tsuchi o umi e hakobimasu. Sore wa, chiisakute mo kesshite gaiteki ni kushinakatta minzoku no fumetsu no monogatari o hakobu ka no yō desu.",
         "cn": "hé shuǐ yī jiù liú tǎng， jiāng wò tǔ dài xiàng dà hǎi， fǎng fú yě dài zhe yī gè suī xiǎo què cóng wèi xiàng wài dí qū fú de mín zú de bù xiǔ gù shì.",
         "ko": "gangeun yeojeonhi heureumyeo biokhan heulgeul badaro sireo nareumnida. jakjiman oesee gyeolko gulbokhaji anhatdeon minjogui bulmyeorui iyagireul jeonhaneun deuthamnida."
+      },
+      "focus": {
+        "source": {
+          "vi": "Dòng sông vẫn chảy, vẫn mang phù sa về với biển lớn, như mang theo câu chuyện bất tử về một dân tộc nhỏ bé nhưng chưa bao giờ chịu khuất phục trước ngoại bang.",
+          "ja": "川は今も流れ、肥沃な土を海へ運びます。それは、小さくても決して外敵に屈しなかった民族の不滅の物語を運ぶかのようです。",
+          "en": "The river still flows, carrying fertile soil to the sea, as if carrying the immortal story of a small nation that never surrendered to foreign invaders.",
+          "cn": "河水依旧流淌，将沃土带向大海，仿佛也带着一个虽小却从未向外敌屈服的民族的不朽故事。",
+          "ko": "강은 여전히 흐르며 비옥한 흙을 바다로 실어 나릅니다. 작지만 외세에 결코 굴복하지 않았던 민족의 불멸의 이야기를 전하는 듯합니다.",
+          "reading": {
+            "ja": "Kawa wa ima mo nagare, hiyoku na tsuchi o umi e hakobimasu. Sore wa, chiisakute mo kesshite gaiteki ni kushinakatta minzoku no fumetsu no monogatari o hakobu ka no yō desu.",
+            "cn": "hé shuǐ yī jiù liú tǎng， jiāng wò tǔ dài xiàng dà hǎi， fǎng fú yě dài zhe yī gè suī xiǎo què cóng wèi xiàng wài dí qū fú de mín zú de bù xiǔ gù shì.",
+            "ko": "gangeun yeojeonhi heureumyeo biokhan heulgeul badaro sireo nareumnida. jakjiman oesee gyeolko gulbokhaji anhatdeon minjogui bulmyeorui iyagireul jeonhaneun deuthamnida."
+          }
+        },
+        "parts": [
+          {
+            "vi": "Dòng sông vẫn chảy, vẫn mang phù sa về với biển lớn,",
+            "ja": "川は今も流れ、肥沃な土を海へ運びます。",
+            "en": "The river still flows, carrying fertile soil to the sea.",
+            "cn": "河水依旧流淌，将沃土带向大海。",
+            "ko": "강은 여전히 흐르며 비옥한 흙을 바다로 실어 나릅니다.",
+            "start": 286.796,
+            "end": 290.254,
+            "reading": {
+              "ja": "Kawa wa ima mo nagare, hiyoku na tsuchi o umi e hakobimasu.",
+              "cn": "hé shuǐ yī jiù liú tǎng， jiāng wò tǔ dài xiàng dà hǎi.",
+              "ko": "gangeun yeojeonhi heureumyeo biokhan heulgeul badaro sireo nareumnida."
+            }
+          },
+          {
+            "vi": "như mang theo câu chuyện bất tử về một dân tộc nhỏ bé nhưng chưa bao giờ chịu khuất phục trước ngoại bang.",
+            "ja": "それは、小さくても決して外敵に屈しなかった民族の不滅の物語を運ぶかのようです。",
+            "en": "It seems to carry the immortal story of a small nation that never surrendered to foreign invaders.",
+            "cn": "它仿佛也带着一个虽小却从未向外敌屈服的民族的不朽故事。",
+            "ko": "작지만 외세에 결코 굴복하지 않았던 민족의 불멸의 이야기를 전하는 듯합니다.",
+            "start": 290.254,
+            "end": 296.394,
+            "reading": {
+              "ja": "Sore wa, chiisakute mo kesshite gaiteki ni kushinakatta minzoku no fumetsu no monogatari o hakobu ka no yō desu.",
+              "cn": "tā fǎng fú yě dài zhe yī gè suī xiǎo què cóng wèi xiàng wài dí qū fú de mín zú de bù xiǔ gù shì.",
+              "ko": "jakjiman oesee gyeolko gulbokhaji anhatdeon minjogui bulmyeorui iyagireul jeonhaneun deuthamnida."
+            }
+          }
+        ]
       }
     },
     {

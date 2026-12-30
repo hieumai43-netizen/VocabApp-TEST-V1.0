@@ -26,6 +26,7 @@ function parse(text,name,lang,duration=Infinity){
  let rows=[];
  if(ext==='json'){
  const obj=JSON.parse(text);rows=Array.isArray(obj)?obj:obj.cues;
+ if(Array.isArray(rows))rows=focusCues(rows);
  }else if(ext==='lrc'){
  const offset=Number(text.match(/\[offset:([+-]?\d+)\]/i)?.[1]||0)/1000;
  for(const line of text.split('\n')){
@@ -56,9 +57,30 @@ function read(item){
  try{const raw=JSON.parse(localStorage.getItem(storageKey(item))||'{}');return Object.fromEntries(languages.map(l=>[l,normalize(raw[l]||[])]).filter(([,r])=>r.length));}catch{return {};}
 }
 function save(item,tracks){try{localStorage.setItem(storageKey(item),JSON.stringify(tracks));return true;}catch{return false;}}
-function tracks(item,overrides){
- const builtin=item.cues||[];
+// A display-only sentence layer keeps original cue IDs and review timestamps stable.
+// If an approved translation changes, fall back to the original (updated) cue
+// rather than showing stale split text.
+function focusCues(rows){
+ return rows.flatMap(c=>{
+  const f=c?.focus,parts=f?.parts,source=f?.source;
+  if(!source||!Array.isArray(parts)||parts.length<2||
+     !Number.isFinite(c.start)||!Number.isFinite(c.end)||
+     !languages.every(l=>source[l]===c[l]&&
+       (source.reading?.[l]||'')===(c.reading?.[l]||'')))return [c];
+  const close=(a,b)=>Math.abs(a-b)<0.002;
+  let last=c.start;
+  for(const p of parts){
+   if(!p||!Number.isFinite(p.start)||!Number.isFinite(p.end)||
+      !close(p.start,last)||p.end<=p.start||
+      !languages.every(l=>typeof p[l]==='string'&&p[l].trim()))return [c];
+   last=p.end;
+  }
+  return close(last,c.end)?parts:[c];
+ });
+}
+function tracks(item,overrides={}){
+ const builtin=focusCues(item.cues||[]);
  return Object.fromEntries(languages.map(l=>[l,overrides[l]?.length?track(overrides[l],l):track(builtin,l)]));
 }
-window.freeCaptions={languages,parse,normalize,track,at,tracks,read,save};
+window.freeCaptions={languages,parse,normalize,track,at,tracks,read,save,focusCues};
 })();
