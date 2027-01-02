@@ -6,6 +6,7 @@
   const root = document.getElementById('practiceMode');
   const tab = document.getElementById('modePractice');
   if (!root || !tab) return;
+  const resetScroll=()=>window.vocabLayout ? window.vocabLayout.reset(root) : window.scrollTo(0,0);
 
   const LANGS = {
     ja: {name:'Tiếng Nhật', flag:'🇯🇵', word:'jp', reading:'kana', level:'JP_ID', locale:'ja-JP', levels:[['5','N5'],['4','N4'],['3','N3'],['2','N2'],['1','N1']], input:'Nhập tiếng Nhật (Kanji hoặc Kana)'},
@@ -149,6 +150,7 @@
   }
 
   function setupUI() {
+    const returning=phase!=='setup';
     phase='setup'; session=null; stopSpeech();
     const all=rowsFor(settings.lang);
     const cfg=LANGS[settings.lang];
@@ -188,6 +190,7 @@
     root.querySelector('#vpReading').onchange=e=>{settings.reading=e.target.checked;};
     root.querySelectorAll('[data-vp-mode]').forEach(b=>b.onclick=()=>{settings.mode=b.dataset.vpMode;setupUI();});
     root.querySelector('#vpStart').onclick=()=>startRound();
+    if(returning)resetScroll();
   }
 
   function startRound(retryWords=null) {
@@ -228,9 +231,8 @@
         <div class="vp-progress" role="progressbar" aria-label="Tiến độ luyện tập" aria-valuemin="0" aria-valuemax="${s.questions.length}" aria-valuenow="${s.answers.length}"><span style="width:${progress}%"></span></div>
         <div class="vp-prompt" id="vpPrompt" tabindex="-1">
           <small>${title}</small>
-          <div class="vp-word" lang="${reverse?'vi':cfg.locale}">${esc(prompt)}</div>
+          <div class="vp-wordline"><div class="vp-word" lang="${reverse?'vi':cfg.locale}">${esc(prompt)}</div>${audioButton(questionLang)}</div>
           ${readVisible?`<div class="vp-reading">${esc(w.reading)}</div>`:''}
-          ${audioButton(questionLang)}
           ${mode==='flash'?(s.flip?`<div class="vp-flipped" lang="vi">${esc(w.vi)}</div>`:'<button class="vp-secondary" id="vpFlip" type="button">↻ Lật thẻ xem nghĩa</button>'):''}
         </div>
         <div class="vp-audio-status vp-muted" role="status"></div>
@@ -260,7 +262,7 @@
       if(s.index===s.questions.length-1)finish();
       else{s.index++;s.flip=false;renderQuestion(true);}
     };
-    if(focus){root.querySelector('#vpPrompt')?.focus({preventScroll:true});window.scrollTo(0,0);}
+    if(focus){root.querySelector('#vpPrompt')?.focus({preventScroll:true});resetScroll();}
   }
   function answer(value) {
     if(!session||session.finished||session.answers[session.index]||owner()!==activeOwner||!visible())return;
@@ -299,7 +301,7 @@
     if(retry)retry.onclick=()=>startRound(wrong.map(q=>q.word));
     root.querySelector('#vpAgain').onclick=()=>startRound();
     root.querySelector('#vpSetup').onclick=setupUI;
-    window.scrollTo(0,0);
+    resetScroll();
   }
 
   // Called before changing the common language/filter; do not lose an unfinished round silently.
@@ -343,7 +345,7 @@
     document.getElementById('appTitle').textContent='🧠 Luyện tập từ vựng';
     tab.classList.add('active');tab.setAttribute('aria-pressed','true');
     activeOwner=owner();settings=defaults();lastResult=loadLast();
-    root.classList.remove('hidden');setupUI();window.scrollTo(0,0);
+    root.classList.remove('hidden');setupUI();resetScroll();
   }
   tab.setAttribute('aria-pressed','false');
   tab.addEventListener('click',open);

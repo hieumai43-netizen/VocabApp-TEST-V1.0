@@ -2,7 +2,7 @@
 <html lang="vi">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>Vocabulary – Học theo cách của bạn</title><link rel="stylesheet" href="commercial.css?v=230">
   <link rel="stylesheet" href="style.css" />
   <link rel="stylesheet" href="stories.css?v=181" />
@@ -10,7 +10,7 @@
   <link rel="stylesheet" href="modules/practice.css?v=20270102-1" />
   <link rel="stylesheet" href="modules/grammar.css?v=20270102-1" />
   <link rel="manifest" href="manifest.json" />
-<style>[hidden]{display:none!important}.memberPanel{max-width:700px;margin:20px auto;padding:20px;background:white;color:#16324f;border-radius:16px;box-shadow:0 3px 18px #0002}.memberPanel input,.memberPanel button{display:block;margin:8px 0;padding:12px;border:1px solid #ccd9e8;border-radius:9px;width:100%;box-sizing:border-box}.memberPanel button{background:#e1edff;color:#123b77;cursor:pointer}</style><link rel="stylesheet" href="admin-dashboard.css?v=230"><link rel="stylesheet" href="modules/navigation.css?v=20270102-1" /></head>
+<style>[hidden]{display:none!important}.memberPanel{max-width:700px;margin:20px auto;padding:20px;background:white;color:#16324f;border-radius:16px;box-shadow:0 3px 18px #0002}.memberPanel input,.memberPanel button{display:block;margin:8px 0;padding:12px;border:1px solid #ccd9e8;border-radius:9px;width:100%;box-sizing:border-box}.memberPanel button{background:#e1edff;color:#123b77;cursor:pointer}</style><link rel="stylesheet" href="admin-dashboard.css?v=230"><link rel="stylesheet" href="modules/navigation.css?v=20270102-1" /><link rel="stylesheet" href="modules/mobile-layout.css?v=20270102-1" /></head>
 <body>
 <section id="member" class="memberPanel">Đang tải tài khoản…</section>
 <div class="app" hidden>
@@ -19,6 +19,7 @@
     <div class="smartBrandIcon"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h12M9 3v2m4 0c0 6-5 10-9 12m2-9c1 3 3 5 6 7m2 5 4-10 4 10m-7-3h6"/></svg></div>
     <div class="smartBrandText"><strong>VocabApp</strong><h2 id="appTitle">Từ vựng</h2></div>
     <span id="smartPlan" class="smartPlan" hidden></span>
+    <button class="icon layoutCollapse" id="layoutCollapse" type="button" aria-label="Thu gọn menu học tập" title="Thu gọn menu học tập" aria-expanded="true"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 15 6-6 6 6"/></svg></button>
     <button class="icon smartSearch" type="button" aria-label="Tìm từ vựng" title="Tìm từ vựng"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg></button>
   </header>
 
@@ -78,9 +79,10 @@
         <span id="status" class="status">Chưa nhớ</span>
       </div>
 
-      <div id="mainWord" class="mainWord">...</div>
-      <div id="mainRead" class="mainRead">...</div>
-      <button id="speakMain" class="smallSpeak">🔊</button>
+      <div class="studyWordHero">
+        <div class="studyWordText"><div id="mainWord" class="mainWord">...</div><div id="mainRead" class="mainRead">...</div></div>
+        <button id="speakMain" type="button" class="smallSpeak" aria-label="Nghe từ vựng chính" title="Nghe từ vựng chính">🔊</button>
+      </div>
 
       <div class="wordTable">
         <div><b class="tag vi">VI</b><span id="vn"></span></div>
@@ -99,9 +101,9 @@
         <p><b class="tag ko">KO</b><span id="exKo"></span><button onclick="speakExample('ko')">🔊</button></p>
       </div>
 
-      <div class="buttons">
-        <button id="prevBtn">← Quay lại</button>
-        <button id="nextBtn">Tiếp theo →</button>
+      <div class="buttons" id="studyButtons">
+        <button id="prevBtn" type="button">← Quay lại</button>
+        <button id="nextBtn" type="button">Tiếp theo →</button>
       </div>
     </section>
   </main>
@@ -149,7 +151,19 @@
   <main id="ideasMode" class="hidden"></main>
   <main id="practiceMode" class="hidden" aria-label="Luyện tập từ vựng"></main>
   <main id="grammarMode" class="hidden" aria-label="100 mẫu câu đa ngôn ngữ"></main>
-  <main id="commercialPage" hidden></main><nav id="commercialNav">
+  <main id="commercialPage" hidden></main>
+  <div id="layoutActions" class="layoutActions" role="group" aria-label="Điều hướng bài học" hidden>
+    <div id="layoutStudyActions" class="layoutActionPair" hidden>
+      <button id="layoutStudyPrev" type="button" class="layoutSecondary">← Quay lại</button>
+      <button id="layoutStudyNext" type="button" class="layoutPrimary">Tiếp theo →</button>
+    </div>
+    <div id="layoutGrammarActions" class="layoutActionPair" hidden>
+      <button id="layoutGrammarPrev" type="button" class="layoutSecondary">‹ Mẫu trước</button>
+      <button id="layoutGrammarNext" type="button" class="layoutPrimary">Mẫu tiếp theo ›</button>
+    </div>
+    <button id="layoutContinue" type="button" class="layoutPrimary" hidden>Câu tiếp theo →</button>
+  </div>
+  <nav id="commercialNav">
   </nav>
 </div>
 <script src="data.js"></script>
@@ -158,5 +172,5 @@
 <script src="karaoke.js"></script><script src="captions.js?v=330"></script><script src="youtube-player.js?v=300"></script><script src="lesson-export.js?v=300"></script><script src="lesson-study.js?v=320"></script><script src="free-library.js?v=320"></script>
 <script src="stories.js?v=181"></script>
 <script src="videos.js?v=300"></script>
-<script src="commercial.js?v=20270102-5"></script><script src="modules/practice.js?v=20270102-4"></script><script src="modules/grammar.js?v=20270102-1"></script><script src="modules/navigation.js?v=20270102-1"></script><script src="config.js"></script><script type="module" src="membership.js?v=300"></script></body>
+<script src="commercial.js?v=20270102-5"></script><script src="modules/practice.js?v=20270102-6"></script><script src="modules/grammar.js?v=20270102-6"></script><script src="modules/navigation.js?v=20270102-1"></script><script src="modules/mobile-layout.js?v=20270102-1"></script><script src="config.js"></script><script type="module" src="membership.js?v=300"></script></body>
 </html>

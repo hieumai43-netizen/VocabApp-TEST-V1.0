@@ -1,0 +1,168 @@
+/* VocabApp — 3 vùng. Các view gốc giữ nguyên ID và lifecycle.
+   Flex ở app, chỉ main đang hiển thị là vùng cuộn; dock và nav không chồng nội dung. */
+.app.vocab-fixed-layout{
+  --vl-pad:max(10px,env(safe-area-inset-left,0px),env(safe-area-inset-right,0px));
+  --vl-surface:var(--sn-surface,#fff);
+  --vl-line:var(--sn-line,#dce4ee);
+  --vl-ink:var(--sn-ink,#253449);
+  --vl-muted:var(--sn-muted,#64748b);
+  display:flex;flex-direction:column;
+  height:100vh;height:100dvh;height:var(--vl-height,100dvh);
+  min-height:0!important;max-height:none;
+  padding:max(5px,env(safe-area-inset-top,0px)) var(--vl-pad) 0!important;
+  overflow:hidden;
+}
+.app.vocab-fixed-layout > header,
+.app.vocab-fixed-layout > .modeSwitch,
+.app.vocab-fixed-layout > .filters,
+.app.vocab-fixed-layout > #previewBar{flex:0 0 auto;min-width:0}
+.app.vocab-fixed-layout > main{
+  flex:1 1 0%;min-height:0;min-width:0;max-width:100%;
+  overflow-y:auto;overflow-x:hidden;
+  overscroll-behavior-y:contain;-webkit-overflow-scrolling:touch;
+  scrollbar-width:thin;scroll-padding-block:8px;
+  margin:0!important;padding:2px 2px 8px;
+}
+.app.vocab-fixed-layout > main.hidden,.app.vocab-fixed-layout > main[hidden]{display:none!important}
+/* Keep old profile and video focus rules (the full video lesson has its own Back button). */
+.app.vocab-fixed-layout .smartHeader{padding:2px 0 5px;gap:6px}
+.app .layoutCollapse{display:none}
+.app.vocab-fixed-layout .layoutCollapse{
+  display:grid;place-items:center;flex:none;width:32px;height:32px;
+  padding:0;box-shadow:none;border:1px solid var(--vl-line);border-radius:9px;
+  background:var(--vl-surface);color:var(--vl-muted);cursor:pointer;
+}
+.layoutCollapse svg{width:20px;height:20px}
+.layoutCollapse[aria-expanded="false"] svg{transform:rotate(180deg)}
+.app.vocab-fixed-layout > .smartNav{gap:4px;margin-bottom:4px}
+.app.vocab-fixed-layout .smartNav .smartGroups{padding:2px}
+.app.vocab-fixed-layout .smartNav .smartGroups button{min-height:29px}
+.app.vocab-fixed-layout .smartNav .moduleTabs button,
+.app.vocab-fixed-layout .smartNav .moduleTabs #modePractice,
+.app.vocab-fixed-layout .smartNav .moduleTabs #modeGrammar{min-height:48px;height:48px}
+.app.vocab-fixed-layout > .smartFilters{gap:3px;margin-bottom:4px}
+.app.vocab-fixed-layout .smartFilterRow{min-height:34px;padding-block:2px}
+.app.vocab-fixed-layout .smartLangs{padding:2px}
+.app.vocab-fixed-layout .smartLangs button{min-height:29px}
+.app.vocab-fixed-layout .smartContext{font-size:11px}
+.app.vocab-fixed-layout.layout-compact > .modeSwitch,
+.app.vocab-fixed-layout.layout-compact .smartFilterRow,
+.app.vocab-fixed-layout.layout-compact .smartContext{display:none!important}
+.app.vocab-fixed-layout.layout-compact > .smartFilters:not(.hidden){margin:0 0 4px}
+.app.vocab-fixed-layout > #commercialNav{
+  position:relative;inset:auto;transform:none;
+  flex:0 0 auto;width:auto;max-width:none;
+  margin:0 calc(-1 * var(--vl-pad));
+  padding:4px max(4px,env(safe-area-inset-left,0px),env(safe-area-inset-right,0px)) calc(4px + env(safe-area-inset-bottom,0px));
+  box-shadow:0 -2px 10px #1020330b;border-top:1px solid var(--vl-line);
+  background:var(--vl-surface);z-index:3;
+  grid-template-columns:repeat(5,minmax(0,1fr));
+}
+.app.vocab-fixed-layout > #commercialNav button{min-height:43px;min-width:0;background:transparent;color:var(--vl-muted);font-size:10px;gap:3px;white-space:normal;overflow-wrap:anywhere}
+.app.vocab-fixed-layout > #commercialNav button span{font-size:22px}
+.app.vocab-fixed-layout > #commercialNav .vActive{color:var(--brand);font-weight:700}
+.app.vocab-fixed-layout > #commercialNav button:has(.vPending){color:#dc2626}
+.app.vocab-fixed-layout > #commercialNav button[data-go="profile"]>span{font-size:0}
+.app.vocab-fixed-layout > #commercialNav button[data-go="profile"]>span:before{width:22px;height:22px}
+.layoutActions{display:grid;gap:4px;flex:none;padding:4px 0 5px;min-width:0;background:transparent;z-index:2}
+.layoutActionPair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;min-width:0}
+.layoutActions button{
+  min-height:38px;min-width:0;padding:7px 5px;border:1px solid var(--vl-line);border-radius:10px;
+  cursor:pointer;touch-action:manipulation;font:700 13px/1.2 Arial,sans-serif;
+}
+.layoutActions button:disabled{opacity:.45;cursor:default}
+.layoutSecondary{background:var(--sn-soft,#e5ebf3);color:var(--vl-ink)}
+.layoutPrimary{background:var(--brand,#2563eb);color:#fff;border-color:var(--brand,#2563eb)!important}
+.layoutActions button:focus-visible,.layoutCollapse:focus-visible{outline:2px solid var(--brand,#2563eb);outline-offset:2px}
+/* Only hide an original action when its current live equivalent is visible in the fixed dock. */
+#studyMode.layout-study-docked #studyButtons,
+#grammarMode.layout-grammar-docked .gp-nav,
+#practiceMode.layout-continue-docked #vpNext,
+#grammarMode.layout-continue-docked #gpQuizNext{display:none!important}
+/* Word card: speaker alongside the word, reading below. Long readings/examples wrap rather than clip. */
+#studyMode .studyWordHero{
+  display:grid;grid-template-columns:36px minmax(0,1fr) 36px;
+  align-items:center;gap:5px;padding:3px 0 5px;
+}
+#studyMode .studyWordHero::before{content:"";width:36px}
+#studyMode .studyWordText{min-width:0;text-align:center}
+#studyMode .mainWord{font-size:clamp(24px,7.6vw,34px);margin:0;line-height:1.15;overflow-wrap:anywhere}
+#studyMode .mainRead{margin:3px 0 0;line-height:1.2;font-size:13px;overflow-wrap:anywhere}
+#studyMode .smallSpeak{width:36px;height:36px;margin:0;padding:0;display:grid;place-items:center;font-size:17px;cursor:pointer}
+#studyMode .smallSpeak:focus-visible{outline:2px solid var(--brand,#2563eb)}
+.app.vocab-fixed-layout #studyMode .card{padding:8px}
+.app.vocab-fixed-layout #studyMode .progressBar{margin:3px 0 5px;height:4px}
+.app.vocab-fixed-layout #studyMode .topRow{min-height:24px}
+.app.vocab-fixed-layout #studyMode .wordTable div{
+  grid-template-columns:30px minmax(0,1fr) minmax(0,.8fr) 27px;
+  gap:4px;padding:2px 5px;min-height:28px;font-size:13px;
+}
+.app.vocab-fixed-layout #studyMode .wordTable div:first-child{grid-template-columns:30px minmax(0,1fr)}
+.app.vocab-fixed-layout #studyMode .wordTable span,
+.app.vocab-fixed-layout #studyMode .wordTable small{min-width:0;overflow-wrap:anywhere}
+.app.vocab-fixed-layout #studyMode .wordTable small{text-align:right;line-height:1.2}
+.app.vocab-fixed-layout #studyMode .tag{min-width:26px;padding:3px 4px;margin:0;font-size:10px;justify-self:start}
+.app.vocab-fixed-layout #studyMode .wordTable button,.app.vocab-fixed-layout #studyMode .exampleBox button{
+  width:26px;min-height:26px;padding:0;display:grid;place-items:center;cursor:pointer;
+}
+.app.vocab-fixed-layout #studyMode .exampleBox{margin-top:6px;padding:6px}
+.app.vocab-fixed-layout #studyMode .exampleBox h3{margin:0 0 3px;font-size:14px}
+.app.vocab-fixed-layout #studyMode .exampleBox p{
+  display:grid;grid-template-columns:30px minmax(0,1fr) 27px;
+  align-items:center;gap:4px;margin:1px 0;font-size:12px;line-height:1.35;min-height:23px;
+}
+.app.vocab-fixed-layout #studyMode .exampleBox p:first-of-type{grid-template-columns:30px minmax(0,1fr)}
+.app.vocab-fixed-layout #studyMode .exampleBox p span{min-width:0;overflow-wrap:anywhere}
+.app.vDark #studyMode .smallSpeak{background:#334b71;color:#fff}
+/* Listening keeps familiar controls and saves vertical whitespace only. */
+.app.vocab-fixed-layout #listenMode .listenTop{margin:3px 2px 6px;font-size:13px;gap:6px}
+.app.vocab-fixed-layout #listenMode .listenCard{padding:8px}
+.app.vocab-fixed-layout #listenMode .listenWord{font-size:clamp(26px,8vw,38px);margin-top:10px;overflow-wrap:anywhere}
+.app.vocab-fixed-layout #listenMode .listenRead{margin-top:3px;overflow-wrap:anywhere}
+.app.vocab-fixed-layout #listenMode .bigPlay{width:64px;height:64px;font-size:30px;margin-top:10px}
+.app.vocab-fixed-layout #listenMode #playingText{margin:5px 0}
+.app.vocab-fixed-layout #listenMode .listenExample{margin:6px 0;padding:7px;overflow-wrap:anywhere}
+.app.vocab-fixed-layout #listenMode .audioControls{margin:6px 0}
+.app.vocab-fixed-layout #listenMode .pause{width:50px;height:50px}
+.app.vocab-fixed-layout #listenMode .listenMenu{padding:5px}
+.app.vDark #listenMode .audioControls button:not(.pause),.app.vDark #listenMode .listenMenu,.app.vDark #listenMode .listenMenu button{background:var(--vl-surface);color:var(--vl-ink)}
+.app.vDark #listenMode .listenMenu small{color:var(--vl-muted)}
+/* Practice: compact prompt and 3 full-size choices; long text and feedback may scroll. */
+#practiceMode .vp-wordline{display:grid;grid-template-columns:minmax(0,1fr) 36px;align-items:center;gap:7px;width:100%;min-width:0;padding-left:36px}
+#practiceMode .vp-wordline .vp-audio{width:36px;height:36px}
+.app.vocab-fixed-layout #practiceMode .vp-panel{padding:11px;gap:9px}
+.app.vocab-fixed-layout #practiceMode .vp-round .vp-prompt{padding:12px 8px;gap:5px}
+.app.vocab-fixed-layout #practiceMode .vp-round .vp-progress{margin-top:-3px}
+.app.vocab-fixed-layout #practiceMode .vp-options{gap:5px}
+.app.vocab-fixed-layout #practiceMode .vp-option{min-height:47px;padding:7px 8px}
+.app.vocab-fixed-layout #practiceMode .vp-option-right,.app.vocab-fixed-layout #practiceMode .vp-option-fail{padding:6px 7px}
+.app.vocab-fixed-layout #practiceMode .vp-feedback{padding:9px;gap:3px}
+.app.vocab-fixed-layout #practiceMode .vp-mode{min-height:58px}
+.app.vocab-fixed-layout #grammarMode .gp-panel{padding:12px;gap:10px}
+/* Preview bar remains available, but compact. */
+.app.vocab-fixed-layout > #previewBar{margin:0 0 3px;padding:5px;gap:4px;font-size:11px;max-height:100px;overflow:auto}
+.app.vocab-fixed-layout > #previewBar select{width:auto;flex:1;min-width:0;padding:4px;font-size:12px}
+.app.vocab-fixed-layout > #previewBar button{padding:4px}
+.app.vocab-fixed-layout > #previewBar small{font-size:10px}
+/* Keyboard only: free space temporarily, keep editor fully scrollable. */
+.app.vocab-fixed-layout.layout-keyboard > #commercialNav,
+.app.vocab-fixed-layout.layout-keyboard > #layoutActions,
+.app.vocab-fixed-layout.layout-keyboard > .smartFilters,
+.app.vocab-fixed-layout.layout-keyboard > .modeSwitch{display:none!important}
+.app.vocab-fixed-layout.layout-keyboard > main{padding-bottom:16px;scroll-padding-block:12px}
+/* Very short viewport or pinch-zoom: graceful normal document scroll, no clipping. */
+.app.vocab-fixed-layout.layout-flow{
+  height:auto;min-height:100vh!important;min-height:100dvh!important;overflow:visible;
+}
+.app.vocab-fixed-layout.layout-flow > main{flex:1 1 auto;overflow:visible;min-height:0}
+.app.vocab-fixed-layout.layout-flow > #commercialNav{position:relative}
+@media(max-width:360px){.app.vocab-fixed-layout{--vl-pad:max(8px,env(safe-area-inset-left,0px),env(safe-area-inset-right,0px))}.app.vocab-fixed-layout #studyMode .wordTable div{gap:3px;padding-inline:3px}.app.vocab-fixed-layout #studyMode .wordTable small{font-size:10px}}
+/* Restore the already-approved rich YouTube lesson focus mode on small displays. */
+@media(max-width:600px){
+  .app.vocab-fixed-layout.vsVideoFocus > header,
+  .app.vocab-fixed-layout.vsVideoFocus > .modeSwitch,
+  .app.vocab-fixed-layout.vsVideoFocus > .filters{display:none!important}
+  .app.vocab-fixed-layout.vsVideoFocus{padding-top:max(5px,env(safe-area-inset-top,0px))!important}
+}
+/* viewport-fit=cover must not put the separately hosted login/admin panel under the notch. */
+#member.memberPanel:not([hidden]){margin-top:max(20px,env(safe-area-inset-top,0px));margin-bottom:max(20px,env(safe-area-inset-bottom,0px))}

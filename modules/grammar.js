@@ -6,6 +6,7 @@
   const $ = id => document.getElementById(id);
   const root = $('grammarMode'), tab = $('modeGrammar');
   if (!root || !tab) return;
+  const resetScroll=()=>window.vocabLayout ? window.vocabLayout.reset(root) : window.scrollTo(0,0);
   const esc = v => String(v ?? '').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const clean = v => typeof v==='string' ? v.trim() : '';
   const norm = v => clean(v).normalize('NFKC').toLowerCase().replace(/\s+/g,' ');
@@ -206,7 +207,7 @@
     bindSpeech();
   }
   function move(n) {
-    state.index=n;save();renderLearn();window.scrollTo(0,0);
+    state.index=n;save();renderLearn();resetScroll();
   }
 
   function renderQuizSetup(topic='all',count=3) {
@@ -224,8 +225,8 @@
     $('gpQuizTopic').onchange=e=>renderQuizSetup(e.target.value,count);
     $('gpQuizCount').onchange=e=>renderQuizSetup(topic,Number(e.target.value));
     $('gpStartQuiz').onclick=()=>startQuiz(topic,count,null);
-    $('gpBackLearn').onclick=()=>renderLearn();
-    window.scrollTo(0,0);
+    $('gpBackLearn').onclick=()=>{renderLearn();resetScroll();};
+    resetScroll();
   }
   function makeQuestion(p,topic) {
     const a=state.a,b=state.b, text=example(a,p.id).text;
@@ -250,11 +251,11 @@
     const questions=chosen.slice(0,retryIds?chosen.length:count).map(p=>makeQuestion(p,topic)).filter(Boolean);
     if(!questions.length){renderQuizSetup(topic,count);return;}
     quiz={topic,count,questions,index:0,answers:[],retry:!!retryIds,a:state.a,b:state.b};
-    screen='quiz';renderQuiz();window.scrollTo(0,0);
+    screen='quiz';renderQuiz();resetScroll();
   }
   function exitQuiz(){
     if(quiz?.answers.length&&quiz.answers.length<quiz.questions.length&&!window.confirm('Dừng lượt luyện hiện tại?'))return;
-    renderLearn();
+    renderLearn();resetScroll();
   }
   function renderQuiz() {
     if(!quiz||!visible()||activeOwner!==identity())return;
@@ -277,7 +278,7 @@
     });
     const next=$('gpQuizNext');if(next)next.onclick=()=>{
       if(quiz.index===quiz.questions.length-1)renderQuizResult();
-      else{quiz.index++;renderQuiz();window.scrollTo(0,0);}
+      else{quiz.index++;renderQuiz();resetScroll();}
     };
     bindSpeech();
   }
@@ -296,8 +297,8 @@
     </section>`;
     if($('gpRetry'))$('gpRetry').onclick=()=>startQuiz(quiz.topic,quiz.count,wrong);
     $('gpAgain').onclick=()=>renderQuizSetup(quiz.topic,quiz.count);
-    $('gpBackLearn').onclick=()=>renderLearn();
-    bindSpeech();window.scrollTo(0,0);
+    $('gpBackLearn').onclick=()=>{renderLearn();resetScroll();};
+    bindSpeech();resetScroll();
   }
 
   function close(){
@@ -339,7 +340,7 @@
     document.querySelector('.modeSwitch').hidden=false;
     document.querySelector('.modeSwitch').querySelectorAll('button').forEach(b=>b.classList.remove('active'));
     $('appTitle').textContent='🌐 100 mẫu câu';tab.classList.add('active');tab.setAttribute('aria-pressed','true');
-    activeOwner=identity();root.classList.remove('hidden');initialize();window.scrollTo(0,0);
+    activeOwner=identity();root.classList.remove('hidden');initialize();resetScroll();
   }
   tab.setAttribute('aria-pressed','false');tab.addEventListener('click',open);
 })();
