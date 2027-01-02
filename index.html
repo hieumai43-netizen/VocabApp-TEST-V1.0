@@ -10,7 +10,7 @@
   <link rel="stylesheet" href="modules/practice.css?v=20270102-1" />
   <link rel="stylesheet" href="modules/grammar.css?v=20270102-1" />
   <link rel="manifest" href="manifest.json" />
-<style>[hidden]{display:none!important}.memberPanel{max-width:700px;margin:20px auto;padding:20px;background:white;color:#16324f;border-radius:16px;box-shadow:0 3px 18px #0002}.memberPanel input,.memberPanel button{display:block;margin:8px 0;padding:12px;border:1px solid #ccd9e8;border-radius:9px;width:100%;box-sizing:border-box}.memberPanel button{background:#e1edff;color:#123b77;cursor:pointer}</style><link rel="stylesheet" href="admin-dashboard.css?v=230"><link rel="stylesheet" href="modules/navigation.css?v=20270102-1" /><link rel="stylesheet" href="modules/mobile-layout.css?v=20270102-1" /></head>
+<style>[hidden]{display:none!important}.memberPanel{max-width:700px;margin:20px auto;padding:20px;background:white;color:#16324f;border-radius:16px;box-shadow:0 3px 18px #0002}.memberPanel input,.memberPanel button{display:block;margin:8px 0;padding:12px;border:1px solid #ccd9e8;border-radius:9px;width:100%;box-sizing:border-box}.memberPanel button{background:#e1edff;color:#123b77;cursor:pointer}</style><link rel="stylesheet" href="admin-dashboard.css?v=230"><link rel="stylesheet" href="modules/navigation.css?v=20270102-1" /><link rel="stylesheet" href="modules/mobile-layout.css?v=20270102-1" /><link rel="stylesheet" href="modules/study-visibility.css?v=20270102-1" /></head>
 <body>
 <section id="member" class="memberPanel">Đang tải tài khoản…</section>
 <div class="app" hidden>
@@ -52,10 +52,30 @@
       <select id="smartFilterValue" aria-label="Chọn cấp độ hoặc chủ đề"></select>
     </div>
     <div class="smartLangs" role="group" aria-label="Chọn cặp song ngữ">
-      <button type="button" data-smart-lang="ja"><small>JP</small> Nhật</button>
-      <button type="button" data-smart-lang="en"><small>GB</small> Anh</button>
-      <button type="button" data-smart-lang="cn"><small>CN</small> Trung</button>
-      <button type="button" data-smart-lang="ko"><small>KR</small> Hàn</button>
+      <div class="smartLangCell">
+        <button type="button" data-smart-lang="ja"><small>JP</small> Nhật</button>
+        <label class="studyLangToggle" data-study-lang-label="ja" title="Hiện hoặc ẩn tiếng Nhật trong bảng từ vựng và ví dụ" hidden>
+          <input type="checkbox" data-study-lang-toggle="ja" aria-label="Hiện tiếng Nhật trong bảng từ vựng và ví dụ" checked />
+        </label>
+      </div>
+      <div class="smartLangCell">
+        <button type="button" data-smart-lang="en"><small>GB</small> Anh</button>
+        <label class="studyLangToggle" data-study-lang-label="en" title="Hiện hoặc ẩn tiếng Anh trong bảng từ vựng và ví dụ" hidden>
+          <input type="checkbox" data-study-lang-toggle="en" aria-label="Hiện tiếng Anh trong bảng từ vựng và ví dụ" checked />
+        </label>
+      </div>
+      <div class="smartLangCell">
+        <button type="button" data-smart-lang="cn"><small>CN</small> Trung</button>
+        <label class="studyLangToggle" data-study-lang-label="cn" title="Hiện hoặc ẩn tiếng Trung trong bảng từ vựng và ví dụ" hidden>
+          <input type="checkbox" data-study-lang-toggle="cn" aria-label="Hiện tiếng Trung trong bảng từ vựng và ví dụ" checked />
+        </label>
+      </div>
+      <div class="smartLangCell">
+        <button type="button" data-smart-lang="ko"><small>KR</small> Hàn</button>
+        <label class="studyLangToggle" data-study-lang-label="ko" title="Hiện hoặc ẩn tiếng Hàn trong bảng từ vựng và ví dụ" hidden>
+          <input type="checkbox" data-study-lang-toggle="ko" aria-label="Hiện tiếng Hàn trong bảng từ vựng và ví dụ" checked />
+        </label>
+      </div>
     </div>
     <div class="smartContext"><span id="smartPair">Nhật — Việt</span><span id="smartSelected">Tất cả cấp độ</span></div>
     <select id="categorySelect" hidden aria-hidden="true" tabindex="-1"></select>
@@ -86,19 +106,19 @@
 
       <div class="wordTable">
         <div><b class="tag vi">VI</b><span id="vn"></span></div>
-        <div><b class="tag ja">JA</b><span id="ja"></span><small id="kana"></small><button onclick="speak('ja')">🔊</button></div>
-        <div><b class="tag en">EN</b><span id="en"></span><small id="ipa"></small><button onclick="speak('en')">🔊</button></div>
-        <div><b class="tag cn">CN</b><span id="cn"></span><small id="pinyin"></small><button onclick="speak('cn')">🔊</button></div>
-        <div><b class="tag ko">KO</b><span id="ko"></span><small id="koRead"></small><button onclick="speak('ko')">🔊</button></div>
+        <div data-study-lang="ja"><b class="tag ja">JA</b><span id="ja"></span><small id="kana"></small><button onclick="speak('ja')">🔊</button></div>
+        <div data-study-lang="en"><b class="tag en">EN</b><span id="en"></span><small id="ipa"></small><button onclick="speak('en')">🔊</button></div>
+        <div data-study-lang="cn"><b class="tag cn">CN</b><span id="cn"></span><small id="pinyin"></small><button onclick="speak('cn')">🔊</button></div>
+        <div data-study-lang="ko"><b class="tag ko">KO</b><span id="ko"></span><small id="koRead"></small><button onclick="speak('ko')">🔊</button></div>
       </div>
 
       <div class="exampleBox">
         <h3>💬 Ví dụ</h3>
         <p><b class="tag vi">VI</b><span id="exVi"></span></p>
-        <p><b class="tag ja">JA</b><span id="exJa"></span><button onclick="speakExample('ja')">🔊</button></p>
-        <p><b class="tag en">EN</b><span id="exEn"></span><button onclick="speakExample('en')">🔊</button></p>
-        <p><b class="tag cn">CN</b><span id="exCn"></span><button onclick="speakExample('cn')">🔊</button></p>
-        <p><b class="tag ko">KO</b><span id="exKo"></span><button onclick="speakExample('ko')">🔊</button></p>
+        <p data-study-lang="ja"><b class="tag ja">JA</b><span id="exJa"></span><button onclick="speakExample('ja')">🔊</button></p>
+        <p data-study-lang="en"><b class="tag en">EN</b><span id="exEn"></span><button onclick="speakExample('en')">🔊</button></p>
+        <p data-study-lang="cn"><b class="tag cn">CN</b><span id="exCn"></span><button onclick="speakExample('cn')">🔊</button></p>
+        <p data-study-lang="ko"><b class="tag ko">KO</b><span id="exKo"></span><button onclick="speakExample('ko')">🔊</button></p>
       </div>
 
       <div class="buttons" id="studyButtons">
@@ -172,5 +192,5 @@
 <script src="karaoke.js"></script><script src="captions.js?v=330"></script><script src="youtube-player.js?v=300"></script><script src="lesson-export.js?v=300"></script><script src="lesson-study.js?v=320"></script><script src="free-library.js?v=320"></script>
 <script src="stories.js?v=181"></script>
 <script src="videos.js?v=300"></script>
-<script src="commercial.js?v=20270102-5"></script><script src="modules/practice.js?v=20270102-6"></script><script src="modules/grammar.js?v=20270102-6"></script><script src="modules/navigation.js?v=20270102-1"></script><script src="modules/mobile-layout.js?v=20270102-1"></script><script src="config.js"></script><script type="module" src="membership.js?v=300"></script></body>
+<script src="commercial.js?v=20270102-5"></script><script src="modules/practice.js?v=20270102-6"></script><script src="modules/grammar.js?v=20270102-6"></script><script src="modules/navigation.js?v=20270102-1"></script><script src="modules/mobile-layout.js?v=20270102-1"></script><script src="modules/study-visibility.js?v=20270102-1"></script><script src="config.js"></script><script type="module" src="membership.js?v=300"></script></body>
 </html>

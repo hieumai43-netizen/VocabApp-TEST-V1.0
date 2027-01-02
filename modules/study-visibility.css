@@ -1,0 +1,41 @@
+/* Language choice and supplementary-row visibility are independent controls. */
+.smartLangs .smartLangCell {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: center;
+  min-width: 0;
+}
+.smartLangs .smartLangCell > [data-smart-lang] {
+  width: 100%;
+  min-width: 0;
+}
+.smartLangs.study-language-controls .smartLangCell {
+  grid-template-columns: minmax(0, 1fr) 26px;
+  gap: 0;
+}
+.smartLangs .studyLangToggle {
+  display: grid;
+  place-items: center;
+  width: 26px;
+  min-height: 30px;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+.smartLangs .studyLangToggle > input {
+  appearance: auto;
+  width: 16px;
+  height: 16px;
+  padding: 0;
+  margin: 0;
+  accent-color: var(--brand, #2563eb);
+  cursor: pointer;
+}
+.smartLangs .studyLangToggle > input:focus-visible {
+  outline: 2px solid var(--brand, #2563eb);
+  outline-offset: 3px;
+}
+@media (max-width: 375px) {
+  .smartLangs.study-language-controls [data-smart-lang] small {
+    display: none;
+  }
+}
