@@ -1,0 +1,1306 @@
+{
+  "version": 1,
+  "language": "cn",
+  "patterns": {
+    "P001": {
+      "structure": "我想 + V",
+      "examples": [
+        {
+          "text": "我想学外语。",
+          "reading": "Wǒ xiǎng xué wàiyǔ."
+        },
+        {
+          "text": "我想回家。",
+          "reading": "Wǒ xiǎng huí jiā."
+        }
+      ]
+    },
+    "P002": {
+      "structure": "我喜欢 + V",
+      "examples": [
+        {
+          "text": "我喜欢做饭。",
+          "reading": "Wǒ xǐhuan zuòfàn."
+        },
+        {
+          "text": "我喜欢听音乐。",
+          "reading": "Wǒ xǐhuan tīng yīnyuè."
+        }
+      ]
+    },
+    "P003": {
+      "structure": "我很喜欢 + N",
+      "examples": [
+        {
+          "text": "我很喜欢猫。",
+          "reading": "Wǒ hěn xǐhuan māo."
+        },
+        {
+          "text": "我很喜欢咖啡。",
+          "reading": "Wǒ hěn xǐhuan kāfēi."
+        }
+      ]
+    },
+    "P004": {
+      "structure": "我不喜欢 + V",
+      "examples": [
+        {
+          "text": "我不喜欢等待。",
+          "reading": "Wǒ bù xǐhuan děngdài."
+        },
+        {
+          "text": "我不喜欢说谎。",
+          "reading": "Wǒ bù xǐhuan shuōhuǎng."
+        }
+      ]
+    },
+    "P005": {
+      "structure": "比起 B，我更喜欢 A",
+      "examples": [
+        {
+          "text": "比起咖啡，我更喜欢茶。",
+          "reading": "Bǐqǐ kāfēi, wǒ gèng xǐhuan chá."
+        },
+        {
+          "text": "比起夏天，我更喜欢秋天。",
+          "reading": "Bǐqǐ xiàtiān, wǒ gèng xǐhuan qiūtiān."
+        }
+      ]
+    },
+    "P006": {
+      "structure": "我想试试 + V",
+      "examples": [
+        {
+          "text": "我想试试做寿司。",
+          "reading": "Wǒ xiǎng shìshi zuò shòusī."
+        },
+        {
+          "text": "我想试试骑自行车。",
+          "reading": "Wǒ xiǎng shìshi qí zìxíngchē."
+        }
+      ]
+    },
+    "P007": {
+      "structure": "我想要 + N",
+      "examples": [
+        {
+          "text": "我想要一辆自行车。",
+          "reading": "Wǒ xiǎng yào yí liàng zìxíngchē."
+        },
+        {
+          "text": "我想要一台新电脑。",
+          "reading": "Wǒ xiǎng yào yì tái xīn diànnǎo."
+        }
+      ]
+    },
+    "P008": {
+      "structure": "我对 N 感兴趣",
+      "examples": [
+        {
+          "text": "我对历史感兴趣。",
+          "reading": "Wǒ duì lìshǐ gǎn xìngqù."
+        },
+        {
+          "text": "我对科技感兴趣。",
+          "reading": "Wǒ duì kējì gǎn xìngqù."
+        }
+      ]
+    },
+    "P009": {
+      "structure": "我不想 + V",
+      "examples": [
+        {
+          "text": "我不想熬夜。",
+          "reading": "Wǒ bù xiǎng áoyè."
+        },
+        {
+          "text": "我不想一个人去。",
+          "reading": "Wǒ bù xiǎng yí ge rén qù."
+        }
+      ]
+    },
+    "P010": {
+      "structure": "我希望某人 + V",
+      "examples": [
+        {
+          "text": "我希望你早点来。",
+          "reading": "Wǒ xīwàng nǐ zǎodiǎn lái."
+        },
+        {
+          "text": "我希望孩子们健健康康。",
+          "reading": "Wǒ xīwàng háizimen jiànjiànkāngkāng."
+        }
+      ]
+    },
+    "P011": {
+      "structure": "我能/会 + V",
+      "examples": [
+        {
+          "text": "我会说日语。",
+          "reading": "Wǒ huì shuō Rìyǔ."
+        },
+        {
+          "text": "我会游泳。",
+          "reading": "Wǒ huì yóuyǒng."
+        }
+      ]
+    },
+    "P012": {
+      "structure": "我不能 + V",
+      "examples": [
+        {
+          "text": "我今天不能来。",
+          "reading": "Wǒ jīntiān bù néng lái."
+        },
+        {
+          "text": "我听不清楚。",
+          "reading": "Wǒ tīng bu qīngchu."
+        }
+      ]
+    },
+    "P013": {
+      "structure": "我知道怎么 + V",
+      "examples": [
+        {
+          "text": "我知道怎么开车。",
+          "reading": "Wǒ zhīdào zěnme kāichē."
+        },
+        {
+          "text": "我知道怎么用这台机器。",
+          "reading": "Wǒ zhīdào zěnme yòng zhè tái jīqì."
+        }
+      ]
+    },
+    "P014": {
+      "structure": "我不知道怎么 + V",
+      "examples": [
+        {
+          "text": "我不知道怎么打开它。",
+          "reading": "Wǒ bù zhīdào zěnme dǎkāi tā."
+        },
+        {
+          "text": "我不知道怎么游泳。",
+          "reading": "Wǒ bù zhīdào zěnme yóuyǒng."
+        }
+      ]
+    },
+    "P015": {
+      "structure": "我擅长 + V",
+      "examples": [
+        {
+          "text": "我擅长做饭。",
+          "reading": "Wǒ shàncháng zuòfàn."
+        },
+        {
+          "text": "我擅长画画。",
+          "reading": "Wǒ shàncháng huàhuà."
+        }
+      ]
+    },
+    "P016": {
+      "structure": "我不擅长 + V",
+      "examples": [
+        {
+          "text": "我不擅长唱歌。",
+          "reading": "Wǒ bù shàncháng chànggē."
+        },
+        {
+          "text": "我不擅长踢足球。",
+          "reading": "Wǒ bù shàncháng tī zúqiú."
+        }
+      ]
+    },
+    "P017": {
+      "structure": "很容易 + V",
+      "examples": [
+        {
+          "text": "这个单词很容易记。",
+          "reading": "Zhège dāncí hěn róngyì jì."
+        },
+        {
+          "text": "这个应用很容易使用。",
+          "reading": "Zhège yìngyòng hěn róngyì shǐyòng."
+        }
+      ]
+    },
+    "P018": {
+      "structure": "很难 + V",
+      "examples": [
+        {
+          "text": "这句话很难理解。",
+          "reading": "Zhè jù huà hěn nán lǐjiě."
+        },
+        {
+          "text": "这个词很难发音。",
+          "reading": "Zhège cí hěn nán fāyīn."
+        }
+      ]
+    },
+    "P019": {
+      "structure": "我明白/懂 + N",
+      "examples": [
+        {
+          "text": "我明白这个问题。",
+          "reading": "Wǒ míngbai zhège wèntí."
+        },
+        {
+          "text": "我明白你的意思。",
+          "reading": "Wǒ míngbai nǐ de yìsi."
+        }
+      ]
+    },
+    "P020": {
+      "structure": "你会/能 + V 吗？",
+      "examples": [
+        {
+          "text": "你会读韩语吗？",
+          "reading": "Nǐ huì dú Hányǔ ma?"
+        },
+        {
+          "text": "你周六能工作吗？",
+          "reading": "Nǐ zhōuliù néng gōngzuò ma?"
+        }
+      ]
+    },
+    "P021": {
+      "structure": "我 + V + 过",
+      "examples": [
+        {
+          "text": "我去过日本。",
+          "reading": "Wǒ qùguo Rìběn."
+        },
+        {
+          "text": "我在国外工作过。",
+          "reading": "Wǒ zài guówài gōngzuòguo."
+        }
+      ]
+    },
+    "P022": {
+      "structure": "我从来没 + V + 过",
+      "examples": [
+        {
+          "text": "我从来没吃过寿司。",
+          "reading": "Wǒ cónglái méi chīguo shòusī."
+        },
+        {
+          "text": "我从来没坐过飞机。",
+          "reading": "Wǒ cónglái méi zuòguo fēijī."
+        }
+      ]
+    },
+    "P023": {
+      "structure": "我已经 + V + 了",
+      "examples": [
+        {
+          "text": "我已经吃过早饭了。",
+          "reading": "Wǒ yǐjīng chīguo zǎofàn le."
+        },
+        {
+          "text": "我已经发邮件了。",
+          "reading": "Wǒ yǐjīng fā yóujiàn le."
+        }
+      ]
+    },
+    "P024": {
+      "structure": "我还没 + V",
+      "examples": [
+        {
+          "text": "我还没吃晚饭。",
+          "reading": "Wǒ hái méi chī wǎnfàn."
+        },
+        {
+          "text": "我还没读那本书。",
+          "reading": "Wǒ hái méi dú nà běn shū."
+        }
+      ]
+    },
+    "P025": {
+      "structure": "我正在 + V",
+      "examples": [
+        {
+          "text": "我正在工作。",
+          "reading": "Wǒ zhèngzài gōngzuò."
+        },
+        {
+          "text": "我正在等公交车。",
+          "reading": "Wǒ zhèngzài děng gōngjiāochē."
+        }
+      ]
+    },
+    "P026": {
+      "structure": "我刚刚 + V",
+      "examples": [
+        {
+          "text": "我刚刚到家。",
+          "reading": "Wǒ gānggāng dào jiā."
+        },
+        {
+          "text": "我刚刚起床。",
+          "reading": "Wǒ gānggāng qǐchuáng."
+        }
+      ]
+    },
+    "P027": {
+      "structure": "我以前常常 + V",
+      "examples": [
+        {
+          "text": "我以前常常跑步。",
+          "reading": "Wǒ yǐqián chángcháng pǎobù."
+        },
+        {
+          "text": "我以前常常走路上学。",
+          "reading": "Wǒ yǐqián chángcháng zǒulù shàngxué."
+        }
+      ]
+    },
+    "P028": {
+      "structure": "A 之前，B",
+      "examples": [
+        {
+          "text": "吃饭之前，我洗手。",
+          "reading": "Chīfàn zhīqián, wǒ xǐshǒu."
+        },
+        {
+          "text": "睡觉之前，我刷牙。",
+          "reading": "Shuìjiào zhīqián, wǒ shuāyá."
+        }
+      ]
+    },
+    "P029": {
+      "structure": "A 之后，B",
+      "examples": [
+        {
+          "text": "吃饭之后，我去散步。",
+          "reading": "Chīfàn zhīhòu, wǒ qù sànbù."
+        },
+        {
+          "text": "下班之后，我回家。",
+          "reading": "Xiàbān zhīhòu, wǒ huí jiā."
+        }
+      ]
+    },
+    "P030": {
+      "structure": "我 + V + 了 + 时长 + 了",
+      "examples": [
+        {
+          "text": "我学日语两年了。",
+          "reading": "Wǒ xué Rìyǔ liǎng nián le."
+        },
+        {
+          "text": "我在这里住了三年了。",
+          "reading": "Wǒ zài zhèlǐ zhù le sān nián le."
+        }
+      ]
+    },
+    "P031": {
+      "structure": "请 + V",
+      "examples": [
+        {
+          "text": "请等一下。",
+          "reading": "Qǐng děng yíxià."
+        },
+        {
+          "text": "请坐。",
+          "reading": "Qǐng zuò."
+        }
+      ]
+    },
+    "P032": {
+      "structure": "你能帮我 + V 吗？",
+      "examples": [
+        {
+          "text": "你能帮我开门吗？",
+          "reading": "Nǐ néng bāng wǒ kāimén ma?"
+        },
+        {
+          "text": "你能给我解释一下吗？",
+          "reading": "Nǐ néng gěi wǒ jiěshì yíxià ma?"
+        }
+      ]
+    },
+    "P033": {
+      "structure": "我可以 + V 吗？",
+      "examples": [
+        {
+          "text": "我可以拍照吗？",
+          "reading": "Wǒ kěyǐ pāizhào ma?"
+        },
+        {
+          "text": "我可以坐这里吗？",
+          "reading": "Wǒ kěyǐ zuò zhèlǐ ma?"
+        }
+      ]
+    },
+    "P034": {
+      "structure": "让我 + V",
+      "examples": [
+        {
+          "text": "让我来帮你。",
+          "reading": "Ràng wǒ lái bāng nǐ."
+        },
+        {
+          "text": "让我确认一下。",
+          "reading": "Ràng wǒ quèrèn yíxià."
+        }
+      ]
+    },
+    "P035": {
+      "structure": "我们一起 + V 吧",
+      "examples": [
+        {
+          "text": "我们一起吃午饭吧。",
+          "reading": "Wǒmen yìqǐ chī wǔfàn ba."
+        },
+        {
+          "text": "我们一起学习吧。",
+          "reading": "Wǒmen yìqǐ xuéxí ba."
+        }
+      ]
+    },
+    "P036": {
+      "structure": "你想一起 + V 吗？",
+      "examples": [
+        {
+          "text": "你想一起喝咖啡吗？",
+          "reading": "Nǐ xiǎng yìqǐ hē kāfēi ma?"
+        },
+        {
+          "text": "你想和我一起散步吗？",
+          "reading": "Nǐ xiǎng hé wǒ yìqǐ sànbù ma?"
+        }
+      ]
+    },
+    "P037": {
+      "structure": "请不要 + V",
+      "examples": [
+        {
+          "text": "请不要吸烟。",
+          "reading": "Qǐng bú yào xīyān."
+        },
+        {
+          "text": "请不要开窗。",
+          "reading": "Qǐng bú yào kāichuāng."
+        }
+      ]
+    },
+    "P038": {
+      "structure": "请再 + V + 一次",
+      "examples": [
+        {
+          "text": "请再说一次。",
+          "reading": "Qǐng zài shuō yí cì."
+        },
+        {
+          "text": "请再解释一次。",
+          "reading": "Qǐng zài jiěshì yí cì."
+        }
+      ]
+    },
+    "P039": {
+      "structure": "你介意我 + V 吗？",
+      "examples": [
+        {
+          "text": "你介意我开窗吗？",
+          "reading": "Nǐ jièyì wǒ kāichuāng ma?"
+        },
+        {
+          "text": "你介意我问个问题吗？",
+          "reading": "Nǐ jièyì wǒ wèn ge wèntí ma?"
+        }
+      ]
+    },
+    "P040": {
+      "structure": "要不要我帮你 + V？",
+      "examples": [
+        {
+          "text": "要不要我帮你拿包？",
+          "reading": "Yào bu yào wǒ bāng nǐ ná bāo?"
+        },
+        {
+          "text": "要不要我帮你叫出租车？",
+          "reading": "Yào bu yào wǒ bāng nǐ jiào chūzūchē?"
+        }
+      ]
+    },
+    "P041": {
+      "structure": "因为 A，所以 B",
+      "examples": [
+        {
+          "text": "因为下雨，所以我待在家里。",
+          "reading": "Yīnwèi xiàyǔ, suǒyǐ wǒ dāi zài jiālǐ."
+        },
+        {
+          "text": "因为我累了，所以我要休息。",
+          "reading": "Yīnwèi wǒ lèi le, suǒyǐ wǒ yào xiūxi."
+        }
+      ]
+    },
+    "P042": {
+      "structure": "A，所以 B",
+      "examples": [
+        {
+          "text": "天气很冷，所以我穿外套。",
+          "reading": "Tiānqì hěn lěng, suǒyǐ wǒ chuān wàitào."
+        },
+        {
+          "text": "我饿了，所以我要吃饭。",
+          "reading": "Wǒ è le, suǒyǐ wǒ yào chīfàn."
+        }
+      ]
+    },
+    "P043": {
+      "structure": "那是因为 + A",
+      "examples": [
+        {
+          "text": "那是因为我睡得太晚。",
+          "reading": "Nà shì yīnwèi wǒ shuì de tài wǎn."
+        },
+        {
+          "text": "那是因为我没时间。",
+          "reading": "Nà shì yīnwèi wǒ méi shíjiān."
+        }
+      ]
+    },
+    "P044": {
+      "structure": "多亏 A，B",
+      "examples": [
+        {
+          "text": "多亏了你，我完成了工作。",
+          "reading": "Duōkuī le nǐ, wǒ wánchéng le gōngzuò."
+        },
+        {
+          "text": "多亏老师，我听懂了这节课。",
+          "reading": "Duōkuī lǎoshī, wǒ tīngdǒng le zhè jié kè."
+        }
+      ]
+    },
+    "P045": {
+      "structure": "由于 A，B",
+      "examples": [
+        {
+          "text": "由于下雪，火车晚点了。",
+          "reading": "Yóuyú xiàxuě, huǒchē wǎndiǎn le."
+        },
+        {
+          "text": "由于堵车，我迟到了。",
+          "reading": "Yóuyú dǔchē, wǒ chídào le."
+        }
+      ]
+    },
+    "P046": {
+      "structure": "虽然 A，但是 B",
+      "examples": [
+        {
+          "text": "虽然我很忙，但是我还是学习。",
+          "reading": "Suīrán wǒ hěn máng, dànshì wǒ háishì xuéxí."
+        },
+        {
+          "text": "虽然很贵，但是我很喜欢。",
+          "reading": "Suīrán hěn guì, dànshì wǒ hěn xǐhuan."
+        }
+      ]
+    },
+    "P047": {
+      "structure": "尽管 A，还是 B",
+      "examples": [
+        {
+          "text": "尽管下雨，他们还是踢了足球。",
+          "reading": "Jǐnguǎn xiàyǔ, tāmen háishì tī le zúqiú."
+        },
+        {
+          "text": "尽管有困难，她还是坚持了下去。",
+          "reading": "Jǐnguǎn yǒu kùnnan, tā háishì jiānchí le xiàqù."
+        }
+      ]
+    },
+    "P048": {
+      "structure": "A 得 B / 太 A 了，以至于 B",
+      "examples": [
+        {
+          "text": "我高兴得哭了。",
+          "reading": "Wǒ gāoxìng de kū le."
+        },
+        {
+          "text": "电影太悲伤了，我都哭了。",
+          "reading": "Diànyǐng tài bēishāng le, wǒ dōu kū le."
+        }
+      ]
+    },
+    "P049": {
+      "structure": "太 A 了，不能 B",
+      "examples": [
+        {
+          "text": "箱子太重了，我搬不动。",
+          "reading": "Xiāngzi tài zhòng le, wǒ bān bu dòng."
+        },
+        {
+          "text": "咖啡太烫了，不能喝。",
+          "reading": "Kāfēi tài tàng le, bù néng hē."
+        }
+      ]
+    },
+    "P050": {
+      "structure": "结果，B",
+      "examples": [
+        {
+          "text": "我每天练习，结果进步了。",
+          "reading": "Wǒ měitiān liànxí, jiéguǒ jìnbù le."
+        },
+        {
+          "text": "我努力工作，结果成功了。",
+          "reading": "Wǒ nǔlì gōngzuò, jiéguǒ chénggōng le."
+        }
+      ]
+    },
+    "P051": {
+      "structure": "如果 A，就 B",
+      "examples": [
+        {
+          "text": "如果有时间，我就学英语。",
+          "reading": "Rúguǒ yǒu shíjiān, wǒ jiù xué Yīngyǔ."
+        },
+        {
+          "text": "如果下雨，我就待在家里。",
+          "reading": "Rúguǒ xiàyǔ, wǒ jiù dāi zài jiālǐ."
+        }
+      ]
+    },
+    "P052": {
+      "structure": "如果不 A，就 B",
+      "examples": [
+        {
+          "text": "如果不练习，你就不会进步。",
+          "reading": "Rúguǒ bú liànxí, nǐ jiù bú huì jìnbù."
+        },
+        {
+          "text": "如果不快点，我们就会迟到。",
+          "reading": "Rúguǒ bú kuàidiǎn, wǒmen jiù huì chídào."
+        }
+      ]
+    },
+    "P053": {
+      "structure": "即使 A，也 B",
+      "examples": [
+        {
+          "text": "即使下雨，我也去。",
+          "reading": "Jíshǐ xiàyǔ, wǒ yě qù."
+        },
+        {
+          "text": "即使很难，我也要试一试。",
+          "reading": "Jíshǐ hěn nán, wǒ yě yào shì yí shì."
+        }
+      ]
+    },
+    "P054": {
+      "structure": "每当 A，就 B",
+      "examples": [
+        {
+          "text": "每当听到这首歌，我就想起家乡。",
+          "reading": "Měidāng tīngdào zhè shǒu gē, wǒ jiù xiǎngqǐ jiāxiāng."
+        },
+        {
+          "text": "每当见到她，我就很开心。",
+          "reading": "Měidāng jiàndào tā, wǒ jiù hěn kāixīn."
+        }
+      ]
+    },
+    "P055": {
+      "structure": "只要 A，就 B",
+      "examples": [
+        {
+          "text": "只要练习，你就会进步。",
+          "reading": "Zhǐyào liànxí, nǐ jiù huì jìnbù."
+        },
+        {
+          "text": "只要你来，我就开心。",
+          "reading": "Zhǐyào nǐ lái, wǒ jiù kāixīn."
+        }
+      ]
+    },
+    "P056": {
+      "structure": "为了防止 A，B / 以防 A",
+      "examples": [
+        {
+          "text": "我带把伞，以防下雨。",
+          "reading": "Wǒ dài bǎ sǎn, yǐfáng xiàyǔ."
+        },
+        {
+          "text": "我带件外套，以防天气变冷。",
+          "reading": "Wǒ dài jiàn wàitào, yǐfáng tiānqì biàn lěng."
+        }
+      ]
+    },
+    "P057": {
+      "structure": "要是 A 就好了",
+      "examples": [
+        {
+          "text": "要是我有更多时间就好了。",
+          "reading": "Yàoshi wǒ yǒu gèng duō shíjiān jiù hǎo le."
+        },
+        {
+          "text": "要是我住得离家人近一点就好了。",
+          "reading": "Yàoshi wǒ zhù de lí jiārén jìn yìdiǎn jiù hǎo le."
+        }
+      ]
+    },
+    "P058": {
+      "structure": "不管 A 不 A，都 B",
+      "examples": [
+        {
+          "text": "不管他来不来，我都去。",
+          "reading": "Bùguǎn tā lái bu lái, wǒ dōu qù."
+        },
+        {
+          "text": "不管输赢，我都开心。",
+          "reading": "Bùguǎn shūyíng, wǒ dōu kāixīn."
+        }
+      ]
+    },
+    "P059": {
+      "structure": "这取决于 + N",
+      "examples": [
+        {
+          "text": "这取决于天气。",
+          "reading": "Zhè qǔjué yú tiānqì."
+        },
+        {
+          "text": "这取决于价格。",
+          "reading": "Zhè qǔjué yú jiàgé."
+        }
+      ]
+    },
+    "P060": {
+      "structure": "如果 A，怎么办？",
+      "examples": [
+        {
+          "text": "如果我们迟到了，怎么办？",
+          "reading": "Rúguǒ wǒmen chídào le, zěnme bàn?"
+        },
+        {
+          "text": "如果明天下雨，怎么办？",
+          "reading": "Rúguǒ míngtiān xiàyǔ, zěnme bàn?"
+        }
+      ]
+    },
+    "P061": {
+      "structure": "A 比 B + 形容词",
+      "examples": [
+        {
+          "text": "今天比昨天热。",
+          "reading": "Jīntiān bǐ zuótiān rè."
+        },
+        {
+          "text": "火车比公交车快。",
+          "reading": "Huǒchē bǐ gōngjiāochē kuài."
+        }
+      ]
+    },
+    "P062": {
+      "structure": "A 比 B 的 N 少",
+      "examples": [
+        {
+          "text": "我的时间比你少。",
+          "reading": "Wǒ de shíjiān bǐ nǐ shǎo."
+        },
+        {
+          "text": "这个班的学生比那个班少。",
+          "reading": "Zhège bān de xuésheng bǐ nàge bān shǎo."
+        }
+      ]
+    },
+    "P063": {
+      "structure": "A 和 B 一样 + 形容词",
+      "examples": [
+        {
+          "text": "我和哥哥一样高。",
+          "reading": "Wǒ hé gēge yíyàng gāo."
+        },
+        {
+          "text": "这个房间和那个房间一样大。",
+          "reading": "Zhège fángjiān hé nàge fángjiān yíyàng dà."
+        }
+      ]
+    },
+    "P064": {
+      "structure": "A 没有 B 那么 + 形容词",
+      "examples": [
+        {
+          "text": "今天没有昨天那么冷。",
+          "reading": "Jīntiān méiyǒu zuótiān nàme lěng."
+        },
+        {
+          "text": "这部电影没有那部那么好看。",
+          "reading": "Zhè bù diànyǐng méiyǒu nà bù nàme hǎokàn."
+        }
+      ]
+    },
+    "P065": {
+      "structure": "A 最 + 形容词",
+      "examples": [
+        {
+          "text": "这是最简单的方法。",
+          "reading": "Zhè shì zuì jiǎndān de fāngfǎ."
+        },
+        {
+          "text": "八月最热。",
+          "reading": "Bā yuè zuì rè."
+        }
+      ]
+    },
+    "P066": {
+      "structure": "A 和 B 一样",
+      "examples": [
+        {
+          "text": "我的意见和你的一样。",
+          "reading": "Wǒ de yìjiàn hé nǐ de yíyàng."
+        },
+        {
+          "text": "两个的价格一样。",
+          "reading": "Liǎng ge de jiàgé yíyàng."
+        }
+      ]
+    },
+    "P067": {
+      "structure": "A 和 B 不一样",
+      "examples": [
+        {
+          "text": "我的意见和你的不一样。",
+          "reading": "Wǒ de yìjiàn hé nǐ de bù yíyàng."
+        },
+        {
+          "text": "这里的气候和我家乡的不一样。",
+          "reading": "Zhèlǐ de qìhòu hé wǒ jiāxiāng de bù yíyàng."
+        }
+      ]
+    },
+    "P068": {
+      "structure": "比我想象的更 + 形容词",
+      "examples": [
+        {
+          "text": "考试比我想象的简单。",
+          "reading": "Kǎoshì bǐ wǒ xiǎngxiàng de jiǎndān."
+        },
+        {
+          "text": "饭菜比我想象的好吃。",
+          "reading": "Fàncài bǐ wǒ xiǎngxiàng de hǎochī."
+        }
+      ]
+    },
+    "P069": {
+      "structure": "越 A，越 B",
+      "examples": [
+        {
+          "text": "我越学越懂。",
+          "reading": "Wǒ yuè xué yuè dǒng."
+        },
+        {
+          "text": "你越练习，就越熟练。",
+          "reading": "Nǐ yuè liànxí, jiù yuè shúliàn."
+        }
+      ]
+    },
+    "P070": {
+      "structure": "A 和 B，哪个更 ...？",
+      "examples": [
+        {
+          "text": "茶和咖啡，你更喜欢哪个？",
+          "reading": "Chá hé kāfēi, nǐ gèng xǐhuan nǎge?"
+        },
+        {
+          "text": "公交车和火车，哪个更快？",
+          "reading": "Gōngjiāochē hé huǒchē, nǎge gèng kuài?"
+        }
+      ]
+    },
+    "P071": {
+      "structure": "我必须 + V",
+      "examples": [
+        {
+          "text": "我必须努力学习。",
+          "reading": "Wǒ bìxū nǔlì xuéxí."
+        },
+        {
+          "text": "我必须遵守诺言。",
+          "reading": "Wǒ bìxū zūnshǒu nuòyán."
+        }
+      ]
+    },
+    "P072": {
+      "structure": "我得 + V",
+      "examples": [
+        {
+          "text": "我明天得早起。",
+          "reading": "Wǒ míngtiān děi zǎoqǐ."
+        },
+        {
+          "text": "我今天得交报告。",
+          "reading": "Wǒ jīntiān děi jiāo bàogào."
+        }
+      ]
+    },
+    "P073": {
+      "structure": "你不用 + V",
+      "examples": [
+        {
+          "text": "你不用着急。",
+          "reading": "Nǐ bú yòng zháojí."
+        },
+        {
+          "text": "你明天不用来。",
+          "reading": "Nǐ míngtiān bú yòng lái."
+        }
+      ]
+    },
+    "P074": {
+      "structure": "不可以 + V",
+      "examples": [
+        {
+          "text": "这里不可以停车。",
+          "reading": "Zhèlǐ bù kěyǐ tíngchē."
+        },
+        {
+          "text": "不可以进这个房间。",
+          "reading": "Bù kěyǐ jìn zhège fángjiān."
+        }
+      ]
+    },
+    "P075": {
+      "structure": "你应该 + V",
+      "examples": [
+        {
+          "text": "你应该休息。",
+          "reading": "Nǐ yīnggāi xiūxi."
+        },
+        {
+          "text": "你应该和他谈谈。",
+          "reading": "Nǐ yīnggāi hé tā tántan."
+        }
+      ]
+    },
+    "P076": {
+      "structure": "你不应该 + V",
+      "examples": [
+        {
+          "text": "你不应该熬夜。",
+          "reading": "Nǐ bù yīnggāi áoyè."
+        },
+        {
+          "text": "你不应该放弃。",
+          "reading": "Nǐ bù yīnggāi fàngqì."
+        }
+      ]
+    },
+    "P077": {
+      "structure": "你最好 + V",
+      "examples": [
+        {
+          "text": "你最好现在就走。",
+          "reading": "Nǐ zuìhǎo xiànzài jiù zǒu."
+        },
+        {
+          "text": "你最好先打电话。",
+          "reading": "Nǐ zuìhǎo xiān dǎ diànhuà."
+        }
+      ]
+    },
+    "P078": {
+      "structure": "我需要 + V",
+      "examples": [
+        {
+          "text": "我需要检查资料。",
+          "reading": "Wǒ xūyào jiǎnchá zīliào."
+        },
+        {
+          "text": "我需要多练习。",
+          "reading": "Wǒ xūyào duō liànxí."
+        }
+      ]
+    },
+    "P079": {
+      "structure": "我尽量 + V",
+      "examples": [
+        {
+          "text": "我尽量每天学习。",
+          "reading": "Wǒ jǐnliàng měitiān xuéxí."
+        },
+        {
+          "text": "我尽量早起。",
+          "reading": "Wǒ jǐnliàng zǎoqǐ."
+        }
+      ]
+    },
+    "P080": {
+      "structure": "记得 + V",
+      "examples": [
+        {
+          "text": "记得给我打电话。",
+          "reading": "Jìde gěi wǒ dǎ diànhuà."
+        },
+        {
+          "text": "记得带钥匙。",
+          "reading": "Jìde dài yàoshi."
+        }
+      ]
+    },
+    "P081": {
+      "structure": "我觉得/我认为 + A",
+      "examples": [
+        {
+          "text": "我觉得这是个好主意。",
+          "reading": "Wǒ juéde zhè shì ge hǎo zhǔyi."
+        },
+        {
+          "text": "我觉得他说得对。",
+          "reading": "Wǒ juéde tā shuō de duì."
+        }
+      ]
+    },
+    "P082": {
+      "structure": "我不认为 + A",
+      "examples": [
+        {
+          "text": "我不认为这很难。",
+          "reading": "Wǒ bù rènwéi zhè hěn nán."
+        },
+        {
+          "text": "我不认为他会来。",
+          "reading": "Wǒ bù rènwéi tā huì lái."
+        }
+      ]
+    },
+    "P083": {
+      "structure": "我希望 + A",
+      "examples": [
+        {
+          "text": "我希望明天天气晴朗。",
+          "reading": "Wǒ xīwàng míngtiān tiānqì qínglǎng."
+        },
+        {
+          "text": "我希望你成功。",
+          "reading": "Wǒ xīwàng nǐ chénggōng."
+        }
+      ]
+    },
+    "P084": {
+      "structure": "我害怕 + A",
+      "examples": [
+        {
+          "text": "我害怕犯错。",
+          "reading": "Wǒ hàipà fàncuò."
+        },
+        {
+          "text": "我害怕迷路。",
+          "reading": "Wǒ hàipà mílù."
+        }
+      ]
+    },
+    "P085": {
+      "structure": "我很高兴 + A",
+      "examples": [
+        {
+          "text": "我很高兴见到你。",
+          "reading": "Wǒ hěn gāoxìng jiàndào nǐ."
+        },
+        {
+          "text": "我很高兴通过了考试。",
+          "reading": "Wǒ hěn gāoxìng tōngguò le kǎoshì."
+        }
+      ]
+    },
+    "P086": {
+      "structure": "抱歉，A",
+      "examples": [
+        {
+          "text": "抱歉，我迟到了。",
+          "reading": "Bàoqiàn, wǒ chídào le."
+        },
+        {
+          "text": "抱歉，打扰你了。",
+          "reading": "Bàoqiàn, dǎrǎo nǐ le."
+        }
+      ]
+    },
+    "P087": {
+      "structure": "我很惊讶 + A",
+      "examples": [
+        {
+          "text": "我很惊讶价格这么高。",
+          "reading": "Wǒ hěn jīngyà jiàgé zhème gāo."
+        },
+        {
+          "text": "我很惊讶在这里见到他。",
+          "reading": "Wǒ hěn jīngyà zài zhèlǐ jiàndào tā."
+        }
+      ]
+    },
+    "P088": {
+      "structure": "我担心 + N/A",
+      "examples": [
+        {
+          "text": "我担心考试。",
+          "reading": "Wǒ dānxīn kǎoshì."
+        },
+        {
+          "text": "我担心我的家人。",
+          "reading": "Wǒ dānxīn wǒ de jiārén."
+        }
+      ]
+    },
+    "P089": {
+      "structure": "我相信/我肯定 + A",
+      "examples": [
+        {
+          "text": "我相信你一定能做好。",
+          "reading": "Wǒ xiāngxìn nǐ yídìng néng zuòhǎo."
+        },
+        {
+          "text": "我相信他一定会回来。",
+          "reading": "Wǒ xiāngxìn tā yídìng huì huílái."
+        }
+      ]
+    },
+    "P090": {
+      "structure": "也许 + A",
+      "examples": [
+        {
+          "text": "也许明天会下雨。",
+          "reading": "Yěxǔ míngtiān huì xiàyǔ."
+        },
+        {
+          "text": "也许他很忙。",
+          "reading": "Yěxǔ tā hěn máng."
+        }
+      ]
+    },
+    "P091": {
+      "structure": "我打算/准备 + V",
+      "examples": [
+        {
+          "text": "我准备去购物。",
+          "reading": "Wǒ zhǔnbèi qù gòuwù."
+        },
+        {
+          "text": "我准备做晚饭。",
+          "reading": "Wǒ zhǔnbèi zuò wǎnfàn."
+        }
+      ]
+    },
+    "P092": {
+      "structure": "我计划 + V",
+      "examples": [
+        {
+          "text": "我计划下个月去旅行。",
+          "reading": "Wǒ jìhuà xià ge yuè qù lǚxíng."
+        },
+        {
+          "text": "我计划学法语。",
+          "reading": "Wǒ jìhuà xué Fǎyǔ."
+        }
+      ]
+    },
+    "P093": {
+      "structure": "我打算 + V",
+      "examples": [
+        {
+          "text": "我打算存钱。",
+          "reading": "Wǒ dǎsuàn cúnqián."
+        },
+        {
+          "text": "我打算再学一门外语。",
+          "reading": "Wǒ dǎsuàn zài xué yì mén wàiyǔ."
+        }
+      ]
+    },
+    "P094": {
+      "structure": "我决定 + V",
+      "examples": [
+        {
+          "text": "我决定学英语。",
+          "reading": "Wǒ juédìng xué Yīngyǔ."
+        },
+        {
+          "text": "我决定每天走路。",
+          "reading": "Wǒ juédìng měitiān zǒulù."
+        }
+      ]
+    },
+    "P095": {
+      "structure": "我想成为 + N",
+      "examples": [
+        {
+          "text": "我想成为工程师。",
+          "reading": "Wǒ xiǎng chéngwéi gōngchéngshī."
+        },
+        {
+          "text": "我想成为老师。",
+          "reading": "Wǒ xiǎng chéngwéi lǎoshī."
+        }
+      ]
+    },
+    "P096": {
+      "structure": "为了 A，B",
+      "examples": [
+        {
+          "text": "为了学日语，我每天读书。",
+          "reading": "Wèile xué Rìyǔ, wǒ měitiān dúshū."
+        },
+        {
+          "text": "为了存钱，我在家做饭。",
+          "reading": "Wèile cúnqián, wǒ zài jiā zuòfàn."
+        }
+      ]
+    },
+    "P097": {
+      "structure": "我会 + V",
+      "examples": [
+        {
+          "text": "我稍后会给你打电话。",
+          "reading": "Wǒ shāohòu huì gěi nǐ dǎ diànhuà."
+        },
+        {
+          "text": "我会给你发邮件。",
+          "reading": "Wǒ huì gěi nǐ fā yóujiàn."
+        }
+      ]
+    },
+    "P098": {
+      "structure": "我期待 + N/A",
+      "examples": [
+        {
+          "text": "我期待这次旅行。",
+          "reading": "Wǒ qīdài zhè cì lǚxíng."
+        },
+        {
+          "text": "我期待见到你。",
+          "reading": "Wǒ qīdài jiàndào nǐ."
+        }
+      ]
+    },
+    "P099": {
+      "structure": "我保证会 + V",
+      "examples": [
+        {
+          "text": "我保证会准时到。",
+          "reading": "Wǒ bǎozhèng huì zhǔnshí dào."
+        },
+        {
+          "text": "我保证会保守秘密。",
+          "reading": "Wǒ bǎozhèng huì bǎoshǒu mìmì."
+        }
+      ]
+    },
+    "P100": {
+      "structure": "我下定决心 + V",
+      "examples": [
+        {
+          "text": "我下定决心实现目标。",
+          "reading": "Wǒ xiàdìng juéxīn shíxiàn mùbiāo."
+        },
+        {
+          "text": "我下定决心绝不放弃。",
+          "reading": "Wǒ xiàdìng juéxīn juébù fàngqì."
+        }
+      ]
+    }
+  }
+}

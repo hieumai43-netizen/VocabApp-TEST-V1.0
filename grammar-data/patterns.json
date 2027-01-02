@@ -1,0 +1,505 @@
+{
+  "version": 1,
+  "patterns": [
+    {
+      "id": "P001",
+      "topic": "Mong muốn, sở thích",
+      "title": "Tôi muốn làm gì đó"
+    },
+    {
+      "id": "P002",
+      "topic": "Mong muốn, sở thích",
+      "title": "Tôi thích làm gì đó"
+    },
+    {
+      "id": "P003",
+      "topic": "Mong muốn, sở thích",
+      "title": "Tôi rất thích một thứ"
+    },
+    {
+      "id": "P004",
+      "topic": "Mong muốn, sở thích",
+      "title": "Tôi không thích làm gì đó"
+    },
+    {
+      "id": "P005",
+      "topic": "Mong muốn, sở thích",
+      "title": "Tôi thích A hơn B"
+    },
+    {
+      "id": "P006",
+      "topic": "Mong muốn, sở thích",
+      "title": "Tôi muốn thử làm gì đó"
+    },
+    {
+      "id": "P007",
+      "topic": "Mong muốn, sở thích",
+      "title": "Tôi muốn có một thứ"
+    },
+    {
+      "id": "P008",
+      "topic": "Mong muốn, sở thích",
+      "title": "Tôi quan tâm đến một lĩnh vực"
+    },
+    {
+      "id": "P009",
+      "topic": "Mong muốn, sở thích",
+      "title": "Tôi không muốn làm gì đó"
+    },
+    {
+      "id": "P010",
+      "topic": "Mong muốn, sở thích",
+      "title": "Tôi muốn ai đó làm gì"
+    },
+    {
+      "id": "P011",
+      "topic": "Khả năng, năng lực",
+      "title": "Tôi có thể làm gì đó"
+    },
+    {
+      "id": "P012",
+      "topic": "Khả năng, năng lực",
+      "title": "Tôi không thể làm gì đó"
+    },
+    {
+      "id": "P013",
+      "topic": "Khả năng, năng lực",
+      "title": "Tôi biết cách làm gì đó"
+    },
+    {
+      "id": "P014",
+      "topic": "Khả năng, năng lực",
+      "title": "Tôi không biết cách làm gì"
+    },
+    {
+      "id": "P015",
+      "topic": "Khả năng, năng lực",
+      "title": "Tôi giỏi làm gì đó"
+    },
+    {
+      "id": "P016",
+      "topic": "Khả năng, năng lực",
+      "title": "Tôi không giỏi làm gì đó"
+    },
+    {
+      "id": "P017",
+      "topic": "Khả năng, năng lực",
+      "title": "Việc này dễ làm"
+    },
+    {
+      "id": "P018",
+      "topic": "Khả năng, năng lực",
+      "title": "Việc này khó làm"
+    },
+    {
+      "id": "P019",
+      "topic": "Khả năng, năng lực",
+      "title": "Tôi hiểu được một điều"
+    },
+    {
+      "id": "P020",
+      "topic": "Khả năng, năng lực",
+      "title": "Bạn có thể làm việc này không?"
+    },
+    {
+      "id": "P021",
+      "topic": "Thời gian, kinh nghiệm",
+      "title": "Tôi đã từng làm gì đó"
+    },
+    {
+      "id": "P022",
+      "topic": "Thời gian, kinh nghiệm",
+      "title": "Tôi chưa bao giờ làm gì"
+    },
+    {
+      "id": "P023",
+      "topic": "Thời gian, kinh nghiệm",
+      "title": "Tôi đã làm xong rồi"
+    },
+    {
+      "id": "P024",
+      "topic": "Thời gian, kinh nghiệm",
+      "title": "Tôi vẫn chưa làm gì"
+    },
+    {
+      "id": "P025",
+      "topic": "Thời gian, kinh nghiệm",
+      "title": "Tôi đang làm gì đó"
+    },
+    {
+      "id": "P026",
+      "topic": "Thời gian, kinh nghiệm",
+      "title": "Tôi vừa mới làm gì"
+    },
+    {
+      "id": "P027",
+      "topic": "Thời gian, kinh nghiệm",
+      "title": "Trước đây tôi thường làm gì"
+    },
+    {
+      "id": "P028",
+      "topic": "Thời gian, kinh nghiệm",
+      "title": "Trước khi làm một việc"
+    },
+    {
+      "id": "P029",
+      "topic": "Thời gian, kinh nghiệm",
+      "title": "Sau khi làm một việc"
+    },
+    {
+      "id": "P030",
+      "topic": "Thời gian, kinh nghiệm",
+      "title": "Tôi đã làm việc gì được bao lâu"
+    },
+    {
+      "id": "P031",
+      "topic": "Yêu cầu, nhờ vả",
+      "title": "Xin hãy làm gì đó"
+    },
+    {
+      "id": "P032",
+      "topic": "Yêu cầu, nhờ vả",
+      "title": "Bạn có thể giúp tôi không?"
+    },
+    {
+      "id": "P033",
+      "topic": "Yêu cầu, nhờ vả",
+      "title": "Tôi có được phép làm không?"
+    },
+    {
+      "id": "P034",
+      "topic": "Yêu cầu, nhờ vả",
+      "title": "Để tôi làm việc đó"
+    },
+    {
+      "id": "P035",
+      "topic": "Yêu cầu, nhờ vả",
+      "title": "Chúng ta hãy cùng làm"
+    },
+    {
+      "id": "P036",
+      "topic": "Yêu cầu, nhờ vả",
+      "title": "Bạn có muốn cùng làm không?"
+    },
+    {
+      "id": "P037",
+      "topic": "Yêu cầu, nhờ vả",
+      "title": "Xin đừng làm gì đó"
+    },
+    {
+      "id": "P038",
+      "topic": "Yêu cầu, nhờ vả",
+      "title": "Xin nói lại một lần nữa"
+    },
+    {
+      "id": "P039",
+      "topic": "Yêu cầu, nhờ vả",
+      "title": "Bạn có phiền nếu tôi làm không?"
+    },
+    {
+      "id": "P040",
+      "topic": "Yêu cầu, nhờ vả",
+      "title": "Để tôi làm giúp bạn nhé?"
+    },
+    {
+      "id": "P041",
+      "topic": "Nguyên nhân, kết quả",
+      "title": "Vì A nên B"
+    },
+    {
+      "id": "P042",
+      "topic": "Nguyên nhân, kết quả",
+      "title": "A, cho nên B"
+    },
+    {
+      "id": "P043",
+      "topic": "Nguyên nhân, kết quả",
+      "title": "Đó là vì..."
+    },
+    {
+      "id": "P044",
+      "topic": "Nguyên nhân, kết quả",
+      "title": "Nhờ A mà B"
+    },
+    {
+      "id": "P045",
+      "topic": "Nguyên nhân, kết quả",
+      "title": "Do A mà xảy ra B"
+    },
+    {
+      "id": "P046",
+      "topic": "Nguyên nhân, kết quả",
+      "title": "Mặc dù A nhưng B"
+    },
+    {
+      "id": "P047",
+      "topic": "Nguyên nhân, kết quả",
+      "title": "Bất chấp A vẫn B"
+    },
+    {
+      "id": "P048",
+      "topic": "Nguyên nhân, kết quả",
+      "title": "Quá A đến mức B"
+    },
+    {
+      "id": "P049",
+      "topic": "Nguyên nhân, kết quả",
+      "title": "Quá A để làm B"
+    },
+    {
+      "id": "P050",
+      "topic": "Nguyên nhân, kết quả",
+      "title": "Kết quả là..."
+    },
+    {
+      "id": "P051",
+      "topic": "Điều kiện, giả định",
+      "title": "Nếu A thì B"
+    },
+    {
+      "id": "P052",
+      "topic": "Điều kiện, giả định",
+      "title": "Nếu không A thì B"
+    },
+    {
+      "id": "P053",
+      "topic": "Điều kiện, giả định",
+      "title": "Cho dù A thì vẫn B"
+    },
+    {
+      "id": "P054",
+      "topic": "Điều kiện, giả định",
+      "title": "Mỗi khi A thì B"
+    },
+    {
+      "id": "P055",
+      "topic": "Điều kiện, giả định",
+      "title": "Chỉ cần A thì B"
+    },
+    {
+      "id": "P056",
+      "topic": "Điều kiện, giả định",
+      "title": "Đề phòng trường hợp A"
+    },
+    {
+      "id": "P057",
+      "topic": "Điều kiện, giả định",
+      "title": "Giá mà A"
+    },
+    {
+      "id": "P058",
+      "topic": "Điều kiện, giả định",
+      "title": "Dù có hay không thì vẫn B"
+    },
+    {
+      "id": "P059",
+      "topic": "Điều kiện, giả định",
+      "title": "Điều đó tùy thuộc vào A"
+    },
+    {
+      "id": "P060",
+      "topic": "Điều kiện, giả định",
+      "title": "Nếu A thì sao?"
+    },
+    {
+      "id": "P061",
+      "topic": "So sánh",
+      "title": "A hơn B"
+    },
+    {
+      "id": "P062",
+      "topic": "So sánh",
+      "title": "A ít hơn B"
+    },
+    {
+      "id": "P063",
+      "topic": "So sánh",
+      "title": "A bằng B"
+    },
+    {
+      "id": "P064",
+      "topic": "So sánh",
+      "title": "A không bằng B"
+    },
+    {
+      "id": "P065",
+      "topic": "So sánh",
+      "title": "A là nhất"
+    },
+    {
+      "id": "P066",
+      "topic": "So sánh",
+      "title": "A giống B"
+    },
+    {
+      "id": "P067",
+      "topic": "So sánh",
+      "title": "A khác B"
+    },
+    {
+      "id": "P068",
+      "topic": "So sánh",
+      "title": "Hơn tôi tưởng"
+    },
+    {
+      "id": "P069",
+      "topic": "So sánh",
+      "title": "Càng A càng B"
+    },
+    {
+      "id": "P070",
+      "topic": "So sánh",
+      "title": "Trong A và B, cái nào hơn?"
+    },
+    {
+      "id": "P071",
+      "topic": "Nghĩa vụ, lời khuyên",
+      "title": "Tôi phải làm gì đó"
+    },
+    {
+      "id": "P072",
+      "topic": "Nghĩa vụ, lời khuyên",
+      "title": "Tôi cần phải làm theo yêu cầu"
+    },
+    {
+      "id": "P073",
+      "topic": "Nghĩa vụ, lời khuyên",
+      "title": "Không cần phải làm gì"
+    },
+    {
+      "id": "P074",
+      "topic": "Nghĩa vụ, lời khuyên",
+      "title": "Không được phép làm gì"
+    },
+    {
+      "id": "P075",
+      "topic": "Nghĩa vụ, lời khuyên",
+      "title": "Bạn nên làm gì"
+    },
+    {
+      "id": "P076",
+      "topic": "Nghĩa vụ, lời khuyên",
+      "title": "Bạn không nên làm gì"
+    },
+    {
+      "id": "P077",
+      "topic": "Nghĩa vụ, lời khuyên",
+      "title": "Tốt hơn là nên làm gì"
+    },
+    {
+      "id": "P078",
+      "topic": "Nghĩa vụ, lời khuyên",
+      "title": "Tôi cần làm gì đó"
+    },
+    {
+      "id": "P079",
+      "topic": "Nghĩa vụ, lời khuyên",
+      "title": "Tôi đang cố gắng hình thành thói quen"
+    },
+    {
+      "id": "P080",
+      "topic": "Nghĩa vụ, lời khuyên",
+      "title": "Nhớ làm gì nhé"
+    },
+    {
+      "id": "P081",
+      "topic": "Quan điểm, cảm xúc",
+      "title": "Tôi nghĩ rằng..."
+    },
+    {
+      "id": "P082",
+      "topic": "Quan điểm, cảm xúc",
+      "title": "Tôi không nghĩ rằng..."
+    },
+    {
+      "id": "P083",
+      "topic": "Quan điểm, cảm xúc",
+      "title": "Tôi hy vọng rằng..."
+    },
+    {
+      "id": "P084",
+      "topic": "Quan điểm, cảm xúc",
+      "title": "Tôi sợ rằng..."
+    },
+    {
+      "id": "P085",
+      "topic": "Quan điểm, cảm xúc",
+      "title": "Tôi rất vui vì..."
+    },
+    {
+      "id": "P086",
+      "topic": "Quan điểm, cảm xúc",
+      "title": "Tôi xin lỗi vì..."
+    },
+    {
+      "id": "P087",
+      "topic": "Quan điểm, cảm xúc",
+      "title": "Tôi ngạc nhiên vì..."
+    },
+    {
+      "id": "P088",
+      "topic": "Quan điểm, cảm xúc",
+      "title": "Tôi lo lắng về..."
+    },
+    {
+      "id": "P089",
+      "topic": "Quan điểm, cảm xúc",
+      "title": "Tôi chắc chắn rằng..."
+    },
+    {
+      "id": "P090",
+      "topic": "Quan điểm, cảm xúc",
+      "title": "Có lẽ..."
+    },
+    {
+      "id": "P091",
+      "topic": "Mục tiêu, kế hoạch",
+      "title": "Tôi sắp/dự định làm gì"
+    },
+    {
+      "id": "P092",
+      "topic": "Mục tiêu, kế hoạch",
+      "title": "Tôi có kế hoạch làm gì"
+    },
+    {
+      "id": "P093",
+      "topic": "Mục tiêu, kế hoạch",
+      "title": "Tôi định làm gì đó"
+    },
+    {
+      "id": "P094",
+      "topic": "Mục tiêu, kế hoạch",
+      "title": "Tôi đã quyết định làm gì"
+    },
+    {
+      "id": "P095",
+      "topic": "Mục tiêu, kế hoạch",
+      "title": "Tôi muốn trở thành..."
+    },
+    {
+      "id": "P096",
+      "topic": "Mục tiêu, kế hoạch",
+      "title": "Để đạt A, tôi làm B"
+    },
+    {
+      "id": "P097",
+      "topic": "Mục tiêu, kế hoạch",
+      "title": "Tôi sẽ làm gì đó"
+    },
+    {
+      "id": "P098",
+      "topic": "Mục tiêu, kế hoạch",
+      "title": "Tôi mong chờ điều gì"
+    },
+    {
+      "id": "P099",
+      "topic": "Mục tiêu, kế hoạch",
+      "title": "Tôi hứa sẽ làm gì"
+    },
+    {
+      "id": "P100",
+      "topic": "Mục tiêu, kế hoạch",
+      "title": "Tôi quyết tâm làm gì đó"
+    }
+  ]
+}

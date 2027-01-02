@@ -1,0 +1,1306 @@
+{
+  "version": 1,
+  "language": "vi",
+  "patterns": {
+    "P001": {
+      "structure": "Tôi muốn + V",
+      "examples": [
+        {
+          "text": "Tôi muốn học ngoại ngữ.",
+          "reading": ""
+        },
+        {
+          "text": "Tôi muốn về nhà.",
+          "reading": ""
+        }
+      ]
+    },
+    "P002": {
+      "structure": "Tôi thích + V",
+      "examples": [
+        {
+          "text": "Tôi thích nấu ăn.",
+          "reading": ""
+        },
+        {
+          "text": "Tôi thích nghe nhạc.",
+          "reading": ""
+        }
+      ]
+    },
+    "P003": {
+      "structure": "Tôi rất thích + N",
+      "examples": [
+        {
+          "text": "Tôi rất thích mèo.",
+          "reading": ""
+        },
+        {
+          "text": "Tôi rất thích cà phê.",
+          "reading": ""
+        }
+      ]
+    },
+    "P004": {
+      "structure": "Tôi không thích + V",
+      "examples": [
+        {
+          "text": "Tôi không thích chờ đợi.",
+          "reading": ""
+        },
+        {
+          "text": "Tôi không thích nói dối.",
+          "reading": ""
+        }
+      ]
+    },
+    "P005": {
+      "structure": "Tôi thích A hơn B",
+      "examples": [
+        {
+          "text": "Tôi thích trà hơn cà phê.",
+          "reading": ""
+        },
+        {
+          "text": "Tôi thích mùa thu hơn mùa hè.",
+          "reading": ""
+        }
+      ]
+    },
+    "P006": {
+      "structure": "Tôi muốn thử + V",
+      "examples": [
+        {
+          "text": "Tôi muốn thử làm sushi.",
+          "reading": ""
+        },
+        {
+          "text": "Tôi muốn thử đi xe đạp.",
+          "reading": ""
+        }
+      ]
+    },
+    "P007": {
+      "structure": "Tôi muốn có + N",
+      "examples": [
+        {
+          "text": "Tôi muốn có một chiếc xe đạp.",
+          "reading": ""
+        },
+        {
+          "text": "Tôi muốn có một chiếc máy tính mới.",
+          "reading": ""
+        }
+      ]
+    },
+    "P008": {
+      "structure": "Tôi quan tâm đến + N",
+      "examples": [
+        {
+          "text": "Tôi quan tâm đến lịch sử.",
+          "reading": ""
+        },
+        {
+          "text": "Tôi quan tâm đến công nghệ.",
+          "reading": ""
+        }
+      ]
+    },
+    "P009": {
+      "structure": "Tôi không muốn + V",
+      "examples": [
+        {
+          "text": "Tôi không muốn thức khuya.",
+          "reading": ""
+        },
+        {
+          "text": "Tôi không muốn đi một mình.",
+          "reading": ""
+        }
+      ]
+    },
+    "P010": {
+      "structure": "Tôi muốn ai đó + V",
+      "examples": [
+        {
+          "text": "Tôi muốn bạn đến sớm.",
+          "reading": ""
+        },
+        {
+          "text": "Tôi muốn các con khỏe mạnh.",
+          "reading": ""
+        }
+      ]
+    },
+    "P011": {
+      "structure": "Tôi có thể + V",
+      "examples": [
+        {
+          "text": "Tôi có thể nói tiếng Nhật.",
+          "reading": ""
+        },
+        {
+          "text": "Tôi có thể bơi.",
+          "reading": ""
+        }
+      ]
+    },
+    "P012": {
+      "structure": "Tôi không thể + V",
+      "examples": [
+        {
+          "text": "Tôi không thể đến hôm nay.",
+          "reading": ""
+        },
+        {
+          "text": "Tôi không thể nghe rõ.",
+          "reading": ""
+        }
+      ]
+    },
+    "P013": {
+      "structure": "Tôi biết cách + V",
+      "examples": [
+        {
+          "text": "Tôi biết cách lái xe.",
+          "reading": ""
+        },
+        {
+          "text": "Tôi biết cách sử dụng máy này.",
+          "reading": ""
+        }
+      ]
+    },
+    "P014": {
+      "structure": "Tôi không biết cách + V",
+      "examples": [
+        {
+          "text": "Tôi không biết cách mở nó.",
+          "reading": ""
+        },
+        {
+          "text": "Tôi không biết cách bơi.",
+          "reading": ""
+        }
+      ]
+    },
+    "P015": {
+      "structure": "Tôi giỏi + V",
+      "examples": [
+        {
+          "text": "Tôi giỏi nấu ăn.",
+          "reading": ""
+        },
+        {
+          "text": "Tôi giỏi vẽ tranh.",
+          "reading": ""
+        }
+      ]
+    },
+    "P016": {
+      "structure": "Tôi không giỏi + V",
+      "examples": [
+        {
+          "text": "Tôi không giỏi hát.",
+          "reading": ""
+        },
+        {
+          "text": "Tôi không giỏi chơi bóng đá.",
+          "reading": ""
+        }
+      ]
+    },
+    "P017": {
+      "structure": "V rất dễ",
+      "examples": [
+        {
+          "text": "Từ này dễ nhớ.",
+          "reading": ""
+        },
+        {
+          "text": "Ứng dụng này dễ sử dụng.",
+          "reading": ""
+        }
+      ]
+    },
+    "P018": {
+      "structure": "V rất khó",
+      "examples": [
+        {
+          "text": "Câu này khó hiểu.",
+          "reading": ""
+        },
+        {
+          "text": "Từ này khó phát âm.",
+          "reading": ""
+        }
+      ]
+    },
+    "P019": {
+      "structure": "Tôi hiểu + N",
+      "examples": [
+        {
+          "text": "Tôi hiểu câu hỏi.",
+          "reading": ""
+        },
+        {
+          "text": "Tôi hiểu ý bạn.",
+          "reading": ""
+        }
+      ]
+    },
+    "P020": {
+      "structure": "Bạn có thể + V không?",
+      "examples": [
+        {
+          "text": "Bạn có thể đọc tiếng Hàn không?",
+          "reading": ""
+        },
+        {
+          "text": "Bạn có thể làm việc vào thứ Bảy không?",
+          "reading": ""
+        }
+      ]
+    },
+    "P021": {
+      "structure": "Tôi đã từng + V",
+      "examples": [
+        {
+          "text": "Tôi đã từng đến Nhật Bản.",
+          "reading": ""
+        },
+        {
+          "text": "Tôi đã từng làm việc ở nước ngoài.",
+          "reading": ""
+        }
+      ]
+    },
+    "P022": {
+      "structure": "Tôi chưa bao giờ + V",
+      "examples": [
+        {
+          "text": "Tôi chưa bao giờ ăn sushi.",
+          "reading": ""
+        },
+        {
+          "text": "Tôi chưa bao giờ đi máy bay.",
+          "reading": ""
+        }
+      ]
+    },
+    "P023": {
+      "structure": "Tôi đã + V + rồi",
+      "examples": [
+        {
+          "text": "Tôi đã ăn sáng rồi.",
+          "reading": ""
+        },
+        {
+          "text": "Tôi đã gửi email rồi.",
+          "reading": ""
+        }
+      ]
+    },
+    "P024": {
+      "structure": "Tôi vẫn chưa + V",
+      "examples": [
+        {
+          "text": "Tôi vẫn chưa ăn tối.",
+          "reading": ""
+        },
+        {
+          "text": "Tôi vẫn chưa đọc cuốn sách đó.",
+          "reading": ""
+        }
+      ]
+    },
+    "P025": {
+      "structure": "Tôi đang + V",
+      "examples": [
+        {
+          "text": "Tôi đang làm việc.",
+          "reading": ""
+        },
+        {
+          "text": "Tôi đang đợi xe buýt.",
+          "reading": ""
+        }
+      ]
+    },
+    "P026": {
+      "structure": "Tôi vừa mới + V",
+      "examples": [
+        {
+          "text": "Tôi vừa mới về nhà.",
+          "reading": ""
+        },
+        {
+          "text": "Tôi vừa mới thức dậy.",
+          "reading": ""
+        }
+      ]
+    },
+    "P027": {
+      "structure": "Trước đây tôi thường + V",
+      "examples": [
+        {
+          "text": "Trước đây tôi thường chạy bộ.",
+          "reading": ""
+        },
+        {
+          "text": "Trước đây tôi thường đi bộ đến trường.",
+          "reading": ""
+        }
+      ]
+    },
+    "P028": {
+      "structure": "Trước khi A, tôi B",
+      "examples": [
+        {
+          "text": "Tôi rửa tay trước khi ăn.",
+          "reading": ""
+        },
+        {
+          "text": "Tôi đánh răng trước khi ngủ.",
+          "reading": ""
+        }
+      ]
+    },
+    "P029": {
+      "structure": "Sau khi A, tôi B",
+      "examples": [
+        {
+          "text": "Sau khi ăn, tôi đi dạo.",
+          "reading": ""
+        },
+        {
+          "text": "Sau khi làm việc, tôi về nhà.",
+          "reading": ""
+        }
+      ]
+    },
+    "P030": {
+      "structure": "Tôi đã + V + được thời gian",
+      "examples": [
+        {
+          "text": "Tôi đã học tiếng Nhật được hai năm.",
+          "reading": ""
+        },
+        {
+          "text": "Tôi đã sống ở đây được ba năm.",
+          "reading": ""
+        }
+      ]
+    },
+    "P031": {
+      "structure": "Xin hãy + V",
+      "examples": [
+        {
+          "text": "Xin hãy đợi một chút.",
+          "reading": ""
+        },
+        {
+          "text": "Xin hãy ngồi xuống.",
+          "reading": ""
+        }
+      ]
+    },
+    "P032": {
+      "structure": "Bạn có thể + V giúp tôi không?",
+      "examples": [
+        {
+          "text": "Bạn có thể giúp tôi mở cửa không?",
+          "reading": ""
+        },
+        {
+          "text": "Bạn có thể giúp tôi giải thích không?",
+          "reading": ""
+        }
+      ]
+    },
+    "P033": {
+      "structure": "Tôi có thể + V được không?",
+      "examples": [
+        {
+          "text": "Tôi có thể chụp ảnh được không?",
+          "reading": ""
+        },
+        {
+          "text": "Tôi có thể ngồi ở đây không?",
+          "reading": ""
+        }
+      ]
+    },
+    "P034": {
+      "structure": "Để tôi + V",
+      "examples": [
+        {
+          "text": "Để tôi giúp bạn.",
+          "reading": ""
+        },
+        {
+          "text": "Để tôi kiểm tra.",
+          "reading": ""
+        }
+      ]
+    },
+    "P035": {
+      "structure": "Chúng ta cùng + V nhé",
+      "examples": [
+        {
+          "text": "Chúng ta cùng ăn trưa nhé.",
+          "reading": ""
+        },
+        {
+          "text": "Chúng ta cùng học nhé.",
+          "reading": ""
+        }
+      ]
+    },
+    "P036": {
+      "structure": "Bạn có muốn cùng + V không?",
+      "examples": [
+        {
+          "text": "Bạn có muốn đi uống cà phê không?",
+          "reading": ""
+        },
+        {
+          "text": "Bạn có muốn đi dạo cùng tôi không?",
+          "reading": ""
+        }
+      ]
+    },
+    "P037": {
+      "structure": "Xin đừng + V",
+      "examples": [
+        {
+          "text": "Xin đừng hút thuốc.",
+          "reading": ""
+        },
+        {
+          "text": "Xin đừng mở cửa sổ.",
+          "reading": ""
+        }
+      ]
+    },
+    "P038": {
+      "structure": "Xin + V + lại một lần nữa",
+      "examples": [
+        {
+          "text": "Xin hãy nói lại một lần nữa.",
+          "reading": ""
+        },
+        {
+          "text": "Xin hãy giải thích lại.",
+          "reading": ""
+        }
+      ]
+    },
+    "P039": {
+      "structure": "Bạn có phiền nếu tôi + V không?",
+      "examples": [
+        {
+          "text": "Bạn có phiền nếu tôi mở cửa sổ không?",
+          "reading": ""
+        },
+        {
+          "text": "Bạn có phiền nếu tôi hỏi một câu không?",
+          "reading": ""
+        }
+      ]
+    },
+    "P040": {
+      "structure": "Tôi + V giúp bạn nhé?",
+      "examples": [
+        {
+          "text": "Để tôi mang túi giúp bạn nhé?",
+          "reading": ""
+        },
+        {
+          "text": "Để tôi gọi taxi giúp bạn nhé?",
+          "reading": ""
+        }
+      ]
+    },
+    "P041": {
+      "structure": "Vì A nên B",
+      "examples": [
+        {
+          "text": "Vì trời mưa nên tôi ở nhà.",
+          "reading": ""
+        },
+        {
+          "text": "Vì tôi mệt nên tôi nghỉ ngơi.",
+          "reading": ""
+        }
+      ]
+    },
+    "P042": {
+      "structure": "A, vì vậy B",
+      "examples": [
+        {
+          "text": "Trời lạnh, cho nên tôi mặc áo khoác.",
+          "reading": ""
+        },
+        {
+          "text": "Tôi đói, cho nên tôi ăn cơm.",
+          "reading": ""
+        }
+      ]
+    },
+    "P043": {
+      "structure": "Đó là vì + A",
+      "examples": [
+        {
+          "text": "Đó là vì tôi ngủ muộn.",
+          "reading": ""
+        },
+        {
+          "text": "Đó là vì tôi không có thời gian.",
+          "reading": ""
+        }
+      ]
+    },
+    "P044": {
+      "structure": "Nhờ A mà B",
+      "examples": [
+        {
+          "text": "Nhờ bạn mà tôi đã hoàn thành công việc.",
+          "reading": ""
+        },
+        {
+          "text": "Nhờ thầy giáo, tôi hiểu bài.",
+          "reading": ""
+        }
+      ]
+    },
+    "P045": {
+      "structure": "Do A mà B",
+      "examples": [
+        {
+          "text": "Do tuyết nên chuyến tàu bị trễ.",
+          "reading": ""
+        },
+        {
+          "text": "Do tắc đường nên tôi đến muộn.",
+          "reading": ""
+        }
+      ]
+    },
+    "P046": {
+      "structure": "Mặc dù A, nhưng B",
+      "examples": [
+        {
+          "text": "Mặc dù bận nhưng tôi vẫn học.",
+          "reading": ""
+        },
+        {
+          "text": "Mặc dù đắt nhưng tôi thích nó.",
+          "reading": ""
+        }
+      ]
+    },
+    "P047": {
+      "structure": "Mặc cho A, vẫn B",
+      "examples": [
+        {
+          "text": "Mặc cho mưa, họ vẫn chơi bóng đá.",
+          "reading": ""
+        },
+        {
+          "text": "Mặc cho khó khăn, cô ấy vẫn tiếp tục.",
+          "reading": ""
+        }
+      ]
+    },
+    "P048": {
+      "structure": "A đến mức B",
+      "examples": [
+        {
+          "text": "Tôi vui đến mức bật khóc.",
+          "reading": ""
+        },
+        {
+          "text": "Bộ phim buồn đến mức tôi đã khóc.",
+          "reading": ""
+        }
+      ]
+    },
+    "P049": {
+      "structure": "Quá A nên không thể B",
+      "examples": [
+        {
+          "text": "Hộp quá nặng để tôi nhấc lên.",
+          "reading": ""
+        },
+        {
+          "text": "Cà phê quá nóng để uống.",
+          "reading": ""
+        }
+      ]
+    },
+    "P050": {
+      "structure": "Kết quả là + B",
+      "examples": [
+        {
+          "text": "Tôi luyện tập mỗi ngày. Kết quả là tôi tiến bộ.",
+          "reading": ""
+        },
+        {
+          "text": "Tôi làm việc chăm chỉ. Kết quả là tôi đã thành công.",
+          "reading": ""
+        }
+      ]
+    },
+    "P051": {
+      "structure": "Nếu A thì B",
+      "examples": [
+        {
+          "text": "Nếu có thời gian, tôi sẽ học tiếng Anh.",
+          "reading": ""
+        },
+        {
+          "text": "Nếu trời mưa, tôi sẽ ở nhà.",
+          "reading": ""
+        }
+      ]
+    },
+    "P052": {
+      "structure": "Nếu không A, B",
+      "examples": [
+        {
+          "text": "Nếu không tập luyện, bạn sẽ không tiến bộ.",
+          "reading": ""
+        },
+        {
+          "text": "Nếu không nhanh lên, chúng ta sẽ muộn.",
+          "reading": ""
+        }
+      ]
+    },
+    "P053": {
+      "structure": "Dù A, vẫn B",
+      "examples": [
+        {
+          "text": "Dù trời mưa, tôi vẫn đi.",
+          "reading": ""
+        },
+        {
+          "text": "Dù khó, tôi vẫn thử.",
+          "reading": ""
+        }
+      ]
+    },
+    "P054": {
+      "structure": "Mỗi khi A, B",
+      "examples": [
+        {
+          "text": "Mỗi khi nghe bài này, tôi nhớ quê.",
+          "reading": ""
+        },
+        {
+          "text": "Mỗi khi gặp cô ấy, tôi thấy vui.",
+          "reading": ""
+        }
+      ]
+    },
+    "P055": {
+      "structure": "Chỉ cần A thì B",
+      "examples": [
+        {
+          "text": "Chỉ cần luyện tập, bạn sẽ tiến bộ.",
+          "reading": ""
+        },
+        {
+          "text": "Chỉ cần bạn đến, tôi sẽ vui.",
+          "reading": ""
+        }
+      ]
+    },
+    "P056": {
+      "structure": "Để phòng khi A, B",
+      "examples": [
+        {
+          "text": "Tôi mang ô để phòng khi trời mưa.",
+          "reading": ""
+        },
+        {
+          "text": "Tôi mang áo khoác để phòng khi trời lạnh.",
+          "reading": ""
+        }
+      ]
+    },
+    "P057": {
+      "structure": "Giá mà A",
+      "examples": [
+        {
+          "text": "Giá mà tôi có nhiều thời gian hơn.",
+          "reading": ""
+        },
+        {
+          "text": "Giá mà tôi sống gần gia đình.",
+          "reading": ""
+        }
+      ]
+    },
+    "P058": {
+      "structure": "Dù A hay không, B",
+      "examples": [
+        {
+          "text": "Dù anh ấy có đến hay không, tôi vẫn đi.",
+          "reading": ""
+        },
+        {
+          "text": "Dù thắng hay thua, tôi vẫn vui.",
+          "reading": ""
+        }
+      ]
+    },
+    "P059": {
+      "structure": "Tùy vào A",
+      "examples": [
+        {
+          "text": "Điều đó tùy thuộc vào thời tiết.",
+          "reading": ""
+        },
+        {
+          "text": "Điều đó tùy thuộc vào giá cả.",
+          "reading": ""
+        }
+      ]
+    },
+    "P060": {
+      "structure": "Nếu A thì sao?",
+      "examples": [
+        {
+          "text": "Nếu chúng ta đến muộn thì sao?",
+          "reading": ""
+        },
+        {
+          "text": "Nếu trời mưa ngày mai thì sao?",
+          "reading": ""
+        }
+      ]
+    },
+    "P061": {
+      "structure": "A + tính từ + hơn B",
+      "examples": [
+        {
+          "text": "Hôm nay nóng hơn hôm qua.",
+          "reading": ""
+        },
+        {
+          "text": "Tàu điện nhanh hơn xe buýt.",
+          "reading": ""
+        }
+      ]
+    },
+    "P062": {
+      "structure": "A ít + N + hơn B",
+      "examples": [
+        {
+          "text": "Tôi có ít thời gian hơn bạn.",
+          "reading": ""
+        },
+        {
+          "text": "Lớp này có ít học sinh hơn lớp kia.",
+          "reading": ""
+        }
+      ]
+    },
+    "P063": {
+      "structure": "A ... bằng B",
+      "examples": [
+        {
+          "text": "Tôi cao bằng anh trai tôi.",
+          "reading": ""
+        },
+        {
+          "text": "Phòng này rộng bằng phòng kia.",
+          "reading": ""
+        }
+      ]
+    },
+    "P064": {
+      "structure": "A không ... bằng B",
+      "examples": [
+        {
+          "text": "Hôm nay không lạnh bằng hôm qua.",
+          "reading": ""
+        },
+        {
+          "text": "Phim này không hay bằng phim kia.",
+          "reading": ""
+        }
+      ]
+    },
+    "P065": {
+      "structure": "A ... nhất",
+      "examples": [
+        {
+          "text": "Đây là cách dễ nhất.",
+          "reading": ""
+        },
+        {
+          "text": "Tháng Tám nóng nhất.",
+          "reading": ""
+        }
+      ]
+    },
+    "P066": {
+      "structure": "A giống B",
+      "examples": [
+        {
+          "text": "Ý kiến của tôi giống bạn.",
+          "reading": ""
+        },
+        {
+          "text": "Giá của hai món giống nhau.",
+          "reading": ""
+        }
+      ]
+    },
+    "P067": {
+      "structure": "A khác B",
+      "examples": [
+        {
+          "text": "Ý kiến của tôi khác bạn.",
+          "reading": ""
+        },
+        {
+          "text": "Khí hậu ở đây khác quê tôi.",
+          "reading": ""
+        }
+      ]
+    },
+    "P068": {
+      "structure": "... hơn tôi tưởng",
+      "examples": [
+        {
+          "text": "Bài kiểm tra dễ hơn tôi tưởng.",
+          "reading": ""
+        },
+        {
+          "text": "Món ăn ngon hơn tôi tưởng.",
+          "reading": ""
+        }
+      ]
+    },
+    "P069": {
+      "structure": "Càng A càng B",
+      "examples": [
+        {
+          "text": "Càng học, tôi càng hiểu.",
+          "reading": ""
+        },
+        {
+          "text": "Càng luyện tập, bạn càng giỏi.",
+          "reading": ""
+        }
+      ]
+    },
+    "P070": {
+      "structure": "Giữa A và B, cái nào ... hơn?",
+      "examples": [
+        {
+          "text": "Trà và cà phê, bạn thích cái nào hơn?",
+          "reading": ""
+        },
+        {
+          "text": "Xe buýt và tàu điện, cái nào nhanh hơn?",
+          "reading": ""
+        }
+      ]
+    },
+    "P071": {
+      "structure": "Tôi phải + V",
+      "examples": [
+        {
+          "text": "Tôi phải học chăm chỉ.",
+          "reading": ""
+        },
+        {
+          "text": "Tôi phải giữ lời hứa.",
+          "reading": ""
+        }
+      ]
+    },
+    "P072": {
+      "structure": "Tôi phải + V",
+      "examples": [
+        {
+          "text": "Tôi phải dậy sớm ngày mai.",
+          "reading": ""
+        },
+        {
+          "text": "Tôi phải nộp báo cáo hôm nay.",
+          "reading": ""
+        }
+      ]
+    },
+    "P073": {
+      "structure": "Không cần + V",
+      "examples": [
+        {
+          "text": "Bạn không cần phải vội.",
+          "reading": ""
+        },
+        {
+          "text": "Bạn không cần phải đến ngày mai.",
+          "reading": ""
+        }
+      ]
+    },
+    "P074": {
+      "structure": "Không được + V",
+      "examples": [
+        {
+          "text": "Không được đỗ xe ở đây.",
+          "reading": ""
+        },
+        {
+          "text": "Không được vào phòng này.",
+          "reading": ""
+        }
+      ]
+    },
+    "P075": {
+      "structure": "Bạn nên + V",
+      "examples": [
+        {
+          "text": "Bạn nên nghỉ ngơi.",
+          "reading": ""
+        },
+        {
+          "text": "Bạn nên nói chuyện với anh ấy.",
+          "reading": ""
+        }
+      ]
+    },
+    "P076": {
+      "structure": "Bạn không nên + V",
+      "examples": [
+        {
+          "text": "Bạn không nên thức khuya.",
+          "reading": ""
+        },
+        {
+          "text": "Bạn không nên bỏ cuộc.",
+          "reading": ""
+        }
+      ]
+    },
+    "P077": {
+      "structure": "Tốt hơn là + V",
+      "examples": [
+        {
+          "text": "Tốt hơn là bạn nên đi ngay.",
+          "reading": ""
+        },
+        {
+          "text": "Tốt hơn là bạn nên gọi trước.",
+          "reading": ""
+        }
+      ]
+    },
+    "P078": {
+      "structure": "Tôi cần + V",
+      "examples": [
+        {
+          "text": "Tôi cần kiểm tra tài liệu.",
+          "reading": ""
+        },
+        {
+          "text": "Tôi cần luyện tập thêm.",
+          "reading": ""
+        }
+      ]
+    },
+    "P079": {
+      "structure": "Tôi cố gắng + V",
+      "examples": [
+        {
+          "text": "Tôi cố gắng học mỗi ngày.",
+          "reading": ""
+        },
+        {
+          "text": "Tôi cố gắng dậy sớm.",
+          "reading": ""
+        }
+      ]
+    },
+    "P080": {
+      "structure": "Nhớ + V nhé",
+      "examples": [
+        {
+          "text": "Nhớ gọi cho tôi nhé.",
+          "reading": ""
+        },
+        {
+          "text": "Nhớ mang chìa khóa nhé.",
+          "reading": ""
+        }
+      ]
+    },
+    "P081": {
+      "structure": "Tôi nghĩ rằng + A",
+      "examples": [
+        {
+          "text": "Tôi nghĩ đây là một ý hay.",
+          "reading": ""
+        },
+        {
+          "text": "Tôi nghĩ anh ấy nói đúng.",
+          "reading": ""
+        }
+      ]
+    },
+    "P082": {
+      "structure": "Tôi không nghĩ + A",
+      "examples": [
+        {
+          "text": "Tôi không nghĩ việc này khó.",
+          "reading": ""
+        },
+        {
+          "text": "Tôi không nghĩ anh ấy sẽ đến.",
+          "reading": ""
+        }
+      ]
+    },
+    "P083": {
+      "structure": "Tôi hy vọng + A",
+      "examples": [
+        {
+          "text": "Tôi hy vọng ngày mai trời đẹp.",
+          "reading": ""
+        },
+        {
+          "text": "Tôi hy vọng bạn sẽ thành công.",
+          "reading": ""
+        }
+      ]
+    },
+    "P084": {
+      "structure": "Tôi sợ + A",
+      "examples": [
+        {
+          "text": "Tôi sợ mắc lỗi.",
+          "reading": ""
+        },
+        {
+          "text": "Tôi sợ bị lạc đường.",
+          "reading": ""
+        }
+      ]
+    },
+    "P085": {
+      "structure": "Tôi rất vui vì + A",
+      "examples": [
+        {
+          "text": "Tôi rất vui được gặp bạn.",
+          "reading": ""
+        },
+        {
+          "text": "Tôi rất vui vì đã vượt qua kỳ thi.",
+          "reading": ""
+        }
+      ]
+    },
+    "P086": {
+      "structure": "Tôi xin lỗi vì + A",
+      "examples": [
+        {
+          "text": "Tôi xin lỗi vì đến muộn.",
+          "reading": ""
+        },
+        {
+          "text": "Tôi xin lỗi vì làm phiền bạn.",
+          "reading": ""
+        }
+      ]
+    },
+    "P087": {
+      "structure": "Tôi ngạc nhiên vì + A",
+      "examples": [
+        {
+          "text": "Tôi ngạc nhiên vì giá cao như vậy.",
+          "reading": ""
+        },
+        {
+          "text": "Tôi ngạc nhiên khi gặp anh ấy ở đây.",
+          "reading": ""
+        }
+      ]
+    },
+    "P088": {
+      "structure": "Tôi lo lắng về + N/A",
+      "examples": [
+        {
+          "text": "Tôi lo lắng về kỳ thi.",
+          "reading": ""
+        },
+        {
+          "text": "Tôi lo lắng về gia đình.",
+          "reading": ""
+        }
+      ]
+    },
+    "P089": {
+      "structure": "Tôi chắc chắn + A",
+      "examples": [
+        {
+          "text": "Tôi chắc chắn bạn sẽ làm được.",
+          "reading": ""
+        },
+        {
+          "text": "Tôi chắc chắn anh ấy sẽ trở lại.",
+          "reading": ""
+        }
+      ]
+    },
+    "P090": {
+      "structure": "Có lẽ + A",
+      "examples": [
+        {
+          "text": "Có lẽ ngày mai trời mưa.",
+          "reading": ""
+        },
+        {
+          "text": "Có lẽ anh ấy đang bận.",
+          "reading": ""
+        }
+      ]
+    },
+    "P091": {
+      "structure": "Tôi sắp + V",
+      "examples": [
+        {
+          "text": "Tôi sắp đi mua sắm.",
+          "reading": ""
+        },
+        {
+          "text": "Tôi sắp nấu bữa tối.",
+          "reading": ""
+        }
+      ]
+    },
+    "P092": {
+      "structure": "Tôi có kế hoạch + V",
+      "examples": [
+        {
+          "text": "Tôi có kế hoạch đi du lịch tháng sau.",
+          "reading": ""
+        },
+        {
+          "text": "Tôi có kế hoạch học tiếng Pháp.",
+          "reading": ""
+        }
+      ]
+    },
+    "P093": {
+      "structure": "Tôi định + V",
+      "examples": [
+        {
+          "text": "Tôi định tiết kiệm tiền.",
+          "reading": ""
+        },
+        {
+          "text": "Tôi định học thêm một ngoại ngữ.",
+          "reading": ""
+        }
+      ]
+    },
+    "P094": {
+      "structure": "Tôi đã quyết định + V",
+      "examples": [
+        {
+          "text": "Tôi đã quyết định học tiếng Anh.",
+          "reading": ""
+        },
+        {
+          "text": "Tôi đã quyết định đi bộ mỗi ngày.",
+          "reading": ""
+        }
+      ]
+    },
+    "P095": {
+      "structure": "Tôi muốn trở thành + N",
+      "examples": [
+        {
+          "text": "Tôi muốn trở thành kỹ sư.",
+          "reading": ""
+        },
+        {
+          "text": "Tôi muốn trở thành giáo viên.",
+          "reading": ""
+        }
+      ]
+    },
+    "P096": {
+      "structure": "Để A, tôi B",
+      "examples": [
+        {
+          "text": "Để học tiếng Nhật, tôi đọc sách mỗi ngày.",
+          "reading": ""
+        },
+        {
+          "text": "Để tiết kiệm tiền, tôi nấu ăn ở nhà.",
+          "reading": ""
+        }
+      ]
+    },
+    "P097": {
+      "structure": "Tôi sẽ + V",
+      "examples": [
+        {
+          "text": "Tôi sẽ gọi cho bạn sau.",
+          "reading": ""
+        },
+        {
+          "text": "Tôi sẽ gửi email cho bạn.",
+          "reading": ""
+        }
+      ]
+    },
+    "P098": {
+      "structure": "Tôi mong chờ + N/A",
+      "examples": [
+        {
+          "text": "Tôi mong chờ chuyến du lịch.",
+          "reading": ""
+        },
+        {
+          "text": "Tôi mong chờ được gặp bạn.",
+          "reading": ""
+        }
+      ]
+    },
+    "P099": {
+      "structure": "Tôi hứa sẽ + V",
+      "examples": [
+        {
+          "text": "Tôi hứa sẽ đến đúng giờ.",
+          "reading": ""
+        },
+        {
+          "text": "Tôi hứa sẽ giữ bí mật.",
+          "reading": ""
+        }
+      ]
+    },
+    "P100": {
+      "structure": "Tôi quyết tâm + V",
+      "examples": [
+        {
+          "text": "Tôi quyết tâm hoàn thành mục tiêu.",
+          "reading": ""
+        },
+        {
+          "text": "Tôi quyết tâm không bỏ cuộc.",
+          "reading": ""
+        }
+      ]
+    }
+  }
+}

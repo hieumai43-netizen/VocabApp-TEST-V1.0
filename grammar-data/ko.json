@@ -1,0 +1,1306 @@
+{
+  "version": 1,
+  "language": "ko",
+  "patterns": {
+    "P001": {
+      "structure": "V + 고 싶어요",
+      "examples": [
+        {
+          "text": "외국어를 공부하고 싶어요.",
+          "reading": "Oegugeoreul gongbuhago sipeoyo."
+        },
+        {
+          "text": "집에 가고 싶어요.",
+          "reading": "Jibe gago sipeoyo."
+        }
+      ]
+    },
+    "P002": {
+      "structure": "V + 는 것을 좋아해요",
+      "examples": [
+        {
+          "text": "요리하는 것을 좋아해요.",
+          "reading": "Yorihaneun geoseul joahaeyo."
+        },
+        {
+          "text": "음악 듣는 것을 좋아해요.",
+          "reading": "Eumak deutneun geoseul joahaeyo."
+        }
+      ]
+    },
+    "P003": {
+      "structure": "N 을/를 정말 좋아해요",
+      "examples": [
+        {
+          "text": "고양이를 정말 좋아해요.",
+          "reading": "Goyangireul jeongmal joahaeyo."
+        },
+        {
+          "text": "커피를 정말 좋아해요.",
+          "reading": "Keopireul jeongmal joahaeyo."
+        }
+      ]
+    },
+    "P004": {
+      "structure": "V + 는 것을 좋아하지 않아요",
+      "examples": [
+        {
+          "text": "기다리는 것을 좋아하지 않아요.",
+          "reading": "Gidarineun geoseul joahaji anayo."
+        },
+        {
+          "text": "거짓말하는 것을 좋아하지 않아요.",
+          "reading": "Geojinmalhaneun geoseul joahaji anayo."
+        }
+      ]
+    },
+    "P005": {
+      "structure": "B 보다 A 를 더 좋아해요",
+      "examples": [
+        {
+          "text": "커피보다 차를 더 좋아해요.",
+          "reading": "Keopiboda chareul deo joahaeyo."
+        },
+        {
+          "text": "여름보다 가을을 더 좋아해요.",
+          "reading": "Yeoreumboda gaeureul deo joahaeyo."
+        }
+      ]
+    },
+    "P006": {
+      "structure": "V + 아/어 보고 싶어요",
+      "examples": [
+        {
+          "text": "초밥을 만들어 보고 싶어요.",
+          "reading": "Chobabeul mandeureo bogo sipeoyo."
+        },
+        {
+          "text": "자전거를 타 보고 싶어요.",
+          "reading": "Jajeongeoreul ta bogo sipeoyo."
+        }
+      ]
+    },
+    "P007": {
+      "structure": "N 을/를 갖고 싶어요",
+      "examples": [
+        {
+          "text": "자전거를 갖고 싶어요.",
+          "reading": "Jajeongeoreul gatgo sipeoyo."
+        },
+        {
+          "text": "새 컴퓨터를 갖고 싶어요.",
+          "reading": "Sae keompyuteoreul gatgo sipeoyo."
+        }
+      ]
+    },
+    "P008": {
+      "structure": "N 에 관심이 있어요",
+      "examples": [
+        {
+          "text": "역사에 관심이 있어요.",
+          "reading": "Yeoksae gwansimi isseoyo."
+        },
+        {
+          "text": "기술에 관심이 있어요.",
+          "reading": "Gisure gwansimi isseoyo."
+        }
+      ]
+    },
+    "P009": {
+      "structure": "V + 고 싶지 않아요",
+      "examples": [
+        {
+          "text": "늦게까지 깨어 있고 싶지 않아요.",
+          "reading": "Neutgekkaji kkaeeo itgo sipji anayo."
+        },
+        {
+          "text": "혼자 가고 싶지 않아요.",
+          "reading": "Honja gago sipji anayo."
+        }
+      ]
+    },
+    "P010": {
+      "structure": "누가 V + 았/었으면 좋겠어요",
+      "examples": [
+        {
+          "text": "네가 일찍 왔으면 좋겠어요.",
+          "reading": "Nega iljjik wasseumyeon jokesseoyo."
+        },
+        {
+          "text": "아이들이 건강했으면 좋겠어요.",
+          "reading": "Aideuri geonganghaesseumyeon jokesseoyo."
+        }
+      ]
+    },
+    "P011": {
+      "structure": "V + (으)ㄹ 수 있어요",
+      "examples": [
+        {
+          "text": "일본어를 할 수 있어요.",
+          "reading": "Ilboneoreul hal su isseoyo."
+        },
+        {
+          "text": "수영할 수 있어요.",
+          "reading": "Suyeonghal su isseoyo."
+        }
+      ]
+    },
+    "P012": {
+      "structure": "V + (으)ㄹ 수 없어요",
+      "examples": [
+        {
+          "text": "오늘은 올 수 없어요.",
+          "reading": "Oneureun ol su eopseoyo."
+        },
+        {
+          "text": "잘 들을 수 없어요.",
+          "reading": "Jal deureul su eopseoyo."
+        }
+      ]
+    },
+    "P013": {
+      "structure": "V + (으)ㄹ 줄 알아요",
+      "examples": [
+        {
+          "text": "운전할 줄 알아요.",
+          "reading": "Unjeonhal jul arayo."
+        },
+        {
+          "text": "이 기계를 사용할 줄 알아요.",
+          "reading": "I gigyereul sayonghal jul arayo."
+        }
+      ]
+    },
+    "P014": {
+      "structure": "V + (으)ㄹ 줄 몰라요",
+      "examples": [
+        {
+          "text": "열 줄 몰라요.",
+          "reading": "Yeol jul mollayo."
+        },
+        {
+          "text": "수영할 줄 몰라요.",
+          "reading": "Suyeonghal jul mollayo."
+        }
+      ]
+    },
+    "P015": {
+      "structure": "V + 는 것을 잘해요",
+      "examples": [
+        {
+          "text": "요리를 잘해요.",
+          "reading": "Yorireul jalhaeyo."
+        },
+        {
+          "text": "그림을 잘 그려요.",
+          "reading": "Geurimeul jal geuryeoyo."
+        }
+      ]
+    },
+    "P016": {
+      "structure": "V + 는 것을 잘 못해요",
+      "examples": [
+        {
+          "text": "노래를 잘 못해요.",
+          "reading": "Noraereul jal mothaeyo."
+        },
+        {
+          "text": "축구를 잘 못해요.",
+          "reading": "Chukgureul jal mothaeyo."
+        }
+      ]
+    },
+    "P017": {
+      "structure": "V + 기 쉬워요",
+      "examples": [
+        {
+          "text": "이 단어는 외우기 쉬워요.",
+          "reading": "I daneoneun oeugi swiwoyo."
+        },
+        {
+          "text": "이 앱은 사용하기 쉬워요.",
+          "reading": "I aebeun sayonghagi swiwoyo."
+        }
+      ]
+    },
+    "P018": {
+      "structure": "V + 기 어려워요",
+      "examples": [
+        {
+          "text": "이 문장은 이해하기 어려워요.",
+          "reading": "I munjangeun ihaehagi eoryeowoyo."
+        },
+        {
+          "text": "이 단어는 발음하기 어려워요.",
+          "reading": "I daneoneun bareumhagi eoryeowoyo."
+        }
+      ]
+    },
+    "P019": {
+      "structure": "N 을/를 이해해요",
+      "examples": [
+        {
+          "text": "질문을 이해해요.",
+          "reading": "Jilmuneul ihaehaeyo."
+        },
+        {
+          "text": "무슨 뜻인지 이해해요.",
+          "reading": "Museun tteusinji ihaehaeyo."
+        }
+      ]
+    },
+    "P020": {
+      "structure": "V + (으)ㄹ 수 있어요?",
+      "examples": [
+        {
+          "text": "한국어를 읽을 수 있어요?",
+          "reading": "Hangugeoreul ilgeul su isseoyo?"
+        },
+        {
+          "text": "토요일에 일할 수 있어요?",
+          "reading": "Toyoire ilhal su isseoyo?"
+        }
+      ]
+    },
+    "P021": {
+      "structure": "V + (으)ㄴ 적이 있어요",
+      "examples": [
+        {
+          "text": "일본에 가 본 적이 있어요.",
+          "reading": "Ilbone ga bon jeogi isseoyo."
+        },
+        {
+          "text": "해외에서 일한 적이 있어요.",
+          "reading": "Haeoeeseo ilhan jeogi isseoyo."
+        }
+      ]
+    },
+    "P022": {
+      "structure": "V + (으)ㄴ 적이 없어요",
+      "examples": [
+        {
+          "text": "초밥을 먹어 본 적이 없어요.",
+          "reading": "Chobabeul meogeo bon jeogi eopseoyo."
+        },
+        {
+          "text": "비행기를 타 본 적이 없어요.",
+          "reading": "Bihaenggireul ta bon jeogi eopseoyo."
+        }
+      ]
+    },
+    "P023": {
+      "structure": "이미 V + 았/었어요",
+      "examples": [
+        {
+          "text": "이미 아침을 먹었어요.",
+          "reading": "Imi achimeul meogeosseoyo."
+        },
+        {
+          "text": "이미 이메일을 보냈어요.",
+          "reading": "Imi imeireul bonaesseoyo."
+        }
+      ]
+    },
+    "P024": {
+      "structure": "아직 V + 지 않았어요",
+      "examples": [
+        {
+          "text": "아직 저녁을 먹지 않았어요.",
+          "reading": "Ajik jeonyeogeul meokji anasseoyo."
+        },
+        {
+          "text": "아직 그 책을 읽지 않았어요.",
+          "reading": "Ajik geu chaegeul ikji anasseoyo."
+        }
+      ]
+    },
+    "P025": {
+      "structure": "V + 고 있어요",
+      "examples": [
+        {
+          "text": "일하고 있어요.",
+          "reading": "Ilhago isseoyo."
+        },
+        {
+          "text": "버스를 기다리고 있어요.",
+          "reading": "Beoseureul gidarigo isseoyo."
+        }
+      ]
+    },
+    "P026": {
+      "structure": "방금 V + 았/었어요",
+      "examples": [
+        {
+          "text": "방금 집에 왔어요.",
+          "reading": "Banggeum jibe wasseoyo."
+        },
+        {
+          "text": "방금 일어났어요.",
+          "reading": "Banggeum ireonasseoyo."
+        }
+      ]
+    },
+    "P027": {
+      "structure": "예전에는 자주 V + 았/었어요",
+      "examples": [
+        {
+          "text": "예전에는 자주 달렸어요.",
+          "reading": "Yejeoneneun jaju dallyeosseoyo."
+        },
+        {
+          "text": "예전에는 자주 걸어서 학교에 갔어요.",
+          "reading": "Yejeoneneun jaju georeoseo hakgyoe gasseoyo."
+        }
+      ]
+    },
+    "P028": {
+      "structure": "A + 기 전에, B",
+      "examples": [
+        {
+          "text": "먹기 전에 손을 씻어요.",
+          "reading": "Meokgi jeone soneul ssiseoyo."
+        },
+        {
+          "text": "자기 전에 이를 닦아요.",
+          "reading": "Jagi jeone ireul dakkayo."
+        }
+      ]
+    },
+    "P029": {
+      "structure": "A + (으)ㄴ 후에, B",
+      "examples": [
+        {
+          "text": "먹은 후에 산책해요.",
+          "reading": "Meogeun hue sanchaekhaeyo."
+        },
+        {
+          "text": "일이 끝난 후에 집에 가요.",
+          "reading": "Iri kkeunnan hue jibe gayo."
+        }
+      ]
+    },
+    "P030": {
+      "structure": "V + (으)ㄴ 지 + 기간 + 됐어요",
+      "examples": [
+        {
+          "text": "일본어를 공부한 지 2년 됐어요.",
+          "reading": "Ilboneoreul gongbuhan ji inyeon dwaesseoyo."
+        },
+        {
+          "text": "여기에서 산 지 3년 됐어요.",
+          "reading": "Yeogieseo san ji samnyeon dwaesseoyo."
+        }
+      ]
+    },
+    "P031": {
+      "structure": "V + 아/어 주세요",
+      "examples": [
+        {
+          "text": "잠깐 기다려 주세요.",
+          "reading": "Jamkkan gidaryeo juseyo."
+        },
+        {
+          "text": "앉아 주세요.",
+          "reading": "Anja juseyo."
+        }
+      ]
+    },
+    "P032": {
+      "structure": "V + 아/어 주실 수 있어요?",
+      "examples": [
+        {
+          "text": "문을 열어 주실 수 있어요?",
+          "reading": "Muneul yeoreo jusil su isseoyo?"
+        },
+        {
+          "text": "설명해 주실 수 있어요?",
+          "reading": "Seolmyeonghae jusil su isseoyo?"
+        }
+      ]
+    },
+    "P033": {
+      "structure": "V + 아/어도 돼요?",
+      "examples": [
+        {
+          "text": "사진을 찍어도 돼요?",
+          "reading": "Sajineul jjigeodo dwaeyo?"
+        },
+        {
+          "text": "여기 앉아도 돼요?",
+          "reading": "Yeogi anjado dwaeyo?"
+        }
+      ]
+    },
+    "P034": {
+      "structure": "제가 V + (으)ㄹ게요",
+      "examples": [
+        {
+          "text": "제가 도와줄게요.",
+          "reading": "Jega dowajulgeyo."
+        },
+        {
+          "text": "제가 확인할게요.",
+          "reading": "Jega hwaginhalgeyo."
+        }
+      ]
+    },
+    "P035": {
+      "structure": "같이 V + (으)ㅂ시다 / 아/어요",
+      "examples": [
+        {
+          "text": "같이 점심을 먹어요.",
+          "reading": "Gachi jeomsimeul meogeoyo."
+        },
+        {
+          "text": "같이 공부해요.",
+          "reading": "Gachi gongbuhaeyo."
+        }
+      ]
+    },
+    "P036": {
+      "structure": "같이 V + (으)ㄹ래요?",
+      "examples": [
+        {
+          "text": "같이 커피를 마실래요?",
+          "reading": "Gachi keopireul masillaeyo?"
+        },
+        {
+          "text": "같이 산책할래요?",
+          "reading": "Gachi sanchaekallaeyo?"
+        }
+      ]
+    },
+    "P037": {
+      "structure": "V + 지 마세요",
+      "examples": [
+        {
+          "text": "담배를 피우지 마세요.",
+          "reading": "Dambaereul piuji maseyo."
+        },
+        {
+          "text": "창문을 열지 마세요.",
+          "reading": "Changmuneul yeolji maseyo."
+        }
+      ]
+    },
+    "P038": {
+      "structure": "다시 한 번 V + 아/어 주세요",
+      "examples": [
+        {
+          "text": "다시 한 번 말해 주세요.",
+          "reading": "Dasi han beon malhae juseyo."
+        },
+        {
+          "text": "다시 한 번 설명해 주세요.",
+          "reading": "Dasi han beon seolmyeonghae juseyo."
+        }
+      ]
+    },
+    "P039": {
+      "structure": "제가 V + 아/어도 괜찮아요?",
+      "examples": [
+        {
+          "text": "제가 창문을 열어도 괜찮아요?",
+          "reading": "Jega changmuneul yeoreodo gwaenchanayo?"
+        },
+        {
+          "text": "제가 질문해도 괜찮아요?",
+          "reading": "Jega jilmunhaedo gwaenchanayo?"
+        }
+      ]
+    },
+    "P040": {
+      "structure": "제가 V + 아/어 드릴까요?",
+      "examples": [
+        {
+          "text": "제가 가방을 들어 드릴까요?",
+          "reading": "Jega gabangeul deureo deurilkkayo?"
+        },
+        {
+          "text": "제가 택시를 불러 드릴까요?",
+          "reading": "Jega taeksireul bulleo deurilkkayo?"
+        }
+      ]
+    },
+    "P041": {
+      "structure": "A + 아/어서, B",
+      "examples": [
+        {
+          "text": "비가 와서 집에 있어요.",
+          "reading": "Biga waseo jibe isseoyo."
+        },
+        {
+          "text": "피곤해서 쉬어요.",
+          "reading": "Pigonhaeseo swieoyo."
+        }
+      ]
+    },
+    "P042": {
+      "structure": "A. 그래서 B",
+      "examples": [
+        {
+          "text": "추워요. 그래서 코트를 입어요.",
+          "reading": "Chuwoyo. Geuraeseo koteureul ibeoyo."
+        },
+        {
+          "text": "배가 고파요. 그래서 밥을 먹어요.",
+          "reading": "Baega gopayo. Geuraeseo babeul meogeoyo."
+        }
+      ]
+    },
+    "P043": {
+      "structure": "그건 A + 때문이에요",
+      "examples": [
+        {
+          "text": "그건 늦게 잤기 때문이에요.",
+          "reading": "Geugeon neutge jatgi ttaemunieyo."
+        },
+        {
+          "text": "그건 시간이 없었기 때문이에요.",
+          "reading": "Geugeon sigani eopseotgi ttaemunieyo."
+        }
+      ]
+    },
+    "P044": {
+      "structure": "A 덕분에 B",
+      "examples": [
+        {
+          "text": "덕분에 일을 끝냈어요.",
+          "reading": "Deokbune ireul kkeunnaesseoyo."
+        },
+        {
+          "text": "선생님 덕분에 수업을 이해했어요.",
+          "reading": "Seonsaengnim deokbune sueobeul ihaehaesseoyo."
+        }
+      ]
+    },
+    "P045": {
+      "structure": "A 때문에 B",
+      "examples": [
+        {
+          "text": "눈 때문에 기차가 늦었어요.",
+          "reading": "Nun ttaemune gichaga neujeosseoyo."
+        },
+        {
+          "text": "교통 체증 때문에 늦었어요.",
+          "reading": "Gyotong chejeung ttaemune neujeosseoyo."
+        }
+      ]
+    },
+    "P046": {
+      "structure": "A + 지만, B",
+      "examples": [
+        {
+          "text": "바쁘지만 그래도 공부해요.",
+          "reading": "Bappeujiman geuraedo gongbuhaeyo."
+        },
+        {
+          "text": "비싸지만 마음에 들어요.",
+          "reading": "Bissajiman maeume deureoyo."
+        }
+      ]
+    },
+    "P047": {
+      "structure": "A 에도 불구하고 B",
+      "examples": [
+        {
+          "text": "비에도 불구하고 축구를 했어요.",
+          "reading": "Biedo bulguhago chukgureul haesseoyo."
+        },
+        {
+          "text": "어려움에도 불구하고 그녀는 계속했어요.",
+          "reading": "Eoryeoumedo bulguhago geunyeoneun gyesokhaesseoyo."
+        }
+      ]
+    },
+    "P048": {
+      "structure": "너무 A + 아/어서 B",
+      "examples": [
+        {
+          "text": "너무 기뻐서 울었어요.",
+          "reading": "Neomu gippeoseo ureosseoyo."
+        },
+        {
+          "text": "영화가 너무 슬퍼서 울었어요.",
+          "reading": "Yeonghwaga neomu seulpeoseo ureosseoyo."
+        }
+      ]
+    },
+    "P049": {
+      "structure": "너무 A + 아/어서 B + (으)ㄹ 수 없어요",
+      "examples": [
+        {
+          "text": "상자가 너무 무거워서 들 수 없어요.",
+          "reading": "Sangjaga neomu mugeowoseo deul su eopseoyo."
+        },
+        {
+          "text": "커피가 너무 뜨거워서 마실 수 없어요.",
+          "reading": "Keopiga neomu tteugeowoseo masil su eopseoyo."
+        }
+      ]
+    },
+    "P050": {
+      "structure": "그 결과, B",
+      "examples": [
+        {
+          "text": "매일 연습했어요. 그 결과 실력이 늘었어요.",
+          "reading": "Maeil yeonseuphaesseoyo. Geu gyeolgwa sillyeogi neureosseoyo."
+        },
+        {
+          "text": "열심히 일했어요. 그 결과 성공했어요.",
+          "reading": "Yeolsimhi ilhaesseoyo. Geu gyeolgwa seonggonghaesseoyo."
+        }
+      ]
+    },
+    "P051": {
+      "structure": "A + (으)면, B",
+      "examples": [
+        {
+          "text": "시간이 있으면 영어를 공부할 거예요.",
+          "reading": "Sigani isseumyeon yeongeoreul gongbuhal geoyeyo."
+        },
+        {
+          "text": "비가 오면 집에 있을 거예요.",
+          "reading": "Biga omyeon jibe isseul geoyeyo."
+        }
+      ]
+    },
+    "P052": {
+      "structure": "A + 지 않으면, B",
+      "examples": [
+        {
+          "text": "연습하지 않으면 실력이 늘지 않아요.",
+          "reading": "Yeonseuphaji aneumyeon sillyeogi neulji anayo."
+        },
+        {
+          "text": "서두르지 않으면 늦을 거예요.",
+          "reading": "Seodureuji aneumyeon neujeul geoyeyo."
+        }
+      ]
+    },
+    "P053": {
+      "structure": "A + 아/어도, B",
+      "examples": [
+        {
+          "text": "비가 와도 갈 거예요.",
+          "reading": "Biga wado gal geoyeyo."
+        },
+        {
+          "text": "어려워도 해 볼 거예요.",
+          "reading": "Eoryeowodo hae bol geoyeyo."
+        }
+      ]
+    },
+    "P054": {
+      "structure": "A + (으)ㄹ 때마다, B",
+      "examples": [
+        {
+          "text": "이 노래를 들을 때마다 고향이 그리워요.",
+          "reading": "I noraereul deureul ttaemada gohyangi geuriwoyo."
+        },
+        {
+          "text": "그녀를 만날 때마다 기분이 좋아요.",
+          "reading": "Geunyeoreul mannal ttaemada gibuni joayo."
+        }
+      ]
+    },
+    "P055": {
+      "structure": "A + 기만 하면 B",
+      "examples": [
+        {
+          "text": "연습하기만 하면 실력이 늘어요.",
+          "reading": "Yeonseuphagiman hamyeon sillyeogi neureoyo."
+        },
+        {
+          "text": "와 주기만 하면 기쁠 거예요.",
+          "reading": "Wa jugiman hamyeon gippeul geoyeyo."
+        }
+      ]
+    },
+    "P056": {
+      "structure": "A + (으)ㄹ까 봐 B",
+      "examples": [
+        {
+          "text": "비가 올까 봐 우산을 가져가요.",
+          "reading": "Biga olkka bwa usaneul gajyeogayo."
+        },
+        {
+          "text": "추울까 봐 겉옷을 가져가요.",
+          "reading": "Chuulkka bwa geodeoseul gajyeogayo."
+        }
+      ]
+    },
+    "P057": {
+      "structure": "A + 았/었으면 좋겠어요",
+      "examples": [
+        {
+          "text": "시간이 더 있었으면 좋겠어요.",
+          "reading": "Sigani deo isseosseumyeon jokesseoyo."
+        },
+        {
+          "text": "가족 가까이에 살았으면 좋겠어요.",
+          "reading": "Gajok gakkaie sarasseumyeon jokesseoyo."
+        }
+      ]
+    },
+    "P058": {
+      "structure": "A + 든 말든, B",
+      "examples": [
+        {
+          "text": "그가 오든 말든 저는 갈 거예요.",
+          "reading": "Geuga odeun maldeun jeoneun gal geoyeyo."
+        },
+        {
+          "text": "이기든 지든 즐거울 거예요.",
+          "reading": "Igideun jideun jeulgeoul geoyeyo."
+        }
+      ]
+    },
+    "P059": {
+      "structure": "N 에 따라 달라요",
+      "examples": [
+        {
+          "text": "날씨에 따라 달라요.",
+          "reading": "Nalssie ttara dallayo."
+        },
+        {
+          "text": "가격에 따라 달라요.",
+          "reading": "Gagyeoge ttara dallayo."
+        }
+      ]
+    },
+    "P060": {
+      "structure": "A + (으)면 어떡해요?",
+      "examples": [
+        {
+          "text": "늦으면 어떡해요?",
+          "reading": "Neujeumyeon eotteokhaeyo?"
+        },
+        {
+          "text": "내일 비가 오면 어떡해요?",
+          "reading": "Naeil biga omyeon eotteokhaeyo?"
+        }
+      ]
+    },
+    "P061": {
+      "structure": "A 는 B 보다 더 + 형용사",
+      "examples": [
+        {
+          "text": "오늘은 어제보다 더 더워요.",
+          "reading": "Oneureun eojeboda deo deowoyo."
+        },
+        {
+          "text": "기차는 버스보다 더 빨라요.",
+          "reading": "Gichaneun beoseuboda deo ppallayo."
+        }
+      ]
+    },
+    "P062": {
+      "structure": "A 는 B 보다 N 이/가 적어요",
+      "examples": [
+        {
+          "text": "저는 당신보다 시간이 적어요.",
+          "reading": "Jeoneun dangsinboda sigani jeogeoyo."
+        },
+        {
+          "text": "이 반은 저 반보다 학생이 적어요.",
+          "reading": "I baneun jeo banboda haksaengi jeogeoyo."
+        }
+      ]
+    },
+    "P063": {
+      "structure": "A 는 B 만큼 + 형용사",
+      "examples": [
+        {
+          "text": "저는 형만큼 키가 커요.",
+          "reading": "Jeoneun hyeongmankeum kiga keoyo."
+        },
+        {
+          "text": "이 방은 저 방만큼 넓어요.",
+          "reading": "I bangeun jeo bangmankeum neolbeoyo."
+        }
+      ]
+    },
+    "P064": {
+      "structure": "A 는 B 만큼 ... 지 않아요",
+      "examples": [
+        {
+          "text": "오늘은 어제만큼 춥지 않아요.",
+          "reading": "Oneureun eojemankeum chupji anayo."
+        },
+        {
+          "text": "이 영화는 저 영화만큼 재미있지 않아요.",
+          "reading": "I yeonghwaneun jeo yeonghwamankeum jaemiitji anayo."
+        }
+      ]
+    },
+    "P065": {
+      "structure": "A 가/이 가장 + 형용사",
+      "examples": [
+        {
+          "text": "이게 가장 쉬운 방법이에요.",
+          "reading": "Ige gajang swiun bangbeobieyo."
+        },
+        {
+          "text": "8월이 가장 더워요.",
+          "reading": "Palwori gajang deowoyo."
+        }
+      ]
+    },
+    "P066": {
+      "structure": "A 는 B 와/과 같아요",
+      "examples": [
+        {
+          "text": "제 의견은 당신의 의견과 같아요.",
+          "reading": "Je uigyeoneun dangsinui uigyeongwa gatayo."
+        },
+        {
+          "text": "두 가지의 가격은 같아요.",
+          "reading": "Du gajiui gagyeogeun gatayo."
+        }
+      ]
+    },
+    "P067": {
+      "structure": "A 는 B 와/과 달라요",
+      "examples": [
+        {
+          "text": "제 의견은 당신의 의견과 달라요.",
+          "reading": "Je uigyeoneun dangsinui uigyeongwa dallayo."
+        },
+        {
+          "text": "여기 기후는 고향과 달라요.",
+          "reading": "Yeogi gihuneun gohyanggwa dallayo."
+        }
+      ]
+    },
+    "P068": {
+      "structure": "생각보다 더 + 형용사",
+      "examples": [
+        {
+          "text": "시험은 생각보다 쉬웠어요.",
+          "reading": "Siheomeun saenggakboda swiwosseoyo."
+        },
+        {
+          "text": "음식은 생각보다 맛있었어요.",
+          "reading": "Eumsigeun saenggakboda masisseosseoyo."
+        }
+      ]
+    },
+    "P069": {
+      "structure": "A + (으)ㄹ수록 B",
+      "examples": [
+        {
+          "text": "공부할수록 더 잘 이해해요.",
+          "reading": "Gongbuhalsurok deo jal ihaehaeyo."
+        },
+        {
+          "text": "연습할수록 더 잘하게 돼요.",
+          "reading": "Yeonseuphalsurok deo jalhage dwaeyo."
+        }
+      ]
+    },
+    "P070": {
+      "structure": "A 와/과 B 중 어느 것이 더 ...?",
+      "examples": [
+        {
+          "text": "차와 커피 중 어느 것이 더 좋아요?",
+          "reading": "Chawa keopi jung eoneu geosi deo joayo?"
+        },
+        {
+          "text": "버스와 기차 중 어느 것이 더 빨라요?",
+          "reading": "Beoseuwa gicha jung eoneu geosi deo ppallayo?"
+        }
+      ]
+    },
+    "P071": {
+      "structure": "V + 아/어야 해요",
+      "examples": [
+        {
+          "text": "열심히 공부해야 해요.",
+          "reading": "Yeolsimhi gongbuhaeya haeyo."
+        },
+        {
+          "text": "약속을 지켜야 해요.",
+          "reading": "Yaksogeul jikyeoya haeyo."
+        }
+      ]
+    },
+    "P072": {
+      "structure": "V + 아/어야 해요",
+      "examples": [
+        {
+          "text": "내일 일찍 일어나야 해요.",
+          "reading": "Naeil iljjik ireonaeya haeyo."
+        },
+        {
+          "text": "오늘 보고서를 제출해야 해요.",
+          "reading": "Oneul bogoseoreul jechulhaeya haeyo."
+        }
+      ]
+    },
+    "P073": {
+      "structure": "V + 지 않아도 돼요",
+      "examples": [
+        {
+          "text": "서두르지 않아도 돼요.",
+          "reading": "Seodureuji anado dwaeyo."
+        },
+        {
+          "text": "내일 오지 않아도 돼요.",
+          "reading": "Naeil oji anado dwaeyo."
+        }
+      ]
+    },
+    "P074": {
+      "structure": "V + (으)면 안 돼요",
+      "examples": [
+        {
+          "text": "여기에 주차하면 안 돼요.",
+          "reading": "Yeogie juchahamyeon an dwaeyo."
+        },
+        {
+          "text": "이 방에 들어가면 안 돼요.",
+          "reading": "I bange deureogamyeon an dwaeyo."
+        }
+      ]
+    },
+    "P075": {
+      "structure": "V + 는 게 좋아요",
+      "examples": [
+        {
+          "text": "쉬는 게 좋아요.",
+          "reading": "Swineun ge joayo."
+        },
+        {
+          "text": "그와 이야기하는 게 좋아요.",
+          "reading": "Geuwa iyagihaneun ge joayo."
+        }
+      ]
+    },
+    "P076": {
+      "structure": "V + 지 않는 게 좋아요",
+      "examples": [
+        {
+          "text": "늦게까지 깨어 있지 않는 게 좋아요.",
+          "reading": "Neutgekkaji kkaeeo itji anneun ge joayo."
+        },
+        {
+          "text": "포기하지 않는 게 좋아요.",
+          "reading": "Pogihaji anneun ge joayo."
+        }
+      ]
+    },
+    "P077": {
+      "structure": "V + 는 게 낫겠어요",
+      "examples": [
+        {
+          "text": "지금 바로 가는 게 낫겠어요.",
+          "reading": "Jigeum baro ganeun ge natgesseoyo."
+        },
+        {
+          "text": "먼저 전화하는 게 낫겠어요.",
+          "reading": "Meonjeo jeonhwahaneun ge natgesseoyo."
+        }
+      ]
+    },
+    "P078": {
+      "structure": "V + (으)ㄹ 필요가 있어요",
+      "examples": [
+        {
+          "text": "자료를 확인할 필요가 있어요.",
+          "reading": "Jaryoreul hwaginhal piryoga isseoyo."
+        },
+        {
+          "text": "더 연습할 필요가 있어요.",
+          "reading": "Deo yeonseuphal piryoga isseoyo."
+        }
+      ]
+    },
+    "P079": {
+      "structure": "V + (으)려고 노력해요",
+      "examples": [
+        {
+          "text": "매일 공부하려고 노력해요.",
+          "reading": "Maeil gongbuharyeogo noryeokhaeyo."
+        },
+        {
+          "text": "일찍 일어나려고 노력해요.",
+          "reading": "Iljjik ireonaeryeogo noryeokhaeyo."
+        }
+      ]
+    },
+    "P080": {
+      "structure": "잊지 말고 V + 아/어 주세요",
+      "examples": [
+        {
+          "text": "잊지 말고 전화해 주세요.",
+          "reading": "Itji malgo jeonhwahae juseyo."
+        },
+        {
+          "text": "잊지 말고 열쇠를 가져가세요.",
+          "reading": "Itji malgo yeolsoereul gajyeogaseyo."
+        }
+      ]
+    },
+    "P081": {
+      "structure": "A + 다고 생각해요",
+      "examples": [
+        {
+          "text": "이것은 좋은 생각이라고 생각해요.",
+          "reading": "Igeoseun joeun saenggagirago saenggakhaeyo."
+        },
+        {
+          "text": "그가 맞다고 생각해요.",
+          "reading": "Geuga matdago saenggakhaeyo."
+        }
+      ]
+    },
+    "P082": {
+      "structure": "A + 다고 생각하지 않아요",
+      "examples": [
+        {
+          "text": "이것이 어렵다고 생각하지 않아요.",
+          "reading": "Igeosi eoryeopdago saenggakhaji anayo."
+        },
+        {
+          "text": "그가 올 거라고 생각하지 않아요.",
+          "reading": "Geuga ol georago saenggakhaji anayo."
+        }
+      ]
+    },
+    "P083": {
+      "structure": "A + 았/었으면 좋겠어요",
+      "examples": [
+        {
+          "text": "내일 날씨가 맑았으면 좋겠어요.",
+          "reading": "Naeil nalssiga malgasseumyeon jokesseoyo."
+        },
+        {
+          "text": "성공했으면 좋겠어요.",
+          "reading": "Seonggonghaesseumyeon jokesseoyo."
+        }
+      ]
+    },
+    "P084": {
+      "structure": "A + (으)ㄹ까 봐 두려워요",
+      "examples": [
+        {
+          "text": "실수할까 봐 두려워요.",
+          "reading": "Silsuhalkka bwa duryeowoyo."
+        },
+        {
+          "text": "길을 잃을까 봐 두려워요.",
+          "reading": "Gireul ireulkka bwa duryeowoyo."
+        }
+      ]
+    },
+    "P085": {
+      "structure": "A + 아/어서 기뻐요",
+      "examples": [
+        {
+          "text": "만나서 기뻐요.",
+          "reading": "Mannaseo gippeoyo."
+        },
+        {
+          "text": "시험에 합격해서 기뻐요.",
+          "reading": "Siheome hapgyeokhaeseo gippeoyo."
+        }
+      ]
+    },
+    "P086": {
+      "structure": "A + 아/어서 죄송해요",
+      "examples": [
+        {
+          "text": "늦어서 죄송해요.",
+          "reading": "Neujeoseo joesonghaeyo."
+        },
+        {
+          "text": "방해해서 죄송해요.",
+          "reading": "Banghaehaeseo joesonghaeyo."
+        }
+      ]
+    },
+    "P087": {
+      "structure": "A + 아/어서 놀랐어요",
+      "examples": [
+        {
+          "text": "가격이 이렇게 높아서 놀랐어요.",
+          "reading": "Gagyeogi ireoke nopaseo nollasseoyo."
+        },
+        {
+          "text": "여기에서 그를 만나서 놀랐어요.",
+          "reading": "Yeogieseo geureul mannaseo nollasseoyo."
+        }
+      ]
+    },
+    "P088": {
+      "structure": "N 이/가 걱정돼요",
+      "examples": [
+        {
+          "text": "시험이 걱정돼요.",
+          "reading": "Siheomi geokjeongdwaeyo."
+        },
+        {
+          "text": "가족이 걱정돼요.",
+          "reading": "Gajogi geokjeongdwaeyo."
+        }
+      ]
+    },
+    "P089": {
+      "structure": "A + (으)ㄹ 거라고 확신해요",
+      "examples": [
+        {
+          "text": "잘할 거라고 확신해요.",
+          "reading": "Jalhal georago hwaksinhaeyo."
+        },
+        {
+          "text": "그가 돌아올 거라고 확신해요.",
+          "reading": "Geuga doraol georago hwaksinhaeyo."
+        }
+      ]
+    },
+    "P090": {
+      "structure": "아마 A + (으)ㄹ 거예요",
+      "examples": [
+        {
+          "text": "아마 내일 비가 올 거예요.",
+          "reading": "Ama naeil biga ol geoyeyo."
+        },
+        {
+          "text": "아마 바쁠 거예요.",
+          "reading": "Ama bappeul geoyeyo."
+        }
+      ]
+    },
+    "P091": {
+      "structure": "이제 V + (으)ㄹ 거예요",
+      "examples": [
+        {
+          "text": "이제 쇼핑하러 갈 거예요.",
+          "reading": "Ije syopinghareo gal geoyeyo."
+        },
+        {
+          "text": "이제 저녁을 만들 거예요.",
+          "reading": "Ije jeonyeogeul mandeul geoyeyo."
+        }
+      ]
+    },
+    "P092": {
+      "structure": "V + (으)ㄹ 계획이에요",
+      "examples": [
+        {
+          "text": "다음 달에 여행할 계획이에요.",
+          "reading": "Daeum dare yeohaenghal gyehoegieyo."
+        },
+        {
+          "text": "프랑스어를 공부할 계획이에요.",
+          "reading": "Peurangseueoreul gongbuhal gyehoegieyo."
+        }
+      ]
+    },
+    "P093": {
+      "structure": "V + (으)려고 해요",
+      "examples": [
+        {
+          "text": "돈을 모으려고 해요.",
+          "reading": "Doneul moeuryeogo haeyo."
+        },
+        {
+          "text": "외국어를 하나 더 공부하려고 해요.",
+          "reading": "Oegugeoreul hana deo gongbuharyeogo haeyo."
+        }
+      ]
+    },
+    "P094": {
+      "structure": "V + 기로 했어요",
+      "examples": [
+        {
+          "text": "영어를 공부하기로 했어요.",
+          "reading": "Yeongeoreul gongbuhagiro haesseoyo."
+        },
+        {
+          "text": "매일 걷기로 했어요.",
+          "reading": "Maeil geotgiro haesseoyo."
+        }
+      ]
+    },
+    "P095": {
+      "structure": "N 이/가 되고 싶어요",
+      "examples": [
+        {
+          "text": "엔지니어가 되고 싶어요.",
+          "reading": "Enjinieoga doego sipeoyo."
+        },
+        {
+          "text": "선생님이 되고 싶어요.",
+          "reading": "Seonsaengnimi doego sipeoyo."
+        }
+      ]
+    },
+    "P096": {
+      "structure": "A + 기 위해서, B",
+      "examples": [
+        {
+          "text": "일본어를 공부하기 위해서 매일 책을 읽어요.",
+          "reading": "Ilboneoreul gongbuhagi wihaeseo maeil chaegeul ilgeoyo."
+        },
+        {
+          "text": "돈을 모으기 위해서 집에서 요리해요.",
+          "reading": "Doneul moeugi wihaeseo jibeseo yorihaeyo."
+        }
+      ]
+    },
+    "P097": {
+      "structure": "V + (으)ㄹ게요",
+      "examples": [
+        {
+          "text": "나중에 전화할게요.",
+          "reading": "Najunge jeonhwahalgeyo."
+        },
+        {
+          "text": "이메일을 보낼게요.",
+          "reading": "Imeireul bonaelgeyo."
+        }
+      ]
+    },
+    "P098": {
+      "structure": "N 을/를 기대하고 있어요",
+      "examples": [
+        {
+          "text": "여행을 기대하고 있어요.",
+          "reading": "Yeohaengeul gidaehago isseoyo."
+        },
+        {
+          "text": "만날 날을 기대하고 있어요.",
+          "reading": "Mannal nareul gidaehago isseoyo."
+        }
+      ]
+    },
+    "P099": {
+      "structure": "V + (으)ㄹ 것을 약속해요",
+      "examples": [
+        {
+          "text": "제시간에 올 것을 약속해요.",
+          "reading": "Jesigane ol geoseul yaksokhaeyo."
+        },
+        {
+          "text": "비밀을 지킬 것을 약속해요.",
+          "reading": "Bimireul jikil geoseul yaksokhaeyo."
+        }
+      ]
+    },
+    "P100": {
+      "structure": "꼭 V + (으)ㄹ 거예요",
+      "examples": [
+        {
+          "text": "꼭 목표를 이룰 거예요.",
+          "reading": "Kkok mokpyoreul irul geoyeyo."
+        },
+        {
+          "text": "절대 포기하지 않을 거예요.",
+          "reading": "Jeoldae pogihaji aneul geoyeyo."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,1306 @@
+{
+  "version": 1,
+  "language": "ja",
+  "patterns": {
+    "P001": {
+      "structure": "Vます (bỏ ます) + たいです",
+      "examples": [
+        {
+          "text": "外国語を勉強したいです。",
+          "reading": "Gaikokugo o benkyō shitai desu."
+        },
+        {
+          "text": "家に帰りたいです。",
+          "reading": "Ie ni kaeritai desu."
+        }
+      ]
+    },
+    "P002": {
+      "structure": "Vる + のが好きです",
+      "examples": [
+        {
+          "text": "料理をするのが好きです。",
+          "reading": "Ryōri o suru no ga suki desu."
+        },
+        {
+          "text": "音楽を聴くのが好きです。",
+          "reading": "Ongaku o kiku no ga suki desu."
+        }
+      ]
+    },
+    "P003": {
+      "structure": "N が大好きです",
+      "examples": [
+        {
+          "text": "猫が大好きです。",
+          "reading": "Neko ga daisuki desu."
+        },
+        {
+          "text": "コーヒーが大好きです。",
+          "reading": "Kōhī ga daisuki desu."
+        }
+      ]
+    },
+    "P004": {
+      "structure": "Vる + のは好きではありません",
+      "examples": [
+        {
+          "text": "待つのは好きではありません。",
+          "reading": "Matsu no wa suki de wa arimasen."
+        },
+        {
+          "text": "うそをつくのは好きではありません。",
+          "reading": "Uso o tsuku no wa suki de wa arimasen."
+        }
+      ]
+    },
+    "P005": {
+      "structure": "B より A のほうが好きです",
+      "examples": [
+        {
+          "text": "コーヒーよりお茶のほうが好きです。",
+          "reading": "Kōhī yori ocha no hō ga suki desu."
+        },
+        {
+          "text": "夏より秋のほうが好きです。",
+          "reading": "Natsu yori aki no hō ga suki desu."
+        }
+      ]
+    },
+    "P006": {
+      "structure": "Vて + みたいです",
+      "examples": [
+        {
+          "text": "すしを作ってみたいです。",
+          "reading": "Sushi o tsukutte mitai desu."
+        },
+        {
+          "text": "自転車に乗ってみたいです。",
+          "reading": "Jitensha ni notte mitai desu."
+        }
+      ]
+    },
+    "P007": {
+      "structure": "N が欲しいです",
+      "examples": [
+        {
+          "text": "自転車が欲しいです。",
+          "reading": "Jitensha ga hoshii desu."
+        },
+        {
+          "text": "新しいパソコンが欲しいです。",
+          "reading": "Atarashii pasokon ga hoshii desu."
+        }
+      ]
+    },
+    "P008": {
+      "structure": "N に興味があります",
+      "examples": [
+        {
+          "text": "歴史に興味があります。",
+          "reading": "Rekishi ni kyōmi ga arimasu."
+        },
+        {
+          "text": "技術に興味があります。",
+          "reading": "Gijutsu ni kyōmi ga arimasu."
+        }
+      ]
+    },
+    "P009": {
+      "structure": "Vます (bỏ ます) + たくないです",
+      "examples": [
+        {
+          "text": "夜更かししたくないです。",
+          "reading": "Yofukashi shitakunai desu."
+        },
+        {
+          "text": "一人で行きたくないです。",
+          "reading": "Hitori de ikitakunai desu."
+        }
+      ]
+    },
+    "P010": {
+      "structure": "人 に Vて + ほしいです",
+      "examples": [
+        {
+          "text": "早く来てほしいです。",
+          "reading": "Hayaku kite hoshii desu."
+        },
+        {
+          "text": "子どもたちに元気でいてほしいです。",
+          "reading": "Kodomo-tachi ni genki de ite hoshii desu."
+        }
+      ]
+    },
+    "P011": {
+      "structure": "Vる + ことができます",
+      "examples": [
+        {
+          "text": "日本語を話すことができます。",
+          "reading": "Nihongo o hanasu koto ga dekimasu."
+        },
+        {
+          "text": "泳ぐことができます。",
+          "reading": "Oyogu koto ga dekimasu."
+        }
+      ]
+    },
+    "P012": {
+      "structure": "Vる + ことができません",
+      "examples": [
+        {
+          "text": "今日は来ることができません。",
+          "reading": "Kyō wa kuru koto ga dekimasen."
+        },
+        {
+          "text": "よく聞き取れません。",
+          "reading": "Yoku kikitoremasen."
+        }
+      ]
+    },
+    "P013": {
+      "structure": "Vます (bỏ ます) + 方 を知っています / N の仕方",
+      "examples": [
+        {
+          "text": "車の運転の仕方を知っています。",
+          "reading": "Kuruma no unten no shikata o shitte imasu."
+        },
+        {
+          "text": "この機械の使い方を知っています。",
+          "reading": "Kono kikai no tsukaikata o shitte imasu."
+        }
+      ]
+    },
+    "P014": {
+      "structure": "Vます (bỏ ます) + 方 が分かりません",
+      "examples": [
+        {
+          "text": "開け方が分かりません。",
+          "reading": "Akekata ga wakarimasen."
+        },
+        {
+          "text": "泳ぎ方が分かりません。",
+          "reading": "Oyogikata ga wakarimasen."
+        }
+      ]
+    },
+    "P015": {
+      "structure": "Vる + のが得意です",
+      "examples": [
+        {
+          "text": "料理をするのが得意です。",
+          "reading": "Ryōri o suru no ga tokui desu."
+        },
+        {
+          "text": "絵を描くのが得意です。",
+          "reading": "E o kaku no ga tokui desu."
+        }
+      ]
+    },
+    "P016": {
+      "structure": "Vる + のが苦手です",
+      "examples": [
+        {
+          "text": "歌うのが苦手です。",
+          "reading": "Utau no ga nigate desu."
+        },
+        {
+          "text": "サッカーをするのが苦手です。",
+          "reading": "Sakkā o suru no ga nigate desu."
+        }
+      ]
+    },
+    "P017": {
+      "structure": "Vます (bỏ ます) + やすいです",
+      "examples": [
+        {
+          "text": "この単語は覚えやすいです。",
+          "reading": "Kono tango wa oboeyasui desu."
+        },
+        {
+          "text": "このアプリは使いやすいです。",
+          "reading": "Kono apuri wa tsukaiyasui desu."
+        }
+      ]
+    },
+    "P018": {
+      "structure": "Vます (bỏ ます) + にくいです",
+      "examples": [
+        {
+          "text": "この文は分かりにくいです。",
+          "reading": "Kono bun wa wakarinikui desu."
+        },
+        {
+          "text": "この単語は発音しにくいです。",
+          "reading": "Kono tango wa hatsuon shinikui desu."
+        }
+      ]
+    },
+    "P019": {
+      "structure": "N が分かります",
+      "examples": [
+        {
+          "text": "質問が分かります。",
+          "reading": "Shitsumon ga wakarimasu."
+        },
+        {
+          "text": "あなたの言いたいことが分かります。",
+          "reading": "Anata no iitai koto ga wakarimasu."
+        }
+      ]
+    },
+    "P020": {
+      "structure": "Vる + ことができますか",
+      "examples": [
+        {
+          "text": "韓国語を読むことができますか。",
+          "reading": "Kankokugo o yomu koto ga dekimasu ka."
+        },
+        {
+          "text": "土曜日に働くことができますか。",
+          "reading": "Doyōbi ni hataraku koto ga dekimasu ka."
+        }
+      ]
+    },
+    "P021": {
+      "structure": "Vた + ことがあります",
+      "examples": [
+        {
+          "text": "日本に行ったことがあります。",
+          "reading": "Nihon ni itta koto ga arimasu."
+        },
+        {
+          "text": "海外で働いたことがあります。",
+          "reading": "Kaigai de hataraita koto ga arimasu."
+        }
+      ]
+    },
+    "P022": {
+      "structure": "Vた + ことがありません",
+      "examples": [
+        {
+          "text": "すしを食べたことがありません。",
+          "reading": "Sushi o tabeta koto ga arimasen."
+        },
+        {
+          "text": "飛行機に乗ったことがありません。",
+          "reading": "Hikōki ni notta koto ga arimasen."
+        }
+      ]
+    },
+    "P023": {
+      "structure": "もう Vました",
+      "examples": [
+        {
+          "text": "もう朝ご飯を食べました。",
+          "reading": "Mō asagohan o tabemashita."
+        },
+        {
+          "text": "もうメールを送りました。",
+          "reading": "Mō mēru o okurimashita."
+        }
+      ]
+    },
+    "P024": {
+      "structure": "まだ Vていません",
+      "examples": [
+        {
+          "text": "まだ晩ご飯を食べていません。",
+          "reading": "Mada bangohan o tabete imasen."
+        },
+        {
+          "text": "まだその本を読んでいません。",
+          "reading": "Mada sono hon o yonde imasen."
+        }
+      ]
+    },
+    "P025": {
+      "structure": "Vて + います",
+      "examples": [
+        {
+          "text": "仕事をしています。",
+          "reading": "Shigoto o shite imasu."
+        },
+        {
+          "text": "バスを待っています。",
+          "reading": "Basu o matte imasu."
+        }
+      ]
+    },
+    "P026": {
+      "structure": "Vた + ばかりです",
+      "examples": [
+        {
+          "text": "家に帰ったばかりです。",
+          "reading": "Ie ni kaetta bakari desu."
+        },
+        {
+          "text": "起きたばかりです。",
+          "reading": "Okita bakari desu."
+        }
+      ]
+    },
+    "P027": {
+      "structure": "以前はよく Vていました",
+      "examples": [
+        {
+          "text": "以前はよく走っていました。",
+          "reading": "Izen wa yoku hashitte imashita."
+        },
+        {
+          "text": "以前はよく歩いて学校に行っていました。",
+          "reading": "Izen wa yoku aruite gakkō ni itte imashita."
+        }
+      ]
+    },
+    "P028": {
+      "structure": "Aる 前に、B",
+      "examples": [
+        {
+          "text": "食べる前に手を洗います。",
+          "reading": "Taberu mae ni te o araimasu."
+        },
+        {
+          "text": "寝る前に歯を磨きます。",
+          "reading": "Neru mae ni ha o migakimasu."
+        }
+      ]
+    },
+    "P029": {
+      "structure": "Aた 後で、B",
+      "examples": [
+        {
+          "text": "食事をした後で、散歩します。",
+          "reading": "Shokuji o shita ato de, sanpo shimasu."
+        },
+        {
+          "text": "仕事が終わった後で、家に帰ります。",
+          "reading": "Shigoto ga owatta ato de, ie ni kaerimasu."
+        }
+      ]
+    },
+    "P030": {
+      "structure": "期間 + Vています",
+      "examples": [
+        {
+          "text": "二年間、日本語を勉強しています。",
+          "reading": "Ninenkan, Nihongo o benkyō shite imasu."
+        },
+        {
+          "text": "三年間、ここに住んでいます。",
+          "reading": "Sannenkan, koko ni sunde imasu."
+        }
+      ]
+    },
+    "P031": {
+      "structure": "Vて + ください",
+      "examples": [
+        {
+          "text": "少し待ってください。",
+          "reading": "Sukoshi matte kudasai."
+        },
+        {
+          "text": "座ってください。",
+          "reading": "Suwatte kudasai."
+        }
+      ]
+    },
+    "P032": {
+      "structure": "Vて + もらえますか",
+      "examples": [
+        {
+          "text": "ドアを開けてもらえますか。",
+          "reading": "Doa o akete moraemasu ka."
+        },
+        {
+          "text": "説明してもらえますか。",
+          "reading": "Setsumei shite moraemasu ka."
+        }
+      ]
+    },
+    "P033": {
+      "structure": "Vて + もいいですか",
+      "examples": [
+        {
+          "text": "写真を撮ってもいいですか。",
+          "reading": "Shashin o totte mo ii desu ka."
+        },
+        {
+          "text": "ここに座ってもいいですか。",
+          "reading": "Koko ni suwatte mo ii desu ka."
+        }
+      ]
+    },
+    "P034": {
+      "structure": "私が Vます",
+      "examples": [
+        {
+          "text": "私が手伝います。",
+          "reading": "Watashi ga tetsudaimasu."
+        },
+        {
+          "text": "私が確認します。",
+          "reading": "Watashi ga kakunin shimasu."
+        }
+      ]
+    },
+    "P035": {
+      "structure": "一緒に Vましょう",
+      "examples": [
+        {
+          "text": "一緒に昼ご飯を食べましょう。",
+          "reading": "Issho ni hirugohan o tabemashō."
+        },
+        {
+          "text": "一緒に勉強しましょう。",
+          "reading": "Issho ni benkyō shimashō."
+        }
+      ]
+    },
+    "P036": {
+      "structure": "一緒に Vませんか",
+      "examples": [
+        {
+          "text": "一緒にコーヒーを飲みませんか。",
+          "reading": "Issho ni kōhī o nomimasen ka."
+        },
+        {
+          "text": "一緒に散歩しませんか。",
+          "reading": "Issho ni sanpo shimasen ka."
+        }
+      ]
+    },
+    "P037": {
+      "structure": "Vない + でください",
+      "examples": [
+        {
+          "text": "たばこを吸わないでください。",
+          "reading": "Tabako o suwanaide kudasai."
+        },
+        {
+          "text": "窓を開けないでください。",
+          "reading": "Mado o akenaide kudasai."
+        }
+      ]
+    },
+    "P038": {
+      "structure": "もう一度 Vてください",
+      "examples": [
+        {
+          "text": "もう一度言ってください。",
+          "reading": "Mō ichido itte kudasai."
+        },
+        {
+          "text": "もう一度説明してください。",
+          "reading": "Mō ichido setsumei shite kudasai."
+        }
+      ]
+    },
+    "P039": {
+      "structure": "Vて + も構いませんか",
+      "examples": [
+        {
+          "text": "窓を開けても構いませんか。",
+          "reading": "Mado o akete mo kamaimasen ka."
+        },
+        {
+          "text": "質問しても構いませんか。",
+          "reading": "Shitsumon shite mo kamaimasen ka."
+        }
+      ]
+    },
+    "P040": {
+      "structure": "Vましょうか",
+      "examples": [
+        {
+          "text": "荷物を持ちましょうか。",
+          "reading": "Nimotsu o mochimashō ka."
+        },
+        {
+          "text": "タクシーを呼びましょうか。",
+          "reading": "Takushī o yobimashō ka."
+        }
+      ]
+    },
+    "P041": {
+      "structure": "A から、B",
+      "examples": [
+        {
+          "text": "雨が降っているから、家にいます。",
+          "reading": "Ame ga futte iru kara, ie ni imasu."
+        },
+        {
+          "text": "疲れたから、休みます。",
+          "reading": "Tsukareta kara, yasumimasu."
+        }
+      ]
+    },
+    "P042": {
+      "structure": "A。だから B",
+      "examples": [
+        {
+          "text": "寒いです。だからコートを着ます。",
+          "reading": "Samui desu. Dakara kōto o kimasu."
+        },
+        {
+          "text": "お腹がすきました。だからご飯を食べます。",
+          "reading": "Onaka ga sukimashita. Dakara gohan o tabemasu."
+        }
+      ]
+    },
+    "P043": {
+      "structure": "それは A からです",
+      "examples": [
+        {
+          "text": "それは寝るのが遅かったからです。",
+          "reading": "Sore wa neru no ga osokatta kara desu."
+        },
+        {
+          "text": "それは時間がなかったからです。",
+          "reading": "Sore wa jikan ga nakatta kara desu."
+        }
+      ]
+    },
+    "P044": {
+      "structure": "A のおかげで、B",
+      "examples": [
+        {
+          "text": "あなたのおかげで仕事が終わりました。",
+          "reading": "Anata no okage de shigoto ga owarimashita."
+        },
+        {
+          "text": "先生のおかげで授業が分かりました。",
+          "reading": "Sensei no okage de jugyō ga wakarimashita."
+        }
+      ]
+    },
+    "P045": {
+      "structure": "A のために / のせいで、B",
+      "examples": [
+        {
+          "text": "雪のために電車が遅れました。",
+          "reading": "Yuki no tame ni densha ga okuremashita."
+        },
+        {
+          "text": "渋滞のために遅れました。",
+          "reading": "Jūtai no tame ni okuremashita."
+        }
+      ]
+    },
+    "P046": {
+      "structure": "A ですが、B",
+      "examples": [
+        {
+          "text": "忙しいですが、勉強します。",
+          "reading": "Isogashii desu ga, benkyō shimasu."
+        },
+        {
+          "text": "高いですが、気に入っています。",
+          "reading": "Takai desu ga, ki ni itte imasu."
+        }
+      ]
+    },
+    "P047": {
+      "structure": "A にもかかわらず、B",
+      "examples": [
+        {
+          "text": "雨にもかかわらず、サッカーをしました。",
+          "reading": "Ame ni mo kakawarazu, sakkā o shimashita."
+        },
+        {
+          "text": "困難にもかかわらず、彼女は続けました。",
+          "reading": "Konnan ni mo kakawarazu, kanojo wa tsuzukemashita."
+        }
+      ]
+    },
+    "P048": {
+      "structure": "A すぎて B",
+      "examples": [
+        {
+          "text": "うれしすぎて泣いてしまいました。",
+          "reading": "Ureshisugite naite shimaimashita."
+        },
+        {
+          "text": "映画が悲しすぎて泣きました。",
+          "reading": "Eiga ga kanashisugite nakimashita."
+        }
+      ]
+    },
+    "P049": {
+      "structure": "A すぎて B できません",
+      "examples": [
+        {
+          "text": "箱が重すぎて持ち上げられません。",
+          "reading": "Hako ga omosugite mochiageraremasen."
+        },
+        {
+          "text": "コーヒーが熱すぎて飲めません。",
+          "reading": "Kōhī ga atsusugite nomemasen."
+        }
+      ]
+    },
+    "P050": {
+      "structure": "その結果、B",
+      "examples": [
+        {
+          "text": "毎日練習しました。その結果、上達しました。",
+          "reading": "Mainichi renshū shimashita. Sono kekka, jōtatsu shimashita."
+        },
+        {
+          "text": "一生懸命働きました。その結果、成功しました。",
+          "reading": "Isshōkenmei hatarakimashita. Sono kekka, seikō shimashita."
+        }
+      ]
+    },
+    "P051": {
+      "structure": "Aたら、B",
+      "examples": [
+        {
+          "text": "時間があったら、英語を勉強します。",
+          "reading": "Jikan ga attara, eigo o benkyō shimasu."
+        },
+        {
+          "text": "雨が降ったら、家にいます。",
+          "reading": "Ame ga futtara, ie ni imasu."
+        }
+      ]
+    },
+    "P052": {
+      "structure": "A なければ、B",
+      "examples": [
+        {
+          "text": "練習しなければ、上達しません。",
+          "reading": "Renshū shinakereba, jōtatsu shimasen."
+        },
+        {
+          "text": "急がなければ、遅れます。",
+          "reading": "Isoganakereba, okuremasu."
+        }
+      ]
+    },
+    "P053": {
+      "structure": "A ても、B",
+      "examples": [
+        {
+          "text": "雨が降っても、行きます。",
+          "reading": "Ame ga futte mo, ikimasu."
+        },
+        {
+          "text": "難しくても、やってみます。",
+          "reading": "Muzukashikutemo, yatte mimasu."
+        }
+      ]
+    },
+    "P054": {
+      "structure": "A たびに、B",
+      "examples": [
+        {
+          "text": "この曲を聴くたびに、故郷を思い出します。",
+          "reading": "Kono kyoku o kiku tabi ni, furusato o omoidashimasu."
+        },
+        {
+          "text": "彼女に会うたびに、うれしくなります。",
+          "reading": "Kanojo ni au tabi ni, ureshiku narimasu."
+        }
+      ]
+    },
+    "P055": {
+      "structure": "A さえすれば、B",
+      "examples": [
+        {
+          "text": "練習さえすれば、上達します。",
+          "reading": "Renshū sae sureba, jōtatsu shimasu."
+        },
+        {
+          "text": "来てくれさえすれば、うれしいです。",
+          "reading": "Kite kure sae sureba, ureshii desu."
+        }
+      ]
+    },
+    "P056": {
+      "structure": "A に備えて、B",
+      "examples": [
+        {
+          "text": "雨に備えて傘を持っていきます。",
+          "reading": "Ame ni sonaete kasa o motte ikimasu."
+        },
+        {
+          "text": "寒さに備えて上着を持っていきます。",
+          "reading": "Samusa ni sonaete uwagi o motte ikimasu."
+        }
+      ]
+    },
+    "P057": {
+      "structure": "A たらいいのに",
+      "examples": [
+        {
+          "text": "もっと時間があったらいいのに。",
+          "reading": "Motto jikan ga attara ii noni."
+        },
+        {
+          "text": "家族の近くに住めたらいいのに。",
+          "reading": "Kazoku no chikaku ni sumetara ii noni."
+        }
+      ]
+    },
+    "P058": {
+      "structure": "A ても A なくても、B",
+      "examples": [
+        {
+          "text": "彼が来ても来なくても、私は行きます。",
+          "reading": "Kare ga kite mo konakute mo, watashi wa ikimasu."
+        },
+        {
+          "text": "勝っても負けても、楽しいです。",
+          "reading": "Katte mo makete mo, tanoshii desu."
+        }
+      ]
+    },
+    "P059": {
+      "structure": "A によります",
+      "examples": [
+        {
+          "text": "天気によります。",
+          "reading": "Tenki ni yorimasu."
+        },
+        {
+          "text": "値段によります。",
+          "reading": "Nedan ni yorimasu."
+        }
+      ]
+    },
+    "P060": {
+      "structure": "A たらどうしますか",
+      "examples": [
+        {
+          "text": "遅れたらどうしますか。",
+          "reading": "Okuretara dō shimasu ka."
+        },
+        {
+          "text": "明日雨が降ったらどうしますか。",
+          "reading": "Ashita ame ga futtara dō shimasu ka."
+        }
+      ]
+    },
+    "P061": {
+      "structure": "A は B より + 形容詞",
+      "examples": [
+        {
+          "text": "今日は昨日より暑いです。",
+          "reading": "Kyō wa kinō yori atsui desu."
+        },
+        {
+          "text": "電車はバスより速いです。",
+          "reading": "Densha wa basu yori hayai desu."
+        }
+      ]
+    },
+    "P062": {
+      "structure": "A は B より N が少ないです",
+      "examples": [
+        {
+          "text": "あなたより時間が少ないです。",
+          "reading": "Anata yori jikan ga sukunai desu."
+        },
+        {
+          "text": "このクラスはあのクラスより生徒が少ないです。",
+          "reading": "Kono kurasu wa ano kurasu yori seito ga sukunai desu."
+        }
+      ]
+    },
+    "P063": {
+      "structure": "A は B と同じくらい + 形容詞",
+      "examples": [
+        {
+          "text": "兄と同じくらい背が高いです。",
+          "reading": "Ani to onaji kurai se ga takai desu."
+        },
+        {
+          "text": "この部屋はあの部屋と同じくらい広いです。",
+          "reading": "Kono heya wa ano heya to onaji kurai hiroi desu."
+        }
+      ]
+    },
+    "P064": {
+      "structure": "A は B ほど ... ないです",
+      "examples": [
+        {
+          "text": "今日は昨日ほど寒くないです。",
+          "reading": "Kyō wa kinō hodo samukunai desu."
+        },
+        {
+          "text": "この映画はあの映画ほど面白くないです。",
+          "reading": "Kono eiga wa ano eiga hodo omoshirokunai desu."
+        }
+      ]
+    },
+    "P065": {
+      "structure": "A が一番 + 形容詞",
+      "examples": [
+        {
+          "text": "これが一番簡単な方法です。",
+          "reading": "Kore ga ichiban kantan na hōhō desu."
+        },
+        {
+          "text": "八月が一番暑いです。",
+          "reading": "Hachigatsu ga ichiban atsui desu."
+        }
+      ]
+    },
+    "P066": {
+      "structure": "A は B と同じです",
+      "examples": [
+        {
+          "text": "私の意見はあなたと同じです。",
+          "reading": "Watashi no iken wa anata to onaji desu."
+        },
+        {
+          "text": "二つの値段は同じです。",
+          "reading": "Futatsu no nedan wa onaji desu."
+        }
+      ]
+    },
+    "P067": {
+      "structure": "A は B と違います",
+      "examples": [
+        {
+          "text": "私の意見はあなたと違います。",
+          "reading": "Watashi no iken wa anata to chigaimasu."
+        },
+        {
+          "text": "ここの気候は故郷と違います。",
+          "reading": "Koko no kikō wa furusato to chigaimasu."
+        }
+      ]
+    },
+    "P068": {
+      "structure": "思ったより + 形容詞",
+      "examples": [
+        {
+          "text": "試験は思ったより簡単でした。",
+          "reading": "Shiken wa omotta yori kantan deshita."
+        },
+        {
+          "text": "料理は思ったよりおいしかったです。",
+          "reading": "Ryōri wa omotta yori oishikatta desu."
+        }
+      ]
+    },
+    "P069": {
+      "structure": "A ば A ほど、B",
+      "examples": [
+        {
+          "text": "勉強すればするほど、分かります。",
+          "reading": "Benkyō sureba suru hodo, wakarimasu."
+        },
+        {
+          "text": "練習すればするほど、上手になります。",
+          "reading": "Renshū sureba suru hodo, jōzu ni narimasu."
+        }
+      ]
+    },
+    "P070": {
+      "structure": "A と B とでは、どちらが ... ですか",
+      "examples": [
+        {
+          "text": "お茶とコーヒーでは、どちらが好きですか。",
+          "reading": "Ocha to kōhī de wa, dochira ga suki desu ka."
+        },
+        {
+          "text": "バスと電車では、どちらが速いですか。",
+          "reading": "Basu to densha de wa, dochira ga hayai desu ka."
+        }
+      ]
+    },
+    "P071": {
+      "structure": "Vなければなりません",
+      "examples": [
+        {
+          "text": "一生懸命勉強しなければなりません。",
+          "reading": "Isshōkenmei benkyō shinakereba narimasen."
+        },
+        {
+          "text": "約束を守らなければなりません。",
+          "reading": "Yakusoku o mamoranakereba narimasen."
+        }
+      ]
+    },
+    "P072": {
+      "structure": "Vないといけません",
+      "examples": [
+        {
+          "text": "明日は早く起きないといけません。",
+          "reading": "Ashita wa hayaku okinai to ikemasen."
+        },
+        {
+          "text": "今日レポートを出さないといけません。",
+          "reading": "Kyō repōto o dasanai to ikemasen."
+        }
+      ]
+    },
+    "P073": {
+      "structure": "Vなくてもいいです",
+      "examples": [
+        {
+          "text": "急がなくてもいいです。",
+          "reading": "Isoganakute mo ii desu."
+        },
+        {
+          "text": "明日来なくてもいいです。",
+          "reading": "Ashita konakute mo ii desu."
+        }
+      ]
+    },
+    "P074": {
+      "structure": "Vてはいけません",
+      "examples": [
+        {
+          "text": "ここに駐車してはいけません。",
+          "reading": "Koko ni chūsha shite wa ikemasen."
+        },
+        {
+          "text": "この部屋に入ってはいけません。",
+          "reading": "Kono heya ni haitte wa ikemasen."
+        }
+      ]
+    },
+    "P075": {
+      "structure": "Vた + ほうがいいです",
+      "examples": [
+        {
+          "text": "休んだほうがいいです。",
+          "reading": "Yasunda hō ga ii desu."
+        },
+        {
+          "text": "彼と話したほうがいいです。",
+          "reading": "Kare to hanashita hō ga ii desu."
+        }
+      ]
+    },
+    "P076": {
+      "structure": "Vない + ほうがいいです",
+      "examples": [
+        {
+          "text": "夜更かししないほうがいいです。",
+          "reading": "Yofukashi shinai hō ga ii desu."
+        },
+        {
+          "text": "諦めないほうがいいです。",
+          "reading": "Akiramenai hō ga ii desu."
+        }
+      ]
+    },
+    "P077": {
+      "structure": "Vた + ほうがいいです",
+      "examples": [
+        {
+          "text": "今すぐ行ったほうがいいです。",
+          "reading": "Ima sugu itta hō ga ii desu."
+        },
+        {
+          "text": "先に電話したほうがいいです。",
+          "reading": "Saki ni denwa shita hō ga ii desu."
+        }
+      ]
+    },
+    "P078": {
+      "structure": "Vる + 必要があります",
+      "examples": [
+        {
+          "text": "資料を確認する必要があります。",
+          "reading": "Shiryō o kakunin suru hitsuyō ga arimasu."
+        },
+        {
+          "text": "もっと練習する必要があります。",
+          "reading": "Motto renshū suru hitsuyō ga arimasu."
+        }
+      ]
+    },
+    "P079": {
+      "structure": "Vる + ようにしています",
+      "examples": [
+        {
+          "text": "毎日勉強するようにしています。",
+          "reading": "Mainichi benkyō suru yō ni shite imasu."
+        },
+        {
+          "text": "早く起きるようにしています。",
+          "reading": "Hayaku okiru yō ni shite imasu."
+        }
+      ]
+    },
+    "P080": {
+      "structure": "忘れずに Vてください",
+      "examples": [
+        {
+          "text": "忘れずに電話してください。",
+          "reading": "Wasurezu ni denwa shite kudasai."
+        },
+        {
+          "text": "忘れずに鍵を持っていってください。",
+          "reading": "Wasurezu ni kagi o motte itte kudasai."
+        }
+      ]
+    },
+    "P081": {
+      "structure": "A と思います",
+      "examples": [
+        {
+          "text": "これはいい考えだと思います。",
+          "reading": "Kore wa ii kangae da to omoimasu."
+        },
+        {
+          "text": "彼の言うことは正しいと思います。",
+          "reading": "Kare no iu koto wa tadashii to omoimasu."
+        }
+      ]
+    },
+    "P082": {
+      "structure": "A とは思いません",
+      "examples": [
+        {
+          "text": "これは難しいとは思いません。",
+          "reading": "Kore wa muzukashii to wa omoimasen."
+        },
+        {
+          "text": "彼が来るとは思いません。",
+          "reading": "Kare ga kuru to wa omoimasen."
+        }
+      ]
+    },
+    "P083": {
+      "structure": "A といいですね / いいです",
+      "examples": [
+        {
+          "text": "明日は晴れるといいですね。",
+          "reading": "Ashita wa hareru to ii desu ne."
+        },
+        {
+          "text": "成功するといいですね。",
+          "reading": "Seikō suru to ii desu ne."
+        }
+      ]
+    },
+    "P084": {
+      "structure": "A のが怖いです / A か心配です",
+      "examples": [
+        {
+          "text": "間違えるのが怖いです。",
+          "reading": "Machigaeru no ga kowai desu."
+        },
+        {
+          "text": "道に迷うのが怖いです。",
+          "reading": "Michi ni mayou no ga kowai desu."
+        }
+      ]
+    },
+    "P085": {
+      "structure": "A てうれしいです",
+      "examples": [
+        {
+          "text": "会えてうれしいです。",
+          "reading": "Aete ureshii desu."
+        },
+        {
+          "text": "試験に合格できてうれしいです。",
+          "reading": "Shiken ni gōkaku dekite ureshii desu."
+        }
+      ]
+    },
+    "P086": {
+      "structure": "A てすみません",
+      "examples": [
+        {
+          "text": "遅れてすみません。",
+          "reading": "Okurete sumimasen."
+        },
+        {
+          "text": "邪魔をしてすみません。",
+          "reading": "Jama o shite sumimasen."
+        }
+      ]
+    },
+    "P087": {
+      "structure": "A て驚きました",
+      "examples": [
+        {
+          "text": "値段がこんなに高くて驚きました。",
+          "reading": "Nedan ga konna ni takakute odorokimashita."
+        },
+        {
+          "text": "ここで彼に会って驚きました。",
+          "reading": "Koko de kare ni atte odorokimashita."
+        }
+      ]
+    },
+    "P088": {
+      "structure": "N が心配です",
+      "examples": [
+        {
+          "text": "試験が心配です。",
+          "reading": "Shiken ga shinpai desu."
+        },
+        {
+          "text": "家族が心配です。",
+          "reading": "Kazoku ga shinpai desu."
+        }
+      ]
+    },
+    "P089": {
+      "structure": "きっと A と思います",
+      "examples": [
+        {
+          "text": "きっとうまくできると思います。",
+          "reading": "Kitto umaku dekiru to omoimasu."
+        },
+        {
+          "text": "きっと彼は戻ってくると思います。",
+          "reading": "Kitto kare wa modotte kuru to omoimasu."
+        }
+      ]
+    },
+    "P090": {
+      "structure": "A かもしれません",
+      "examples": [
+        {
+          "text": "明日は雨が降るかもしれません。",
+          "reading": "Ashita wa ame ga furu kamoshiremasen."
+        },
+        {
+          "text": "彼は忙しいかもしれません。",
+          "reading": "Kare wa isogashii kamoshiremasen."
+        }
+      ]
+    },
+    "P091": {
+      "structure": "これから Vます",
+      "examples": [
+        {
+          "text": "これから買い物に行きます。",
+          "reading": "Kore kara kaimono ni ikimasu."
+        },
+        {
+          "text": "これから晩ご飯を作ります。",
+          "reading": "Kore kara bangohan o tsukurimasu."
+        }
+      ]
+    },
+    "P092": {
+      "structure": "Vる + 予定です",
+      "examples": [
+        {
+          "text": "来月旅行する予定です。",
+          "reading": "Raigetsu ryokō suru yotei desu."
+        },
+        {
+          "text": "フランス語を勉強する予定です。",
+          "reading": "Furansugo o benkyō suru yotei desu."
+        }
+      ]
+    },
+    "P093": {
+      "structure": "Vる + つもりです",
+      "examples": [
+        {
+          "text": "お金を貯めるつもりです。",
+          "reading": "Okane o tameru tsumori desu."
+        },
+        {
+          "text": "もう一つ外国語を勉強するつもりです。",
+          "reading": "Mō hitotsu gaikokugo o benkyō suru tsumori desu."
+        }
+      ]
+    },
+    "P094": {
+      "structure": "Vる + ことにしました",
+      "examples": [
+        {
+          "text": "英語を勉強することにしました。",
+          "reading": "Eigo o benkyō suru koto ni shimashita."
+        },
+        {
+          "text": "毎日歩くことにしました。",
+          "reading": "Mainichi aruku koto ni shimashita."
+        }
+      ]
+    },
+    "P095": {
+      "structure": "N になりたいです",
+      "examples": [
+        {
+          "text": "エンジニアになりたいです。",
+          "reading": "Enjinia ni naritai desu."
+        },
+        {
+          "text": "先生になりたいです。",
+          "reading": "Sensei ni naritai desu."
+        }
+      ]
+    },
+    "P096": {
+      "structure": "A ために、B",
+      "examples": [
+        {
+          "text": "日本語を勉強するために、毎日本を読みます。",
+          "reading": "Nihongo o benkyō suru tame ni, mainichi hon o yomimasu."
+        },
+        {
+          "text": "お金を貯めるために、家で料理します。",
+          "reading": "Okane o tameru tame ni, ie de ryōri shimasu."
+        }
+      ]
+    },
+    "P097": {
+      "structure": "Vます / Vつもりです",
+      "examples": [
+        {
+          "text": "後で電話します。",
+          "reading": "Ato de denwa shimasu."
+        },
+        {
+          "text": "メールを送ります。",
+          "reading": "Mēru o okurimasu."
+        }
+      ]
+    },
+    "P098": {
+      "structure": "N を楽しみにしています",
+      "examples": [
+        {
+          "text": "旅行を楽しみにしています。",
+          "reading": "Ryokō o tanoshimi ni shite imasu."
+        },
+        {
+          "text": "お会いできるのを楽しみにしています。",
+          "reading": "Oai dekiru no o tanoshimi ni shite imasu."
+        }
+      ]
+    },
+    "P099": {
+      "structure": "Vる + ことを約束します",
+      "examples": [
+        {
+          "text": "時間どおりに来ることを約束します。",
+          "reading": "Jikan dōri ni kuru koto o yakusoku shimasu."
+        },
+        {
+          "text": "秘密を守ることを約束します。",
+          "reading": "Himitsu o mamoru koto o yakusoku shimasu."
+        }
+      ]
+    },
+    "P100": {
+      "structure": "必ず V / Vる と決めています",
+      "examples": [
+        {
+          "text": "必ず目標を達成します。",
+          "reading": "Kanarazu mokuhyō o tassei shimasu."
+        },
+        {
+          "text": "絶対に諦めないと決めています。",
+          "reading": "Zettai ni akiramenai to kimete imasu."
+        }
+      ]
+    }
+  }
+}

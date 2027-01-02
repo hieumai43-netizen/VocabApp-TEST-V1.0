@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "patterns": "patterns.json",
+  "languages": [
+    {
+      "id": "vi",
+      "label": "Tiếng Việt",
+      "flag": "🇻🇳",
+      "locale": "vi-VN",
+      "file": "vi.json",
+      "readingLabel": ""
+    },
+    {
+      "id": "ja",
+      "label": "Tiếng Nhật",
+      "flag": "🇯🇵",
+      "locale": "ja-JP",
+      "file": "ja.json",
+      "readingLabel": "Romaji"
+    },
+    {
+      "id": "en",
+      "label": "Tiếng Anh",
+      "flag": "🇬🇧",
+      "locale": "en-US",
+      "file": "en.json",
+      "readingLabel": "IPA"
+    },
+    {
+      "id": "cn",
+      "label": "Tiếng Trung",
+      "flag": "🇨🇳",
+      "locale": "zh-CN",
+      "file": "cn.json",
+      "readingLabel": "Pinyin"
+    },
+    {
+      "id": "ko",
+      "label": "Tiếng Hàn",
+      "flag": "🇰🇷",
+      "locale": "ko-KR",
+      "file": "ko.json",
+      "readingLabel": "Romanization"
+    }
+  ]
+}

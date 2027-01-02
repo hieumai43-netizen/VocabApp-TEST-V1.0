@@ -1,0 +1,56 @@
+/* Compact navigation: 4 rows, approximately 175–185 CSS px on mobile. */
+.app.vocab-smart-ui{--sn-surface:#fff;--sn-soft:#e5ebf3;--sn-ink:#253449;--sn-muted:#64748b;--sn-line:#dce4ee;--sn-selected:#dce9ff;padding-top:8px!important}
+.app .smartHeader{display:flex;align-items:center;justify-content:flex-start;gap:8px;padding:3px 0 7px}
+.smartBrandIcon{display:grid;place-items:center;width:36px;height:36px;flex:none;border-radius:11px;background:var(--brand,#2563eb);color:#fff}
+.smartBrandIcon svg{width:22px;height:22px}
+.smartBrandText{display:grid;gap:1px;flex:1;min-width:0}
+.smartBrandText strong{font-size:17px;line-height:1.05;letter-spacing:-.35px}
+.app .smartHeader #appTitle{color:var(--sn-muted);font-size:12px;font-weight:500;letter-spacing:0;margin:0;line-height:1.2}
+.smartPlan{font-size:10px;line-height:1.2;font-weight:750;color:#087a52;background:#d9f4e5;border-radius:20px;padding:4px 7px;white-space:nowrap}
+.smartHeader .smartSearch{width:34px;height:34px;display:grid;place-items:center;padding:0;background:var(--sn-surface);box-shadow:none;border:1px solid var(--sn-line);color:var(--sn-ink);flex:none}
+.smartHeader .smartSearch svg{width:19px;height:19px}
+.app .modeSwitch.smartNav{display:grid;grid-template-columns:minmax(0,1fr);gap:5px;margin:0 0 5px;padding:0;overflow:visible}
+.smartGroups{background:var(--sn-soft);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:3px;padding:3px;border-radius:11px}
+.app .smartNav .smartGroups button{display:flex;justify-content:center;align-items:center;gap:4px;min-width:0;min-height:31px;white-space:nowrap;padding:4px 2px;font-size:12px;font-weight:650;background:transparent;color:var(--sn-muted);border-radius:9px}
+.smartGroups button svg{width:15px;height:15px;flex:none}
+.app .smartNav .smartGroups button[aria-pressed="true"]{color:var(--brand,#2563eb);background:var(--sn-surface);box-shadow:0 1px 3px #1020330a}
+.app .smartNav .moduleGroup{width:100%;min-width:0;padding:0;border:0;border-radius:0;background:none}
+.app .smartNav .moduleGroup .moduleTabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px;align-items:stretch}
+.app .smartNav .expansion .moduleTabs{grid-template-columns:repeat(3,minmax(0,1fr))}
+.app .smartNav .moduleTabs button,.app .smartNav .moduleTabs #modePractice,.app .smartNav .moduleTabs #modeGrammar{grid-column:auto;display:grid;justify-items:center;align-content:center;gap:3px;min-width:0;min-height:54px;height:54px;border:1px solid var(--sn-line);border-radius:11px;background:var(--sn-surface);color:var(--brand,#2563eb);box-shadow:none;padding:3px 2px;white-space:nowrap;font-size:11px;line-height:1.15;font-weight:650}
+.app .smartNav .moduleTabs button svg{width:19px;height:19px}
+.app .smartNav .moduleTabs button span{color:var(--sn-ink)}
+.app .smartNav .moduleTabs button.active,.app .smartNav .moduleTabs #modePractice.active,.app .smartNav .moduleTabs #modeGrammar.active{color:#fff;background:var(--brand,#2563eb);border-color:var(--brand,#2563eb);box-shadow:none}
+.app .smartNav .moduleTabs button.active span{color:#fff}
+.app .smartFilters{display:grid;grid-template-columns:minmax(0,1fr);gap:5px;margin:0 0 7px}
+.app .smartFilters.hidden{display:none}
+.smartFilterRow{display:grid;grid-template-columns:16px auto minmax(0,1fr);align-items:center;gap:5px;background:var(--sn-surface);border:1px solid var(--sn-line);border-radius:11px;padding:3px 5px;min-height:37px;min-width:0}
+.smartFilterIcon{color:var(--sn-muted);display:grid;place-items:center}
+.smartFilterIcon svg{width:15px;height:15px}
+.smartFilterTypes{display:flex;gap:1px;min-width:0}
+.smartFilterTypes button{border:0;background:transparent;padding:6px 7px;min-height:29px;border-radius:8px;color:var(--sn-muted);font:600 11px Arial,sans-serif;white-space:nowrap}
+.smartFilterTypes button[aria-pressed="true"]{color:var(--sn-ink);background:var(--sn-soft)}
+.app #smartFilterValue{font:500 12px Arial,sans-serif;padding:4px 5px;border:1px solid var(--sn-line);border-radius:8px;box-shadow:none;min-width:0;width:100%;min-height:29px;height:29px;color:var(--sn-ink);background:var(--sn-surface);text-overflow:ellipsis}
+.smartLangs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:3px;background:var(--sn-surface);border:1px solid var(--sn-line);border-radius:11px;padding:3px}
+.smartLangs button{min-width:0;min-height:30px;padding:3px 1px;border:0;border-radius:9px;background:transparent;color:var(--sn-muted);font:500 12px Arial,sans-serif;white-space:nowrap}
+.smartLangs button small{font-size:9px;margin-right:1px}
+.smartLangs button[aria-pressed="true"]{background:var(--sn-selected);color:#1e40af;font-weight:700}
+.smartContext{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:0 2px;color:var(--sn-muted);font-size:11px;min-width:0;min-height:16px}
+.smartContext #smartSelected{background:var(--sn-soft);color:var(--sn-ink);padding:2px 6px;border-radius:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:68%}
+.app .smartNav button,.app .smartFilters button{cursor:pointer;touch-action:manipulation}
+.app .smartNav button:focus-visible,.app .smartFilters button:focus-visible,.app .smartFilters select:focus-visible{outline:2px solid var(--brand,#2563eb);outline-offset:1px}
+.vocab-smart-ui #practiceMode .vp-nav-legacy,.vocab-smart-ui #practiceMode .vp-free{display:none!important}
+.vocab-smart-ui #practiceMode .vp-available{margin-top:0}
+.app.vDark.vocab-smart-ui{--sn-surface:#202c40;--sn-soft:#2b3850;--sn-ink:#e7edf6;--sn-muted:#b4c3d5;--sn-line:#475569;--sn-selected:#334b71}
+.app.vDark .smartLangs button[aria-pressed="true"]{color:#e4eeff}
+@media(max-width:360px){
+  .app.vocab-smart-ui{padding-left:9px!important;padding-right:9px!important}
+  .app .smartNav .smartGroups button{font-size:11px}
+  .app .smartNav .moduleTabs{gap:4px}
+  .app .smartNav .moduleTabs button,.app .smartNav .moduleTabs #modePractice,.app .smartNav .moduleTabs #modeGrammar{font-size:11px;height:51px;min-height:51px}
+  .smartFilterRow{gap:3px;padding:3px;grid-template-columns:14px auto minmax(0,1fr)}
+  .smartFilterTypes button{padding:5px 5px;font-size:11px}
+  .smartLangs button{font-size:11px}.smartLangs button small{font-size:9px}
+}
+/* Existing video tab used its own purple accent; use the selected brand uniformly. */
+.app .smartNav .moduleTabs #modeVideo.active{background:var(--brand,#2563eb);border-color:var(--brand,#2563eb);box-shadow:none}

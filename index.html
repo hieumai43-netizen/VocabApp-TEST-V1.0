@@ -7,32 +7,61 @@
   <link rel="stylesheet" href="style.css" />
   <link rel="stylesheet" href="stories.css?v=181" />
   <link rel="stylesheet" href="videos.css" /><link rel="stylesheet" href="lesson-study.css?v=320" />
+  <link rel="stylesheet" href="modules/practice.css?v=20270102-1" />
+  <link rel="stylesheet" href="modules/grammar.css?v=20270102-1" />
   <link rel="manifest" href="manifest.json" />
-<style>[hidden]{display:none!important}.memberPanel{max-width:700px;margin:20px auto;padding:20px;background:white;color:#16324f;border-radius:16px;box-shadow:0 3px 18px #0002}.memberPanel input,.memberPanel button{display:block;margin:8px 0;padding:12px;border:1px solid #ccd9e8;border-radius:9px;width:100%;box-sizing:border-box}.memberPanel button{background:#e1edff;color:#123b77;cursor:pointer}</style><link rel="stylesheet" href="admin-dashboard.css?v=230"></head>
+<style>[hidden]{display:none!important}.memberPanel{max-width:700px;margin:20px auto;padding:20px;background:white;color:#16324f;border-radius:16px;box-shadow:0 3px 18px #0002}.memberPanel input,.memberPanel button{display:block;margin:8px 0;padding:12px;border:1px solid #ccd9e8;border-radius:9px;width:100%;box-sizing:border-box}.memberPanel button{background:#e1edff;color:#123b77;cursor:pointer}</style><link rel="stylesheet" href="admin-dashboard.css?v=230"><link rel="stylesheet" href="modules/navigation.css?v=20270102-1" /></head>
 <body>
 <section id="member" class="memberPanel">Đang tải tài khoản…</section>
 <div class="app" hidden>
 <div id="previewBar" hidden class="previewBar"><strong>Xem trước khách hàng</strong><select id="previewPlan" aria-label="Gói xem trước"><option value="free">Free</option><option value="standard">Standard</option><option value="vip">VIP</option></select><button id="previewExit">← Admin</button><small>Dùng dữ liệu trên thiết bị của Admin; không gọi AI hay đổi gói thật.</small></div>
-  <header>
-    <span aria-hidden="true" class="vHeaderSpacer"></span>
-    <h2 id="appTitle">📖 Học từ vựng</h2>
-    <button class="icon">🔍</button>
+  <header class="smartHeader">
+    <div class="smartBrandIcon"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h12M9 3v2m4 0c0 6-5 10-9 12m2-9c1 3 3 5 6 7m2 5 4-10 4 10m-7-3h6"/></svg></div>
+    <div class="smartBrandText"><strong>VocabApp</strong><h2 id="appTitle">Từ vựng</h2></div>
+    <span id="smartPlan" class="smartPlan" hidden></span>
+    <button class="icon smartSearch" type="button" aria-label="Tìm từ vựng" title="Tìm từ vựng"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg></button>
   </header>
 
-  <div class="modeSwitch">
-    <div class="moduleGroup curriculum"><span>📚 GIÁO TRÌNH</span><div class="moduleTabs"><button id="modeStudy" class="active">📖 Học</button><button id="modeListen">🎧 Nghe</button></div></div>
-    <div class="moduleGroup expansion"><span>✨ HỌC MỞ RỘNG</span><div class="moduleTabs"><button id="modeStory">📖 Truyện</button><button id="modeVideo">🎬 Video</button><button id="modeLinks" aria-label="Thêm link và ghi chú cá nhân" title="Thêm link và ghi chú cá nhân">＋ Link</button><button id="modeIdeas" hidden style="display:none">💡 Ý tưởng</button></div></div>
+  <div class="modeSwitch smartNav" aria-label="Menu học tập">
+    <div class="smartGroups" role="group" aria-label="Cách học">
+      <button type="button" id="smartCurriculum" aria-pressed="true"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m2 9 10-5 10 5-10 5-10-5Zm4 2v5c4 3 8 3 12 0v-5"/></svg><span>Giáo trình</span></button>
+      <button type="button" id="smartPassion" aria-pressed="false"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 2.6 7.4L22 12l-7.4 2.6L12 22l-2.6-7.4L2 12l7.4-2.6L12 2Z"/></svg><span>Học theo đam mê</span></button>
+    </div>
+    <div class="moduleGroup curriculum" id="smartCurriculumPanel"><div class="moduleTabs">
+      <button id="modeStudy" type="button" class="active"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6c-3-3-7-3-10-1v14c3-2 7-2 10 1 3-3 7-3 10-1V5c-3-2-7-2-10 1Zm0 0v14"/></svg><span>Từ vựng</span></button>
+      <button id="modeListen" type="button" ><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 14v-3a9 9 0 0 1 18 0v3M3 14v4a2 2 0 0 0 2 2h2v-8H5a2 2 0 0 0-2 2Zm18 0v4a2 2 0 0 1-2 2h-2v-8h2a2 2 0 0 1 2 2Z"/></svg><span>Luyện nghe</span></button>
+      <button id="modePractice" type="button" aria-controls="practiceMode"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5a4 4 0 0 0-7 3 4 4 0 0 0-1 7 4 4 0 0 0 8 3V5Zm0 0a4 4 0 0 1 7 3 4 4 0 0 1 1 7 4 4 0 0 1-8 3M5 8l3 2m-4 5 4-1m11-6-3 2m4 5-4-1"/></svg><span>Luyện tập</span></button>
+      <button id="modeGrammar" type="button" aria-controls="grammarMode"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h12M9 3v2m4 0c0 6-5 10-9 12m2-9c1 3 3 5 6 7m2 5 4-10 4 10m-7-3h6"/></svg><span>Mẫu câu</span></button>
+    </div></div>
+    <div class="moduleGroup expansion" id="smartPassionPanel" hidden><div class="moduleTabs">
+      <button id="modeStory" type="button" ><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6c-3-3-7-3-10-1v14c3-2 7-2 10 1 3-3 7-3 10-1V5c-3-2-7-2-10 1Zm0 0v14"/></svg><span>Truyện</span></button>
+      <button id="modeVideo" type="button" ><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m10 9 5 3-5 3Z"/></svg><span>Video</span></button>
+      <button id="modeLinks" type="button" aria-label="Thêm link và ghi chú cá nhân"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><span>Thêm link</span></button>
+      <button id="modeIdeas" type="button" hidden>💡 Ý tưởng</button>
+    </div></div>
   </div>
 
-  <div class="filters">
-    <select id="categorySelect"></select>
-    <select id="langSelect">
-      <option value="ja">Nhật - Việt</option>
-      <option value="en">Anh - Việt</option>
-      <option value="cn">Trung - Việt</option>
-      <option value="ko">Hàn - Việt</option>
+  <div class="filters smartFilters">
+    <div class="smartFilterRow">
+      <span class="smartFilterIcon"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18M8 3v6m8 0v6m-6 0v6"/></svg></span>
+      <div class="smartFilterTypes" role="group" aria-label="Lọc từ vựng">
+        <button type="button" id="smartLevel" aria-pressed="true">Cấp độ</button>
+        <button type="button" id="smartTopic" aria-pressed="false">Chủ đề</button>
+      </div>
+      <select id="smartFilterValue" aria-label="Chọn cấp độ hoặc chủ đề"></select>
+    </div>
+    <div class="smartLangs" role="group" aria-label="Chọn cặp song ngữ">
+      <button type="button" data-smart-lang="ja"><small>JP</small> Nhật</button>
+      <button type="button" data-smart-lang="en"><small>GB</small> Anh</button>
+      <button type="button" data-smart-lang="cn"><small>CN</small> Trung</button>
+      <button type="button" data-smart-lang="ko"><small>KR</small> Hàn</button>
+    </div>
+    <div class="smartContext"><span id="smartPair">Nhật — Việt</span><span id="smartSelected">Tất cả cấp độ</span></div>
+    <select id="categorySelect" hidden aria-hidden="true" tabindex="-1"></select>
+    <select id="langSelect" hidden aria-hidden="true" tabindex="-1">
+      <option value="ja">Nhật - Việt</option><option value="en">Anh - Việt</option>
+      <option value="cn">Trung - Việt</option><option value="ko">Hàn - Việt</option>
     </select>
-    <button class="setting">⚙️</button>
   </div>
 
   <main id="studyMode">
@@ -118,14 +147,16 @@
   <main id="storyMode" class="hidden"></main>
   <main id="videoMode" class="hidden"></main>
   <main id="ideasMode" class="hidden"></main>
+  <main id="practiceMode" class="hidden" aria-label="Luyện tập từ vựng"></main>
+  <main id="grammarMode" class="hidden" aria-label="100 mẫu câu đa ngôn ngữ"></main>
   <main id="commercialPage" hidden></main><nav id="commercialNav">
   </nav>
 </div>
 <script src="data.js"></script>
-<script src="script.js"></script>
+<script src="script.js?v=20270102-4"></script>
 <script src="learning-ui.js?v=181"></script>
 <script src="karaoke.js"></script><script src="captions.js?v=330"></script><script src="youtube-player.js?v=300"></script><script src="lesson-export.js?v=300"></script><script src="lesson-study.js?v=320"></script><script src="free-library.js?v=320"></script>
 <script src="stories.js?v=181"></script>
 <script src="videos.js?v=300"></script>
-<script src="commercial.js?v=300"></script><script src="config.js"></script><script type="module" src="membership.js?v=300"></script></body>
+<script src="commercial.js?v=20270102-5"></script><script src="modules/practice.js?v=20270102-4"></script><script src="modules/grammar.js?v=20270102-1"></script><script src="modules/navigation.js?v=20270102-1"></script><script src="config.js"></script><script type="module" src="membership.js?v=300"></script></body>
 </html>

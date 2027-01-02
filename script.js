@@ -3,6 +3,7 @@ let words = [...allWords];
 let currentIndex = 0;
 let currentAudio = null;
 let currentMode = "study";
+let currentFilterType = "level";
 let currentListenPlan = "fun";
 let autoListenTimer = null;
 let isAutoListening = false;
@@ -123,7 +124,8 @@ function saveAppState() {
       mode: currentMode,
       listenPlan: currentListenPlan,
       lang: langSelect ? langSelect.value : "ja",
-      category: categorySelect ? categorySelect.value : "all"
+      category: categorySelect ? categorySelect.value : "all",
+      filterType: currentFilterType
     }));
   } catch (e) {}
 }
@@ -131,10 +133,13 @@ function saveAppState() {
 function restoreAppStateBeforeFilter() {
   const state = getSavedState();
 
-  if (state.lang && $("langSelect")) $("langSelect").value = state.lang;
-  if (state.mode) currentMode = state.mode;
-  if (state.listenPlan) currentListenPlan = state.listenPlan;
-  if (Number.isFinite(Number(state.index))) currentIndex = Number(state.index);
+  if ($("langSelect")) $("langSelect").value = langConfigs[state.lang] ? state.lang : "ja";
+  currentMode = state.mode === "listen" ? "listen" : "study";
+  currentListenPlan = state.listenPlan || "fun";
+  currentFilterType = ["level","topic"].includes(state.filterType) ? state.filterType
+    : (state.category && state.mode === "study" ? "topic" : "level");
+  currentIndex = Number.isFinite(Number(state.index)) ? Number(state.index) : 0;
+  if ($("categorySelect")) $("categorySelect").value = "all";
 }
 
 function restoreCategoryAfterSetup() {
@@ -230,7 +235,8 @@ function searchVocabulary() {
   }
 
   currentMode = "study";
-  setupCategorySelect();
+  $("appTitle").textContent = "Từ vựng";
+  setupVocabularyFilter();
 
   const categorySelect = $("categorySelect");
   if (categorySelect) categorySelect.value = "all";
@@ -409,7 +415,7 @@ function setupLevelSelect() {
   allOption.textContent = `Tất cả (${allWords.length})`;
   select.appendChild(allOption);
 
-  cfg.levels.forEach(level => {
+  (lang === "ja" ? [...cfg.levels].reverse() : cfg.levels).forEach(level => {
     const count = allWords.filter(w => getLevelId(w, lang) === Number(level.value)).length;
     const option = document.createElement("option");
     option.value = level.value;
@@ -417,7 +423,8 @@ function setupLevelSelect() {
     select.appendChild(option);
   });
 
-  const unclearCount = allWords.filter(w => getLevelId(w, lang) === 100).length;
+  const knownLevels = new Set(cfg.levels.map(l => Number(l.value)));
+  const unclearCount = allWords.filter(w => !knownLevels.has(getLevelId(w, lang))).length;
   const unclearOption = document.createElement("option");
   unclearOption.value = "100";
   unclearOption.textContent = `Tất cả khác (${unclearCount})`;
@@ -425,6 +432,27 @@ function setupLevelSelect() {
 
   const values = [...select.options].map(op => op.value);
   select.value = values.includes(oldValue) ? oldValue : "all";
+}
+
+// The shared navigation uses the same real dataset in study/listen/practice.
+function setupVocabularyFilter() {
+  if (currentFilterType === "level") setupLevelSelect();
+  else setupCategorySelect();
+}
+function getVocabularySelection() {
+  return {lang: getSelectedLang(), type: currentFilterType, value: $("categorySelect")?.value || "all"};
+}
+function applyVocabularySelection({lang, type, value}) {
+  if (!langConfigs[lang] || !["level", "topic"].includes(type)) return;
+  stopAutoListen();
+  $("langSelect").value = lang;
+  currentFilterType = type;
+  setupVocabularyFilter();
+  const select = $("categorySelect");
+  select.value = [...select.options].some(o => o.value === value) ? value : "all";
+  currentIndex = 0;
+  filterWords();
+  saveAppState();
 }
 
 function langInfo(lang) {
@@ -482,6 +510,8 @@ function showWord() {
   window.updateCommercialStar?.();
   if (!words.length) {
     showEmpty();
+    saveAppState();
+    window.vocabNav?.sync();
     return;
   }
 
@@ -527,6 +557,7 @@ function showWord() {
 
   updateTodayProgress();
   saveAppState();
+  window.vocabNav?.sync();
 }
 
 function nextWord() {
@@ -620,14 +651,16 @@ function filterWords() {
   const select = $("categorySelect");
   const selected = select ? select.value : "all";
 
-  if (currentMode === "listen") {
+  if (currentFilterType === "level") {
     const lang = getSelectedLang();
 
     if (selected === "all") {
       words = [...allWords];
     } else {
       const levelId = Number(selected);
-      words = allWords.filter(w => getLevelId(w, lang) === levelId);
+      words = levelId === 100
+        ? allWords.filter(w => !getLangConfig(lang).levels.some(l => Number(l.value) === getLevelId(w, lang)))
+        : allWords.filter(w => getLevelId(w, lang) === levelId);
     }
   } else {
     if (selected === "all") {
@@ -658,7 +691,7 @@ function switchToStudy() {
   stopAutoListen();
   hideListenChoices();
 
-  setupCategorySelect();
+  setupVocabularyFilter();
   filterWords();
 
   $("studyMode")?.classList.remove("hidden");
@@ -672,10 +705,11 @@ function switchToListen(plan) {
   $("appTitle").textContent = "🎧 Luyện nghe";
   window.closeExtraModule?.();
   currentMode = "listen";
-  if (plan) currentListenPlan = plan;
+  stopAutoListen();
+  if (typeof plan === "string") currentListenPlan = plan;
   hideListenChoices();
 
-  setupLevelSelect();
+  setupVocabularyFilter();
   filterWords();
 
   $("studyMode")?.classList.add("hidden");
@@ -766,7 +800,7 @@ document.addEventListener("DOMContentLoaded", function () {
   adjustTopLayoutLikeMockup();
   setupLangSelect();
   restoreAppStateBeforeFilter();
-  setupCategorySelect();
+  setupVocabularyFilter();
   restoreCategoryAfterSetup();
   filterWords();
   setupSearchButton();
@@ -788,9 +822,10 @@ document.addEventListener("DOMContentLoaded", function () {
   });
 
   safeAdd("langSelect", "change", function () {
-    if (currentMode === "listen") {
-      setupLevelSelect();
-    }
+    stopAutoListen();
+    const previous = currentFilterType === "topic" ? $("categorySelect").value : "all";
+    setupVocabularyFilter();
+    $("categorySelect").value = previous;
     currentIndex = 0;
     filterWords();
     saveAppState();
@@ -798,10 +833,11 @@ document.addEventListener("DOMContentLoaded", function () {
   });
 
   safeAdd("categorySelect", "change", function () {
+    stopAutoListen();
     currentIndex = 0;
     filterWords();
     saveAppState();
-    if (currentMode === "listen") setText("playingText", "Đã đổi cấp độ nghe");
+    if (currentMode === "listen") setText("playingText", "Đã đổi bộ lọc nghe");
   });
 
   safeAdd("modeStudy", "click", switchToStudy);

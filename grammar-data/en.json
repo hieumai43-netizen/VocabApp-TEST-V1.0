@@ -1,0 +1,1306 @@
+{
+  "version": 1,
+  "language": "en",
+  "patterns": {
+    "P001": {
+      "structure": "I want to + V",
+      "examples": [
+        {
+          "text": "I want to learn foreign languages.",
+          "reading": "/aɪ wɑnt tə lɝn ˈfɔɹən ˈlæŋɡwɪdʒɪz/"
+        },
+        {
+          "text": "I want to go home.",
+          "reading": "/aɪ wɑnt tə ɡoʊ hoʊm/"
+        }
+      ]
+    },
+    "P002": {
+      "structure": "I like + V-ing",
+      "examples": [
+        {
+          "text": "I like cooking.",
+          "reading": "/aɪ laɪk ˈkʊkɪŋ/"
+        },
+        {
+          "text": "I like listening to music.",
+          "reading": "/aɪ laɪk ˈlɪsənɪŋ tə ˈmjuzɪk/"
+        }
+      ]
+    },
+    "P003": {
+      "structure": "I love + N",
+      "examples": [
+        {
+          "text": "I love cats.",
+          "reading": "/aɪ lʌv kæts/"
+        },
+        {
+          "text": "I love coffee.",
+          "reading": "/aɪ lʌv ˈkɑfi/"
+        }
+      ]
+    },
+    "P004": {
+      "structure": "I don't like + V-ing",
+      "examples": [
+        {
+          "text": "I don't like waiting.",
+          "reading": "/aɪ doʊnt laɪk ˈweɪtɪŋ/"
+        },
+        {
+          "text": "I don't like lying.",
+          "reading": "/aɪ doʊnt laɪk ˈlaɪɪŋ/"
+        }
+      ]
+    },
+    "P005": {
+      "structure": "I prefer A to B",
+      "examples": [
+        {
+          "text": "I prefer tea to coffee.",
+          "reading": "/aɪ pɹɪˈfɝ ti tə ˈkɑfi/"
+        },
+        {
+          "text": "I prefer autumn to summer.",
+          "reading": "/aɪ pɹɪˈfɝ ˈɔtəm tə ˈsʌmɚ/"
+        }
+      ]
+    },
+    "P006": {
+      "structure": "I'd like to try + V-ing",
+      "examples": [
+        {
+          "text": "I'd like to try making sushi.",
+          "reading": "/aɪd laɪk tə tɹaɪ ˈmeɪkɪŋ ˈsuʃi/"
+        },
+        {
+          "text": "I'd like to try riding a bike.",
+          "reading": "/aɪd laɪk tə tɹaɪ ˈɹaɪdɪŋ ə baɪk/"
+        }
+      ]
+    },
+    "P007": {
+      "structure": "I'd like + N",
+      "examples": [
+        {
+          "text": "I'd like a bicycle.",
+          "reading": "/aɪd laɪk ə ˈbaɪsɪkəl/"
+        },
+        {
+          "text": "I'd like a new computer.",
+          "reading": "/aɪd laɪk ə nu kəmˈpjutɚ/"
+        }
+      ]
+    },
+    "P008": {
+      "structure": "I'm interested in + N",
+      "examples": [
+        {
+          "text": "I'm interested in history.",
+          "reading": "/aɪm ˈɪntɹəstɪd ɪn ˈhɪstəɹi/"
+        },
+        {
+          "text": "I'm interested in technology.",
+          "reading": "/aɪm ˈɪntɹəstɪd ɪn tɛkˈnɑlədʒi/"
+        }
+      ]
+    },
+    "P009": {
+      "structure": "I don't want to + V",
+      "examples": [
+        {
+          "text": "I don't want to stay up late.",
+          "reading": "/aɪ doʊnt wɑnt tə steɪ ʌp leɪt/"
+        },
+        {
+          "text": "I don't want to go alone.",
+          "reading": "/aɪ doʊnt wɑnt tə ɡoʊ əˈloʊn/"
+        }
+      ]
+    },
+    "P010": {
+      "structure": "I want someone to + V",
+      "examples": [
+        {
+          "text": "I want you to come early.",
+          "reading": "/aɪ wɑnt ju tə kʌm ˈɝli/"
+        },
+        {
+          "text": "I want my children to be healthy.",
+          "reading": "/aɪ wɑnt maɪ ˈtʃɪldɹən tə bi ˈhɛlθi/"
+        }
+      ]
+    },
+    "P011": {
+      "structure": "I can + V",
+      "examples": [
+        {
+          "text": "I can speak Japanese.",
+          "reading": "/aɪ kæn spik ˌdʒæpəˈniz/"
+        },
+        {
+          "text": "I can swim.",
+          "reading": "/aɪ kæn swɪm/"
+        }
+      ]
+    },
+    "P012": {
+      "structure": "I can't + V",
+      "examples": [
+        {
+          "text": "I can't come today.",
+          "reading": "/aɪ kænt kʌm təˈdeɪ/"
+        },
+        {
+          "text": "I can't hear clearly.",
+          "reading": "/aɪ kænt hɪɹ ˈklɪɹli/"
+        }
+      ]
+    },
+    "P013": {
+      "structure": "I know how to + V",
+      "examples": [
+        {
+          "text": "I know how to drive.",
+          "reading": "/aɪ noʊ haʊ tə dɹaɪv/"
+        },
+        {
+          "text": "I know how to use this machine.",
+          "reading": "/aɪ noʊ haʊ tə juz ðɪs məˈʃin/"
+        }
+      ]
+    },
+    "P014": {
+      "structure": "I don't know how to + V",
+      "examples": [
+        {
+          "text": "I don't know how to open it.",
+          "reading": "/aɪ doʊnt noʊ haʊ tə ˈoʊpən ɪt/"
+        },
+        {
+          "text": "I don't know how to swim.",
+          "reading": "/aɪ doʊnt noʊ haʊ tə swɪm/"
+        }
+      ]
+    },
+    "P015": {
+      "structure": "I'm good at + V-ing",
+      "examples": [
+        {
+          "text": "I'm good at cooking.",
+          "reading": "/aɪm ɡʊd æt ˈkʊkɪŋ/"
+        },
+        {
+          "text": "I'm good at drawing.",
+          "reading": "/aɪm ɡʊd æt ˈdɹɔɪŋ/"
+        }
+      ]
+    },
+    "P016": {
+      "structure": "I'm not good at + V-ing",
+      "examples": [
+        {
+          "text": "I'm not good at singing.",
+          "reading": "/aɪm nɑt ɡʊd æt ˈsɪŋɪŋ/"
+        },
+        {
+          "text": "I'm not good at playing soccer.",
+          "reading": "/aɪm nɑt ɡʊd æt ˈpleɪɪŋ ˈsɑkɚ/"
+        }
+      ]
+    },
+    "P017": {
+      "structure": "It's easy to + V",
+      "examples": [
+        {
+          "text": "This word is easy to remember.",
+          "reading": "/ðɪs wɝd ɪz ˈizi tə ɹɪˈmɛmbɚ/"
+        },
+        {
+          "text": "This app is easy to use.",
+          "reading": "/ðɪs æp ɪz ˈizi tə juz/"
+        }
+      ]
+    },
+    "P018": {
+      "structure": "It's hard to + V",
+      "examples": [
+        {
+          "text": "This sentence is hard to understand.",
+          "reading": "/ðɪs ˈsɛntəns ɪz hɑɹd tə ˌʌndɚˈstænd/"
+        },
+        {
+          "text": "This word is hard to pronounce.",
+          "reading": "/ðɪs wɝd ɪz hɑɹd tə pɹəˈnaʊns/"
+        }
+      ]
+    },
+    "P019": {
+      "structure": "I understand + N",
+      "examples": [
+        {
+          "text": "I understand the question.",
+          "reading": "/aɪ ˌʌndɚˈstænd ðə ˈkwɛstʃən/"
+        },
+        {
+          "text": "I understand what you mean.",
+          "reading": "/aɪ ˌʌndɚˈstænd wʌt ju min/"
+        }
+      ]
+    },
+    "P020": {
+      "structure": "Can you + V?",
+      "examples": [
+        {
+          "text": "Can you read Korean?",
+          "reading": "/kæn ju ɹid kəˈɹiən/"
+        },
+        {
+          "text": "Can you work on Saturday?",
+          "reading": "/kæn ju wɝk ɑn ˈsætɚdeɪ/"
+        }
+      ]
+    },
+    "P021": {
+      "structure": "I have + past participle",
+      "examples": [
+        {
+          "text": "I have been to Japan.",
+          "reading": "/aɪ hæv bɪn tə dʒəˈpæn/"
+        },
+        {
+          "text": "I have worked abroad.",
+          "reading": "/aɪ hæv wɝkt əˈbɹɔd/"
+        }
+      ]
+    },
+    "P022": {
+      "structure": "I have never + past participle",
+      "examples": [
+        {
+          "text": "I have never eaten sushi.",
+          "reading": "/aɪ hæv ˈnɛvɚ ˈitən ˈsuʃi/"
+        },
+        {
+          "text": "I have never flown.",
+          "reading": "/aɪ hæv ˈnɛvɚ floʊn/"
+        }
+      ]
+    },
+    "P023": {
+      "structure": "I have already + past participle",
+      "examples": [
+        {
+          "text": "I've already had breakfast.",
+          "reading": "/aɪv ɔlˈɹɛdi hæd ˈbɹɛkfəst/"
+        },
+        {
+          "text": "I've already sent the email.",
+          "reading": "/aɪv ɔlˈɹɛdi sɛnt ði ˈimeɪl/"
+        }
+      ]
+    },
+    "P024": {
+      "structure": "I haven't + past participle + yet",
+      "examples": [
+        {
+          "text": "I haven't had dinner yet.",
+          "reading": "/aɪ ˈhævənt hæd ˈdɪnɚ jɛt/"
+        },
+        {
+          "text": "I haven't read that book yet.",
+          "reading": "/aɪ ˈhævənt ɹɛd ðæt bʊk jɛt/"
+        }
+      ]
+    },
+    "P025": {
+      "structure": "I'm + V-ing",
+      "examples": [
+        {
+          "text": "I'm working.",
+          "reading": "/aɪm ˈwɝkɪŋ/"
+        },
+        {
+          "text": "I'm waiting for the bus.",
+          "reading": "/aɪm ˈweɪtɪŋ fəɹ ðə bʌs/"
+        }
+      ]
+    },
+    "P026": {
+      "structure": "I've just + past participle",
+      "examples": [
+        {
+          "text": "I've just come home.",
+          "reading": "/aɪv dʒʌst kʌm hoʊm/"
+        },
+        {
+          "text": "I've just woken up.",
+          "reading": "/aɪv dʒʌst ˈwoʊkən ʌp/"
+        }
+      ]
+    },
+    "P027": {
+      "structure": "I used to + V",
+      "examples": [
+        {
+          "text": "I used to run a lot.",
+          "reading": "/aɪ just tə ɹʌn ə lɑt/"
+        },
+        {
+          "text": "I used to walk to school.",
+          "reading": "/aɪ just tə wɔk tə skul/"
+        }
+      ]
+    },
+    "P028": {
+      "structure": "Before + V-ing, ...",
+      "examples": [
+        {
+          "text": "I wash my hands before eating.",
+          "reading": "/aɪ wɑʃ maɪ hændz bɪˈfɔɹ ˈitɪŋ/"
+        },
+        {
+          "text": "I brush my teeth before sleeping.",
+          "reading": "/aɪ bɹʌʃ maɪ tiθ bɪˈfɔɹ ˈslipɪŋ/"
+        }
+      ]
+    },
+    "P029": {
+      "structure": "After + V-ing, ...",
+      "examples": [
+        {
+          "text": "After eating, I take a walk.",
+          "reading": "/ˈæftɚ ˈitɪŋ, aɪ teɪk ə wɔk/"
+        },
+        {
+          "text": "After work, I go home.",
+          "reading": "/ˈæftɚ wɝk, aɪ ɡoʊ hoʊm/"
+        }
+      ]
+    },
+    "P030": {
+      "structure": "I've been + V-ing + for + time",
+      "examples": [
+        {
+          "text": "I've been studying Japanese for two years.",
+          "reading": "/aɪv bɪn ˈstʌdiɪŋ ˌdʒæpəˈniz fəɹ tu jɪɹz/"
+        },
+        {
+          "text": "I've been living here for three years.",
+          "reading": "/aɪv bɪn ˈlɪvɪŋ hɪɹ fəɹ θɹi jɪɹz/"
+        }
+      ]
+    },
+    "P031": {
+      "structure": "Please + V",
+      "examples": [
+        {
+          "text": "Please wait a moment.",
+          "reading": "/pliz weɪt ə ˈmoʊmənt/"
+        },
+        {
+          "text": "Please sit down.",
+          "reading": "/pliz sɪt daʊn/"
+        }
+      ]
+    },
+    "P032": {
+      "structure": "Could you + V?",
+      "examples": [
+        {
+          "text": "Could you open the door for me?",
+          "reading": "/kʊd ju ˈoʊpən ðə dɔɹ fəɹ mi/"
+        },
+        {
+          "text": "Could you explain it to me?",
+          "reading": "/kʊd ju ɪkˈspleɪn ɪt tə mi/"
+        }
+      ]
+    },
+    "P033": {
+      "structure": "May I + V?",
+      "examples": [
+        {
+          "text": "May I take a photo?",
+          "reading": "/meɪ aɪ teɪk ə ˈfoʊtoʊ/"
+        },
+        {
+          "text": "May I sit here?",
+          "reading": "/meɪ aɪ sɪt hɪɹ/"
+        }
+      ]
+    },
+    "P034": {
+      "structure": "Let me + V",
+      "examples": [
+        {
+          "text": "Let me help you.",
+          "reading": "/lɛt mi hɛlp ju/"
+        },
+        {
+          "text": "Let me check.",
+          "reading": "/lɛt mi tʃɛk/"
+        }
+      ]
+    },
+    "P035": {
+      "structure": "Let's + V",
+      "examples": [
+        {
+          "text": "Let's have lunch together.",
+          "reading": "/lɛts hæv lʌntʃ təˈɡɛðɚ/"
+        },
+        {
+          "text": "Let's study together.",
+          "reading": "/lɛts ˈstʌdi təˈɡɛðɚ/"
+        }
+      ]
+    },
+    "P036": {
+      "structure": "Would you like to + V?",
+      "examples": [
+        {
+          "text": "Would you like to have coffee together?",
+          "reading": "/wʊd ju laɪk tə hæv ˈkɑfi təˈɡɛðɚ/"
+        },
+        {
+          "text": "Would you like to take a walk with me?",
+          "reading": "/wʊd ju laɪk tə teɪk ə wɔk wɪð mi/"
+        }
+      ]
+    },
+    "P037": {
+      "structure": "Please don't + V",
+      "examples": [
+        {
+          "text": "Please don't smoke.",
+          "reading": "/pliz doʊnt smoʊk/"
+        },
+        {
+          "text": "Please don't open the window.",
+          "reading": "/pliz doʊnt ˈoʊpən ðə ˈwɪndoʊ/"
+        }
+      ]
+    },
+    "P038": {
+      "structure": "Please + V + again",
+      "examples": [
+        {
+          "text": "Please say it again.",
+          "reading": "/pliz seɪ ɪt əˈɡɛn/"
+        },
+        {
+          "text": "Please explain it again.",
+          "reading": "/pliz ɪkˈspleɪn ɪt əˈɡɛn/"
+        }
+      ]
+    },
+    "P039": {
+      "structure": "Do you mind if I + V?",
+      "examples": [
+        {
+          "text": "Do you mind if I open the window?",
+          "reading": "/du ju maɪnd ɪf aɪ ˈoʊpən ðə ˈwɪndoʊ/"
+        },
+        {
+          "text": "Do you mind if I ask a question?",
+          "reading": "/du ju maɪnd ɪf aɪ æsk ə ˈkwɛstʃən/"
+        }
+      ]
+    },
+    "P040": {
+      "structure": "Shall I + V? / Can I + V for you?",
+      "examples": [
+        {
+          "text": "Shall I carry your bag?",
+          "reading": "/ʃæl aɪ ˈkæɹi jəɹ bæɡ/"
+        },
+        {
+          "text": "Shall I call a taxi for you?",
+          "reading": "/ʃæl aɪ kɔl ə ˈtæksi fəɹ ju/"
+        }
+      ]
+    },
+    "P041": {
+      "structure": "Because A, B",
+      "examples": [
+        {
+          "text": "Because it's raining, I'm staying home.",
+          "reading": "/bɪˈkɔz ɪts ˈɹeɪnɪŋ, aɪm ˈsteɪɪŋ hoʊm/"
+        },
+        {
+          "text": "Because I'm tired, I'm resting.",
+          "reading": "/bɪˈkɔz aɪm ˈtaɪɚd, aɪm ˈɹɛstɪŋ/"
+        }
+      ]
+    },
+    "P042": {
+      "structure": "A, so B",
+      "examples": [
+        {
+          "text": "It's cold, so I'm wearing a coat.",
+          "reading": "/ɪts koʊld, soʊ aɪm ˈwɛɹɪŋ ə koʊt/"
+        },
+        {
+          "text": "I'm hungry, so I'm having a meal.",
+          "reading": "/aɪm ˈhʌŋɡɹi, soʊ aɪm ˈhævɪŋ ə mil/"
+        }
+      ]
+    },
+    "P043": {
+      "structure": "That's because + A",
+      "examples": [
+        {
+          "text": "That's because I went to bed late.",
+          "reading": "/ðæts bɪˈkɔz aɪ wɛnt tə bɛd leɪt/"
+        },
+        {
+          "text": "That's because I didn't have time.",
+          "reading": "/ðæts bɪˈkɔz aɪ ˈdɪdənt hæv taɪm/"
+        }
+      ]
+    },
+    "P044": {
+      "structure": "Thanks to A, B",
+      "examples": [
+        {
+          "text": "Thanks to you, I finished the work.",
+          "reading": "/θæŋks tə ju, aɪ ˈfɪnɪʃt ðə wɝk/"
+        },
+        {
+          "text": "Thanks to my teacher, I understood the lesson.",
+          "reading": "/θæŋks tə maɪ ˈtitʃɚ, aɪ ˌʌndɚˈstʊd ðə ˈlɛsən/"
+        }
+      ]
+    },
+    "P045": {
+      "structure": "Because of A, B",
+      "examples": [
+        {
+          "text": "Because of the snow, the train was late.",
+          "reading": "/bɪˈkɔz əv ðə snoʊ, ðə tɹeɪn wəz leɪt/"
+        },
+        {
+          "text": "Because of traffic, I was late.",
+          "reading": "/bɪˈkɔz əv ˈtɹæfɪk, aɪ wəz leɪt/"
+        }
+      ]
+    },
+    "P046": {
+      "structure": "Although A, B",
+      "examples": [
+        {
+          "text": "Although I'm busy, I still study.",
+          "reading": "/ɔlˈðoʊ aɪm ˈbɪzi, aɪ stɪl ˈstʌdi/"
+        },
+        {
+          "text": "Although it's expensive, I like it.",
+          "reading": "/ɔlˈðoʊ ɪts ɪkˈspɛnsɪv, aɪ laɪk ɪt/"
+        }
+      ]
+    },
+    "P047": {
+      "structure": "Despite A, B",
+      "examples": [
+        {
+          "text": "Despite the rain, they played soccer.",
+          "reading": "/dɪˈspaɪt ðə ɹeɪn, ðeɪ pleɪd ˈsɑkɚ/"
+        },
+        {
+          "text": "Despite the difficulties, she continued.",
+          "reading": "/dɪˈspaɪt ðə ˈdɪfɪkəltiz, ʃi kənˈtɪnjud/"
+        }
+      ]
+    },
+    "P048": {
+      "structure": "So A that B",
+      "examples": [
+        {
+          "text": "I was so happy that I cried.",
+          "reading": "/aɪ wəz soʊ ˈhæpi ðæt aɪ kɹaɪd/"
+        },
+        {
+          "text": "The movie was so sad that I cried.",
+          "reading": "/ðə ˈmuvi wəz soʊ sæd ðæt aɪ kɹaɪd/"
+        }
+      ]
+    },
+    "P049": {
+      "structure": "Too A to + V",
+      "examples": [
+        {
+          "text": "The box is too heavy to lift.",
+          "reading": "/ðə bɑks ɪz tu ˈhɛvi tə lɪft/"
+        },
+        {
+          "text": "The coffee is too hot to drink.",
+          "reading": "/ðə ˈkɑfi ɪz tu hɑt tə dɹɪŋk/"
+        }
+      ]
+    },
+    "P050": {
+      "structure": "As a result, B",
+      "examples": [
+        {
+          "text": "I practiced daily. As a result, I improved.",
+          "reading": "/aɪ ˈpɹæktɪst ˈdeɪli. æz ə ɹɪˈzʌlt, aɪ ɪmˈpɹuvd/"
+        },
+        {
+          "text": "I worked hard. As a result, I succeeded.",
+          "reading": "/aɪ wɝkt hɑɹd. æz ə ɹɪˈzʌlt, aɪ səkˈsidɪd/"
+        }
+      ]
+    },
+    "P051": {
+      "structure": "If + present, will + V",
+      "examples": [
+        {
+          "text": "If I have time, I'll study English.",
+          "reading": "/ɪf aɪ hæv taɪm, aɪl ˈstʌdi ˈɪŋɡlɪʃ/"
+        },
+        {
+          "text": "If it rains, I'll stay home.",
+          "reading": "/ɪf ɪt ɹeɪnz, aɪl steɪ hoʊm/"
+        }
+      ]
+    },
+    "P052": {
+      "structure": "If ... not / unless ...",
+      "examples": [
+        {
+          "text": "You won't improve unless you practice.",
+          "reading": "/ju woʊnt ɪmˈpɹuv ənˈlɛs ju ˈpɹæktɪs/"
+        },
+        {
+          "text": "We'll be late unless we hurry.",
+          "reading": "/wil bi leɪt ənˈlɛs wi ˈhɝi/"
+        }
+      ]
+    },
+    "P053": {
+      "structure": "Even if A, B",
+      "examples": [
+        {
+          "text": "Even if it rains, I'll go.",
+          "reading": "/ˈivən ɪf ɪt ɹeɪnz, aɪl ɡoʊ/"
+        },
+        {
+          "text": "Even if it's hard, I'll try.",
+          "reading": "/ˈivən ɪf ɪts hɑɹd, aɪl tɹaɪ/"
+        }
+      ]
+    },
+    "P054": {
+      "structure": "Whenever A, B",
+      "examples": [
+        {
+          "text": "Whenever I hear this song, I miss home.",
+          "reading": "/wɛnˈɛvɚ aɪ hɪɹ ðɪs sɔŋ, aɪ mɪs hoʊm/"
+        },
+        {
+          "text": "Whenever I see her, I feel happy.",
+          "reading": "/wɛnˈɛvɚ aɪ si hɝ, aɪ fil ˈhæpi/"
+        }
+      ]
+    },
+    "P055": {
+      "structure": "As long as A, B",
+      "examples": [
+        {
+          "text": "As long as you practice, you'll improve.",
+          "reading": "/æz lɔŋ æz ju ˈpɹæktɪs, jul ɪmˈpɹuv/"
+        },
+        {
+          "text": "As long as you come, I'll be happy.",
+          "reading": "/æz lɔŋ æz ju kʌm, aɪl bi ˈhæpi/"
+        }
+      ]
+    },
+    "P056": {
+      "structure": "B in case A",
+      "examples": [
+        {
+          "text": "I'll take an umbrella in case it rains.",
+          "reading": "/aɪl teɪk ən ʌmˈbɹɛlə ɪn keɪs ɪt ɹeɪnz/"
+        },
+        {
+          "text": "I'll take a jacket in case it gets cold.",
+          "reading": "/aɪl teɪk ə ˈdʒækɪt ɪn keɪs ɪt ɡɛts koʊld/"
+        }
+      ]
+    },
+    "P057": {
+      "structure": "I wish + past",
+      "examples": [
+        {
+          "text": "I wish I had more time.",
+          "reading": "/aɪ wɪʃ aɪ hæd mɔɹ taɪm/"
+        },
+        {
+          "text": "I wish I lived near my family.",
+          "reading": "/aɪ wɪʃ aɪ lɪvd nɪɹ maɪ ˈfæməli/"
+        }
+      ]
+    },
+    "P058": {
+      "structure": "Whether or not A, B",
+      "examples": [
+        {
+          "text": "Whether he comes or not, I'll go.",
+          "reading": "/ˈwɛðɚ hi kʌmz ɔɹ nɑt, aɪl ɡoʊ/"
+        },
+        {
+          "text": "Win or lose, I'll be happy.",
+          "reading": "/wɪn ɔɹ luz, aɪl bi ˈhæpi/"
+        }
+      ]
+    },
+    "P059": {
+      "structure": "It depends on + N",
+      "examples": [
+        {
+          "text": "It depends on the weather.",
+          "reading": "/ɪt dɪˈpɛndz ɑn ðə ˈwɛðɚ/"
+        },
+        {
+          "text": "It depends on the price.",
+          "reading": "/ɪt dɪˈpɛndz ɑn ðə pɹaɪs/"
+        }
+      ]
+    },
+    "P060": {
+      "structure": "What if A?",
+      "examples": [
+        {
+          "text": "What if we're late?",
+          "reading": "/wʌt ɪf wɪɹ leɪt/"
+        },
+        {
+          "text": "What if it rains tomorrow?",
+          "reading": "/wʌt ɪf ɪt ɹeɪnz təˈmɑɹoʊ/"
+        }
+      ]
+    },
+    "P061": {
+      "structure": "A is more ... than B",
+      "examples": [
+        {
+          "text": "Today is hotter than yesterday.",
+          "reading": "/təˈdeɪ ɪz ˈhɑtɚ ðæn ˈjɛstɚdeɪ/"
+        },
+        {
+          "text": "The train is faster than the bus.",
+          "reading": "/ðə tɹeɪn ɪz ˈfæstɚ ðæn ðə bʌs/"
+        }
+      ]
+    },
+    "P062": {
+      "structure": "A has less/fewer N than B",
+      "examples": [
+        {
+          "text": "I have less time than you.",
+          "reading": "/aɪ hæv lɛs taɪm ðæn ju/"
+        },
+        {
+          "text": "This class has fewer students than that one.",
+          "reading": "/ðɪs klæs hæz ˈfjuɚ ˈstudənts ðæn ðæt wʌn/"
+        }
+      ]
+    },
+    "P063": {
+      "structure": "A is as ... as B",
+      "examples": [
+        {
+          "text": "I'm as tall as my older brother.",
+          "reading": "/aɪm æz tɔl æz maɪ ˈoʊldɚ ˈbɹʌðɚ/"
+        },
+        {
+          "text": "This room is as big as that one.",
+          "reading": "/ðɪs ɹum ɪz æz bɪɡ æz ðæt wʌn/"
+        }
+      ]
+    },
+    "P064": {
+      "structure": "A isn't as ... as B",
+      "examples": [
+        {
+          "text": "Today isn't as cold as yesterday.",
+          "reading": "/təˈdeɪ ˈɪzənt æz koʊld æz ˈjɛstɚdeɪ/"
+        },
+        {
+          "text": "This movie isn't as good as that one.",
+          "reading": "/ðɪs ˈmuvi ˈɪzənt æz ɡʊd æz ðæt wʌn/"
+        }
+      ]
+    },
+    "P065": {
+      "structure": "A is the most ... / -est",
+      "examples": [
+        {
+          "text": "This is the easiest way.",
+          "reading": "/ðɪs ɪz ði ˈiziəst weɪ/"
+        },
+        {
+          "text": "August is the hottest month.",
+          "reading": "/ˈɔɡəst ɪz ðə ˈhɑtəst mʌnθ/"
+        }
+      ]
+    },
+    "P066": {
+      "structure": "A is the same as B",
+      "examples": [
+        {
+          "text": "My opinion is the same as yours.",
+          "reading": "/maɪ əˈpɪnjən ɪz ðə seɪm æz jɔɹz/"
+        },
+        {
+          "text": "The two prices are the same.",
+          "reading": "/ðə tu ˈpɹaɪsɪz ɑɹ ðə seɪm/"
+        }
+      ]
+    },
+    "P067": {
+      "structure": "A is different from B",
+      "examples": [
+        {
+          "text": "My opinion is different from yours.",
+          "reading": "/maɪ əˈpɪnjən ɪz ˈdɪfɚənt fɹəm jɔɹz/"
+        },
+        {
+          "text": "The climate here is different from back home.",
+          "reading": "/ðə ˈklaɪmət hɪɹ ɪz ˈdɪfɚənt fɹəm bæk hoʊm/"
+        }
+      ]
+    },
+    "P068": {
+      "structure": "... than I expected",
+      "examples": [
+        {
+          "text": "The test was easier than I expected.",
+          "reading": "/ðə tɛst wəz ˈiziɚ ðæn aɪ ɪkˈspɛktɪd/"
+        },
+        {
+          "text": "The food was better than I expected.",
+          "reading": "/ðə fud wəz ˈbɛtɚ ðæn aɪ ɪkˈspɛktɪd/"
+        }
+      ]
+    },
+    "P069": {
+      "structure": "The more A, the more B",
+      "examples": [
+        {
+          "text": "The more I study, the more I understand.",
+          "reading": "/ðə mɔɹ aɪ ˈstʌdi, ðə mɔɹ aɪ ˌʌndɚˈstænd/"
+        },
+        {
+          "text": "The more you practice, the better you get.",
+          "reading": "/ðə mɔɹ ju ˈpɹæktɪs, ðə ˈbɛtɚ ju ɡɛt/"
+        }
+      ]
+    },
+    "P070": {
+      "structure": "Which is more ..., A or B?",
+      "examples": [
+        {
+          "text": "Which do you like better, tea or coffee?",
+          "reading": "/wɪtʃ du ju laɪk ˈbɛtɚ, ti ɔɹ ˈkɑfi/"
+        },
+        {
+          "text": "Which is faster, the bus or the train?",
+          "reading": "/wɪtʃ ɪz ˈfæstɚ, ðə bʌs ɔɹ ðə tɹeɪn/"
+        }
+      ]
+    },
+    "P071": {
+      "structure": "I must + V",
+      "examples": [
+        {
+          "text": "I must study hard.",
+          "reading": "/aɪ mʌst ˈstʌdi hɑɹd/"
+        },
+        {
+          "text": "I must keep my promise.",
+          "reading": "/aɪ mʌst kip maɪ ˈpɹɑmɪs/"
+        }
+      ]
+    },
+    "P072": {
+      "structure": "I have to + V",
+      "examples": [
+        {
+          "text": "I have to get up early tomorrow.",
+          "reading": "/aɪ hæv tə ɡɛt ʌp ˈɝli təˈmɑɹoʊ/"
+        },
+        {
+          "text": "I have to submit the report today.",
+          "reading": "/aɪ hæv tə səbˈmɪt ðə ɹɪˈpɔɹt təˈdeɪ/"
+        }
+      ]
+    },
+    "P073": {
+      "structure": "You don't have to + V",
+      "examples": [
+        {
+          "text": "You don't have to hurry.",
+          "reading": "/ju doʊnt hæv tə ˈhɝi/"
+        },
+        {
+          "text": "You don't have to come tomorrow.",
+          "reading": "/ju doʊnt hæv tə kʌm təˈmɑɹoʊ/"
+        }
+      ]
+    },
+    "P074": {
+      "structure": "You mustn't + V",
+      "examples": [
+        {
+          "text": "You mustn't park here.",
+          "reading": "/ju ˈmʌsənt pɑɹk hɪɹ/"
+        },
+        {
+          "text": "You mustn't enter this room.",
+          "reading": "/ju ˈmʌsənt ˈɛntɚ ðɪs ɹum/"
+        }
+      ]
+    },
+    "P075": {
+      "structure": "You should + V",
+      "examples": [
+        {
+          "text": "You should rest.",
+          "reading": "/ju ʃʊd ɹɛst/"
+        },
+        {
+          "text": "You should talk to him.",
+          "reading": "/ju ʃʊd tɔk tə hɪm/"
+        }
+      ]
+    },
+    "P076": {
+      "structure": "You shouldn't + V",
+      "examples": [
+        {
+          "text": "You shouldn't stay up late.",
+          "reading": "/ju ˈʃʊdənt steɪ ʌp leɪt/"
+        },
+        {
+          "text": "You shouldn't give up.",
+          "reading": "/ju ˈʃʊdənt ɡɪv ʌp/"
+        }
+      ]
+    },
+    "P077": {
+      "structure": "You'd better + V",
+      "examples": [
+        {
+          "text": "You'd better go now.",
+          "reading": "/jud ˈbɛtɚ ɡoʊ naʊ/"
+        },
+        {
+          "text": "You'd better call first.",
+          "reading": "/jud ˈbɛtɚ kɔl fɝst/"
+        }
+      ]
+    },
+    "P078": {
+      "structure": "I need to + V",
+      "examples": [
+        {
+          "text": "I need to check the documents.",
+          "reading": "/aɪ nid tə tʃɛk ðə ˈdɑkjəmənts/"
+        },
+        {
+          "text": "I need to practice more.",
+          "reading": "/aɪ nid tə ˈpɹæktɪs mɔɹ/"
+        }
+      ]
+    },
+    "P079": {
+      "structure": "I try to + V",
+      "examples": [
+        {
+          "text": "I try to study every day.",
+          "reading": "/aɪ tɹaɪ tə ˈstʌdi ˈɛvɹi deɪ/"
+        },
+        {
+          "text": "I try to get up early.",
+          "reading": "/aɪ tɹaɪ tə ɡɛt ʌp ˈɝli/"
+        }
+      ]
+    },
+    "P080": {
+      "structure": "Remember to + V",
+      "examples": [
+        {
+          "text": "Remember to call me.",
+          "reading": "/ɹɪˈmɛmbɚ tə kɔl mi/"
+        },
+        {
+          "text": "Remember to take your keys.",
+          "reading": "/ɹɪˈmɛmbɚ tə teɪk jəɹ kiz/"
+        }
+      ]
+    },
+    "P081": {
+      "structure": "I think (that) + A",
+      "examples": [
+        {
+          "text": "I think this is a good idea.",
+          "reading": "/aɪ θɪŋk ðɪs ɪz ə ɡʊd aɪˈdiə/"
+        },
+        {
+          "text": "I think he's right.",
+          "reading": "/aɪ θɪŋk hiz ɹaɪt/"
+        }
+      ]
+    },
+    "P082": {
+      "structure": "I don't think (that) + A",
+      "examples": [
+        {
+          "text": "I don't think this is difficult.",
+          "reading": "/aɪ doʊnt θɪŋk ðɪs ɪz ˈdɪfɪkəlt/"
+        },
+        {
+          "text": "I don't think he'll come.",
+          "reading": "/aɪ doʊnt θɪŋk hil kʌm/"
+        }
+      ]
+    },
+    "P083": {
+      "structure": "I hope (that) + A",
+      "examples": [
+        {
+          "text": "I hope it's sunny tomorrow.",
+          "reading": "/aɪ hoʊp ɪts ˈsʌni təˈmɑɹoʊ/"
+        },
+        {
+          "text": "I hope you succeed.",
+          "reading": "/aɪ hoʊp ju səkˈsid/"
+        }
+      ]
+    },
+    "P084": {
+      "structure": "I'm afraid of + N/V-ing",
+      "examples": [
+        {
+          "text": "I'm afraid of making mistakes.",
+          "reading": "/aɪm əˈfɹeɪd əv ˈmeɪkɪŋ mɪˈsteɪks/"
+        },
+        {
+          "text": "I'm afraid of getting lost.",
+          "reading": "/aɪm əˈfɹeɪd əv ˈɡɛtɪŋ lɔst/"
+        }
+      ]
+    },
+    "P085": {
+      "structure": "I'm glad (that) + A / to + V",
+      "examples": [
+        {
+          "text": "I'm glad to see you.",
+          "reading": "/aɪm ɡlæd tə si ju/"
+        },
+        {
+          "text": "I'm glad I passed the exam.",
+          "reading": "/aɪm ɡlæd aɪ pæst ði ɪɡˈzæm/"
+        }
+      ]
+    },
+    "P086": {
+      "structure": "I'm sorry for + V-ing",
+      "examples": [
+        {
+          "text": "I'm sorry for being late.",
+          "reading": "/aɪm ˈsɑɹi fəɹ ˈbiɪŋ leɪt/"
+        },
+        {
+          "text": "I'm sorry for bothering you.",
+          "reading": "/aɪm ˈsɑɹi fəɹ ˈbɑðɚɪŋ ju/"
+        }
+      ]
+    },
+    "P087": {
+      "structure": "I was surprised that ... / to + V",
+      "examples": [
+        {
+          "text": "I was surprised that the price was so high.",
+          "reading": "/aɪ wəz sɚˈpɹaɪzd ðæt ðə pɹaɪs wəz soʊ haɪ/"
+        },
+        {
+          "text": "I was surprised to see him here.",
+          "reading": "/aɪ wəz sɚˈpɹaɪzd tə si hɪm hɪɹ/"
+        }
+      ]
+    },
+    "P088": {
+      "structure": "I'm worried about + N",
+      "examples": [
+        {
+          "text": "I'm worried about the exam.",
+          "reading": "/aɪm ˈwɝid əˈbaʊt ði ɪɡˈzæm/"
+        },
+        {
+          "text": "I'm worried about my family.",
+          "reading": "/aɪm ˈwɝid əˈbaʊt maɪ ˈfæməli/"
+        }
+      ]
+    },
+    "P089": {
+      "structure": "I'm sure (that) + A",
+      "examples": [
+        {
+          "text": "I'm sure you'll do well.",
+          "reading": "/aɪm ʃʊɹ jul du wɛl/"
+        },
+        {
+          "text": "I'm sure he'll come back.",
+          "reading": "/aɪm ʃʊɹ hil kʌm bæk/"
+        }
+      ]
+    },
+    "P090": {
+      "structure": "Maybe + A / may + V",
+      "examples": [
+        {
+          "text": "Maybe it'll rain tomorrow.",
+          "reading": "/ˈmeɪbi ˈɪtəl ɹeɪn təˈmɑɹoʊ/"
+        },
+        {
+          "text": "Maybe he's busy.",
+          "reading": "/ˈmeɪbi hiz ˈbɪzi/"
+        }
+      ]
+    },
+    "P091": {
+      "structure": "I'm going to + V",
+      "examples": [
+        {
+          "text": "I'm going to go shopping.",
+          "reading": "/aɪm ˈɡoʊɪŋ tə ɡoʊ ˈʃɑpɪŋ/"
+        },
+        {
+          "text": "I'm going to cook dinner.",
+          "reading": "/aɪm ˈɡoʊɪŋ tə kʊk ˈdɪnɚ/"
+        }
+      ]
+    },
+    "P092": {
+      "structure": "I plan to + V",
+      "examples": [
+        {
+          "text": "I plan to travel next month.",
+          "reading": "/aɪ plæn tə ˈtɹævəl nɛkst mʌnθ/"
+        },
+        {
+          "text": "I plan to study French.",
+          "reading": "/aɪ plæn tə ˈstʌdi fɹɛntʃ/"
+        }
+      ]
+    },
+    "P093": {
+      "structure": "I intend to + V",
+      "examples": [
+        {
+          "text": "I intend to save money.",
+          "reading": "/aɪ ɪnˈtɛnd tə seɪv ˈmʌni/"
+        },
+        {
+          "text": "I intend to learn another language.",
+          "reading": "/aɪ ɪnˈtɛnd tə lɝn əˈnʌðɚ ˈlæŋɡwɪdʒ/"
+        }
+      ]
+    },
+    "P094": {
+      "structure": "I've decided to + V",
+      "examples": [
+        {
+          "text": "I've decided to study English.",
+          "reading": "/aɪv dɪˈsaɪdɪd tə ˈstʌdi ˈɪŋɡlɪʃ/"
+        },
+        {
+          "text": "I've decided to walk every day.",
+          "reading": "/aɪv dɪˈsaɪdɪd tə wɔk ˈɛvɹi deɪ/"
+        }
+      ]
+    },
+    "P095": {
+      "structure": "I want to become + N",
+      "examples": [
+        {
+          "text": "I want to become an engineer.",
+          "reading": "/aɪ wɑnt tə bɪˈkʌm ən ˌɛndʒəˈnɪɹ/"
+        },
+        {
+          "text": "I want to become a teacher.",
+          "reading": "/aɪ wɑnt tə bɪˈkʌm ə ˈtitʃɚ/"
+        }
+      ]
+    },
+    "P096": {
+      "structure": "In order to + V, ...",
+      "examples": [
+        {
+          "text": "To learn Japanese, I read books every day.",
+          "reading": "/tə lɝn ˌdʒæpəˈniz, aɪ ɹid bʊks ˈɛvɹi deɪ/"
+        },
+        {
+          "text": "To save money, I cook at home.",
+          "reading": "/tə seɪv ˈmʌni, aɪ kʊk æt hoʊm/"
+        }
+      ]
+    },
+    "P097": {
+      "structure": "I'll + V",
+      "examples": [
+        {
+          "text": "I'll call you later.",
+          "reading": "/aɪl kɔl ju ˈleɪtɚ/"
+        },
+        {
+          "text": "I'll send you an email.",
+          "reading": "/aɪl sɛnd ju ən ˈimeɪl/"
+        }
+      ]
+    },
+    "P098": {
+      "structure": "I'm looking forward to + N/V-ing",
+      "examples": [
+        {
+          "text": "I'm looking forward to the trip.",
+          "reading": "/aɪm ˈlʊkɪŋ ˈfɔɹwɚd tə ðə tɹɪp/"
+        },
+        {
+          "text": "I'm looking forward to seeing you.",
+          "reading": "/aɪm ˈlʊkɪŋ ˈfɔɹwɚd tə ˈsiɪŋ ju/"
+        }
+      ]
+    },
+    "P099": {
+      "structure": "I promise to + V",
+      "examples": [
+        {
+          "text": "I promise to be on time.",
+          "reading": "/aɪ ˈpɹɑmɪs tə bi ɑn taɪm/"
+        },
+        {
+          "text": "I promise to keep the secret.",
+          "reading": "/aɪ ˈpɹɑmɪs tə kip ðə ˈsikɹət/"
+        }
+      ]
+    },
+    "P100": {
+      "structure": "I'm determined to + V",
+      "examples": [
+        {
+          "text": "I'm determined to achieve my goal.",
+          "reading": "/aɪm dɪˈtɝmɪnd tə əˈtʃiv maɪ ɡoʊl/"
+        },
+        {
+          "text": "I'm determined not to give up.",
+          "reading": "/aɪm dɪˈtɝmɪnd nɑt tə ɡɪv ʌp/"
+        }
+      ]
+    }
+  }
+}

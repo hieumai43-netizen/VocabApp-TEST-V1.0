@@ -1,0 +1,174 @@
+/* V2.1: compact, responsive viewing surface and tier-specific study tools. */
+.ytVideoWrap{width:100%;aspect-ratio:16/9;background:#101820;border-radius:12px;overflow:hidden;min-height:200px}
+.ytVideoWrap iframe{width:100%;height:100%;border:0;display:block}
+.ytOriginalLink{display:inline-block;margin:8px 0;color:var(--brand,#2563eb);font-size:.88rem}
+.vsIcon{width:19px;height:19px;flex:none;vertical-align:middle}
+.vsSrOnly{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.vsLessonDetail{--vs-ink:#183348;--vs-muted:#66798b;--vs-accent:#087a52;--vs-pale:#edf7f2;--vs-border:#dce6e1;--vs-panel:#fff;--vs-soft:#f4f6f7;color:var(--vs-ink)}
+.vsLessonDetail [data-detail-head]{display:flex;gap:9px;align-items:center;margin:0 0 8px}
+.vsLessonDetail [data-back]{flex:none;white-space:nowrap;margin:0;padding:8px 7px;background:#f0f4f4;color:#36584b}
+.vsLessonDetail .vsLessonTitle{min-width:0;flex:1}
+.vsLessonDetail .storyTitle{font-family:Arial,sans-serif;font-size:15px;line-height:1.3;margin:0 0 2px;font-weight:700;overflow-wrap:anywhere}
+.vsLessonDetail [data-meta]{font-size:10.5px;line-height:1.2;margin:0;color:var(--vs-muted)}
+.vsLessonDetail .ytVideoWrap{border-radius:9px}
+.vsLessonDetail [data-status]{font-size:11px;line-height:1.3;margin:5px 0;color:#a23a28}
+.vsLessonDetail .learningLang{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:3px;margin:7px 0 5px}
+.vsLessonDetail .learningLang button{height:34px;border-radius:7px;font-size:12px;font-weight:600;padding:4px 2px;min-width:0;border:0;background:var(--vs-soft);color:var(--vs-ink)}
+.vsLessonDetail .learningLang button.selected{background:var(--vs-accent);color:#fff}
+.vsLessonDetail .freeCaptionNow{min-height:0;padding:9px 10px 6px;border-radius:9px;text-align:left;background:var(--vs-pale);border-color:var(--vs-border)}
+.vsLessonDetail .freeInfoRow{padding:0}
+.vsLessonDetail .freeInfoRow [data-foreign]{font-size:17px;line-height:1.37;margin:0;white-space:pre-line;overflow-wrap:anywhere;font-weight:600}
+.vsLessonDetail .freeInfoRow .translation{font-size:14px;line-height:1.43;margin:6px 0 0;padding-top:6px;border-top:1px solid var(--vs-border);white-space:pre-line;overflow-wrap:anywhere;color:var(--vs-ink);font-weight:400}
+.vsLessonDetail .learningPronunciation{font-size:12px;line-height:1.35;margin:4px 0}
+.vsLessonDetail .freeCaptionProgress{height:2px;margin-top:8px}
+.vsCaptionTools{display:flex;gap:4px;align-items:center;flex-wrap:wrap}
+.vsLessonDetail .vsCaptionTools{justify-content:flex-start;margin-top:4px;min-height:30px}
+.vsLessonDetail .vsCaptionTools .freeCaptionClock{font-size:10px;margin:0 auto 0 0;white-space:nowrap;color:var(--vs-muted)}
+.vsLessonDetail .vsCaptionTools button{border-radius:6px;font-size:11px;padding:5px 7px;min-height:28px;white-space:nowrap;background:var(--vs-soft);color:var(--vs-ink)}
+.vsLessonDetail .vsCaptionTools button.selected{background:var(--vs-accent);color:#fff}
+.vsLessonDetail .vsCaptionTools [data-video-links]{line-height:1;white-space:nowrap}
+.vsLessonDetail .ytOriginalLink{font-size:10px;text-decoration:none;margin:0 0 0 2px;color:var(--vs-accent)}
+.vsLessonDetail .freeCaptionOptions{margin:0 0 6px;border-bottom:1px solid var(--vs-border);padding:0 0 4px;font-size:11px;color:var(--vs-muted)}
+.vsLessonDetail .freeCaptionOptions>summary{font-size:11px;font-weight:500;line-height:1.25;padding:3px 1px 4px;color:var(--vs-muted)}
+.vsLessonDetail .freeCaptionOptions[open]>summary{font-weight:700;color:var(--vs-accent)}
+.vsLessonDetail .freeCaptionOptions .storyRow{margin:5px 0}
+.vsLessonDetail .freeCaptionOptions button{font-size:11px}
+.vsLessonDetail .freeCaptionOptions p{font-size:11px}
+.vsLessonDetail [data-study-menu]{scroll-margin-top:8px;margin-top:4px}
+.vsTierTabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3px;padding:3px;background:var(--vs-soft);border:1px solid var(--vs-border);border-radius:10px}
+.storyPanel .vsTierTabs .vsTier{display:flex;align-items:center;flex-direction:column;justify-content:center;gap:3px;background:transparent;border:1px solid transparent;color:var(--vs-muted);padding:6px 2px;min-width:0;border-radius:7px;min-height:46px}
+.vsTier>span{font-size:13px;line-height:1;display:flex;align-items:center;gap:4px;font-weight:700}
+.vsTier small{font-size:9px;font-weight:400;line-height:1.15;white-space:nowrap}
+.storyPanel .vsTierTabs .vsTier:not(.vsTierOn){opacity:.58;filter:saturate(.35);box-shadow:none}
+.storyPanel .vsTierTabs .vsTier:not(.vsTierOn):hover,.storyPanel .vsTierTabs .vsTier:not(.vsTierOn):focus-visible{opacity:.9;filter:none}
+.storyPanel .vsTierTabs .vsTierOn{opacity:1;filter:none;background:#087a52;border-color:#087a52;color:#fff;box-shadow:0 1px 4px #14332d26}
+.vsTierOn small{color:inherit}
+.vDark .storyPanel .vsTierTabs .vsTierOn{background:#76d7ac;border-color:#76d7ac;color:#142c24}
+.vsLock{width:11px;height:11px}
+.vsToolGrid{display:grid;gap:4px;margin-top:5px}
+.vsToolGrid[data-tier-tools="free"]{grid-template-columns:repeat(3,minmax(0,1fr))}
+.vsToolGrid[data-tier-tools="standard"]{grid-template-columns:repeat(5,minmax(0,1fr))}
+.vsToolGrid[data-tier-tools="vip"]{grid-template-columns:1fr}
+.storyPanel .vsToolGrid .vsTool{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;min-height:50px;padding:5px 2px;border-radius:8px;border:1px solid var(--vs-border);background:var(--vs-soft);color:var(--vs-ink);font-weight:500;text-align:center;min-width:0}
+.vsTool .vsIcon{width:18px;height:18px;color:var(--vs-accent)}
+.vsTool>span{font-size:10px;line-height:1.15;overflow-wrap:normal}
+.vsTool .vsToolLock{position:absolute;top:4px;right:4px;width:11px;height:11px;color:var(--vs-muted)}
+.storyPanel .vsToolGrid .vsToolOn{border-color:#87bfa8;background:var(--vs-pale);color:var(--vs-accent);font-weight:700}
+.vsTierHint{font-size:11px!important;line-height:1.35!important;margin:5px 0 0;color:var(--vs-muted)}
+.vsStudy{--vs-ink:#183348;--vs-muted:#66798b;--vs-accent:#087a52;--vs-pale:#edf7f2;--vs-border:#dce6e1;--vs-panel:#fff;--vs-soft:#f4f6f7;margin:12px 0;min-width:0;color:var(--vs-ink)}
+.vsStudy h3{color:var(--vs-ink)}
+.vsStudy button{padding:8px 10px;border:1px solid var(--vs-border);border-radius:8px;background:var(--vs-panel);color:var(--vs-accent);cursor:pointer;font-size:12px;font-weight:600}
+.vsPrimary,.storyPanel .vsPrimary{background:#087a52!important;color:#fff!important;border-color:#087a52!important;font-weight:700}
+.vsTop,.vsTerm,.vsActions{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.vsTop{padding:0 0 9px;flex-wrap:nowrap}
+.vsTop>div{min-width:0}
+.vsTop h3,.storyPanel .vsTop h3{font-size:15px;margin:0 0 2px;font-weight:700}
+.vsTop small,.vsTerm small,.vsExample small{display:block;font-size:11px;color:var(--vs-muted);margin-top:3px}
+.vsAccessLabel{font-size:10px;line-height:1.25;padding:5px 7px;border-radius:6px;background:var(--vs-soft);color:var(--vs-muted);white-space:nowrap}
+.vsAccessPaid{color:var(--vs-accent);background:var(--vs-pale)}
+.vsCard{border:1px solid var(--vs-border);border-radius:10px;padding:12px;margin:8px 0;background:var(--vs-panel);color:var(--vs-ink);overflow-wrap:anywhere}
+.vsCard h3,.vsCard p{margin:6px 0}
+.vsCard summary{cursor:pointer;font-weight:600;color:var(--vs-accent)}
+.vsCard textarea,.vsCard select,.vsFilter input{display:block;box-sizing:border-box;width:100%;margin:7px 0 10px;padding:10px;border:1px solid var(--vs-border);border-radius:8px;font:inherit;color:var(--vs-ink);background:var(--vs-panel)}
+.vsCard label{display:block;margin:6px 0}
+.vsActions{justify-content:flex-start;margin-top:10px}
+.vsActions:empty{display:none}
+.vsActions .vsIcon{width:15px;height:15px}
+.vsStatus,.vsMuted{font-size:11px!important;line-height:1.4!important;color:var(--vs-muted)}
+.vsStatus:empty{display:none}
+.vsStatus:not(:empty){position:sticky;top:3px;z-index:2;padding:8px;border:1px solid var(--vs-border);border-radius:7px;background:var(--vs-pale);color:var(--vs-accent);margin:0 0 8px}
+.vsAnswer{white-space:pre-wrap}
+.vsGate{background:var(--vs-pale)}
+.vsGate p{line-height:1.5}
+.vsFilter input{font-size:12px;margin:0 0 6px;padding:8px 10px}
+.vsTableWrap{border:1px solid var(--vs-border);border-radius:9px;overflow:hidden}
+.vsWordTable{border-collapse:collapse;width:100%;table-layout:fixed;font-size:12px}
+.vsWordTable th{font-size:10px;font-weight:600;text-align:left;color:var(--vs-muted);background:var(--vs-soft);padding:8px 5px;border-bottom:1px solid var(--vs-border);line-height:1.3}
+.vsWordTable th:first-child{width:29%;padding-left:8px}
+.vsWordTable th:nth-child(2){width:25%}
+.vsWordTable th:nth-child(3){width:36%}
+.vsWordTable th:last-child{width:10%;padding:0}
+.vsGrammarTable th:first-child{width:40%}
+.vsGrammarTable th:nth-child(2){width:50%}
+.vsGrammarTable th:last-child{width:10%}
+.vsWordRow{cursor:pointer}
+.vsWordTable td{padding:6px 5px;border-bottom:1px solid var(--vs-border);vertical-align:middle;overflow-wrap:anywhere;text-align:left;line-height:1.4}
+.vsWordRow td:first-child{padding-left:7px}
+.vsWordRow:last-of-type td{border-bottom:0}
+.vsWordRow.vsRowOpen{background:var(--vs-pale)}
+.vsWordTable .vsRowToggle,.storyPanel .vsWordTable .vsRowToggle{display:flex;width:100%;gap:2px;align-items:center;justify-content:space-between;background:transparent;border:0;color:var(--vs-accent);text-align:left;font-size:12px;line-height:1.35;padding:3px 0;font-weight:650;min-height:26px;overflow-wrap:anywhere}
+.vsRowToggle>span{min-width:0}
+.vsRowToggle .vsChevron{width:12px;height:12px;color:var(--vs-muted);transition:transform .15s}
+.vsRowOpen .vsChevron{transform:rotate(90deg)}
+.vsReading{color:var(--vs-muted);font-size:11px}
+.vsMeaningCell{color:var(--vs-ink)}
+.vsWordTable .vsSaveCell{text-align:center;padding:3px 1px}
+.storyPanel .vsBookmark,.vsStudy .vsBookmark{display:inline-flex;align-items:center;justify-content:center;color:var(--vs-muted);background:transparent;border:0;padding:5px 2px;min-width:28px;min-height:32px}
+.vsBookmark .vsIcon{width:17px;height:17px}
+.vsSaved{color:var(--vs-accent)!important}
+.vsSaved .vsIcon{fill:var(--vs-accent);stroke:var(--vs-accent)}
+.vsDetailRow td{padding:0;background:var(--vs-panel)}
+.vsExpandedText{padding:10px 12px 12px}
+.vsExpandedText p{font-size:12px;margin:0 0 8px;line-height:1.5}
+.vsExample{border-left:2px solid #8bbba6;padding:6px 9px;background:var(--vs-pale);margin:6px 0;overflow-wrap:anywhere}
+.vsExample small{font-size:10px;margin:0 0 3px}
+.vsExample b,.vsExample span{display:block;font-size:12px;line-height:1.45;white-space:pre-wrap}
+.vsExample span{font-weight:400;color:var(--vs-muted);margin-top:3px}
+.vsRowActions{display:flex;flex-wrap:wrap;gap:5px;margin-top:9px}
+.vsRowActions button{font-size:11px;display:flex;align-items:center;gap:4px;padding:6px 8px}
+.vsRowActions .vsIcon{width:14px;height:14px}
+.vsLockedRow{display:flex;gap:8px;align-items:flex-start;padding:11px 12px;background:var(--vs-soft);font-size:12px}
+.vsLockedRow>.vsIcon{color:var(--vs-muted);width:16px;height:16px}
+.vsLockedRow p{margin:3px 0 6px;font-size:11px;color:var(--vs-muted)}
+.vsLockedRow button{padding:6px 9px;font-size:11px}
+.storyPanel .vsSaveAll,.vsStudy .vsSaveAll{display:flex;align-items:center;justify-content:center;gap:6px;width:100%;padding:10px;margin:8px 0 0;background:var(--vs-panel);color:var(--vs-accent);border:1px solid var(--vs-border)}
+.vsSaveAll .vsIcon{width:16px;height:16px}
+.vsLimitHint,.vsEmpty{padding:4px 0;margin:4px 0}
+.vsEmpty{text-align:center;color:var(--vs-muted)}
+.vsQuiz{border:1px solid var(--vs-border);padding:12px;background:var(--vs-panel);border-radius:10px}
+.vsQuizProgress{display:flex;justify-content:space-between;font-size:12px;gap:6px}
+.vsQuizProgress span{color:var(--vs-muted);font-size:11px}
+.vsQuizTrack{height:4px;background:var(--vs-soft);border-radius:9px;overflow:hidden;margin:8px 0 12px}
+.vsQuizTrack span{display:block;height:100%;background:var(--vs-accent)}
+.vsQuizTerm{font-size:21px!important;margin:5px 0 12px!important}
+.vsQuizOptions{display:grid;gap:6px}
+.storyPanel .vsQuizOptions button{display:flex;align-items:center;gap:9px;text-align:left;background:var(--vs-panel);border:1px solid var(--vs-border);color:var(--vs-ink);padding:9px;font-weight:500;min-height:40px}
+.vsQuizOptions button span{width:23px;height:23px;display:grid;place-items:center;background:var(--vs-soft);border:1px solid var(--vs-border);border-radius:50%;flex:none;font-size:10px}
+.storyPanel .vsQuizOptions button.vsChoiceOn{border-color:#87bfa8;background:var(--vs-pale);color:var(--vs-accent);font-weight:700}
+.vsQuizNav{display:flex;justify-content:space-between;gap:8px;margin-top:12px}
+.vsQuizResults>div{display:flex;justify-content:space-between;gap:5px;border-bottom:1px solid var(--vs-border);padding:8px 0;font-size:12px}
+.vsCorrect{color:var(--vs-accent)}
+.vsIncorrect{color:#a85432}
+.vsExportOptions{display:grid;gap:7px}
+.storyPanel .vsExportOptions button{display:flex;align-items:center;gap:10px;padding:12px;border:1px solid var(--vs-border);background:var(--vs-panel);color:var(--vs-accent);text-align:left}
+.vsExportOptions button>span{flex:1}
+.vsExportOptions b,.vsExportOptions small{display:block}
+.vsExportOptions small{font-size:10px;color:var(--vs-muted);font-weight:400;margin-top:4px}
+.vsNotebook .vsCard details{margin:8px 0}
+.vsNotebook .vsCard small{display:block;color:var(--vs-muted);font-size:11px}
+.vDark .vsLessonDetail,.vDark .vsStudy{--vs-ink:#e1ece8;--vs-muted:#b1c2c9;--vs-accent:#76d7ac;--vs-pale:#253f39;--vs-border:#455c60;--vs-panel:#263647;--vs-soft:#2b3b4a}
+.vDark .vsLessonDetail [data-back]{background:var(--vs-soft);color:var(--vs-ink)}
+.vDark .vsLessonDetail .learningLang button.selected,.vDark .vsLessonDetail .vsCaptionTools button.selected{color:#142c24}
+.vDark .vsTierTabs .vsTierOn,.vDark .vsToolGrid .vsToolOn{box-shadow:none}
+.vDark .vsLessonDetail .freeInfoRow .translation{color:var(--vs-ink)}
+.vDark .vsIncorrect{color:#fac09b}
+@media(max-width:600px){
+  /* The lesson has its own Back button. Keep the app bottom navigation untouched. */
+  .app.vsVideoFocus{padding-top:5px!important}
+  .app.vsVideoFocus>header,.app.vsVideoFocus>.modeSwitch{display:none}
+  .app.vsVideoFocus #videoMode>.storyPanel{margin:0;padding:7px;box-shadow:none}
+  .vsLessonDetail [data-detail-head]{margin-bottom:6px;gap:6px}
+  .vsLessonDetail .storyTitle{font-size:14px}
+  .vsLessonDetail .freeCaptionNow{padding:7px 8px 5px}
+  .vsLessonDetail .freeInfoRow .translation{font-size:13.5px}
+}
+@media(max-width:360px){
+  .vsLessonDetail .vsCaptionTools{gap:3px}
+  .vsLessonDetail .vsCaptionTools button{font-size:10px;padding:5px 4px}
+  .vsTool>span{font-size:9px}
+  .vsWordTable td{padding-left:3px;padding-right:3px}
+}
+@media(max-height:700px) and (max-width:600px){
+  /* Very long cues remain readable and scrollable, not clipped. */
+  .vsLessonDetail .freeInfoRow [data-foreign],.vsLessonDetail .freeInfoRow .translation{max-height:112px;overflow-y:auto;overscroll-behavior:contain}
+}

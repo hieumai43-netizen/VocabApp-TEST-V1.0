@@ -1,0 +1,86 @@
+/* VocabApp grammar module — all visual rules scoped to new module. */
+.modeSwitch .curriculum .moduleTabs #modeGrammar{grid-column:1/-1;min-height:35px;font-size:12px;padding:6px 2px}
+#grammarMode{--gp-ink:#17314a;--gp-muted:#5c7185;--gp-panel:#fff;--gp-soft:#f3f7fb;--gp-line:#dbe5ee;--gp-green:#087b55;--gp-green-bg:#e9f7ee;--gp-red:#b52b3a;--gp-red-bg:#fff1f2;color:var(--gp-ink);margin-top:10px;font-size:14px;min-width:0}
+#grammarMode *{box-sizing:border-box}
+#grammarMode button,#grammarMode input,#grammarMode select{font:inherit}
+#grammarMode button{cursor:pointer;touch-action:manipulation}
+#grammarMode button:disabled{cursor:default;opacity:.5}
+#grammarMode button:focus-visible,#grammarMode select:focus-visible,#grammarMode input:focus-visible,#grammarMode summary:focus-visible{outline:2px solid #3b82f6;outline-offset:2px}
+#grammarMode .gp-panel{background:var(--gp-panel);border:1px solid var(--gp-line);border-radius:18px;padding:16px;box-shadow:0 4px 18px #1839540e;display:grid;gap:12px;min-width:0}
+#grammarMode .gp-header{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
+#grammarMode h3{font-size:19px;line-height:1.25;margin:0;font-weight:750;letter-spacing:-.2px}
+#grammarMode h4,#grammarMode h5,#grammarMode p{margin:0}
+#grammarMode .gp-header p{font-size:12px;color:var(--gp-muted);margin:4px 0 0}
+#grammarMode .gp-free{background:var(--gp-green-bg);color:var(--gp-green);border-radius:20px;padding:5px 9px;font-size:11px;font-weight:750}
+#grammarMode .gp-meta{border-top:1px solid var(--gp-line);padding-top:10px;display:flex;align-items:flex-start;justify-content:space-between;gap:10px;color:var(--gp-muted);font-size:12px}
+#grammarMode .gp-meta span:last-child{text-align:right}
+#grammarMode .gp-title{font-size:22px;line-height:1.22;font-weight:750;overflow-wrap:anywhere}
+#grammarMode .gp-field,#grammarMode .gp-jump,#grammarMode .gp-pair label{display:grid;gap:5px;min-width:0}
+#grammarMode .gp-field>span,#grammarMode .gp-jump>span,#grammarMode .gp-pair label>span{font-size:12px;font-weight:600;color:var(--gp-muted)}
+#grammarMode select{width:100%;min-width:0;min-height:42px;border:1px solid var(--gp-line);border-radius:10px;background:var(--gp-panel);color:var(--gp-ink);padding:9px 8px;box-shadow:none;font-size:14px;text-overflow:ellipsis}
+#grammarMode .gp-pair{display:grid;grid-template-columns:minmax(0,1fr) 37px minmax(0,1fr);align-items:end;gap:7px}
+#grammarMode .gp-swap{border:1px solid var(--gp-line);background:var(--gp-panel);height:42px;width:37px;border-radius:9px;color:var(--gp-ink);font-size:24px;font-weight:700}
+#grammarMode .gp-toggles{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;align-items:center}
+#grammarMode .gp-toggles label{display:flex;align-items:center;gap:6px;font-size:12px;font-weight:600;min-height:30px}
+#grammarMode .gp-toggles input{width:18px;height:18px;margin:0;accent-color:var(--gp-green);flex:none}
+#grammarMode .gp-language-card{background:var(--gp-soft);border:1px solid var(--gp-line);border-radius:14px;padding:12px;display:grid;gap:8px;min-width:0}
+#grammarMode .gp-lang-label{font-size:12px;color:var(--gp-muted);font-weight:600}
+#grammarMode .gp-structure{color:var(--gp-green);font-weight:750;font-size:14px;line-height:1.4;overflow-wrap:anywhere}
+#grammarMode .gp-line{display:flex;align-items:flex-start;gap:8px;min-width:0}
+#grammarMode .gp-line-text{display:grid;gap:4px;flex:1;min-width:0}
+#grammarMode .gp-sentence{font-size:16px;line-height:1.45;overflow-wrap:anywhere}
+#grammarMode .gp-line-main .gp-sentence{font-size:20px;font-weight:750;line-height:1.4}
+#grammarMode .gp-reading{font-size:12px;color:var(--gp-muted);overflow-wrap:anywhere;line-height:1.4}
+#grammarMode .gp-audio{flex:none;display:grid;place-items:center;border:1px solid var(--gp-line);border-radius:9px;background:var(--gp-panel);width:36px;height:36px;font-size:17px;align-self:flex-start}
+#grammarMode .gp-translation{border-top:1px solid var(--gp-line);padding-top:9px;display:grid;gap:5px}
+#grammarMode .gp-extra-wrap{display:grid;gap:8px;min-width:0}
+#grammarMode .gp-extra-wrap h5,#grammarMode .gp-extra-wrap summary,#grammarMode h5{font-size:14px;font-weight:750}
+#grammarMode .gp-extra-wrap summary{border:1px solid var(--gp-line);border-radius:10px;padding:10px;cursor:pointer}
+#grammarMode details.gp-extra-wrap[open] .gp-example-extra{margin-top:8px}
+#grammarMode .gp-example-extra{border:1px solid var(--gp-line);border-radius:12px;padding:11px;display:grid;gap:8px;min-width:0}
+#grammarMode .gp-example-extra .gp-line-main .gp-sentence{font-size:16px}
+#grammarMode .gp-example-extra .gp-sentence{font-size:14px}
+#grammarMode .gp-extra-secondary{border-top:1px solid var(--gp-line);padding-top:6px}
+#grammarMode .gp-extra-wrap .gp-lang-label{display:block;margin-bottom:4px}
+#grammarMode .gp-nav{display:grid;grid-template-columns:1fr 1fr;align-items:stretch;gap:8px}
+#grammarMode .gp-primary,#grammarMode .gp-secondary,#grammarMode .gp-quiet,#grammarMode .gp-remember{min-height:43px;border:1px solid var(--gp-line);border-radius:10px;font-weight:700;padding:10px 9px;line-height:1.3;min-width:0}
+#grammarMode .gp-primary{background:var(--gp-green);color:#fff;border-color:var(--gp-green);width:100%}
+#grammarMode .gp-secondary{background:var(--gp-panel);color:var(--gp-green);border-color:var(--gp-green);width:100%}
+#grammarMode .gp-quiet{background:var(--gp-soft);color:var(--gp-ink)}
+#grammarMode .gp-remember{background:var(--gp-panel);color:var(--gp-ink);width:100%}
+#grammarMode .gp-remembered{background:var(--gp-green-bg);color:var(--gp-green);border-color:var(--gp-green)}
+#grammarMode .gp-progress-info{display:flex;justify-content:space-between;align-items:center;font-size:12px;color:var(--gp-muted);gap:8px}
+#grammarMode .gp-progress-info strong{color:var(--gp-green)}
+#grammarMode .gp-progress{height:7px;background:var(--gp-line);border-radius:20px;overflow:hidden;margin-top:-5px}
+#grammarMode .gp-progress span{height:100%;display:block;background:var(--gp-green);border-radius:20px}
+#grammarMode .gp-local{text-align:center}
+#grammarMode .gp-muted{color:var(--gp-muted);font-size:12px;line-height:1.45}
+#grammarMode .gp-audio-status:empty{display:none}
+#grammarMode .gp-good{color:var(--gp-green)}
+#grammarMode .gp-bad{color:var(--gp-red)}
+#grammarMode .gp-choices{display:grid;gap:8px}
+#grammarMode .gp-option{background:var(--gp-panel);color:var(--gp-ink);display:flex;align-items:center;text-align:left;gap:9px;border:1px solid var(--gp-line);border-radius:12px;min-height:55px;padding:9px;line-height:1.4}
+#grammarMode .gp-option>span:nth-child(2){flex:1;min-width:0;overflow-wrap:anywhere}
+#grammarMode .gp-letter{flex:none;background:var(--gp-soft);color:var(--gp-muted);font-weight:bold;border-radius:8px;width:29px;height:29px;display:grid;place-items:center}
+#grammarMode .gp-option:disabled{opacity:1}
+#grammarMode .gp-option.gp-right{background:var(--gp-green-bg);border:2px solid var(--gp-green);padding:8px;color:var(--gp-green)}
+#grammarMode .gp-option.gp-wrong{background:var(--gp-red-bg);border:2px solid var(--gp-red);padding:8px;color:var(--gp-red)}
+#grammarMode .gp-feedback{display:grid;gap:7px;border:1px solid var(--gp-line);border-radius:12px;background:var(--gp-soft);padding:11px}
+#grammarMode .gp-feedback-good{background:var(--gp-green-bg);border-color:var(--gp-green)}
+#grammarMode .gp-feedback-bad{background:var(--gp-red-bg);border-color:var(--gp-red)}
+#grammarMode .gp-feedback-good>strong{color:var(--gp-green)}
+#grammarMode .gp-feedback-bad>strong{color:var(--gp-red)}
+#grammarMode .gp-result-score{padding:16px;background:var(--gp-green-bg);border:1px solid var(--gp-line);border-radius:14px;display:grid;justify-content:center;text-align:center;gap:7px;color:var(--gp-green)}
+#grammarMode .gp-result-score strong{font-size:38px;line-height:1}
+.vDark #grammarMode{--gp-ink:#ecf3ff;--gp-muted:#bdcde1;--gp-panel:#202c40;--gp-soft:#182438;--gp-line:#465a73;--gp-green:#64d9a7;--gp-green-bg:#173e36;--gp-red:#fba4ac;--gp-red-bg:#462731}
+.vDark #grammarMode .gp-primary{background:#137d58;border-color:#137d58;color:#fff}
+@media(max-width:350px){
+ #grammarMode .gp-panel{padding:11px;gap:10px}
+ #grammarMode .gp-pair{grid-template-columns:minmax(0,1fr) 32px minmax(0,1fr);gap:5px}
+ #grammarMode .gp-swap{width:32px}
+ #grammarMode .gp-pair label>span{font-size:11px}
+ #grammarMode select{padding:8px 5px;font-size:13px}
+ #grammarMode .gp-title{font-size:20px}
+ #grammarMode .gp-toggles label{font-size:11px}
+ #grammarMode .gp-line-main .gp-sentence{font-size:18px}
+}
